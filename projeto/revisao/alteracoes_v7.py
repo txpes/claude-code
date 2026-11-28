@@ -36,7 +36,7 @@ pu_rj = PU[(1, 'RJ puras')]['COB']; pu_pl = PU[(1, 'PL puras')]
 n_pl, n_rj = PU[(1, 'PL puras')]['n'], PU[(1, 'RJ puras')]['n']
 ps, ps2 = RO['persist']['entrada pelo critério de EBITDA'], RO['persist']['somente pelo critério de EBITDA']
 cu, cu_s = RO['cumul']['principal'], RO['cumul']['censuradas como não evento']
-cal = RO['cal']; c20, c4 = cal['sem as entradas com RJ'], cal['sem as entradas com RJ anterior à DFP']
+cal = RO['cal']; n_and = int((cal['tabela'].natureza_1o_doc == 'andamento').sum()); c20, c4 = cal['sem as entradas com RJ'], cal['sem as entradas com RJ anterior à DFP']
 nb = RO['nb_op']
 E1, y1, p1 = A[1]['ref']; E2_, y2, p2 = A[2]['ref']
 d9 = lambda h, m: D[(D.h == h) & (D.comparacao == f'{m} vs F')].iloc[0]
@@ -120,6 +120,9 @@ add(op='substituir',
          f'diferenças que resistem à correção, e fica à frente do modelo de Brito e Assaf Neto por {f3(-d9(1, "BA").dif)} ponto, sem '
          f'significância estatística.')
 c9 = {m: d9(2, m) for m in ['GB', 'ROA', 'PLS', 'COB']}
+cp = RO['cumul']['puros']
+assert cp['EBITDA']['COB'][2] > 0 and cp['PL']['COB'][2] < 0 < cp['PL']['COB'][3] and cp['RJ']['COB'][2] < 0 < cp['RJ']['COB'][3]
+assert RO['cumul']['entradas_t1'] + RO['cumul']['entradas_t2'] == cu['eventos']
 par_cumul = (
     f'No horizonte de dois anos, a amostra da Tabela 9 é condicionada às firmas que passam por t + 1 sem entrar em vulnerabilidade, '
     f'condição ainda desconhecida no momento da previsão; o que ela estima é a entrada no segundo ano entre as firmas que '
@@ -132,8 +135,14 @@ par_cumul = (
     f'têm desfecho desconhecido e são excluídas; tratá-las como não evento não altera nenhuma comparação. Com {mil(cu["n"])} '
     f'observações e {cu["eventos"]} entradas, o escore sintético alcança {f3(cu["F"])}, contra {f3(cu["COB"][0])} da cobertura de '
     f'juros, {f3(cu["ROA"][0])} do retorno sobre ativos e {f3(cu["GB"][0])} da referência não linear, e todas essas diferenças '
-    f'resistem à correção de Bonferroni; o modelo de Brito e Assaf Neto, com {f3(cu["BA"][0])}, não se distingue do escore. Sem o '
-    f'condicionamento ao primeiro ano, a rejeição de H2 vale, portanto, também no horizonte de dois anos.')
+    f'resistem à correção de Bonferroni; o modelo de Brito e Assaf Neto, com {f3(cu["BA"][0])}, não se distingue do escore. Das '
+    f'{cu["eventos"]} entradas, {RO["cumul"]["entradas_t1"]} ocorrem já em t + 1, e a análise herda parte da sobreposição mecânica '
+    f'do horizonte de um ano. Por tipo de entrada, o padrão se repete: nas {cp["EBITDA"]["n"]} entradas somente pelo critério de '
+    f'EBITDA, a cobertura de juros supera o escore por {f3(cp["EBITDA"]["COB"][1])} ponto, com intervalo de '
+    f'{s3(cp["EBITDA"]["COB"][2])} a {s3(cp["EBITDA"]["COB"][3])}; nas {cp["PL"]["n"]} somente por patrimônio líquido negativo e '
+    f'nas {cp["RJ"]["n"]} somente por recuperação judicial, as diferenças, de {s3(cp["PL"]["COB"][1])} e {s3(cp["RJ"]["COB"][1])}, '
+    f'têm intervalos que contêm o zero. Sem o condicionamento ao primeiro ano, a rejeição de H2 vale, portanto, também no '
+    f'horizonte de dois anos.')
 add(op='inserir_apos', ancora='No horizonte de um ano, o escore sintético alcança 0,763', modelo='No horizonte de um ano, o escore sintético alcança 0,763',
     textos=[par_cumul])
 ordem = sorted(['GB', 'COB', 'PLS', 'ROA', 'BA', 'LC', 'ALV'], key=lambda m: -cu[m][0])
@@ -275,7 +284,9 @@ add(op='paragrafo', inicio='A segunda linha responde à questão de calendário'
          f'recuperação judicial em t + 1, {cal["so_rj"]} exclusivamente por ela e {cal["n"] - cal["so_rj"]} junto com um critério '
          f'contábil. A data do primeiro documento da recuperação foi comparada com a data de entrega da primeira versão das '
          f'demonstrações de t à CVM: em {cal["anteriores"]} delas, {cal["anteriores_so_rj"]} exclusivas por recuperação, o documento '
-         f'antecede a divulgação, e a previsão teria acesso a informação posterior ao seu instante nominal. Excluídas as '
+         f'antecede a divulgação, e a previsão teria acesso a informação posterior ao seu instante nominal. Em {n_and} das '
+         f'{cal["n"]}, o primeiro documento disponível trata do andamento do processo, e a data registrada é posterior ao '
+         f'ajuizamento; para essas, a comparação é apenas um limite, que a exclusão das {cal["n"]} entradas cobre. Excluídas as '
          f'{cal["n"]} entradas, o escore sintético alcança {f3(c20["F"])} e a cobertura de juros {f3(c20["COB"])}; excluídas apenas '
          f'as {cal["anteriores"]}, {f3(c4["F"])} e {f3(c4["COB"])}. A desvantagem do escore não diminui em nenhum dos casos, o que '
          f'indica que a capacidade de antecipação reportada não decorre do calendário de divulgação.')

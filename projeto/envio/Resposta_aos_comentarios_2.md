@@ -15,11 +15,19 @@ Todas as análises novas usam as mesmas predições fora da amostra do artigo, n
   - as 148 observações de firmas que não entram em t + 1 e saem do painel antes de t + 2 têm desfecho desconhecido e são excluídas;
   - tratá-las como não evento não altera nenhuma comparação.
 
-  Com 4.436 observações, 271 entradas e 632 firmas, o escore alcança 0,704, contra 0,798 da cobertura de juros, 0,808 do ROA e 0,817 das árvores. Todas essas diferenças resistem a Bonferroni. Brito e Assaf Neto, com 0,716, não se distingue do escore. Sem o condicionamento ao primeiro ano, a rejeição de H2 vale também em dois anos. *Onde: §6.3 e Tabela 10.*
+  Com 4.436 observações, 271 entradas e 632 firmas, o escore alcança 0,704, contra 0,798 da cobertura de juros, 0,808 do ROA e 0,817 das árvores. Todas essas diferenças resistem a Bonferroni. Brito e Assaf Neto, com 0,716, não se distingue do escore. Sem o condicionamento ao primeiro ano, a rejeição de H2 vale também em dois anos.
+
+  Uma ressalva está no texto: 141 das 271 entradas ocorrem já em t + 1, de modo que essa análise herda parte da sobreposição mecânica do horizonte de um ano. Por tipo, o padrão se repete:
+  - 115 entradas só por EBITDA: a cobertura supera o escore por 0,236 [+0,171; +0,303];
+  - 95 só por patrimônio negativo e 21 só por recuperação judicial: −0,013 e −0,006, com intervalos que contêm o zero.
+
+  *Onde: §6.3 e Tabela 10.*
 - **Calendário das 20 entradas que envolvem recuperação judicial.** Recuperei as datas das 20:
   - 11 entram só por recuperação e 9 também por critério contábil;
   - comparei a data do primeiro documento da recuperação com a data de entrega da primeira versão da DFP de t à CVM;
   - em 4 delas, 2 só por recuperação, o documento é anterior à divulgação das demonstrações.
+
+  Em 3 das 20, o primeiro documento disponível trata do andamento do processo, e a data registrada é posterior ao ajuizamento; para essas, a comparação é apenas um limite.
 
   Sem as 20 entradas, o escore fica em 0,744 e a cobertura em 0,898. Sem só as 4, fica em 0,758 e 0,893. A desvantagem do escore não diminui em nenhum caso. *Onde: §4.6, §6.8 e Tabela A.5, segunda linha.*
 

@@ -11,7 +11,7 @@ Professor Eduardo, boa tarde!
 Obrigado pela leitura cuidadosa. Fiz a rodada de revisão sugerida e envio dois documentos em anexo:
 
 1. **Artigo_Fragilidade_Financeira_v7.docx:** o artigo revisado, completo, com o apêndice.
-2. **Resposta_aos_comentarios_2.pdf:** a resposta a cada ponto do seu e-mail, na mesma ordem, com o resultado e a localização no texto. São três páginas.
+2. **Resposta_aos_comentarios_2.pdf:** a resposta a cada ponto do seu e-mail, na mesma ordem, com o resultado e a localização no texto. São quatro páginas.
 
 Em resumo:
 
