@@ -142,7 +142,7 @@ n9 = {'Escore sintético (F)': 'F', 'Cobertura de juros': 'COB', 'Retorno sobre 
 for rot_, m in n9.items():
     g = T['grade'][m]; i = linha(t, rot_)
     confere(t, i, 1, g[True], 'T9'); confere(t, i, 2, g[False], 'T9'); confere(t, i, 3, g[True] - g[False], 'T9'); confere(t, i, 4, auc(p1[m], y1), 'T9')
-t = acha('p DeLong')
+t = acha('p DeLong', 'Horizonte de dois anos')
 n10 = {'Árvores impulsionadas': 'GB', 'Cobertura de juros': 'COB', 'Mínimos quadrados parciais': 'PLS', 'Retorno sobre ativos': 'ROA',
        'Brito e Assaf Neto': 'BA', 'Liquidez corrente': 'LC', 'Alavancagem': 'ALV'}
 for h, apos in [(1, None), (2, 'Horizonte de dois anos')]:
@@ -199,7 +199,9 @@ t = acha('AUC precisão-revocação')
 for rot_, m in [('Árvores impulsionadas', 'GB'), ('Cobertura de juros', 'COB'), ('Mínimos quadrados parciais', 'PLS'), ('Retorno sobre ativos', 'ROA'),
                 ('Componentes principais (F)', 'F'), ('Brito e Assaf Neto', 'BA')]:
     r = G3[1][m]; o = r[80]; i = linha(t, rot_)
-    for j, v in enumerate([r['pr_auc'], r['brier'], r['incl'], o['sinalizadas'], o['vpp'], o['espec'], r['nb10']], 1): confere(t, i, j, v, 'T17')
+    vals = [r['pr_auc'], r['brier'], r['incl'], o['sinalizadas'], o['vpp'], o['espec'], r['nb10']]
+    if len(t[0]) == 10: vals = [r['pr_auc'], r['brier'], r['incl'], r['intercepto'], o['sens'], o['sinalizadas'], o['vpp'], o['espec'], r['nb10']]
+    for j, v in enumerate(vals, 1): confere(t, i, j, v, 'T17')
 vpn = [G3[1][m][80]['vpn'] for m in ['GB', 'COB', 'PLS', 'ROA', 'F', 'BA']]
 faixa_vpn = f"entre {min(vpn):.3f} e {max(vpn):.3f}".replace('.', ',')          # faixa do VPN citada na nota da tabela de metricas
 if faixa_vpn not in ''.join(t.text or '' for t in root.iter(W + 't')):
@@ -212,7 +214,11 @@ for rot_, nome in [('Definição principal', 'principal'), ('Sem as entradas exc
     for j, m in enumerate(['F', 'GB', 'COB', 'PLS'], 3): confere(t, i, j, np.mean(EV[nome]['res'][m]), 'T18')
 t = acha('Somente a primeira entrada de cada firma')
 rb, rf, nb, eb, nf, ef, *_ = EF['F']; rs, ns, es, *_ = EF['E']; rc, nc, ec, *_ = EF['E2']; cal = RB['cal']; sv = RB['sobrev']
-for rot_, n_, e_, v in [('Especificação principal', nb, eb, rb), ('Excluídas as entradas exclusivamente por recuperação judicial', cal['n'], cal['evk'], cal),
+rot_cal = 'Excluídas as entradas exclusivamente por recuperação judicial'
+if os.path.exists(os.path.join(R, 'revisao_orientador.pkl')) and any(r[0].startswith('Excluídas as 20 entradas') for r in t):
+    c20 = L('revisao_orientador.pkl')['cal']['sem as entradas com RJ']; rot_cal = next(r[0] for r in t if r[0].startswith('Excluídas as 20 entradas'))
+    cal = dict(n=c20['n'], evk=c20['eventos'], F=c20['F'], PLS=c20['PLS'], COB=c20['COB'], ROA=c20['ROA'])
+for rot_, n_, e_, v in [('Especificação principal', nb, eb, rb), (rot_cal, cal['n'], cal['evk'], cal),
                         ('Somente a primeira entrada de cada firma', nf, ef, rf), ('Saídas associadas a distress tratadas como evento', ns, es, rs),
                         ('Saídas por dificuldade financeira segundo o cadastro, como evento', nc, ec, rc),
                         ('Somente firmas com registro ativo ao fim do período', sv['n'], sv['ev'], dict(F=sv['F'], PLS=sv['PLS'], COB=sv['COB'], ROA=N['sv_ROA']))]:
@@ -234,6 +240,37 @@ if os.path.exists(os.path.join(R, 'tres_indicadores.pkl')):
     faltam = [e for e in esperados if e not in txt]
     print(f'texto do escore com tres indicadores: {len(esperados) - len(faltam)} de {len(esperados)} valores encontrados', faltam or '')
     if faltam: erros.append(f'5.6 tres indicadores: {faltam}')
+
+if os.path.exists(os.path.join(R, 'revisao_orientador.pkl')):
+    RO = L('revisao_orientador.pkl')
+    ts = [t for t in tabelas if any('Participação' in c for c in t[0])]
+    if ts:
+        t = ts[0]
+        for h, apos in [(1, 'Horizonte de um ano'), (2, 'Horizonte de dois anos')]:
+            o = RO['decomp'][h]['COB']
+            for g in o['grupos']:
+                i = linha(t, g['nome'], apos)
+                for j, v in enumerate([g['n'], g['n'] / RO['decomp'][h]['n1'], g['auc_F'], g['auc_alt'], g['contrib'], [g['lo'], g['hi']]], 1):
+                    confere(t, i, j, v, f'decomp h{h}')
+            i = linha(t, 'Todas as entradas', apos); E_, y_, p_ = A[h]['ref']
+            for j, v in enumerate([RO['decomp'][h]['n1'], 1., auc(p_['F'], y_), auc(p_['COB'], y_), o['total'], [o['total_lo'], o['total_hi']]], 1):
+                confere(t, i, j, v, f'decomp h{h}')
+    ts = [t for t in tabelas if any('Segundo exercício de EBITDA negativo' in r[0] for r in t)]
+    if ts:
+        t = ts[0]
+        for nome, apos in [('entrada pelo critério de EBITDA', 'Segundo exercício de EBITDA negativo'), ('somente pelo critério de EBITDA', 'Somente pelo critério de EBITDA')]:
+            o = RO['persist'][nome]; apos_ = next(r[0] for r in t if r[0].startswith(apos))
+            confere(t, linha(t, 'Componentes principais (F)', apos_), 1, o['auc_F'], 'persist')
+            for rot_, m in [('Cobertura de juros', 'COB'), ('Retorno sobre ativos', 'ROA'), ('Mínimos quadrados parciais', 'PLS'), ('Árvores impulsionadas', 'GB')]:
+                i = linha(t, rot_, apos_); d_ = o['dif_' + m]
+                confere(t, i, 1, o['auc_' + m], 'persist'); confere(t, i, 2, d_[0], 'persist'); confere(t, i, 3, [d_[1], d_[2]], 'persist'); confere(t, i, 4, d_[3], 'persist')
+    ts = [t for t in tabelas if t[0][0].startswith('Escore ou métrica, até dois anos')]
+    if ts:
+        t = ts[0]; o = RO['cumul']['principal']
+        confere(t, linha(t, 'Componentes principais (F)'), 1, o['F'], 'cumul')
+        for rot_, m in n10.items():
+            v = o[m]; i = linha(t, rot_)
+            for j, x in enumerate([v[0], v[1], [v[2], v[3]], v[4], v[5], v[6]], 1): confere(t, i, j, x, 'cumul')
 
 print(f'celulas conferidas: {conferidas} | divergencias: {len(erros)}')
 if len(sys.argv) > 3:

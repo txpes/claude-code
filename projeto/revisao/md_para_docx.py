@@ -47,6 +47,8 @@ while i < len(linhas):
         t = d.add_table(rows=len(bloco), cols=len(bloco[0])); t.style = 'Table Grid'; t.autofit = False
         larg = {4: [1.0, 4.0, 7.6, 3.4], 3: [6.0, 3.0, 7.0]}.get(len(bloco[0]))
         if bloco[0][0] == 'Parte': larg = [4.6, 1.6, 2.2, 7.6]
+        if bloco[0][0] == 'Horizonte': larg = [2.4, 7.2, 2.6, 3.8]
+        if bloco[0][0] == 'Escore ou métrica': larg = [6.0, 2.0, 4.0, 4.0]
         if larg:
             for c, col in enumerate(t.columns): col.width = Cm(larg[c])
             grade = t._tbl.tblGrid.findall(docx.oxml.ns.qn('w:gridCol'))
@@ -69,5 +71,6 @@ while i < len(linhas):
     elif l.strip():
         p = d.add_paragraph(); p.alignment = WD_ALIGN_PARAGRAPH.JUSTIFY; inline(p, l)
     i += 1
-d.core_properties.author = 'Thomas G. M. Lopes'; d.core_properties.title = 'Revisão do artigo: o que foi pedido e o que foi feito'
+d.core_properties.author = 'Thomas G. M. Lopes'
+d.core_properties.title = next((l[2:] for l in linhas if l.startswith('# ')), '')
 d.save(dst); print('->', dst)

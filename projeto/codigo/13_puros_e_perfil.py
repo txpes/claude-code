@@ -33,8 +33,8 @@ for h in (1, 2):
         for m in ['COB', 'ROA', 'PLS', 'GB']:
             dif, lo, hi = boot(pred['F'][k], pred[m][k], yk, E.CD_CVM.values[k]); o[m] = (auc(pred[m][k], yk), dif, lo, hi)
         OUT[(h, nome)] = o
-    # amplitude do intervalo como medida de poder, por tipo
-    for nome, msk in {'RJ': d_, 'PL': b_, 'EBITDA excl': c_ & ~b_ & ~d_}.items():
+    # amplitude do intervalo como medida de poder, nos subconjuntos puros (os mesmos da Tabela 12)
+    for nome, msk in {'RJ': d_ & ~b_ & ~c_, 'PL': b_ & ~c_ & ~d_, 'EBITDA excl': c_ & ~b_ & ~d_}.items():
         k = (y == 0) | (msk & (y == 1)); yk = y[k]
         if yk.sum() < 5: continue
         _, lo, hi = boot(pred['F'][k], pred['COB'][k], yk, E.CD_CVM.values[k])

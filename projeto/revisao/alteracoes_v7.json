@@ -1,0 +1,633 @@
+[
+ {
+  "op": "substituir",
+  "antigo": "Duas rotas para a vulnerabilidade:",
+  "novo": "Três rotas para a vulnerabilidade:"
+ },
+ {
+  "op": "paragrafo",
+  "inicio": "Entre 2010 e 2025, em média quatro em cada dez",
+  "novo": "Entre 2010 e 2025, em média quatro em cada dez companhias abertas não financeiras brasileiras não geraram resultado operacional suficiente para cobrir suas despesas financeiras, e 72 companhias recorreram à recuperação judicial ou extrajudicial. Identificar essas empresas com antecedência interessa a credores, investidores e reguladores. Investiga-se se reunir vários indicadores contábeis em um único índice de fragilidade financeira antecipa essas dificuldades melhor do que os indicadores mais informativos usados isoladamente. O índice é construído por componentes principais, técnica que resume os indicadores sem considerar quais empresas entraram em dificuldade, e é comparado a indicadores isolados e a modelos que aprendem com essas ocorrências, sempre em empresas não usadas na estimação. Uma análise exploratória, feita depois desse teste, separa as dificuldades em três tipos (EBITDA negativo por dois exercícios consecutivos, patrimônio líquido negativo e recuperação judicial) e mede quanto cada um responde pela diferença de desempenho. Os dados reúnem as demonstrações anuais de 727 companhias registradas na Comissão de Valores Mobiliários, de 2010 a 2025, e oito indicadores de liquidez, estrutura de capital, rentabilidade e capacidade de pagar a dívida. O índice não supera os melhores indicadores isolados, e a diferença vem inteiramente das empresas do primeiro tipo: com pouca dívida e boa liquidez, elas tendem a parecer sólidas a um índice dominado pela estrutura do balanço. Nos outros dois tipos, com poucas empresas, as comparações não apontam diferença, mas tampouco demonstram desempenho igual. A utilidade de agregar indicadores depende, portanto, do tipo de deterioração que se quer antecipar."
+ },
+ {
+  "op": "paragrafo",
+  "inicio": "Between 2010 and 2025, on average four in ten",
+  "novo": "Between 2010 and 2025, on average four in ten Brazilian non-financial listed companies did not generate enough operating income to cover their financial expenses, and 72 companies filed for judicial or out-of-court reorganization. Identifying these firms in advance matters to creditors, investors and regulators. This paper investigates whether combining several accounting indicators into a single financial fragility index anticipates these difficulties better than the most informative indicators used individually. The index is built by principal components, a technique that summarizes the indicators without considering which firms ran into difficulty, and it is compared with individual indicators and with models that learn from those occurrences, always on firms not used in estimation. An exploratory analysis, carried out after this test, separates the difficulties into three types (negative EBITDA in two consecutive years, negative equity and judicial reorganization) and measures how much each one accounts for the performance gap. The data comprise the annual statements of 727 companies registered with the Brazilian Securities and Exchange Commission, from 2010 to 2025, and eight indicators of liquidity, capital structure, profitability and debt-service capacity. The index does not outperform the best individual indicators, and the gap comes entirely from firms of the first type: with little debt and good liquidity, they tend to look sound to an index dominated by balance-sheet structure. For the other two types, with few firms, the comparisons show no difference, but neither do they establish equal performance. The value of aggregating indicators therefore depends on the kind of deterioration one seeks to anticipate."
+ },
+ {
+  "op": "substituir",
+  "antigo": "Nas entradas por patrimônio líquido negativo e nas entradas por recuperação judicial, nenhuma diferença contra as razões isoladas é estatisticamente distinguível. O escore não é",
+  "novo": "Mantidos fixos os modelos, essas 66 entradas respondem por 0,145 ponto da diferença agregada de 0,131 ponto entre a cobertura de juros e o escore, e os demais grupos de entradas, somados, por −0,014 ponto. Nas entradas por patrimônio líquido negativo e por recuperação judicial, nenhuma diferença contra as razões isoladas é estatisticamente distinguível, mas, com 51 e 11 entradas exclusivas, os intervalos ainda admitem diferenças relevantes nas duas direções, sobretudo no caso da recuperação judicial. O escore não é"
+ },
+ {
+  "op": "substituir",
+  "antigo": "As firmas que entram por patrimônio líquido negativo apresentam o perfil oposto, e ali o escore acompanha as melhores alternativas.",
+  "novo": "As firmas que entram por patrimônio líquido negativo apresentam o perfil oposto, e ali nenhuma desvantagem do escore é distinguível."
+ },
+ {
+  "op": "substituir",
+  "antigo": "Avaliar as duas rotas sobre a mesma amostra",
+  "novo": "Avaliar as duas propostas sobre a mesma amostra"
+ },
+ {
+  "op": "substituir",
+  "antigo": "para o horizonte de dois anos, aquelas fora do estado em t e em t + 1.",
+  "novo": "para o horizonte de dois anos, aquelas fora do estado em t e em t + 1. Como a segunda condição ainda não é conhecida no momento da previsão, o horizonte de dois anos estima a entrada no segundo ano entre as firmas que passaram pelo primeiro sem se tornar vulneráveis. A subseção 6.3 complementa essa leitura com a entrada em até dois anos entre todas as firmas fora do estado em t."
+ },
+ {
+  "op": "substituir",
+  "antigo": "seja preservada em cada réplica.",
+  "novo": "seja preservada em cada réplica. As predições fora da amostra são mantidas fixas: cada réplica reamostra firmas e recalcula as áreas sob a curva, sem reestimar os modelos."
+ },
+ {
+  "op": "substituir",
+  "antigo": "Como o painel registra apenas o ano da divulgação, não é possível distinguir, entre essas, as divulgadas antes e depois das demonstrações de t, e o tratamento conservador consiste em reestimar os modelos excluindo-as integralmente. A subseção 6.8 mostra que essa exclusão praticamente não altera o desempenho de nenhum modelo.",
+  "novo": "Para cada uma das 20, a data do primeiro documento da recuperação foi comparada com a data em que a primeira versão das demonstrações de t foi entregue à CVM. Em 4 delas, 2 exclusivas por recuperação, o documento antecede a divulgação das demonstrações. A subseção 6.8 reestima os modelos sem as 20 entradas e sem as 4, e nenhuma conclusão muda."
+ },
+ {
+  "op": "substituir",
+  "antigo": "O único benchmark que o escore não perde é o modelo de Brito e Assaf Neto, que ele supera por 0,028 ponto sem significância estatística.",
+  "novo": "O escore supera a liquidez corrente e a alavancagem, por 0,159 e 0,232 ponto, com diferenças que resistem à correção, e fica à frente do modelo de Brito e Assaf Neto por 0,028 ponto, sem significância estatística."
+ },
+ {
+  "op": "inserir_apos",
+  "ancora": "No horizonte de um ano, o escore sintético alcança 0,763",
+  "modelo": "No horizonte de um ano, o escore sintético alcança 0,763",
+  "textos": [
+   "No horizonte de dois anos, a amostra da Tabela 9 é condicionada às firmas que passam por t + 1 sem entrar em vulnerabilidade, condição ainda desconhecida no momento da previsão; o que ela estima é a entrada no segundo ano entre as firmas que atravessaram o primeiro. Nesse recorte, o escore sintético alcança 0,626 e fica atrás das árvores impulsionadas e do retorno sobre ativos, com diferenças que resistem à correção de Bonferroni, e do escore supervisionado; contra a cobertura de juros, a diferença de 0,055 ponto perde a significância depois da correção. A Tabela {TAB:cumul} complementa essa leitura com a entrada em até dois anos entre todas as firmas fora do estado de vulnerabilidade em t: o evento é a entrada em t + 1 ou, para as que não entram em t + 1, em t + 2. Para que todo desfecho seja observável, os exercícios vão até 2023, e as 148 observações de firmas que não entram em t + 1 e deixam o painel antes de t + 2 têm desfecho desconhecido e são excluídas; tratá-las como não evento não altera nenhuma comparação. Com 4.436 observações e 271 entradas, o escore sintético alcança 0,704, contra 0,798 da cobertura de juros, 0,808 do retorno sobre ativos e 0,817 da referência não linear, e todas essas diferenças resistem à correção de Bonferroni; o modelo de Brito e Assaf Neto, com 0,716, não se distingue do escore. Sem o condicionamento ao primeiro ano, a rejeição de H2 vale, portanto, também no horizonte de dois anos."
+  ]
+ },
+ {
+  "op": "tabela_apos",
+  "ancora": "No horizonte de dois anos, a amostra da Tabela 9",
+  "modelo_legenda": "Tabela 9 – ",
+  "legenda": "Tabela {TAB:cumul} – Entrada em vulnerabilidade em até dois anos, todas as firmas fora do estado em t",
+  "linhas": [
+   [
+    "Escore ou métrica, até dois anos",
+    "AUC",
+    "Diferença",
+    "IC 95%",
+    "p bootstrap",
+    "p ajustado",
+    "p DeLong"
+   ],
+   [
+    "Componentes principais (F)",
+    "0,704",
+    "—",
+    "—",
+    "—",
+    "—",
+    "—"
+   ],
+   [
+    "Árvores impulsionadas",
+    "0,817",
+    "+0,113",
+    "[+0,068; +0,163]",
+    "<0,001",
+    "<0,004",
+    "<0,001"
+   ],
+   [
+    "Retorno sobre ativos",
+    "0,808",
+    "+0,104",
+    "[+0,065; +0,145]",
+    "<0,001",
+    "<0,004",
+    "<0,001"
+   ],
+   [
+    "Mínimos quadrados parciais",
+    "0,804",
+    "+0,100",
+    "[+0,059; +0,143]",
+    "<0,001",
+    "<0,001",
+    "<0,001"
+   ],
+   [
+    "Cobertura de juros",
+    "0,798",
+    "+0,094",
+    "[+0,053; +0,136]",
+    "<0,001",
+    "<0,004",
+    "<0,001"
+   ],
+   [
+    "Brito e Assaf Neto",
+    "0,716",
+    "+0,012",
+    "[−0,036; +0,058]",
+    "0,597",
+    "1,000",
+    "0,509"
+   ],
+   [
+    "Liquidez corrente",
+    "0,587",
+    "−0,117",
+    "[−0,142; −0,092]",
+    "<0,001",
+    "<0,004",
+    "<0,001"
+   ],
+   [
+    "Alavancagem",
+    "0,527",
+    "−0,178",
+    "[−0,221; −0,135]",
+    "<0,001",
+    "<0,004",
+    "<0,001"
+   ]
+  ],
+  "fonte": "Fonte: elaboração própria. Evento: entrada em t + 1 ou, para as firmas que não entram em t + 1, em t + 2, entre as firmas fora do estado de vulnerabilidade em t, exercícios de 2010 a 2023: 4.436 observações, 271 entradas e 632 firmas. Excluídas 148 observações de firmas que não entram em t + 1 e deixam o painel antes de t + 2. Modelos reestimados para esse evento, com a mesma atribuição de firmas a partições e o mesmo procedimento da Tabela 9. Intervalos e p-valores por bootstrap agrupado por firma, com 2.000 reamostragens; p ajustado por Bonferroni para as seis comparações contra benchmarks e referência não linear; a comparação com mínimos quadrados parciais não é ajustada. Teste de DeLong como referência convencional."
+ },
+ {
+  "op": "substituir",
+  "antigo": "mas os intervalos contêm o zero: o que se observa é empate, e não superioridade.",
+  "novo": "mas os intervalos contêm o zero e admitem diferenças relevantes nas duas direções: não há superioridade, e tampouco está demonstrada a equivalência."
+ },
+ {
+  "op": "substituir",
+  "antigo": "o intervalo de confiança da diferença contra a cobertura de juros tem amplitude de 0,116 ponto",
+  "novo": "o intervalo de confiança da diferença contra a cobertura de juros vai de −0,089 a +0,110, com amplitude de 0,199 ponto"
+ },
+ {
+  "op": "inserir_apos",
+  "ancora": "A reestimação sem as entradas por prejuízo operacional completa o quadro.",
+  "modelo": "A reestimação sem as entradas por prejuízo operacional completa o quadro.",
+  "textos": [
+   "A reestimação muda os modelos junto com a amostra. A Tabela {TAB:decomp} mede a mesma questão sem reestimar nada: decompõe a diferença agregada de área sob a curva entre a cobertura de juros e o escore sintético na contribuição de cada grupo mutuamente exclusivo de entradas, inclusive os que satisfazem mais de um critério, mantidos fixos os modelos, as predições fora da amostra e o grupo de não eventos. Como a área sob a curva é a média, sobre as entradas, da fração de não eventos com escore inferior, a diferença agregada é a soma das diferenças de cada grupo ponderadas pela participação do grupo nas entradas. No horizonte de um ano, as 66 entradas somente pelo critério de EBITDA respondem por 0,145 ponto, com intervalo de +0,101 a +0,188, mais do que a diferença agregada de 0,131 ponto; os outros seis grupos, somados, contribuem com −0,014 ponto, com intervalo de −0,037 a +0,009, e nenhum deles tem contribuição positiva distinguível de zero. No horizonte de dois anos, as 52 entradas somente pelo critério de EBITDA respondem por 0,060 ponto, com intervalo de +0,023 a +0,098, de uma diferença agregada de 0,055 ponto, e os demais grupos somam −0,005. A decomposição complementa a Tabela A.4, em que a mudança na definição do evento leva à reestimação dos modelos: aqui nada é reestimado, e o resultado mostra de que tipo de entrada vem a vantagem observada da cobertura de juros."
+  ]
+ },
+ {
+  "op": "tabela_apos",
+  "ancora": "A reestimação muda os modelos junto com a amostra.",
+  "modelo_legenda": "Tabela 12 – ",
+  "legenda": "Tabela {TAB:decomp} – Decomposição da diferença de área sob a curva entre a cobertura de juros e o escore sintético, por grupo de entradas",
+  "linhas": [
+   [
+    "Grupo de entradas",
+    "Entradas",
+    "Participação",
+    "AUC de F",
+    "AUC da cobertura",
+    "Contribuição",
+    "IC 95%"
+   ],
+   [
+    "Horizonte de um ano",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "Somente EBITDA",
+    "66",
+    "44,3%",
+    "0,647",
+    "0,973",
+    "+0,145",
+    "[+0,101; +0,188]"
+   ],
+   [
+    "Somente patrimônio negativo",
+    "51",
+    "34,2%",
+    "0,816",
+    "0,787",
+    "−0,010",
+    "[−0,032; +0,012]"
+   ],
+   [
+    "Somente recuperação judicial",
+    "11",
+    "7,4%",
+    "0,828",
+    "0,840",
+    "+0,001",
+    "[−0,007; +0,008]"
+   ],
+   [
+    "EBITDA e patrimônio negativo",
+    "12",
+    "8,1%",
+    "0,973",
+    "0,954",
+    "−0,002",
+    "[−0,003; +0,000]"
+   ],
+   [
+    "EBITDA e recuperação judicial",
+    "2",
+    "1,3%",
+    "0,974",
+    "0,976",
+    "+0,000",
+    "[+0,000; +0,000]"
+   ],
+   [
+    "Patrimônio negativo e recuperação judicial",
+    "5",
+    "3,4%",
+    "0,949",
+    "0,860",
+    "−0,003",
+    "[−0,006; +0,000]"
+   ],
+   [
+    "Os três critérios",
+    "2",
+    "1,3%",
+    "0,977",
+    "0,957",
+    "+0,000",
+    "[−0,001; +0,000]"
+   ],
+   [
+    "Todas as entradas",
+    "149",
+    "100,0%",
+    "0,763",
+    "0,894",
+    "+0,131",
+    "[+0,079; +0,177]"
+   ],
+   [
+    "Horizonte de dois anos",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "Somente EBITDA",
+    "52",
+    "41,3%",
+    "0,377",
+    "0,522",
+    "+0,060",
+    "[+0,023; +0,098]"
+   ],
+   [
+    "Somente patrimônio negativo",
+    "46",
+    "36,5%",
+    "0,795",
+    "0,791",
+    "−0,002",
+    "[−0,024; +0,024]"
+   ],
+   [
+    "Somente recuperação judicial",
+    "9",
+    "7,1%",
+    "0,801",
+    "0,713",
+    "−0,006",
+    "[−0,019; +0,004]"
+   ],
+   [
+    "EBITDA e patrimônio negativo",
+    "11",
+    "8,7%",
+    "0,819",
+    "0,844",
+    "+0,002",
+    "[−0,005; +0,011]"
+   ],
+   [
+    "EBITDA e recuperação judicial",
+    "2",
+    "1,6%",
+    "0,680",
+    "0,882",
+    "+0,003",
+    "[−0,001; +0,012]"
+   ],
+   [
+    "Patrimônio negativo e recuperação judicial",
+    "4",
+    "3,2%",
+    "0,842",
+    "0,779",
+    "−0,002",
+    "[−0,006; +0,001]"
+   ],
+   [
+    "Os três critérios",
+    "2",
+    "1,6%",
+    "0,884",
+    "0,866",
+    "+0,000",
+    "[−0,002; +0,001]"
+   ],
+   [
+    "Todas as entradas",
+    "126",
+    "100,0%",
+    "0,626",
+    "0,681",
+    "+0,055",
+    "[+0,010; +0,104]"
+   ]
+  ],
+  "larguras": [
+   2451,
+   980,
+   1100,
+   860,
+   1000,
+   1030,
+   1650
+  ],
+  "fonte": "Fonte: elaboração própria. Grupos mutuamente exclusivos, pelos critérios que cada entrada satisfaz. A contribuição de cada grupo é a sua participação nas entradas multiplicada pela diferença entre a área sob a curva da cobertura de juros e a do escore sintético no grupo, calculadas contra todos os não eventos; as contribuições somam a diferença agregada da Tabela 9. Predições fora da amostra fixas, na atribuição de referência. Intervalos por bootstrap agrupado por firma, com 2.000 reamostragens de firmas, sem reestimação dos modelos e sem correção por multiplicidade."
+ },
+ {
+  "op": "substituir",
+  "antigo": " A segunda explicação é de composição, e os dados são consistentes com ela: a Tabela 13 reporta o perfil das firmas no momento da previsão, separadas pela rota de deterioração que seguem.",
+  "novo": ""
+ },
+ {
+  "op": "inserir_apos",
+  "ancora": "Duas explicações poderiam ser aventadas para o desempenho inferior",
+  "modelo": "Duas explicações poderiam ser aventadas",
+  "textos": [
+   "A queda para 0,592 responde a uma pergunta concreta: dado um primeiro exercício de EBITDA negativo, quais firmas terão um segundo? A Tabela {TAB:persist} restringe a amostra às 307 observações, de 179 firmas, com EBITDA negativo em t e toma como evento a entrada pelo critério de EBITDA em t + 1, isto é, um segundo exercício consecutivo de EBITDA negativo: são 82 entradas, de 72 firmas. Nesse grupo, nenhum indicador discrimina bem. A cobertura de juros alcança 0,554 e o retorno sobre ativos 0,490; o escore sintético, com 0,473, fica perto do acaso. A diferença entre a cobertura e o escore, de 0,082 ponto, tem intervalo de −0,002 a +0,172, e a do retorno sobre ativos não é distinguível; só o escore supervisionado e a referência não linear superam o escore com intervalo que exclui o zero. Restrito às 66 entradas somente pelo critério de EBITDA, o subconjunto da Tabela 12, a cobertura alcança 0,592 e o escore 0,401. Uma vez observado o primeiro exercício de EBITDA negativo, a capacidade de antecipar o segundo é, portanto, baixa para todos os indicadores, e a vantagem da cobertura de juros no horizonte de um ano decorre sobretudo de identificar as firmas que já têm EBITDA negativo."
+  ]
+ },
+ {
+  "op": "tabela_apos",
+  "ancora": "A queda para 0,592 responde a uma pergunta concreta",
+  "modelo_legenda": "Tabela A.3 – ",
+  "legenda": "Tabela {TAB:persist} – Previsão de um segundo exercício de EBITDA negativo, observações com EBITDA negativo em t",
+  "linhas": [
+   [
+    "Escore ou métrica",
+    "AUC",
+    "Diferença para F",
+    "IC 95%",
+    "p bootstrap"
+   ],
+   [
+    "Segundo exercício de EBITDA negativo (82 entradas)",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "Componentes principais (F)",
+    "0,473",
+    "—",
+    "—",
+    "—"
+   ],
+   [
+    "Cobertura de juros",
+    "0,554",
+    "+0,082",
+    "[−0,002; +0,172]",
+    "0,055"
+   ],
+   [
+    "Retorno sobre ativos",
+    "0,490",
+    "+0,017",
+    "[−0,038; +0,072]",
+    "0,534"
+   ],
+   [
+    "Mínimos quadrados parciais",
+    "0,527",
+    "+0,054",
+    "[+0,005; +0,105]",
+    "0,026"
+   ],
+   [
+    "Árvores impulsionadas",
+    "0,580",
+    "+0,107",
+    "[+0,023; +0,193]",
+    "0,010"
+   ],
+   [
+    "Somente pelo critério de EBITDA (66 entradas)",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "Componentes principais (F)",
+    "0,401",
+    "—",
+    "—",
+    "—"
+   ],
+   [
+    "Cobertura de juros",
+    "0,592",
+    "+0,191",
+    "[+0,098; +0,286]",
+    "<0,001"
+   ],
+   [
+    "Retorno sobre ativos",
+    "0,434",
+    "+0,033",
+    "[−0,029; +0,096]",
+    "0,290"
+   ],
+   [
+    "Mínimos quadrados parciais",
+    "0,478",
+    "+0,077",
+    "[+0,021; +0,137]",
+    "0,010"
+   ],
+   [
+    "Árvores impulsionadas",
+    "0,560",
+    "+0,159",
+    "[+0,067; +0,253]",
+    "<0,001"
+   ]
+  ],
+  "fonte": "Fonte: elaboração própria. Observações da amostra de um ano com EBITDA negativo em t: 307 firma-anos de 179 firmas. Evento: entrada em t + 1 pelo critério de EBITDA negativo por dois exercícios consecutivos; no segundo bloco, apenas as entradas que satisfazem somente esse critério. Entradas apenas por outros critérios são excluídas. Predições fora da amostra da Tabela 9, sem reestimação; intervalos e p-valores por bootstrap agrupado por firma, com 2.000 reamostragens."
+ },
+ {
+  "op": "inserir_apos",
+  "ancora": "Fonte: elaboração própria. Observações da amostra de um ano com EBITDA negativo em t",
+  "modelo": "Duas explicações poderiam ser aventadas",
+  "textos": [
+   "A segunda explicação para o desempenho inferior nessa rota é de composição, e os dados são consistentes com ela: a Tabela 13 reporta o perfil das firmas no momento da previsão, separadas pela rota de deterioração que seguem."
+  ]
+ },
+ {
+  "op": "substituir",
+  "antigo": "com alavancagem de 0,425 e liquidez de 0,944, e ali o escore acompanha as melhores alternativas.",
+  "novo": "com alavancagem de 0,425 e liquidez de 0,944, e ali nenhuma desvantagem do escore é distinguível."
+ },
+ {
+  "op": "substituir",
+  "antigo": ", e a decisão líquida sob razão de custo de dez para um é positiva em todos os modelos, de 0,003 para o escore sintético a 0,011 para a referência não linear.",
+  "novo": ". Nas firmas de teste, a sensibilidade observada fica entre 0,785 e 0,819. A decisão líquida usa outro limiar: com razão de custo de dez para um, ela é calculada como VP/N − (FP/N) × pt/(1 − pt), com pt = 1/11, sinalizando os firma-anos com probabilidade prevista igual ou superior a 1/11, sobre as predições fora da amostra de todas as partições reunidas. Nesse limiar, ela é positiva em todos os modelos, de 0,003 para o escore sintético a 0,011 para a referência não linear. No limiar de 80% de sensibilidade das demais colunas, seria de −0,018 para o escore sintético e de +0,007 para a cobertura de juros."
+ },
+ {
+  "op": "substituir",
+  "antigo": "Inclinação de calibração com valor ideal unitário.",
+  "novo": "Inclinação e intercepto de calibração com valores ideais 1 e 0. Sensibilidade observada nas firmas de teste."
+ },
+ {
+  "op": "substituir",
+  "antigo": "Decisão líquida por firma-ano, sob razão de custo de dez para um; a de não sinalizar ninguém é zero.",
+  "novo": "Decisão líquida por firma-ano, VP/N − (FP/N) × pt/(1 − pt), com pt = 1/11 (razão de custo de dez para um), sinalizando os firma-anos com probabilidade prevista de pelo menos 1/11, sobre as predições fora da amostra de todas as partições reunidas; a de não sinalizar ninguém é zero."
+ },
+ {
+  "op": "inserir_coluna",
+  "tabela": "AUC precisão-revocação",
+  "apos_coluna": 3,
+  "valores": [
+   "Intercepto de calibração",
+   "−0,045",
+   "−0,005",
+   "−0,002",
+   "−0,006",
+   "−0,006",
+   "+0,020",
+   "—"
+  ]
+ },
+ {
+  "op": "inserir_coluna",
+  "tabela": "AUC precisão-revocação",
+  "apos_coluna": 4,
+  "valores": [
+   "Sensibilidade no teste",
+   "0,799",
+   "0,785",
+   "0,805",
+   "0,792",
+   "0,799",
+   "0,819",
+   "—"
+  ]
+ },
+ {
+  "op": "celula",
+  "tabela": "AUC precisão-revocação",
+  "linha": "Modelo",
+  "coluna": 9,
+  "antigo": "Decisão líquida 10:1",
+  "novo": "Decisão líquida 10:1, limiar 1/11"
+ },
+ {
+  "op": "larguras",
+  "tabela": "AUC precisão-revocação",
+  "larguras": [
+   1491,
+   860,
+   820,
+   860,
+   900,
+   900,
+   900,
+   720,
+   900,
+   920
+  ]
+ },
+ {
+  "op": "paragrafo",
+  "inicio": "A segunda linha responde à questão de calendário",
+  "novo": "A segunda linha responde à questão de calendário da subseção 4.6. No horizonte de um ano, 20 entradas envolvem recuperação judicial em t + 1, 11 exclusivamente por ela e 9 junto com um critério contábil. A data do primeiro documento da recuperação foi comparada com a data de entrega da primeira versão das demonstrações de t à CVM: em 4 delas, 2 exclusivas por recuperação, o documento antecede a divulgação, e a previsão teria acesso a informação posterior ao seu instante nominal. Excluídas as 20 entradas, o escore sintético alcança 0,744 e a cobertura de juros 0,898; excluídas apenas as 4, 0,758 e 0,893. A desvantagem do escore não diminui em nenhum dos casos, o que indica que a capacidade de antecipação reportada não decorre do calendário de divulgação."
+ },
+ {
+  "op": "substituir",
+  "antigo": "As 44 saídas associadas a dificuldade financeira pelo cadastro, 22,0% do total, incluem",
+  "novo": "As 44 saídas associadas a dificuldade financeira pelo cadastro, 22,0% do total, somam as 28 recuperações judiciais, as 12 falências ou liquidações e 4 cancelamentos de ofício contados entre os outros motivos, e incluem"
+ },
+ {
+  "op": "celula",
+  "tabela": "Somente a primeira entrada de cada firma",
+  "linha": "Excluídas as entradas exclusivamente por recuperação judicial",
+  "coluna": 1,
+  "antigo": "5.026",
+  "novo": "5.017"
+ },
+ {
+  "op": "celula",
+  "tabela": "Somente a primeira entrada de cada firma",
+  "linha": "Excluídas as entradas exclusivamente por recuperação judicial",
+  "coluna": 2,
+  "antigo": "138",
+  "novo": "129"
+ },
+ {
+  "op": "celula",
+  "tabela": "Somente a primeira entrada de cada firma",
+  "linha": "Excluídas as entradas exclusivamente por recuperação judicial",
+  "coluna": 3,
+  "antigo": "0,758",
+  "novo": "0,744"
+ },
+ {
+  "op": "celula",
+  "tabela": "Somente a primeira entrada de cada firma",
+  "linha": "Excluídas as entradas exclusivamente por recuperação judicial",
+  "coluna": 4,
+  "antigo": "0,877",
+  "novo": "0,870"
+ },
+ {
+  "op": "celula",
+  "tabela": "Somente a primeira entrada de cada firma",
+  "linha": "Excluídas as entradas exclusivamente por recuperação judicial",
+  "coluna": 5,
+  "antigo": "0,899",
+  "novo": "0,898"
+ },
+ {
+  "op": "celula",
+  "tabela": "Somente a primeira entrada de cada firma",
+  "linha": "Excluídas as entradas exclusivamente por recuperação judicial",
+  "coluna": 6,
+  "antigo": "0,873",
+  "novo": "0,867"
+ },
+ {
+  "op": "celula",
+  "tabela": "Somente a primeira entrada de cada firma",
+  "linha": "Excluídas as entradas exclusivamente por recuperação judicial",
+  "coluna": 0,
+  "antigo": "Excluídas as entradas exclusivamente por recuperação judicial",
+  "novo": "Excluídas as 20 entradas que envolvem recuperação judicial"
+ },
+ {
+  "op": "paragrafo",
+  "inicio": "A contribuição está em mostrar que essa conclusão agregada",
+  "novo": "A contribuição está em mostrar que essa conclusão agregada é produzida por um dos três tipos de entrada. Decomposto o evento pelo critério que o define, o escore fica muito atrás apenas nas entradas por EBITDA negativo por dois exercícios consecutivos, com 0,647 contra 0,973 da cobertura de juros em um ano, contraste em boa parte mecânico, e 0,377 contra 0,522 em dois anos, horizonte em que a ordenação do escore se inverte. Mantidos fixos os modelos, essas 66 entradas respondem por 0,145 ponto da diferença agregada de 0,131 ponto entre a cobertura de juros e o escore, e os demais grupos, somados, por −0,014 ponto. Nas entradas por patrimônio líquido negativo e por recuperação judicial, nenhuma diferença contra as razões isoladas é estatisticamente distinguível, o que não demonstra equivalência: com 51 e 11 entradas exclusivas em um ano, os intervalos ainda admitem diferenças relevantes nas duas direções, sobretudo no caso da recuperação judicial. Retiradas as entradas por EBITDA negativo, a vantagem da agregação supervisionada deixa de ser distinguível."
+ },
+ {
+  "op": "substituir",
+  "antigo": "em conclusão que não depende do esquema de avaliação.",
+  "novo": "em conclusão que não depende do esquema de avaliação e que vale também para a entrada em até dois anos entre todas as firmas fora da vulnerabilidade."
+ },
+ {
+  "op": "substituir",
+  "antigo": "As firmas que caminham para o prejuízo operacional apresentam, no momento da previsão, alavancagem mediana de 0,213 contra 0,326 das que não entram e liquidez",
+  "novo": "As firmas que caminham para o EBITDA negativo persistente apresentam, no momento da previsão, alavancagem mediana de 0,213 contra 0,326 das que não entram e liquidez"
+ }
+]

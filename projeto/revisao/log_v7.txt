@@ -1,0 +1,42 @@
+OK     substituido: 'Duas rotas para a vulnerabilidade:'
+OK     paragrafo reescrito: 'Entre 2010 e 2025, em média quatro em cada dez'
+OK     paragrafo reescrito: 'Between 2010 and 2025, on average four in ten'
+OK     substituido: 'Nas entradas por patrimônio líquido negativo e nas'
+OK     substituido: 'As firmas que entram por patrimônio líquido negati'
+OK     substituido: 'Avaliar as duas rotas sobre a mesma amostra'
+OK     substituido: 'para o horizonte de dois anos, aquelas fora do est'
+OK     substituido: 'seja preservada em cada réplica.'
+OK     substituido: 'Como o painel registra apenas o ano da divulgação,'
+OK     substituido: 'O único benchmark que o escore não perde é o model'
+OK     1 paragrafo(s) inserido(s) depois de 'No horizonte de um ano, o escore sintéti'
+OK     tabela inserida: 'Tabela {TAB:cumul} – Entrada em vulnerabilidade em'
+OK     substituido: 'mas os intervalos contêm o zero: o que se observa '
+OK     substituido: 'o intervalo de confiança da diferença contra a cob'
+OK     1 paragrafo(s) inserido(s) depois de 'A reestimação sem as entradas por prejuí'
+OK     tabela inserida: 'Tabela {TAB:decomp} – Decomposição da diferença de'
+OK     substituido: ' A segunda explicação é de composição, e os dados '
+OK     1 paragrafo(s) inserido(s) depois de 'Duas explicações poderiam ser aventadas '
+OK     tabela inserida: 'Tabela {TAB:persist} – Previsão de um segundo exer'
+OK     1 paragrafo(s) inserido(s) depois de 'Fonte: elaboração própria. Observações d'
+OK     substituido: 'com alavancagem de 0,425 e liquidez de 0,944, e al'
+OK     substituido: ', e a decisão líquida sob razão de custo de dez pa'
+OK     substituido: 'Inclinação de calibração com valor ideal unitário.'
+OK     substituido: 'Decisão líquida por firma-ano, sob razão de custo '
+OK     coluna inserida em 'AUC precisão-revocação' depois da 3: 'Intercepto de calibração'
+OK     coluna inserida em 'AUC precisão-revocação' depois da 4: 'Sensibilidade no teste'
+OK     celula 'Modelo'[9]: Decisão líquida 10:1 -> Decisão líquida 10:1, limiar 1/11
+OK     larguras de 'AUC precisão-revocação': [1491, 860, 820, 860, 900, 900, 900, 720, 900, 920]
+OK     paragrafo reescrito: 'A segunda linha responde à questão de calendário'
+OK     substituido: 'As 44 saídas associadas a dificuldade financeira p'
+OK     celula 'Excluídas as entradas exclusiv'[1]: 5.026 -> 5.017
+OK     celula 'Excluídas as entradas exclusiv'[2]: 138 -> 129
+OK     celula 'Excluídas as entradas exclusiv'[3]: 0,758 -> 0,744
+OK     celula 'Excluídas as entradas exclusiv'[4]: 0,877 -> 0,870
+OK     celula 'Excluídas as entradas exclusiv'[5]: 0,899 -> 0,898
+OK     celula 'Excluídas as entradas exclusiv'[6]: 0,873 -> 0,867
+OK     celula 'Excluídas as entradas exclusiv'[0]: Excluídas as entradas exclusivamente por recuperação judicial -> Excluídas as 20 entradas que envolvem recuperação judicial
+OK     paragrafo reescrito: 'A contribuição está em mostrar que essa conclusão '
+OK     substituido: 'em conclusão que não depende do esquema de avaliaç'
+OK     substituido: 'As firmas que caminham para o prejuízo operacional'
+OK     tabelas e figuras renumeradas: 73 mencoes; mudancas {('Tabela', '{TAB:cumul}'): '10', ('Tabela', '10'): '11', ('Tabela', '11'): '12', ('Tabela', '12'): '13', ('Tabela', '{TAB:decomp}'): '14', ('Tabela', '{TAB:persist}'): '15', ('Tabela', '13'): '16', ('Tabela', '14'): '17', ('Tabela', '15'): '18'}
+41 operacoes, 0 falhas -> ../envio/Artigo_Fragilidade_Financeira_v7.docx

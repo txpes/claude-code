@@ -14,7 +14,7 @@ Com as versões usadas na revisão:
 
     pip install -r codigo/requirements.txt
 
-A execução completa roda os dezoito scripts em poucos minutos e não requer acesso à rede. Foi
+A execução completa roda os dezenove scripts em poucos minutos e não requer acesso à rede. Foi
 testada em diretório limpo. As árvores impulsionadas dependem da versão do scikit-learn; com as
 versões de `requirements.txt`, os números reproduzem os do artigo revisado.
 
@@ -58,6 +58,25 @@ operacional 0,647 contra 0,973 da cobertura de juros; patrimônio negativo 0,816
 distinguível das alternativas; recuperação judicial 0,828, também sem diferença distinguível.
 
 A mensagem de encaminhamento ao orientador está em `CARTA_EDUARDO.md`.
+
+## Versão 7 (28/11/2026)
+
+A versão em uso é `envio/Artigo_Fragilidade_Financeira_v7.docx`, com o PDF em `artigo/`. Ela responde à segunda rodada de comentários do orientador (e-mail de 28/11), com a resposta item a item em `envio/Resposta_aos_comentarios_2.pdf` e o e-mail em `CARTA_EDUARDO_2.md`. O que mudou:
+
+- Título: "Três rotas para a vulnerabilidade".
+- Três tabelas novas no corpo, do script `codigo/19_revisao_orientador.py`:
+  - entrada em até dois anos entre todas as firmas fora do estado em t (Tabela 10);
+  - decomposição aditiva da diferença de AUC por grupo exclusivo de entradas (Tabela 14);
+  - persistência do EBITDA negativo (Tabela 15).
+- Calendário das 20 entradas com recuperação judicial, com as datas de divulgação das DFP (`dados/datas_divulgacao_dfp.csv`, gerado por `dados/datas_dfp.py`).
+- Decisão líquida explicitada na Tabela 18, que ganhou a sensibilidade no teste e o intercepto de calibração.
+- Correções pontuais, entre elas a amplitude do intervalo de recuperação judicial (0,199, calculada agora sobre as 11 entradas exclusivas; a correção está em `codigo/13_puros_e_perfil.py`).
+
+Para regenerar: rodar o `executar.sh`, que inclui o script 19, e então:
+
+    python revisao/alteracoes_v7.py <pasta do executar.sh>
+    python revisao/aplicar_v3.py envio/Artigo_Fragilidade_Financeira_v6.docx revisao/alteracoes_v7.json <saída> <pasta do executar.sh>
+    python revisao/verificar_artigo.py <pasta do executar.sh> <saída>       # 812 células, 0 divergências
 
 ## Versão 6 (06/11/2026)
 
@@ -125,10 +144,8 @@ A correspondência completa está na aba `Numeracao_final` da planilha.
 
 ## O que permanece em aberto
 
-As decisões sobre técnicas de avaliação e formatação estão registradas em `envio/Retorno_revisao_artigo.md`. Não há proposta de revista nem plano de submissão: isso só será tratado se os orientadores levantarem o assunto. Restam:
-
-1. **Retorno do orientador** sobre a v6, enviada com `envio/Resposta_aos_comentarios.pdf`, e a reunião de apresentação.
-2. **Pontos do coorientador:** vieram no áudio de 06/11 e foram atendidos na v6.
+1. **Retorno do orientador sobre a v7.**
+2. **Texto principal e apêndice:** o orientador pediu a opinião do coorientador sobre o que fica no corpo.
 3. **Título de Predebom et al. (2025):** conferir no navegador; a página recusa acesso automatizado.
 4. **Modelo de formatação do programa**, para a dissertação.
 

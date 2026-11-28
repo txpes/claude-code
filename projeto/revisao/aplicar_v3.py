@@ -257,6 +257,58 @@ def op_celula(tabela, linha, coluna, antigo, novo, apos=None):
     raise Falha(f'celula: linha {linha!r} nao encontrada')
 
 
+def op_inserir_coluna(tabela, apos_coluna, valores):
+    """insere uma coluna depois de `apos_coluna`, copiando a formatacao dela linha a linha; `valores` tem um texto por
+    linha da tabela; as larguras da grade sao reescaladas para manter a largura total"""
+    ts = [t for t in body.iter(W + 'tbl') if tabela in texto(t)]
+    if len(ts) != 1:
+        raise Falha(f'coluna: tabela {tabela[:40]!r} com {len(ts)} ocorrencias')
+    t = ts[0]; trs = t.findall(W + 'tr')
+    if len(trs) != len(valores):
+        raise Falha(f'coluna: {len(valores)} valores para {len(trs)} linhas')
+    grid = t.find(W + 'tblGrid'); gcs = grid.findall(W + 'gridCol')
+    total = sum(int(g.get(W + 'w')) for g in gcs)
+    ng = copy.deepcopy(gcs[apos_coluna]); gcs[apos_coluna].addnext(ng)
+    gcs = grid.findall(W + 'gridCol'); fator = total / sum(int(g.get(W + 'w')) for g in gcs)
+    larg = [int(int(g.get(W + 'w')) * fator) for g in gcs]
+    for g, w in zip(gcs, larg):
+        g.set(W + 'w', str(w))
+    for tr, v in zip(trs, valores):
+        tcs = tr.findall(W + 'tc'); novo = copy.deepcopy(tcs[apos_coluna]); tcs[apos_coluna].addnext(novo)
+        ps = novo.findall(W + 'p')
+        for extra in ps[1:]:
+            novo.remove(extra)
+        ts_ = list(ps[0].iter(W + 't'))
+        if not ts_:
+            raise Falha('coluna: celula modelo sem texto')
+        ts_[0].text = v; ts_[0].set(XS, 'preserve')
+        for x in ts_[1:]:
+            x.text = ''
+        for tc, w in zip(tr.findall(W + 'tc'), larg):
+            tw = tc.find(W + 'tcPr/' + W + 'tcW')
+            if tw is not None:
+                tw.set(W + 'w', str(w)); tw.set(W + 'type', 'dxa')
+    log.append(f'OK     coluna inserida em {tabela[:30]!r} depois da {apos_coluna}: {valores[0]!r}')
+
+
+def op_larguras(tabela, larguras):
+    """redefine as larguras das colunas (em twips) de uma tabela identificada por um texto que so ela contem"""
+    ts = [t for t in body.iter(W + 'tbl') if tabela in texto(t)]
+    if len(ts) != 1:
+        raise Falha(f'larguras: tabela {tabela[:40]!r} com {len(ts)} ocorrencias')
+    t = ts[0]; gcs = t.find(W + 'tblGrid').findall(W + 'gridCol')
+    if len(gcs) != len(larguras):
+        raise Falha(f'larguras: {len(larguras)} valores para {len(gcs)} colunas')
+    for g, w in zip(gcs, larguras):
+        g.set(W + 'w', str(w))
+    for tr in t.findall(W + 'tr'):
+        for tc, w in zip(tr.findall(W + 'tc'), larguras):
+            tw = tc.find(W + 'tcPr/' + W + 'tcW')
+            if tw is not None:
+                tw.set(W + 'w', str(w)); tw.set(W + 'type', 'dxa')
+    log.append(f'OK     larguras de {tabela[:30]!r}: {larguras}')
+
+
 def renumerar_tabelas_figuras():
     """mapa pela ordem das legendas no corpo; apendice segue A.n; marcadores {TAB:id}/{FIG:id} resolvidos aqui"""
     tops = topo()
@@ -281,7 +333,8 @@ def renumerar_tabelas_figuras():
 
 
 OPS = {'renumerar_secoes': op_renumerar_secoes, 'substituir': op_substituir, 'paragrafo': op_paragrafo, 'inserir_apos': op_inserir_apos,
-       'remover': op_remover, 'mover_apos': op_mover_apos, 'figura_apos': op_figura_apos, 'tabela_apos': op_tabela_apos, 'equacao': op_equacao, 'celula': op_celula, 'trocar_imagem': op_trocar_imagem}
+       'remover': op_remover, 'mover_apos': op_mover_apos, 'figura_apos': op_figura_apos, 'tabela_apos': op_tabela_apos, 'equacao': op_equacao, 'celula': op_celula, 'trocar_imagem': op_trocar_imagem,
+       'inserir_coluna': op_inserir_coluna, 'larguras': op_larguras}
 try:
     for k, a in enumerate(x for arq in alt.split(',') for x in json.load(open(arq, encoding='utf-8'))):
         a = dict(a); op = a.pop('op'); a.pop('motivo', None)
