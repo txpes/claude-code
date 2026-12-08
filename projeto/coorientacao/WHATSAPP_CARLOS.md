@@ -34,7 +34,7 @@ Rascunho para o autor enviar pelo WhatsApp, com `envio/Artigo_Fragilidade_Financ
 Carlos, tudo bem? O Eduardo respondeu no dia 28 com mais uma rodada de comentários (você está em cópia). Já fiz todos os ajustes e te mando antes de responder a ele: o artigo revisado (v7) e a resposta item a item, em anexo.
 
 Em resumo:
-- a análise que ele priorizou confirma o resultado: das 149 entradas, as 66 só por EBITDA explicam toda a diferença entre o índice e a cobertura de juros; os outros tipos somados dão praticamente zero;
+- a análise que ele priorizou confirma o resultado: das 149 entradas, as 66 só por EBITDA explicam toda a diferença entre o índice e a cobertura de juros; as 51 só por patrimônio negativo, as 11 só por recuperação judicial e as 21 que combinam critérios, somadas, dão praticamente zero;
 - incluí as análises que ele pediu (entrada em até dois anos, datas das recuperações judiciais e persistência do EBITDA negativo) e corrigi a métrica de decisão líquida e os pontos pontuais;
 - o título passou a "Três rotas para a vulnerabilidade", e o resumo mantém o formato que você pediu, só nomeando o critério de EBITDA e sem dizer que o índice empata nos grupos pequenos.
 
