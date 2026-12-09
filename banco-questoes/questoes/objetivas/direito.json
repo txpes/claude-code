@@ -1,0 +1,1718 @@
+[
+  {
+    "id": "DIR-0001",
+    "materia": "direito",
+    "topico": "normas-sfn/objetivos-lc179",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 1,
+    "enunciado": "De acordo com a Lei Complementar nº 179/2021, assinale a afirmativa correta sobre os objetivos do Banco Central do Brasil.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "O objetivo fundamental é assegurar a estabilidade de preços; sem prejuízo dele, zela também pela estabilidade do sistema financeiro e fomenta o pleno emprego.",
+      "B": "O objetivo fundamental é fomentar o pleno emprego, e a estabilidade de preços é objetivo secundário da instituição.",
+      "C": "O Banco Central tem duplo mandato com pesos iguais para a estabilidade de preços e para o pleno emprego.",
+      "D": "O objetivo fundamental é assegurar a estabilidade do sistema financeiro, e a política monetária é atribuição do Conselho Monetário Nacional.",
+      "E": "A lei atribui ao Banco Central apenas o objetivo de estabilidade de preços, vedada a consideração da atividade econômica."
+    },
+    "gabarito": "A",
+    "comentario": "O art. 1º fixa a estabilidade de preços como objetivo fundamental. O parágrafo único acrescenta, sem prejuízo desse objetivo, zelar pela estabilidade e eficiência do sistema financeiro, suavizar as flutuações da atividade e fomentar o pleno emprego.",
+    "distratores": {
+      "B": "Inverteu a hierarquia dos objetivos.",
+      "C": "Os objetivos não têm o mesmo peso: há um objetivo fundamental.",
+      "D": "Trocou o objetivo fundamental e a competência pela política monetária.",
+      "E": "A lei prevê objetivos acessórios, inclusive suavizar a atividade."
+    },
+    "base_legal": [
+      "Lei Complementar nº 179/2021, art. 1º"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0002",
+    "materia": "direito",
+    "topico": "normas-sfn/mandatos",
+    "prioridade": "A",
+    "formato": "lacunas",
+    "dificuldade": 2,
+    "enunciado": "Pela Lei Complementar nº 179/2021, o mandato do Presidente do Banco Central do Brasil tem duração de ______ anos, com início no dia 1º de janeiro do ______ ano de mandato do Presidente da República.\n\nAs lacunas do texto acima são, correta e respectivamente, preenchidas por",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "quatro – primeiro.",
+      "B": "cinco – terceiro.",
+      "C": "quatro – segundo.",
+      "D": "quatro – terceiro.",
+      "E": "seis – segundo."
+    },
+    "gabarito": "D",
+    "comentario": "O mandato do Presidente do Banco Central é de 4 anos e começa em 1º de janeiro do terceiro ano do mandato do Presidente da República, o que descasa os dois mandatos.",
+    "distratores": {
+      "A": "O início coincidiria com o mandato presidencial, o que a lei evita.",
+      "B": "A duração é de quatro anos.",
+      "C": "O início é no terceiro ano, e não no segundo.",
+      "E": "Errou a duração e o ano de início."
+    },
+    "base_legal": [
+      "Lei Complementar nº 179/2021, art. 4º, § 1º"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0003",
+    "materia": "direito",
+    "topico": "normas-sfn/exoneracao",
+    "prioridade": "A",
+    "formato": "caso",
+    "dificuldade": 2,
+    "enunciado": "Um diretor do Banco Central do Brasil apresenta, de forma comprovada e recorrente, desempenho insuficiente para o alcance dos objetivos da instituição.\n\nDe acordo com a Lei Complementar nº 179/2021, a exoneração por esse motivo",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "depende de decisão exclusiva do Presidente da República, sem participação de outros órgãos.",
+      "B": "é proposta pelo Ministro da Fazenda e aprovada pela Câmara dos Deputados por maioria simples.",
+      "C": "é decidida pela Diretoria Colegiada do Banco Central, por maioria de seus membros.",
+      "D": "exige condenação transitada em julgado por ato de improbidade administrativa.",
+      "E": "é proposta pelo Conselho Monetário Nacional e depende de prévia aprovação do Senado por maioria absoluta."
+    },
+    "gabarito": "E",
+    "comentario": "Na hipótese de desempenho insuficiente, compete ao Conselho Monetário Nacional submeter ao Presidente da República a proposta de exoneração, cujo aperfeiçoamento depende de prévia aprovação, por maioria absoluta, do Senado Federal.",
+    "distratores": {
+      "A": "A exoneração por desempenho exige proposta do CMN e aprovação do Senado.",
+      "B": "Trocou o órgão proponente e a Casa legislativa.",
+      "C": "A Diretoria Colegiada não decide a exoneração de seus membros.",
+      "D": "A condenação é hipótese distinta de exoneração."
+    },
+    "base_legal": [
+      "Lei Complementar nº 179/2021, art. 5º, IV e § 1º"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0004",
+    "materia": "direito",
+    "topico": "normas-sfn/diretoria-quarentena",
+    "prioridade": "A",
+    "formato": "vf",
+    "dificuldade": 2,
+    "enunciado": "Avalie se as afirmativas a seguir, sobre a Diretoria Colegiada do Banco Central do Brasil na Lei Complementar nº 179/2021, são verdadeiras (V) ou falsas (F).\n\nAs afirmativas são, respectivamente,",
+    "afirmativas": [
+      "A Diretoria Colegiada tem nove membros, incluído o Presidente, nomeados após aprovação pelo Senado Federal.",
+      "O Presidente e os Diretores podem ser reconduzidos uma vez, por decisão do Presidente da República.",
+      "Após o mandato, o ex-dirigente fica impedido por 12 meses de atuar em instituições do Sistema Financeiro Nacional, sem remuneração compensatória."
+    ],
+    "alternativas": {
+      "A": "V – V – F.",
+      "B": "V – F – V.",
+      "C": "F – V – F.",
+      "D": "V – V – V.",
+      "E": "F – F – V."
+    },
+    "gabarito": "A",
+    "comentario": "I e II estão corretas (arts. 3º, 4º e 4º, § 3º). III é falsa: o impedimento é de 6 meses, com remuneração compensatória assegurada (art. 10, III e parágrafo único).",
+    "distratores": {
+      "B": "Rejeitou a recondução e aceitou o prazo de 12 meses.",
+      "C": "Rejeitou a composição e a aprovação pelo Senado.",
+      "D": "Aceitou o prazo de 12 meses e a falta de remuneração.",
+      "E": "Inverteu as avaliações."
+    },
+    "base_legal": [
+      "Lei Complementar nº 179/2021, arts. 3º, 4º e 10"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0005",
+    "materia": "direito",
+    "topico": "normas-sfn/natureza-juridica",
+    "prioridade": "A",
+    "formato": "incorreta",
+    "dificuldade": 1,
+    "enunciado": "Sobre a natureza jurídica do Banco Central do Brasil, conforme a Lei Complementar nº 179/2021, assinale a afirmativa incorreta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "É autarquia de natureza especial.",
+      "B": "Caracteriza-se pela ausência de vinculação a Ministério.",
+      "C": "Tem autonomia técnica, operacional, administrativa e financeira.",
+      "D": "Seus dirigentes têm investidura a termo e estabilidade durante os mandatos.",
+      "E": "Está subordinado hierarquicamente ao Ministério da Fazenda."
+    },
+    "gabarito": "E",
+    "comentario": "O art. 6º caracteriza o Banco Central pela ausência de vinculação a Ministério, de tutela ou de subordinação hierárquica. Não há subordinação ao Ministério da Fazenda.",
+    "distratores": {
+      "A": "Correta: art. 6º.",
+      "B": "Correta: art. 6º.",
+      "C": "Correta: art. 6º.",
+      "D": "Correta: art. 6º."
+    },
+    "base_legal": [
+      "Lei Complementar nº 179/2021, art. 6º"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0006",
+    "materia": "direito",
+    "topico": "normas-sfn/metas-relatorios",
+    "prioridade": "A",
+    "formato": "afirmativas",
+    "dificuldade": 2,
+    "enunciado": "Com base na Lei Complementar nº 179/2021, analise as afirmativas a seguir.\n\nEstá correto o que se afirma em",
+    "afirmativas": [
+      "As metas de política monetária são estabelecidas pelo Conselho Monetário Nacional.",
+      "Compete privativamente ao Banco Central conduzir a política monetária necessária para cumprir as metas.",
+      "O Presidente do Banco Central apresenta ao Senado, em arguição pública, uma vez por ano, apenas o relatório de inflação."
+    ],
+    "alternativas": {
+      "A": "I, apenas.",
+      "B": "I e II, apenas.",
+      "C": "II e III, apenas.",
+      "D": "I e III, apenas.",
+      "E": "I, II e III."
+    },
+    "gabarito": "B",
+    "comentario": "I e II reproduzem o art. 2º. III é falsa: a apresentação ocorre no primeiro e no segundo semestres de cada ano e abrange o relatório de inflação e o de estabilidade financeira.",
+    "distratores": {
+      "A": "Rejeitou a competência privativa do Banco Central.",
+      "C": "Rejeitou a competência do CMN e aceitou III.",
+      "D": "Rejeitou II e aceitou III.",
+      "E": "Aceitou III, que reduz a periodicidade e o conteúdo."
+    },
+    "base_legal": [
+      "Lei Complementar nº 179/2021, arts. 2º e 11"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0007",
+    "materia": "direito",
+    "topico": "normas-sfn/competencias-bc",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 2,
+    "enunciado": "Nos termos da Lei nº 4.595/1964, com as alterações posteriores, assinale a opção que indica competência privativa do Banco Central do Brasil.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "Fixar as diretrizes e normas da política cambial do país.",
+      "B": "Disciplinar o crédito em todas as suas modalidades e formas.",
+      "C": "Aprovar os orçamentos monetários com as necessidades de moeda.",
+      "D": "Fiscalizar as instituições financeiras e aplicar as penalidades.",
+      "E": "Determinar as características gerais das cédulas e moedas."
+    },
+    "gabarito": "D",
+    "comentario": "Fiscalizar as instituições financeiras e aplicar penalidades está entre as competências privativas do Banco Central (art. 10, IX). As demais opções são competências do Conselho Monetário Nacional (art. 4º).",
+    "distratores": {
+      "A": "Competência do CMN (art. 4º, V).",
+      "B": "Competência do CMN (art. 4º, VI).",
+      "C": "Competência do CMN (art. 4º, III).",
+      "E": "Competência do CMN (art. 4º, IV)."
+    },
+    "base_legal": [
+      "Lei nº 4.595/1964, arts. 4º e 10"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0008",
+    "materia": "direito",
+    "topico": "normas-sfn/penalidades-13506",
+    "prioridade": "A",
+    "formato": "incorreta",
+    "dificuldade": 1,
+    "enunciado": "A Lei nº 13.506/2017 prevê penalidades aplicáveis no processo administrativo sancionador do Banco Central do Brasil. Assinale a opção que não é uma dessas penalidades.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "Admoestação pública.",
+      "B": "Multa.",
+      "C": "Inabilitação para atuar como administrador.",
+      "D": "Cassação de autorização para funcionamento.",
+      "E": "Suspensão dos direitos políticos do administrador."
+    },
+    "gabarito": "E",
+    "comentario": "O art. 5º lista admoestação pública, multa, proibição de prestar serviços, proibição de realizar atividades, inabilitação e cassação de autorização. Suspensão de direitos políticos não é sanção administrativa do Banco Central.",
+    "distratores": {
+      "A": "Consta do art. 5º, I.",
+      "B": "Consta do art. 5º, II.",
+      "C": "Consta do art. 5º, V.",
+      "D": "Consta do art. 5º, VI."
+    },
+    "base_legal": [
+      "Lei nº 13.506/2017, art. 5º"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0009",
+    "materia": "direito",
+    "topico": "normas-sfn/limite-multa",
+    "prioridade": "A",
+    "formato": "lacunas",
+    "dificuldade": 2,
+    "enunciado": "Pela Lei nº 13.506/2017, a multa não excederá o ______ entre 0,5% da receita de serviços e de produtos financeiros apurada no ano anterior ao da consumação da infração e ______.\n\nAs lacunas do texto acima são, correta e respectivamente, preenchidas por",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "menor – R$ 2 milhões.",
+      "B": "maior – R$ 2 bilhões.",
+      "C": "menor – R$ 2 bilhões.",
+      "D": "maior – R$ 200 milhões.",
+      "E": "maior – R$ 20 bilhões."
+    },
+    "gabarito": "B",
+    "comentario": "A multa não excede o maior destes valores: 0,5% da receita de serviços e de produtos financeiros do ano anterior ao da infração ou R$ 2 bilhões.",
+    "distratores": {
+      "A": "Trocou maior por menor e errou o valor absoluto.",
+      "C": "O teto é o maior dos dois valores.",
+      "D": "O valor absoluto é de R$ 2 bilhões.",
+      "E": "O valor absoluto é de R$ 2 bilhões."
+    },
+    "base_legal": [
+      "Lei nº 13.506/2017, art. 7º"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0010",
+    "materia": "direito",
+    "topico": "normas-sfn/infracao-grave",
+    "prioridade": "A",
+    "formato": "caso",
+    "dificuldade": 3,
+    "enunciado": "Em processo administrativo sancionador, o Banco Central do Brasil apurou infração não enquadrada como grave nos termos do art. 4º, cometida por diretor do Banco Pi e cogita aplicar-lhe a penalidade de inabilitação por 25 anos.\n\nDe acordo com a Lei nº 13.506/2017, assinale a afirmativa correta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "A inabilitação é cabível, pois a lei permite qualquer penalidade, isolada ou cumulativamente, a critério do Banco Central.",
+      "B": "A inabilitação é cabível, mas o prazo máximo é de 10 anos para infrações não graves.",
+      "C": "A inabilitação é cabível por até 25 anos, desde que aprovada pelo Conselho Monetário Nacional.",
+      "D": "A inabilitação é restrita a infrações graves e, nesse caso, não pode exceder 20 anos.",
+      "E": "A inabilitação só pode ser aplicada a pessoas jurídicas, e não a administradores."
+    },
+    "gabarito": "D",
+    "comentario": "As penalidades de proibição de prestar serviços, proibição de atividades, inabilitação e cassação são restritas às infrações graves, e o prazo das três primeiras não excede 20 anos. Para infração não grave, a inabilitação não cabe.",
+    "distratores": {
+      "A": "As penalidades mais severas são restritas a infrações graves.",
+      "B": "A inabilitação não cabe para infração não grave, e o teto é de 20 anos.",
+      "C": "O teto legal é de 20 anos, sem previsão de aprovação do CMN.",
+      "E": "A inabilitação recai sobre pessoas físicas que atuam como administradores."
+    },
+    "base_legal": [
+      "Lei nº 13.506/2017, arts. 4º, 5º e 9º"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0011",
+    "materia": "direito",
+    "topico": "normas-sfn/termo-compromisso",
+    "prioridade": "A",
+    "formato": "afirmativas",
+    "dificuldade": 3,
+    "enunciado": "Analise as afirmativas a seguir, sobre o termo de compromisso previsto na Lei nº 13.506/2017.\n\nEstá correto o que se afirma em",
+    "afirmativas": [
+      "O termo de compromisso constitui título executivo extrajudicial.",
+      "O termo de compromisso importa confissão quanto à matéria de fato.",
+      "A proposta de termo de compromisso é sigilosa, e o termo assinado é publicado no sítio do Banco Central em até 5 dias."
+    ],
+    "alternativas": {
+      "A": "I, apenas.",
+      "B": "II, apenas.",
+      "C": "I e II, apenas.",
+      "D": "I e III, apenas.",
+      "E": "I, II e III."
+    },
+    "gabarito": "D",
+    "comentario": "I e III reproduzem os arts. 13 e 14. II é falsa: o termo de compromisso não importa confissão quanto à matéria de fato nem reconhecimento da ilicitude.",
+    "distratores": {
+      "A": "Rejeitou o sigilo da proposta e a publicação do termo.",
+      "B": "Aceitou a confissão, que a lei afasta.",
+      "C": "Aceitou a confissão e rejeitou III.",
+      "E": "Aceitou a confissão, que a lei afasta."
+    },
+    "base_legal": [
+      "Lei nº 13.506/2017, arts. 11, 13 e 14"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0012",
+    "materia": "direito",
+    "topico": "normas-sfn/acordo-supervisao",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 2,
+    "enunciado": "Sobre o acordo administrativo em processo de supervisão, previsto na Lei nº 13.506/2017, assinale a afirmativa correta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "Pode ser celebrado sem confissão da infração, mediante pagamento de contribuição pecuniária.",
+      "B": "Pode levar à extinção da ação punitiva ou à redução de um terço a dois terços da penalidade aplicável.",
+      "C": "Garante a extinção da ação punitiva em todos os casos, independentemente da utilidade da cooperação.",
+      "D": "A proposta de acordo é pública desde a apresentação, para controle social.",
+      "E": "O acordo tem por objetivo apenas a correção das irregularidades, sem relação com outros envolvidos."
+    },
+    "gabarito": "B",
+    "comentario": "O acordo exige confissão e cooperação efetiva, plena e permanente, com resultado útil, como a identificação de outros envolvidos. Em troca, extingue a ação punitiva ou reduz a penalidade de 1/3 a 2/3.",
+    "distratores": {
+      "A": "Sem confissão e com contribuição pecuniária é o termo de compromisso.",
+      "C": "O benefício depende da utilidade da cooperação, e pode ser só a redução.",
+      "D": "A proposta permanece sob sigilo até a celebração.",
+      "E": "A identificação de outros envolvidos é um dos resultados buscados."
+    },
+    "base_legal": [
+      "Lei nº 13.506/2017, art. 30"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0013",
+    "materia": "direito",
+    "topico": "normas-sfn/regimes-especiais",
+    "prioridade": "A",
+    "formato": "colunas",
+    "dificuldade": 2,
+    "enunciado": "Relacione cada medida da Lei nº 6.024/1974 ao efeito correspondente, utilizando cada medida uma única vez.\n\n1. Intervenção\n2. Liquidação extrajudicial\n3. Indisponibilidade de bens\n\nA relação correta, de cima para baixo, é",
+    "afirmativas": [
+      "( ) Vencimento antecipado das obrigações da instituição.",
+      "( ) Atinge todos os administradores que estiveram no exercício das funções nos 12 meses anteriores ao ato.",
+      "( ) Suspensão da exigibilidade das obrigações vencidas, por prazo de até seis meses, prorrogável uma vez."
+    ],
+    "alternativas": {
+      "A": "1 – 2 – 3.",
+      "B": "2 – 1 – 3.",
+      "C": "2 – 3 – 1.",
+      "D": "3 – 1 – 2.",
+      "E": "1 – 3 – 2."
+    },
+    "gabarito": "C",
+    "comentario": "O vencimento antecipado é efeito da liquidação (art. 18). A indisponibilidade alcança os administradores dos 12 meses anteriores (art. 36, § 1º). A suspensão da exigibilidade é efeito da intervenção, cujo prazo é de 6 meses, prorrogável uma vez (arts. 4º e 6º).",
+    "distratores": {
+      "A": "Seguiu a ordem numérica.",
+      "B": "Associou a intervenção à indisponibilidade dos administradores.",
+      "D": "Associou a indisponibilidade ao vencimento antecipado.",
+      "E": "Associou a intervenção ao vencimento antecipado."
+    },
+    "base_legal": [
+      "Lei nº 6.024/1974, arts. 4º, 6º, 18 e 36"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0014",
+    "materia": "direito",
+    "topico": "administrativo-geral/delegacao",
+    "prioridade": "A",
+    "formato": "incorreta",
+    "dificuldade": 1,
+    "enunciado": "De acordo com a Lei nº 9.784/1999, a competência é irrenunciável, mas pode ser delegada, salvo em algumas matérias. Assinale a opção que pode ser objeto de delegação.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "A edição de atos de caráter normativo.",
+      "B": "A decisão de recursos administrativos.",
+      "C": "As matérias de competência exclusiva do órgão.",
+      "D": "As matérias de competência exclusiva da autoridade.",
+      "E": "A prática de atos de instrução do processo."
+    },
+    "gabarito": "E",
+    "comentario": "Não podem ser delegados a edição de atos normativos, a decisão de recursos administrativos e as matérias de competência exclusiva do órgão ou autoridade. Atos de instrução não estão entre as vedações.",
+    "distratores": {
+      "A": "Vedação do art. 13, I.",
+      "B": "Vedação do art. 13, II.",
+      "C": "Vedação do art. 13, III.",
+      "D": "Vedação do art. 13, III."
+    },
+    "base_legal": [
+      "Lei nº 9.784/1999, art. 13"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0015",
+    "materia": "direito",
+    "topico": "administrativo-geral/prazos-processo",
+    "prioridade": "A",
+    "formato": "colunas",
+    "dificuldade": 2,
+    "enunciado": "Relacione cada ato do processo administrativo federal ao prazo previsto na Lei nº 9.784/1999, na ausência de disposição específica, utilizando cada prazo uma única vez.\n\n1. Cinco dias\n2. Dez dias\n3. Trinta dias\n\nA relação correta, de cima para baixo, é",
+    "afirmativas": [
+      "( ) Interposição de recurso administrativo, contado da ciência da decisão.",
+      "( ) Decisão da Administração após concluída a instrução do processo.",
+      "( ) Prática de atos pela autoridade e pelos administrados, quando não houver prazo específico."
+    ],
+    "alternativas": {
+      "A": "2 – 3 – 1.",
+      "B": "1 – 2 – 3.",
+      "C": "3 – 1 – 2.",
+      "D": "2 – 1 – 3.",
+      "E": "1 – 3 – 2."
+    },
+    "gabarito": "A",
+    "comentario": "O recurso é interposto em 10 dias (art. 59). Concluída a instrução, a Administração decide em até 30 dias, prorrogáveis por igual período (art. 49). Sem prazo específico, os atos são praticados em 5 dias (art. 24).",
+    "distratores": {
+      "B": "Seguiu a ordem numérica.",
+      "C": "Associou o recurso a 30 dias e a decisão a 5 dias.",
+      "D": "Associou a decisão a 5 dias e os atos em geral a 30 dias.",
+      "E": "Associou o recurso a 5 dias."
+    },
+    "base_legal": [
+      "Lei nº 9.784/1999, arts. 24, 49 e 59"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0016",
+    "materia": "direito",
+    "topico": "administrativo-geral/decadencia",
+    "prioridade": "A",
+    "formato": "caso",
+    "dificuldade": 2,
+    "enunciado": "Em 2026, a Administração federal descobriu que um ato praticado há seis anos concedeu, por erro de interpretação, uma vantagem a um servidor que agiu de boa-fé. O ato não gerou efeitos patrimoniais contínuos.\n\nDe acordo com a Lei nº 9.784/1999, a Administração",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "deve anular o ato, pois a anulação de atos ilegais não está sujeita a prazo.",
+      "B": "pode revogar o ato, por conveniência e oportunidade, com efeitos retroativos.",
+      "C": "não pode mais anular o ato, pois decaiu o direito, que é de cinco anos.",
+      "D": "deve anular o ato, pois o prazo de decadência é de dez anos.",
+      "E": "pode anular o ato só com autorização judicial, por já ter passado o prazo legal."
+    },
+    "gabarito": "C",
+    "comentario": "O direito de anular atos com efeitos favoráveis aos destinatários decai em cinco anos, contados da prática do ato, salvo comprovada má-fé. Com boa-fé e seis anos decorridos, houve decadência.",
+    "distratores": {
+      "A": "A lei fixa prazo decadencial para atos favoráveis.",
+      "B": "Vício de legalidade leva à anulação, não à revogação.",
+      "D": "O prazo é de cinco anos.",
+      "E": "A decadência extingue o direito; não há autorização judicial que o restaure."
+    },
+    "base_legal": [
+      "Lei nº 9.784/1999, arts. 53 e 54"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0017",
+    "materia": "direito",
+    "topico": "administrativo-geral/recursos",
+    "prioridade": "A",
+    "formato": "vf",
+    "dificuldade": 2,
+    "enunciado": "Avalie se as afirmativas a seguir, sobre o recurso administrativo na Lei nº 9.784/1999, são verdadeiras (V) ou falsas (F).\n\nAs afirmativas são, respectivamente,",
+    "afirmativas": [
+      "O recurso é dirigido à autoridade que proferiu a decisão, a qual, se não a reconsiderar em cinco dias, o encaminha à autoridade superior.",
+      "Salvo disposição legal diversa, o recurso tramita no máximo por três instâncias administrativas.",
+      "Salvo exigência legal, a interposição do recurso depende de caução."
+    ],
+    "alternativas": {
+      "A": "V – V – V.",
+      "B": "V – F – V.",
+      "C": "F – V – F.",
+      "D": "V – V – F.",
+      "E": "F – F – V."
+    },
+    "gabarito": "D",
+    "comentario": "I e II reproduzem os arts. 56, § 1º, e 57. III é falsa: salvo exigência legal, a interposição de recurso independe de caução.",
+    "distratores": {
+      "A": "Aceitou a exigência de caução.",
+      "B": "Rejeitou o limite de três instâncias e aceitou a caução.",
+      "C": "Rejeitou o juízo de reconsideração.",
+      "E": "Inverteu as avaliações."
+    },
+    "base_legal": [
+      "Lei nº 9.784/1999, arts. 56 e 57"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0018",
+    "materia": "direito",
+    "topico": "administrativo-geral/reformatio",
+    "prioridade": "A",
+    "formato": "afirmativas",
+    "dificuldade": 3,
+    "enunciado": "Analise as afirmativas a seguir, sobre recurso e revisão no processo administrativo federal (Lei nº 9.784/1999).\n\nEstá correto o que se afirma em",
+    "afirmativas": [
+      "No julgamento do recurso, a decisão pode ser modificada em prejuízo do recorrente, desde que ele seja cientificado para apresentar alegações antes da decisão.",
+      "Os processos de que resultem sanções podem ser revistos a qualquer tempo, a pedido ou de ofício, diante de fatos novos ou circunstâncias relevantes.",
+      "Da revisão do processo pode resultar agravamento da sanção, se os fatos novos o justificarem."
+    ],
+    "alternativas": {
+      "A": "I, apenas.",
+      "B": "II, apenas.",
+      "C": "I e II, apenas.",
+      "D": "II e III, apenas.",
+      "E": "I, II e III."
+    },
+    "gabarito": "C",
+    "comentario": "I reproduz o art. 64, parágrafo único: no recurso, admite-se agravamento com ciência prévia. II reproduz o art. 65. III é falsa: da revisão não pode resultar agravamento da sanção.",
+    "distratores": {
+      "A": "Rejeitou a revisão a qualquer tempo.",
+      "B": "Rejeitou a possibilidade de agravamento no recurso.",
+      "D": "Rejeitou I e aceitou o agravamento na revisão.",
+      "E": "Aceitou o agravamento na revisão, vedado pela lei."
+    },
+    "base_legal": [
+      "Lei nº 9.784/1999, arts. 64 e 65"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0019",
+    "materia": "direito",
+    "topico": "administrativo-geral/impedimento-suspeicao",
+    "prioridade": "A",
+    "formato": "caso",
+    "dificuldade": 2,
+    "enunciado": "Em um processo administrativo federal, o servidor Paulo, designado para instruir o feito, é amigo íntimo de um dos interessados. Já a servidora Marta, também designada, tem interesse indireto na matéria.\n\nDe acordo com a Lei nº 9.784/1999, assinale a afirmativa correta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "Paulo está impedido, e a suspeição pode ser arguida em relação a Marta.",
+      "B": "Ambos estão impedidos e devem comunicar o fato à autoridade competente.",
+      "C": "A suspeição pode ser arguida em relação a ambos, e o indeferimento não admite recurso.",
+      "D": "A suspeição pode ser arguida em relação a Paulo, e Marta está impedida.",
+      "E": "Nenhum dos dois está impedido, pois a lei só trata de parentesco até o segundo grau."
+    },
+    "gabarito": "D",
+    "comentario": "Amizade íntima com interessado é hipótese de suspeição, que pode ser arguida (art. 20). Interesse direto ou indireto na matéria gera impedimento (art. 18, I).",
+    "distratores": {
+      "A": "Inverteu as hipóteses de impedimento e suspeição.",
+      "B": "Amizade íntima gera suspeição, e não impedimento.",
+      "C": "Interesse na matéria é impedimento, e o indeferimento da suspeição admite recurso sem efeito suspensivo.",
+      "E": "A lei prevê essas hipóteses, e o parentesco alcança o terceiro grau."
+    },
+    "base_legal": [
+      "Lei nº 9.784/1999, arts. 18, 20 e 21"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0020",
+    "materia": "direito",
+    "topico": "administrativo-geral/principios",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 1,
+    "enunciado": "A Lei nº 9.784/1999 enumera princípios a que a Administração Pública obedece e critérios a observar nos processos administrativos. Assinale a afirmativa correta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "A lei admite a renúncia de competências pela autoridade, independentemente de autorização legal.",
+      "B": "A lei permite a promoção pessoal de agentes, desde que vinculada à divulgação de atos oficiais.",
+      "C": "Entre os princípios expressos na lei estão a motivação, a razoabilidade, a proporcionalidade e a segurança jurídica.",
+      "D": "A lei exclui o contraditório e a ampla defesa dos processos administrativos, por serem garantias judiciais.",
+      "E": "A lei enumera de forma taxativa os princípios, vedando a aplicação de outros não listados."
+    },
+    "gabarito": "C",
+    "comentario": "O art. 2º lista, dentre outros, legalidade, finalidade, motivação, razoabilidade, proporcionalidade, moralidade, ampla defesa, contraditório, segurança jurídica, interesse público e eficiência.",
+    "distratores": {
+      "A": "É vedada a renúncia de poderes ou competências, salvo autorização em lei.",
+      "B": "É vedada a promoção pessoal de agentes ou autoridades.",
+      "D": "Ampla defesa e contraditório constam expressamente do art. 2º.",
+      "E": "A lei usa a expressão \"dentre outros\": o rol não é taxativo."
+    },
+    "base_legal": [
+      "Lei nº 9.784/1999, art. 2º"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0021",
+    "materia": "direito",
+    "topico": "administrativo-geral/motivacao",
+    "prioridade": "A",
+    "formato": "incorreta",
+    "dificuldade": 2,
+    "enunciado": "A Lei nº 9.784/1999 exige que certos atos administrativos sejam motivados, com indicação dos fatos e dos fundamentos jurídicos. Assinale a opção que não consta do rol de atos que devem ser motivados.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "Atos que neguem, limitem ou afetem direitos ou interesses.",
+      "B": "Atos que dispensem ou declarem a inexigibilidade de licitação.",
+      "C": "Atos que decidam recursos administrativos.",
+      "D": "Atos que importem anulação, revogação ou convalidação de ato.",
+      "E": "Atos de mero expediente que encaminhem autos entre setores."
+    },
+    "gabarito": "E",
+    "comentario": "O art. 50 lista, entre outros, atos que neguem ou afetem direitos, dispensem licitação, decidam recursos e anulem, revoguem ou convalidem atos. Atos de mero expediente não constam do rol.",
+    "distratores": {
+      "A": "Consta do art. 50, I.",
+      "B": "Consta do art. 50, IV.",
+      "C": "Consta do art. 50, V.",
+      "D": "Consta do art. 50, VIII."
+    },
+    "base_legal": [
+      "Lei nº 9.784/1999, art. 50"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0022",
+    "materia": "direito",
+    "topico": "administrativo-geral/penalidades-8112",
+    "prioridade": "A",
+    "formato": "incorreta",
+    "dificuldade": 1,
+    "enunciado": "Sobre as penalidades disciplinares previstas na Lei nº 8.112/1990, assinale a opção que não constitui penalidade disciplinar.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "Advertência.",
+      "B": "Suspensão.",
+      "C": "Demissão.",
+      "D": "Cassação de aposentadoria.",
+      "E": "Exoneração a pedido."
+    },
+    "gabarito": "E",
+    "comentario": "O art. 127 prevê advertência, suspensão, demissão, cassação de aposentadoria ou disponibilidade e destituição de cargo em comissão ou de função comissionada. A exoneração não é penalidade.",
+    "distratores": {
+      "A": "Consta do art. 127, I.",
+      "B": "Consta do art. 127, II.",
+      "C": "Consta do art. 127, III.",
+      "D": "Consta do art. 127, IV."
+    },
+    "base_legal": [
+      "Lei nº 8.112/1990, art. 127"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0023",
+    "materia": "direito",
+    "topico": "administrativo-geral/prescricao-disciplinar",
+    "prioridade": "A",
+    "formato": "lacunas",
+    "dificuldade": 2,
+    "enunciado": "Pela Lei nº 8.112/1990, a ação disciplinar prescreve em ______ quanto às infrações puníveis com demissão e em ______ quanto à advertência, contados da data em que o fato se tornou conhecido.\n\nAs lacunas do texto acima são, correta e respectivamente, preenchidas por",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "cinco anos – dois anos.",
+      "B": "cinco anos – 180 dias.",
+      "C": "dez anos – um ano.",
+      "D": "dois anos – 180 dias.",
+      "E": "cinco anos – 90 dias."
+    },
+    "gabarito": "B",
+    "comentario": "A ação disciplinar prescreve em 5 anos para demissão, cassação e destituição; em 2 anos para suspensão; e em 180 dias para advertência, a partir do conhecimento do fato.",
+    "distratores": {
+      "A": "Dois anos é o prazo da suspensão.",
+      "C": "Errou os dois prazos.",
+      "D": "Dois anos é o prazo da suspensão, e não da demissão.",
+      "E": "O prazo da advertência é de 180 dias."
+    },
+    "base_legal": [
+      "Lei nº 8.112/1990, art. 142"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0024",
+    "materia": "direito",
+    "topico": "administrativo-geral/sindicancia",
+    "prioridade": "A",
+    "formato": "caso",
+    "dificuldade": 2,
+    "enunciado": "Em sindicância instaurada para apurar falta funcional, a comissão concluiu que o servidor Lucas merece suspensão de 45 dias.\n\nDe acordo com a Lei nº 8.112/1990, assinale a afirmativa correta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "A suspensão de 45 dias pode ser aplicada diretamente ao fim da sindicância.",
+      "B": "A sindicância só pode resultar em arquivamento, e qualquer penalidade exige processo disciplinar.",
+      "C": "É obrigatória a instauração de processo disciplinar, pois a sindicância só permite suspensão de até 30 dias.",
+      "D": "A suspensão de 45 dias pode ser aplicada se a sindicância for concluída em 30 dias.",
+      "E": "A sindicância pode resultar em demissão, se houver confissão do servidor."
+    },
+    "gabarito": "C",
+    "comentario": "Da sindicância pode resultar arquivamento, advertência ou suspensão de até 30 dias, ou a instauração de processo disciplinar. Suspensão superior a 30 dias exige processo disciplinar.",
+    "distratores": {
+      "A": "O limite da sindicância é a suspensão de até 30 dias.",
+      "B": "A sindicância pode resultar em advertência ou suspensão de até 30 dias.",
+      "D": "O prazo da sindicância não altera o limite da penalidade.",
+      "E": "A demissão exige processo disciplinar."
+    },
+    "base_legal": [
+      "Lei nº 8.112/1990, arts. 145 e 146"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0025",
+    "materia": "direito",
+    "topico": "administrativo-geral/processo-disciplinar",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 1,
+    "enunciado": "Sobre o processo administrativo disciplinar na Lei nº 8.112/1990, assinale a afirmativa correta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "O prazo é de até 60 dias da publicação do ato da comissão, prorrogável por igual prazo.",
+      "B": "O prazo é de 30 dias, improrrogável, contados da citação do servidor acusado.",
+      "C": "O prazo é de 120 dias, prorrogável uma única vez por mais 120 dias.",
+      "D": "O prazo é de até 60 dias, contados da data do fato, sem prorrogação.",
+      "E": "O processo não tem prazo legal, pois depende da complexidade do caso."
+    },
+    "gabarito": "A",
+    "comentario": "O art. 152 fixa prazo de até 60 dias para concluir o processo disciplinar, contados da publicação do ato que constituir a comissão, admitida prorrogação por igual prazo.",
+    "distratores": {
+      "B": "Trocou o prazo e o termo inicial, e excluiu a prorrogação.",
+      "C": "O prazo é de 60 dias.",
+      "D": "O termo inicial é a publicação do ato da comissão, e há prorrogação.",
+      "E": "A lei fixa prazo de conclusão."
+    },
+    "base_legal": [
+      "Lei nº 8.112/1990, art. 152"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0026",
+    "materia": "direito",
+    "topico": "administrativo-geral/demissao",
+    "prioridade": "A",
+    "formato": "caso",
+    "dificuldade": 3,
+    "enunciado": "A servidora federal Carla faltou ao serviço, sem causa justificada, por 70 dias, interpoladamente, durante um período de doze meses. A autoridade competente tomou conhecimento do fato em março de 2025.\n\nDe acordo com a Lei nº 8.112/1990, assinale a afirmativa correta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "A conduta enseja advertência, e a ação disciplinar prescreve em 180 dias.",
+      "B": "A conduta enseja suspensão, e a ação disciplinar prescreve em dois anos.",
+      "C": "A conduta enseja demissão, e a ação prescreve em cinco anos do conhecimento do fato.",
+      "D": "A conduta enseja demissão, e a prescrição corre da data da última falta.",
+      "E": "A conduta enseja destituição de função, e a ação disciplinar é imprescritível."
+    },
+    "gabarito": "C",
+    "comentario": "Faltar sem causa justificada por mais de sessenta dias, interpoladamente, em doze meses é inassiduidade habitual (art. 139), punida com demissão (art. 132, III). A ação disciplinar prescreve em 5 anos, contados do conhecimento do fato (art. 142, I e § 1º).",
+    "distratores": {
+      "A": "A inassiduidade habitual é hipótese de demissão.",
+      "B": "A inassiduidade habitual é hipótese de demissão.",
+      "D": "O prazo começa a correr do conhecimento do fato.",
+      "E": "A penalidade é demissão, e há prazo prescricional."
+    },
+    "base_legal": [
+      "Lei nº 8.112/1990, arts. 132, III, 139 e 142, I e § 1º"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0027",
+    "materia": "direito",
+    "topico": "licitacoes/modalidades",
+    "prioridade": "A",
+    "formato": "incorreta",
+    "dificuldade": 1,
+    "enunciado": "A Lei nº 14.133/2021 enumera as modalidades de licitação. Assinale a opção que não constitui modalidade prevista nessa lei.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "Pregão.",
+      "B": "Concorrência.",
+      "C": "Tomada de preços.",
+      "D": "Leilão.",
+      "E": "Diálogo competitivo."
+    },
+    "gabarito": "C",
+    "comentario": "São modalidades na Lei nº 14.133/2021: pregão, concorrência, concurso, leilão e diálogo competitivo. Tomada de preços e convite eram modalidades da Lei nº 8.666/1993 e não foram mantidas; é vedada a criação de outras modalidades.",
+    "distratores": {
+      "A": "Consta do art. 28, I.",
+      "B": "Consta do art. 28, II.",
+      "D": "Consta do art. 28, IV.",
+      "E": "Consta do art. 28, V."
+    },
+    "base_legal": [
+      "Lei nº 14.133/2021, art. 28"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": false
+  },
+  {
+    "id": "DIR-0028",
+    "materia": "direito",
+    "topico": "licitacoes/criterios-julgamento",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 1,
+    "enunciado": "Sobre os critérios de julgamento das propostas na Lei nº 14.133/2021, assinale a afirmativa correta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "O maior retorno econômico é critério de julgamento previsto na lei.",
+      "B": "O menor preço é o único critério admitido para obras e serviços.",
+      "C": "O maior lance é critério aplicável à modalidade pregão.",
+      "D": "A técnica e preço é vedada em serviços de natureza intelectual.",
+      "E": "O maior desconto foi extinto pela nova lei de licitações."
+    },
+    "gabarito": "A",
+    "comentario": "Os critérios são menor preço, maior desconto, melhor técnica ou conteúdo artístico, técnica e preço, maior lance (no leilão) e maior retorno econômico.",
+    "distratores": {
+      "B": "A lei prevê seis critérios de julgamento.",
+      "C": "O maior lance é próprio do leilão.",
+      "D": "Para serviços intelectuais, técnica e preço deve ser preferencialmente empregado.",
+      "E": "O maior desconto consta do art. 33, II."
+    },
+    "base_legal": [
+      "Lei nº 14.133/2021, arts. 33 e 36"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": false
+  },
+  {
+    "id": "DIR-0029",
+    "materia": "direito",
+    "topico": "licitacoes/dialogo-competitivo",
+    "prioridade": "A",
+    "formato": "caso",
+    "dificuldade": 3,
+    "enunciado": "Uma autarquia federal precisa de solução para detectar fraudes em tempo real em um sistema de pagamentos. Não há produto pronto no mercado, a solução envolve inovação tecnológica e a autarquia não consegue definir as especificações técnicas com precisão suficiente.\n\nDe acordo com a Lei nº 14.133/2021, a modalidade adequada é",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "o pregão, por se tratar de serviço comum de tecnologia da informação.",
+      "B": "o leilão, por envolver a aquisição de bens e soluções de tecnologia.",
+      "C": "o concurso, pela natureza técnica e científica do trabalho a contratar.",
+      "D": "o diálogo competitivo, pela inovação e pela imprecisão das especificações.",
+      "E": "a dispensa de licitação, em razão da complexidade técnica do objeto."
+    },
+    "gabarito": "D",
+    "comentario": "O diálogo competitivo é restrito a contratações com inovação tecnológica ou técnica, impossibilidade de satisfazer a necessidade sem adaptar soluções disponíveis e impossibilidade de definir com precisão as especificações técnicas, condições presentes no caso.",
+    "distratores": {
+      "A": "O pregão se destina a bens e serviços comuns, o que não é o caso.",
+      "B": "O leilão serve à alienação de bens.",
+      "C": "O concurso destina-se a trabalho técnico, científico ou artístico com prêmio.",
+      "E": "Complexidade do objeto não é hipótese de dispensa."
+    },
+    "base_legal": [
+      "Lei nº 14.133/2021, arts. 6º, XLI e XLII, 28 e 32"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": false
+  },
+  {
+    "id": "DIR-0030",
+    "materia": "direito",
+    "topico": "licitacoes/fases",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 2,
+    "enunciado": "Sobre as fases do processo de licitação na Lei nº 14.133/2021, assinale a afirmativa correta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "A habilitação precede obrigatoriamente o julgamento das propostas, sem exceção.",
+      "B": "Como regra, o julgamento precede a habilitação, que pode ser antecipada por ato motivado com previsão no edital.",
+      "C": "A fase recursal ocorre após a homologação, para garantir a ampla defesa dos licitantes.",
+      "D": "As licitações devem ser realizadas preferencialmente na forma presencial.",
+      "E": "A divulgação do edital ocorre após a apresentação das propostas e lances."
+    },
+    "gabarito": "B",
+    "comentario": "As fases são, em sequência: preparatória, divulgação do edital, propostas e lances, julgamento, habilitação, recursal e homologação. A habilitação pode anteceder as propostas e o julgamento, por ato motivado e com previsão no edital.",
+    "distratores": {
+      "A": "Na regra da nova lei, o julgamento vem antes da habilitação.",
+      "C": "A fase recursal precede a homologação.",
+      "D": "A forma eletrônica é a preferencial.",
+      "E": "A divulgação do edital precede as propostas."
+    },
+    "base_legal": [
+      "Lei nº 14.133/2021, art. 17"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": false
+  },
+  {
+    "id": "DIR-0031",
+    "materia": "direito",
+    "topico": "licitacoes/agente-contratacao",
+    "prioridade": "A",
+    "formato": "vf",
+    "dificuldade": 2,
+    "enunciado": "Avalie se as afirmativas a seguir, sobre o agente de contratação na Lei nº 14.133/2021, são verdadeiras (V) ou falsas (F).\n\nAs afirmativas são, respectivamente,",
+    "afirmativas": [
+      "É designado entre servidores efetivos ou empregados públicos dos quadros permanentes da Administração.",
+      "Responde individualmente pelos atos que praticar, salvo quando induzido a erro pela equipe de apoio.",
+      "Pode ser pessoa contratada pela Administração para essa finalidade, sem vínculo permanente."
+    ],
+    "alternativas": {
+      "A": "V – V – V.",
+      "B": "V – F – V.",
+      "C": "F – V – F.",
+      "D": "F – F – V.",
+      "E": "V – V – F."
+    },
+    "gabarito": "E",
+    "comentario": "I e II reproduzem o art. 8º e seu § 1º. III é falsa: o agente de contratação deve pertencer aos quadros permanentes da Administração.",
+    "distratores": {
+      "A": "Aceitou a designação de pessoa sem vínculo permanente.",
+      "B": "Rejeitou a responsabilidade individual e aceitou III.",
+      "C": "Rejeitou a exigência de vínculo permanente.",
+      "D": "Inverteu as avaliações."
+    },
+    "base_legal": [
+      "Lei nº 14.133/2021, art. 8º"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": false
+  },
+  {
+    "id": "DIR-0032",
+    "materia": "direito",
+    "topico": "licitacoes/contratacao-direta",
+    "prioridade": "A",
+    "formato": "colunas",
+    "dificuldade": 2,
+    "enunciado": "Relacione cada situação ao regime de contratação previsto na Lei nº 14.133/2021, utilizando cada regime uma única vez.\n\n1. Inexigibilidade de licitação\n2. Dispensa de licitação\n3. Pregão\n\nA relação correta, de cima para baixo, é",
+    "afirmativas": [
+      "( ) Aquisição de equipamento que só pode ser fornecido por produtor exclusivo.",
+      "( ) Aquisição de material de escritório, bem comum com padrões de desempenho usuais de mercado.",
+      "( ) Aquisição de bens necessários ao atendimento de calamidade pública que ameace a segurança de pessoas."
+    ],
+    "alternativas": {
+      "A": "1 – 2 – 3.",
+      "B": "2 – 3 – 1.",
+      "C": "3 – 1 – 2.",
+      "D": "1 – 3 – 2.",
+      "E": "2 – 1 – 3."
+    },
+    "gabarito": "D",
+    "comentario": "Fornecedor exclusivo torna a competição inviável: inexigibilidade (art. 74, I). Bem comum é adquirido por pregão. Calamidade com urgência autoriza dispensa (art. 75, VIII).",
+    "distratores": {
+      "A": "Associou a calamidade ao pregão.",
+      "B": "Associou o fornecedor exclusivo à dispensa.",
+      "C": "Associou o fornecedor exclusivo ao pregão.",
+      "E": "Associou o bem comum à inexigibilidade."
+    },
+    "base_legal": [
+      "Lei nº 14.133/2021, arts. 6º, XLI, 74, I, e 75, VIII"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": false
+  },
+  {
+    "id": "DIR-0033",
+    "materia": "direito",
+    "topico": "licitacoes/emergencia",
+    "prioridade": "A",
+    "formato": "caso",
+    "dificuldade": 2,
+    "enunciado": "Após enchentes que comprometeram a sede de um órgão federal, a Administração contratou, por dispensa de licitação fundada em emergência, obras de recuperação. Seis meses depois, o gestor pretende prorrogar o contrato por mais um ano, para concluir serviços adicionais.\n\nDe acordo com a Lei nº 14.133/2021, assinale a afirmativa correta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "A prorrogação é possível, desde que justificada, pois a emergência persiste.",
+      "B": "A prorrogação é possível por até dois anos, contados da ocorrência da emergência.",
+      "C": "A prorrogação é vedada, e a contratação emergencial abrange apenas parcelas concluíveis em até um ano.",
+      "D": "A prorrogação é obrigatória até a conclusão integral da obra, qualquer que seja o prazo.",
+      "E": "A prorrogação depende apenas de autorização do Tribunal de Contas da União."
+    },
+    "gabarito": "C",
+    "comentario": "Na dispensa por emergência ou calamidade, só se contratam bens e parcelas concluíveis em até um ano, contado da ocorrência, vedada a prorrogação do contrato e a recontratação da empresa.",
+    "distratores": {
+      "A": "A lei veda a prorrogação, mesmo justificada.",
+      "B": "O prazo máximo é de um ano, sem prorrogação.",
+      "D": "A lei limita o prazo e veda prorrogação.",
+      "E": "Não há previsão de autorização do TCU para prorrogar."
+    },
+    "base_legal": [
+      "Lei nº 14.133/2021, art. 75, VIII"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": false
+  },
+  {
+    "id": "DIR-0034",
+    "materia": "direito",
+    "topico": "licitacoes/duracao-contratos",
+    "prioridade": "A",
+    "formato": "lacunas",
+    "dificuldade": 2,
+    "enunciado": "Nos serviços e fornecimentos contínuos, a Administração pode celebrar contratos com prazo de até ______ anos, e esses contratos podem ser prorrogados sucessivamente, respeitada a vigência máxima de ______ anos, desde que haja previsão em edital e as condições permaneçam vantajosas.\n\nAs lacunas do texto acima são, correta e respectivamente, preenchidas por",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "cinco – dez.",
+      "B": "dois – cinco.",
+      "C": "cinco – quinze.",
+      "D": "quatro – oito.",
+      "E": "dez – vinte."
+    },
+    "gabarito": "A",
+    "comentario": "Os contratos de serviços e fornecimentos contínuos podem ter prazo de até 5 anos (art. 106) e ser prorrogados sucessivamente até a vigência máxima decenal (art. 107).",
+    "distratores": {
+      "B": "Errou os dois prazos.",
+      "C": "A vigência máxima é decenal.",
+      "D": "Errou os dois prazos.",
+      "E": "O prazo inicial é de até cinco anos."
+    },
+    "base_legal": [
+      "Lei nº 14.133/2021, arts. 106 e 107"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": false
+  },
+  {
+    "id": "DIR-0035",
+    "materia": "direito",
+    "topico": "licitacoes/alteracao-unilateral",
+    "prioridade": "A",
+    "formato": "caso",
+    "dificuldade": 2,
+    "enunciado": "A Administração celebrou contrato para reforma de edifício e, durante a execução, decidiu ampliar unilateralmente o objeto, sem transfigurá-lo.\n\nDe acordo com a Lei nº 14.133/2021, o contratado é obrigado a aceitar acréscimos de até",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "25% do valor inicial atualizado do contrato.",
+      "B": "10% do valor inicial atualizado do contrato.",
+      "C": "100% do valor inicial atualizado do contrato.",
+      "D": "50% do valor inicial atualizado do contrato.",
+      "E": "qualquer percentual, desde que haja dotação orçamentária."
+    },
+    "gabarito": "D",
+    "comentario": "Nas alterações unilaterais, o contratado aceita acréscimos ou supressões de até 25% do valor inicial atualizado; no caso de reforma de edifício ou de equipamento, o limite para acréscimos é de 50%.",
+    "distratores": {
+      "A": "É o limite geral, não o de reforma de edifício.",
+      "B": "Percentual sem previsão legal.",
+      "C": "Percentual sem previsão legal.",
+      "E": "A lei fixa limites percentuais."
+    },
+    "base_legal": [
+      "Lei nº 14.133/2021, arts. 125 e 126"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": false
+  },
+  {
+    "id": "DIR-0036",
+    "materia": "direito",
+    "topico": "licitacoes/sancoes",
+    "prioridade": "A",
+    "formato": "afirmativas",
+    "dificuldade": 3,
+    "enunciado": "Analise as afirmativas a seguir, sobre as sanções administrativas da Lei nº 14.133/2021.\n\nEstá correto o que se afirma em",
+    "afirmativas": [
+      "O impedimento de licitar e contratar vale no âmbito do ente federativo que aplicou a sanção, pelo prazo máximo de três anos.",
+      "A declaração de inidoneidade impede o responsável de licitar ou contratar com todos os entes federativos, pelo prazo de três a seis anos.",
+      "O impedimento de licitar e contratar produz efeitos perante todos os entes federativos, pelo prazo mínimo de seis anos."
+    ],
+    "alternativas": {
+      "A": "I, apenas.",
+      "B": "I e II, apenas.",
+      "C": "II e III, apenas.",
+      "D": "I e III, apenas.",
+      "E": "I, II e III."
+    },
+    "gabarito": "B",
+    "comentario": "I e II reproduzem os §§ 4º e 5º do art. 156. III é falsa: o alcance nacional e o prazo de três a seis anos são da declaração de inidoneidade; o impedimento vale no ente sancionador, por até três anos.",
+    "distratores": {
+      "A": "Rejeitou a regra da declaração de inidoneidade.",
+      "C": "Aceitou III, que confunde impedimento com inidoneidade.",
+      "D": "Rejeitou II e aceitou III.",
+      "E": "Aceitou III, que confunde impedimento com inidoneidade."
+    },
+    "base_legal": [
+      "Lei nº 14.133/2021, art. 156, §§ 4º e 5º"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": false
+  },
+  {
+    "id": "DIR-0037",
+    "materia": "direito",
+    "topico": "licitacoes/notoria-especializacao",
+    "prioridade": "A",
+    "formato": "incorreta",
+    "dificuldade": 3,
+    "enunciado": "A Lei nº 14.133/2021 admite inexigibilidade para serviços técnicos especializados de natureza predominantemente intelectual com profissionais ou empresas de notória especialização. Assinale a opção que não pode ser contratada por essa hipótese.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "Pareceres, perícias e avaliações em geral.",
+      "B": "Assessorias, consultorias técnicas e auditorias financeiras.",
+      "C": "Patrocínio ou defesa de causas judiciais ou administrativas.",
+      "D": "Treinamento e aperfeiçoamento de pessoal.",
+      "E": "Serviços de publicidade e divulgação institucional."
+    },
+    "gabarito": "E",
+    "comentario": "O art. 74, III, lista serviços técnicos especializados passíveis de inexigibilidade e veda expressamente a inexigibilidade para serviços de publicidade e divulgação.",
+    "distratores": {
+      "A": "Consta do art. 74, III, b.",
+      "B": "Consta do art. 74, III, c.",
+      "C": "Consta do art. 74, III, e.",
+      "D": "Consta do art. 74, III, f."
+    },
+    "base_legal": [
+      "Lei nº 14.133/2021, art. 74, III"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": false
+  },
+  {
+    "id": "DIR-0038",
+    "materia": "direito",
+    "topico": "licitacoes/tecnica-preco",
+    "prioridade": "A",
+    "formato": "caso",
+    "dificuldade": 3,
+    "enunciado": "Um órgão federal vai contratar serviço de desenvolvimento de modelos de risco, majoritariamente dependente de tecnologia sofisticada e de domínio restrito. O estudo técnico preliminar mostrou que a qualidade técnica acima dos requisitos mínimos é relevante para o resultado.\n\nDe acordo com a Lei nº 14.133/2021, o critério de julgamento cabível é",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "maior lance, pois o critério premia a proposta mais vantajosa.",
+      "B": "técnica e preço, com ponderação de notas técnicas e de preço.",
+      "C": "maior desconto, por se tratar de serviço continuado.",
+      "D": "menor preço, obrigatório em qualquer serviço de tecnologia.",
+      "E": "maior retorno econômico, obrigatório quando há inovação."
+    },
+    "gabarito": "B",
+    "comentario": "Técnica e preço é escolhido quando o estudo técnico preliminar demonstra que a qualidade técnica acima do mínimo é relevante, entre outros casos, em serviços majoritariamente dependentes de tecnologia sofisticada e de domínio restrito.",
+    "distratores": {
+      "A": "Maior lance é o critério do leilão.",
+      "C": "Maior desconto não pondera a qualidade técnica.",
+      "D": "A lei não impõe menor preço a serviços de tecnologia.",
+      "E": "Maior retorno econômico se aplica a contratos de eficiência."
+    },
+    "base_legal": [
+      "Lei nº 14.133/2021, arts. 33 e 36, § 1º, II"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": false
+  },
+  {
+    "id": "DIR-0039",
+    "materia": "direito",
+    "topico": "licitacoes/planejamento-orcamentario",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 1,
+    "enunciado": "Sobre a duração dos contratos e o planejamento orçamentário na Lei nº 14.133/2021, assinale a afirmativa correta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "A duração do contrato é livre e independe do que foi previsto no edital.",
+      "B": "A duração é a do edital, observados os créditos e, se plurianual, o plano plurianual.",
+      "C": "Contratos que ultrapassem um exercício dispensam previsão no plano plurianual.",
+      "D": "A disponibilidade de créditos orçamentários só é verificada na assinatura.",
+      "E": "A lei veda contratos com vigência superior a um único exercício financeiro."
+    },
+    "gabarito": "B",
+    "comentario": "A duração é a prevista em edital, observada, na contratação e a cada exercício, a disponibilidade de créditos orçamentários, além da previsão no plano plurianual quando ultrapassar um exercício financeiro.",
+    "distratores": {
+      "A": "A duração é a prevista no edital.",
+      "C": "Exige-se previsão no plano plurianual.",
+      "D": "A verificação ocorre também a cada exercício.",
+      "E": "A lei admite contratos plurianuais."
+    },
+    "base_legal": [
+      "Lei nº 14.133/2021, art. 105"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": false
+  },
+  {
+    "id": "DIR-0040",
+    "materia": "direito",
+    "topico": "improbidade-responsabilidade/dolo",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 1,
+    "enunciado": "Após as alterações da Lei nº 14.230/2021, assinale a afirmativa correta sobre o elemento subjetivo dos atos de improbidade administrativa na Lei nº 8.429/1992.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "Os atos de improbidade admitem as formas dolosa e culposa, nas três espécies previstas.",
+      "B": "Os atos que causam lesão ao erário admitem forma culposa, e os demais exigem dolo.",
+      "C": "Basta a voluntariedade do agente para configurar o dolo exigido pela lei.",
+      "D": "Só as condutas dolosas configuram improbidade, e o dolo exige vontade de alcançar o resultado ilícito.",
+      "E": "O elemento subjetivo é irrelevante, bastando o resultado danoso ao patrimônio público."
+    },
+    "gabarito": "D",
+    "comentario": "Consideram-se atos de improbidade as condutas dolosas tipificadas nos arts. 9º, 10 e 11. Dolo é a vontade livre e consciente de alcançar o resultado ilícito tipificado, não bastando a voluntariedade do agente.",
+    "distratores": {
+      "A": "A forma culposa foi suprimida pela Lei nº 14.230/2021.",
+      "B": "Era a regra anterior; hoje todas as espécies exigem dolo.",
+      "C": "A lei afirma que a voluntariedade não basta.",
+      "E": "O dolo é elemento indispensável."
+    },
+    "base_legal": [
+      "Lei nº 8.429/1992, art. 1º, §§ 1º e 2º"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0041",
+    "materia": "direito",
+    "topico": "improbidade-responsabilidade/mero-exercicio",
+    "prioridade": "A",
+    "formato": "caso",
+    "dificuldade": 2,
+    "enunciado": "O servidor Rafael, por negligência na conferência de documentos, autorizou pagamento em duplicidade a um fornecedor, causando prejuízo ao órgão. Não há prova de que tenha agido com intenção de causar o dano nem de favorecer o fornecedor.\n\nDe acordo com a Lei nº 8.429/1992, com a redação dada pela Lei nº 14.230/2021, a conduta de Rafael",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "configura improbidade por lesão ao erário, que admite a forma culposa.",
+      "B": "configura improbidade por violação a princípios, que dispensa dolo.",
+      "C": "não configura improbidade, sem prejuízo de responsabilização em outras esferas.",
+      "D": "configura enriquecimento ilícito, pois houve vantagem indevida ao fornecedor.",
+      "E": "não configura improbidade e afasta qualquer outra responsabilização do servidor."
+    },
+    "gabarito": "C",
+    "comentario": "Sem dolo, não há improbidade: o mero exercício da função, sem comprovação de ato doloso com fim ilícito, afasta a responsabilidade por improbidade. O servidor pode responder nas esferas disciplinar e civil.",
+    "distratores": {
+      "A": "A forma culposa foi suprimida.",
+      "B": "Todas as espécies exigem dolo.",
+      "D": "Não há dolo nem vantagem auferida pelo agente.",
+      "E": "A lei não afasta a responsabilidade em outras esferas."
+    },
+    "base_legal": [
+      "Lei nº 8.429/1992, art. 1º, §§ 1º a 3º"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0042",
+    "materia": "direito",
+    "topico": "improbidade-responsabilidade/lesao-erario",
+    "prioridade": "A",
+    "formato": "incorreta",
+    "dificuldade": 2,
+    "enunciado": "Sobre os atos de improbidade que causam lesão ao erário, na redação atual da Lei nº 8.429/1992, assinale a afirmativa incorreta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "Exigem ação ou omissão dolosa do agente.",
+      "B": "Sujeitam o agente, entre outras sanções, a multa civil equivalente ao valor do dano.",
+      "C": "Incluem facilitar a incorporação indevida de bens públicos ao patrimônio particular.",
+      "D": "Sujeitam o agente, entre outras sanções, à suspensão dos direitos políticos por até 12 anos.",
+      "E": "Configuram-se com dano presumido, sem necessidade de comprovar a perda patrimonial."
+    },
+    "gabarito": "E",
+    "comentario": "O art. 10 exige ação ou omissão dolosa que enseje, efetiva e comprovadamente, perda patrimonial, desvio, apropriação, malbaratamento ou dilapidação de bens. Não há dano presumido.",
+    "distratores": {
+      "A": "Correta: art. 10, caput.",
+      "B": "Correta: art. 12, II.",
+      "C": "Correta: art. 10, I.",
+      "D": "Correta: art. 12, II."
+    },
+    "base_legal": [
+      "Lei nº 8.429/1992, arts. 10 e 12, II"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0043",
+    "materia": "direito",
+    "topico": "improbidade-responsabilidade/principios",
+    "prioridade": "A",
+    "formato": "vf",
+    "dificuldade": 3,
+    "enunciado": "Avalie se as afirmativas a seguir, sobre os atos de improbidade que atentam contra os princípios da administração pública (art. 11 da Lei nº 8.429/1992, na redação atual), são verdadeiras (V) ou falsas (F).\n\nAs afirmativas são, respectivamente,",
+    "afirmativas": [
+      "A conduta precisa violar os deveres de honestidade, de imparcialidade ou de legalidade e enquadrar-se em uma das condutas descritas nos incisos do artigo.",
+      "Revelar fato de que se tem ciência em razão das atribuições e que deva permanecer em segredo, propiciando beneficiamento por informação privilegiada, é conduta prevista no artigo.",
+      "As sanções para essa espécie incluem a suspensão dos direitos políticos por até 14 anos."
+    ],
+    "alternativas": {
+      "A": "V – V – F.",
+      "B": "V – F – V.",
+      "C": "F – V – F.",
+      "D": "V – V – V.",
+      "E": "F – F – V."
+    },
+    "gabarito": "A",
+    "comentario": "I e II reproduzem o art. 11, caput e inciso III. III é falsa: para o art. 11, as sanções são multa de até 24 vezes a remuneração e proibição de contratar por até 4 anos, sem suspensão de direitos políticos.",
+    "distratores": {
+      "B": "Rejeitou o inciso III e aceitou a suspensão de direitos políticos.",
+      "C": "Rejeitou a exigência de enquadramento nas condutas descritas.",
+      "D": "Aceitou sanção que não se aplica ao art. 11.",
+      "E": "Inverteu as avaliações."
+    },
+    "base_legal": [
+      "Lei nº 8.429/1992, arts. 11 e 12, III"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0044",
+    "materia": "direito",
+    "topico": "improbidade-responsabilidade/sancoes",
+    "prioridade": "A",
+    "formato": "colunas",
+    "dificuldade": 2,
+    "enunciado": "Relacione cada espécie de ato de improbidade da Lei nº 8.429/1992 a uma das sanções previstas para ela na redação atual, utilizando cada espécie uma única vez.\n\n1. Enriquecimento ilícito (art. 9º)\n2. Lesão ao erário (art. 10)\n3. Violação a princípios (art. 11)\n\nA relação correta, de cima para baixo, é",
+    "afirmativas": [
+      "( ) Multa civil de até 24 vezes o valor da remuneração percebida pelo agente.",
+      "( ) Suspensão dos direitos políticos até 14 anos.",
+      "( ) Suspensão dos direitos políticos até 12 anos."
+    ],
+    "alternativas": {
+      "A": "1 – 2 – 3.",
+      "B": "3 – 2 – 1.",
+      "C": "3 – 1 – 2.",
+      "D": "2 – 1 – 3.",
+      "E": "1 – 3 – 2."
+    },
+    "gabarito": "C",
+    "comentario": "A multa de até 24 vezes a remuneração é do art. 11 (art. 12, III). A suspensão até 14 anos é do enriquecimento ilícito (art. 12, I), e até 12 anos, da lesão ao erário (art. 12, II).",
+    "distratores": {
+      "A": "Seguiu a ordem numérica.",
+      "B": "Trocou os prazos de suspensão dos arts. 9º e 10.",
+      "D": "Associou a multa por remuneração à lesão ao erário.",
+      "E": "Associou a multa por remuneração ao enriquecimento ilícito."
+    },
+    "base_legal": [
+      "Lei nº 8.429/1992, art. 12"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0045",
+    "materia": "direito",
+    "topico": "improbidade-responsabilidade/prescricao",
+    "prioridade": "A",
+    "formato": "lacunas",
+    "dificuldade": 2,
+    "enunciado": "Pela Lei nº 8.429/1992, na redação atual, a ação para aplicação das sanções por improbidade prescreve em ______ anos, contados da ocorrência do fato, e a instauração de inquérito civil suspende o prazo por, no máximo, ______ dias corridos.\n\nAs lacunas do texto acima são, correta e respectivamente, preenchidas por",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "cinco – 90.",
+      "B": "oito – 180.",
+      "C": "dez – 180.",
+      "D": "oito – 90.",
+      "E": "cinco – 180."
+    },
+    "gabarito": "B",
+    "comentario": "A ação prescreve em 8 anos, contados do fato ou, nas infrações permanentes, do fim da permanência. O inquérito civil ou processo administrativo suspende o prazo por até 180 dias corridos.",
+    "distratores": {
+      "A": "Cinco anos era a regra anterior ligada ao fim do mandato; a suspensão é de 180 dias.",
+      "C": "O prazo é de oito anos.",
+      "D": "A suspensão é de até 180 dias.",
+      "E": "O prazo é de oito anos."
+    },
+    "base_legal": [
+      "Lei nº 8.429/1992, art. 23, caput e § 1º"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0046",
+    "materia": "direito",
+    "topico": "improbidade-responsabilidade/anpc",
+    "prioridade": "A",
+    "formato": "afirmativas",
+    "dificuldade": 3,
+    "enunciado": "Analise as afirmativas a seguir, sobre o acordo de não persecução civil previsto na Lei nº 8.429/1992.\n\nEstá correto o que se afirma em",
+    "afirmativas": [
+      "O acordo deve resultar, ao menos, no integral ressarcimento do dano e na reversão da vantagem indevida à pessoa jurídica lesada.",
+      "A celebração depende da oitiva do ente federativo lesado.",
+      "Celebrado antes do ajuizamento da ação, o acordo dispensa homologação judicial."
+    ],
+    "alternativas": {
+      "A": "I, apenas.",
+      "B": "II, apenas.",
+      "C": "I e II, apenas.",
+      "D": "II e III, apenas.",
+      "E": "I, II e III."
+    },
+    "gabarito": "C",
+    "comentario": "I e II reproduzem o art. 17-B, caput e § 1º, I. III é falsa: a homologação judicial é exigida independentemente de o acordo ocorrer antes ou depois do ajuizamento.",
+    "distratores": {
+      "A": "Rejeitou a oitiva do ente lesado.",
+      "B": "Rejeitou os resultados mínimos do acordo.",
+      "D": "Rejeitou I e aceitou III.",
+      "E": "Aceitou a dispensa de homologação, que a lei não admite."
+    },
+    "base_legal": [
+      "Lei nº 8.429/1992, art. 17-B"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0047",
+    "materia": "direito",
+    "topico": "improbidade-responsabilidade/indisponibilidade",
+    "prioridade": "A",
+    "formato": "caso",
+    "dificuldade": 3,
+    "enunciado": "Em ação de improbidade por lesão ao erário, o autor pede a indisponibilidade de bens do réu em valor que cobre o dano estimado e também a multa civil que poderá ser aplicada. Entre os bens indicados está o único imóvel residencial do réu, adquirido com recursos lícitos.\n\nDe acordo com a Lei nº 8.429/1992, na redação atual, assinale a afirmativa correta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "A indisponibilidade pode alcançar o dano e a multa, e o bem de família pode ser incluído.",
+      "B": "A indisponibilidade alcança apenas o dano, e o bem de família pode ser incluído sem restrição.",
+      "C": "A indisponibilidade não pode ser pedida antes da sentença condenatória.",
+      "D": "A indisponibilidade alcança apenas o dano e, em regra, não recai sobre o bem de família do réu.",
+      "E": "A indisponibilidade alcança apenas a multa civil, e o dano é cobrado em ação própria."
+    },
+    "gabarito": "D",
+    "comentario": "A indisponibilidade visa ao integral ressarcimento do dano, sem incidir sobre a multa civil. É vedada sobre bem de família, salvo se o imóvel for fruto de vantagem indevida, o que não é o caso.",
+    "distratores": {
+      "A": "A indisponibilidade não incide sobre valores de multa civil.",
+      "B": "O bem de família é protegido, salvo origem ilícita.",
+      "C": "O pedido pode ser antecedente ou incidente.",
+      "E": "A finalidade é garantir o ressarcimento do dano."
+    },
+    "base_legal": [
+      "Lei nº 8.429/1992, art. 16, caput e §§ 10 e 14"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0048",
+    "materia": "direito",
+    "topico": "improbidade-responsabilidade/declaracao-bens",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 1,
+    "enunciado": "Sobre a declaração de bens do agente público na Lei nº 8.429/1992, na redação atual, assinale a afirmativa correta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "A posse e o exercício dependem da declaração de imposto de renda do agente.",
+      "B": "A declaração é exigida só de agentes políticos, e não de servidores efetivos.",
+      "C": "A declaração é apresentada uma única vez, na posse, sem atualização posterior.",
+      "D": "A recusa em apresentar a declaração gera apenas advertência ao agente.",
+      "E": "A declaração é facultativa e substitui a fiscalização do controle interno."
+    },
+    "gabarito": "A",
+    "comentario": "A posse e o exercício dependem da declaração de imposto de renda, atualizada anualmente e na saída do cargo. A recusa ou declaração falsa é punida com demissão.",
+    "distratores": {
+      "B": "A exigência alcança o agente público em geral.",
+      "C": "A declaração é atualizada anualmente e na saída.",
+      "D": "A pena prevista é de demissão.",
+      "E": "A declaração é obrigatória."
+    },
+    "base_legal": [
+      "Lei nº 8.429/1992, art. 13"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0049",
+    "materia": "direito",
+    "topico": "improbidade-responsabilidade/independencia",
+    "prioridade": "A",
+    "formato": "incorreta",
+    "dificuldade": 2,
+    "enunciado": "De acordo com a Lei nº 8.429/1992, na redação atual, sobre a aplicação das sanções por improbidade, assinale a afirmativa incorreta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "A aplicação das sanções independe da aprovação ou rejeição das contas pelo Tribunal de Contas.",
+      "B": "A aplicação independe de dano efetivo, salvo quanto ao ressarcimento e às condutas de lesão ao erário.",
+      "C": "As provas produzidas perante os órgãos de controle devem ser consideradas pelo juiz.",
+      "D": "As sanções podem ser aplicadas isolada ou cumulativamente, de acordo com a gravidade do fato.",
+      "E": "A aprovação das contas pelo Tribunal de Contas impede a ação de improbidade sobre os mesmos fatos."
+    },
+    "gabarito": "E",
+    "comentario": "As sanções independem da aprovação ou rejeição das contas pelo controle interno ou pelo Tribunal de Contas. As decisões e provas dos órgãos de controle são consideradas pelo juiz, mas não impedem a ação.",
+    "distratores": {
+      "A": "Correta: art. 21, II.",
+      "B": "Correta: art. 21, I.",
+      "C": "Correta: art. 21, § 2º.",
+      "D": "Correta: art. 12, caput."
+    },
+    "base_legal": [
+      "Lei nº 8.429/1992, arts. 12 e 21"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0050",
+    "materia": "direito",
+    "topico": "improbidade-responsabilidade/irretroatividade",
+    "prioridade": "A",
+    "formato": "caso",
+    "dificuldade": 3,
+    "enunciado": "Em 2019, um servidor foi processado por ato culposo de improbidade, com base na redação original da Lei nº 8.429/1992. Em 2026, a ação ainda não tinha decisão transitada em julgado.\n\nDe acordo com o entendimento do Supremo Tribunal Federal sobre a aplicação da Lei nº 14.230/2021, assinale a afirmativa correta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "A revogação da modalidade culposa aplica-se ao processo, que não pode resultar em condenação por improbidade culposa.",
+      "B": "A nova lei não se aplica ao caso, pois o ato foi praticado antes de sua vigência.",
+      "C": "A nova lei retroage para desconstituir também as condenações por ato culposo já transitadas em julgado.",
+      "D": "Os novos prazos de prescrição retroagem para extinguir automaticamente todas as ações em curso.",
+      "E": "A revogação da modalidade culposa só se aplica a atos praticados após outubro de 2021."
+    },
+    "gabarito": "A",
+    "comentario": "O STF (Tema 1.199) decidiu que a revogação da modalidade culposa se aplica aos atos culposos praticados na vigência do texto anterior, sem condenação transitada em julgado. Não alcança a coisa julgada, e o novo regime prescricional não retroage.",
+    "distratores": {
+      "B": "O STF admitiu a aplicação aos processos sem trânsito em julgado.",
+      "C": "A coisa julgada foi preservada.",
+      "D": "O novo regime prescricional não retroage.",
+      "E": "A aplicação alcança atos anteriores sem trânsito em julgado."
+    },
+    "base_legal": [
+      "STF, ARE 843.989, Tema 1.199 da repercussão geral"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0051",
+    "materia": "direito",
+    "topico": "improbidade-responsabilidade/responsabilidade-civil",
+    "prioridade": "A",
+    "formato": "caso",
+    "dificuldade": 1,
+    "enunciado": "Um veículo oficial de uma autarquia federal, conduzido por servidor em serviço, colidiu com o carro de um particular, causando-lhe danos. Apurou-se que o servidor dirigia em velocidade excessiva.\n\nDe acordo com o art. 37, § 6º, da Constituição Federal, assinale a afirmativa correta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "A autarquia responde objetivamente, com direito de regresso contra o servidor, que agiu com culpa.",
+      "B": "A autarquia só responde se o particular provar a culpa do servidor.",
+      "C": "O particular deve acionar diretamente o servidor, e não a autarquia.",
+      "D": "A autarquia responde objetivamente, sem direito de regresso contra o servidor.",
+      "E": "A responsabilidade é exclusiva do servidor, pois houve culpa individual."
+    },
+    "gabarito": "A",
+    "comentario": "As pessoas jurídicas de direito público respondem pelos danos que seus agentes, nessa qualidade, causarem a terceiros, independentemente de culpa, assegurado o regresso contra o responsável nos casos de dolo ou culpa.",
+    "distratores": {
+      "B": "A responsabilidade do Estado é objetiva.",
+      "C": "A Constituição atribui a responsabilidade à pessoa jurídica.",
+      "D": "Há direito de regresso, pois o servidor agiu com culpa.",
+      "E": "A pessoa jurídica responde perante o terceiro."
+    },
+    "base_legal": [
+      "Constituição Federal, art. 37, § 6º"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0052",
+    "materia": "direito",
+    "topico": "improbidade-responsabilidade/prestadora-servico",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 2,
+    "enunciado": "Sobre a responsabilidade civil prevista no art. 37, § 6º, da Constituição Federal, assinale a afirmativa correta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "Aplica-se apenas às pessoas jurídicas de direito público, e não às concessionárias de serviços públicos.",
+      "B": "Alcança as pessoas jurídicas de direito privado prestadoras de serviços públicos pelos danos que seus agentes causarem a terceiros.",
+      "C": "Exige prova de dolo do agente para que a pessoa jurídica responda perante o terceiro.",
+      "D": "Assegura o regresso contra o agente em qualquer caso, independentemente de dolo ou culpa.",
+      "E": "Alcança as empresas estatais exploradoras de atividade econômica, nas mesmas condições."
+    },
+    "gabarito": "B",
+    "comentario": "O § 6º abrange as pessoas jurídicas de direito público e as de direito privado prestadoras de serviços públicos, que respondem objetivamente perante terceiros, com regresso contra o agente nos casos de dolo ou culpa.",
+    "distratores": {
+      "A": "O dispositivo inclui as prestadoras de serviços públicos de direito privado.",
+      "C": "A responsabilidade perante o terceiro é objetiva.",
+      "D": "O regresso exige dolo ou culpa do agente.",
+      "E": "O dispositivo alcança as prestadoras de serviços públicos, e não as exploradoras de atividade econômica."
+    },
+    "base_legal": [
+      "Constituição Federal, art. 37, § 6º"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  }
+]

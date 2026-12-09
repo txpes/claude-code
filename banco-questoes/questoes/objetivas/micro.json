@@ -1,0 +1,1237 @@
+[
+  {
+    "id": "MIC-0001",
+    "materia": "micro",
+    "topico": "consumidor/cobb-douglas",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 1,
+    "enunciado": "Um consumidor tem utilidade U(x, y) = x^0,3 × y^0,7 e renda de R$ 1.000,00. O preço do bem x é R$ 10,00, e o do bem y, R$ 5,00.\n\nA quantidade demandada do bem x é",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "70 unidades.",
+      "B": "100 unidades.",
+      "C": "30 unidades.",
+      "D": "300 unidades.",
+      "E": "60 unidades."
+    },
+    "gabarito": "C",
+    "comentario": "Na Cobb-Douglas, o consumidor gasta em cada bem a fração da renda igual ao expoente normalizado: 0,3 × 1.000 = R$ 300 em x. Logo, x = 300 ÷ 10 = 30 unidades.",
+    "distratores": {
+      "A": "Usou o expoente de y.",
+      "B": "Gastou toda a renda no bem x.",
+      "D": "Informou o gasto com x, e não a quantidade.",
+      "E": "Dividiu o gasto com x pelo preço de y."
+    },
+    "verificacao": "x=0.3*1000/10\nassert x==30\nassert 0.7*1000/10==70 and 1000/10==100 and 0.3*1000/5==60",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "MIC-0002",
+    "materia": "micro",
+    "topico": "consumidor/elasticidade-preco",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 2,
+    "enunciado": "A demanda por um bem é dada por Q = 100 − 2P.\n\nA elasticidade-preço da demanda no ponto em que P = 20 é de, aproximadamente,",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "−1,50.",
+      "B": "−2,00.",
+      "C": "−0,40.",
+      "D": "−40,00.",
+      "E": "−0,67."
+    },
+    "gabarito": "E",
+    "comentario": "Em P = 20, Q = 60. A elasticidade é (dQ/dP) × (P/Q) = −2 × 20 ÷ 60 ≈ −0,67: a demanda é inelástica nesse ponto.",
+    "distratores": {
+      "A": "Inverteu a razão P/Q.",
+      "B": "Informou só a inclinação dQ/dP.",
+      "C": "Usou Q = 100, o intercepto, no lugar da quantidade no ponto.",
+      "D": "Multiplicou a inclinação pelo preço, sem dividir pela quantidade."
+    },
+    "verificacao": "Q=100-2*20\nassert Q==60\nassert round(-2*20/Q,2)==-0.67\nassert round(-Q/(2*20),2)==-1.5\nassert round(-2*20/100,2)==-0.4",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "MIC-0003",
+    "materia": "micro",
+    "topico": "consumidor/slutsky-giffen",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 2,
+    "enunciado": "Sobre a decomposição de Slutsky do efeito de uma variação de preço, assinale a afirmativa correta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "O efeito substituição de uma queda de preço é sempre negativo sobre a quantidade demandada do bem.",
+      "B": "Todo bem inferior é um bem de Giffen, pois o efeito renda tem sinal oposto ao usual.",
+      "C": "Um bem de Giffen é um bem inferior cujo efeito renda supera o efeito substituição.",
+      "D": "Para bens normais, os efeitos renda e substituição atuam em sentidos opostos.",
+      "E": "O efeito renda é sempre nulo quando o bem representa pequena parcela do orçamento."
+    },
+    "gabarito": "C",
+    "comentario": "O efeito substituição de uma queda de preço sempre aumenta a quantidade. No bem de Giffen, o bem é inferior e o efeito renda, de sinal oposto, é maior em módulo, de modo que a demanda sobe com o preço.",
+    "distratores": {
+      "A": "A queda de preço eleva a quantidade pelo efeito substituição.",
+      "B": "Só é Giffen o bem inferior com efeito renda dominante.",
+      "D": "Para bens normais, os efeitos se reforçam.",
+      "E": "O efeito renda é pequeno nesse caso, mas não necessariamente nulo."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "MIC-0004",
+    "materia": "micro",
+    "topico": "consumidor/excedente",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 2,
+    "enunciado": "A demanda de mercado por um bem é Q = 100 − 2P, e o preço de mercado é R$ 20,00.\n\nO excedente do consumidor é de",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "R$ 1.800,00.",
+      "B": "R$ 900,00.",
+      "C": "R$ 1.200,00.",
+      "D": "R$ 600,00.",
+      "E": "R$ 2.500,00."
+    },
+    "gabarito": "B",
+    "comentario": "Em P = 20, Q = 60. O preço máximo (Q = 0) é 50. O excedente é a área do triângulo: 0,5 × 60 × (50 − 20) = R$ 900,00.",
+    "distratores": {
+      "A": "Esqueceu o fator 1/2 da área do triângulo.",
+      "C": "Calculou o gasto do consumidor, 20 × 60.",
+      "D": "Usou a base de 40 unidades, como se o preço máximo fosse 40.",
+      "E": "Calculou a área sob toda a demanda, a preço zero."
+    },
+    "verificacao": "Q=100-2*20\npmax=50\nassert 0.5*Q*(pmax-20)==900\nassert Q*(pmax-20)==1800 and 20*Q==1200 and 0.5*100*50==2500",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "MIC-0005",
+    "materia": "micro",
+    "topico": "consumidor/quase-linear",
+    "prioridade": "A",
+    "formato": "afirmativas",
+    "dificuldade": 3,
+    "enunciado": "Um consumidor tem utilidade quase-linear U(x, y) = ln x + y, com preço do bem y igual a 1, preço do bem x igual a p e renda suficiente para consumir ambos os bens. Analise as afirmativas a seguir.\n\nEstá correto o que se afirma em",
+    "afirmativas": [
+      "A demanda pelo bem x é x = 1/p e não depende da renda.",
+      "O efeito renda sobre a demanda do bem x é nulo.",
+      "O bem x é inferior, pois sua demanda cai quando a renda aumenta."
+    ],
+    "alternativas": {
+      "A": "I e II, apenas.",
+      "B": "I, apenas.",
+      "C": "II, apenas.",
+      "D": "II e III, apenas.",
+      "E": "I, II e III."
+    },
+    "gabarito": "A",
+    "comentario": "Na otimização, a utilidade marginal de x (1/x) iguala o preço relativo p, logo x = 1/p, independente da renda. Assim, o efeito renda sobre x é nulo; o bem não é inferior. Toda a renda adicional vai para y.",
+    "distratores": {
+      "B": "Rejeitou a ausência de efeito renda, que decorre de I.",
+      "C": "Rejeitou a demanda x = 1/p.",
+      "D": "Rejeitou I e aceitou que x é inferior.",
+      "E": "Aceitou que x é inferior, o que contraria I."
+    },
+    "verificacao": "p=2.0\nx=1/p\nassert abs(1/x-p)<1e-12",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "MIC-0006",
+    "materia": "micro",
+    "topico": "consumidor/elasticidades-renda-cruzada",
+    "prioridade": "A",
+    "formato": "colunas",
+    "dificuldade": 1,
+    "enunciado": "Relacione cada tipo de bem ao sinal da elasticidade que o caracteriza, utilizando cada tipo uma única vez.\n\n1. Bem inferior\n2. Bens substitutos\n3. Bens complementares\n\nA relação correta, de cima para baixo, é",
+    "afirmativas": [
+      "( ) Elasticidade-preço cruzada positiva.",
+      "( ) Elasticidade-preço cruzada negativa.",
+      "( ) Elasticidade-renda negativa."
+    ],
+    "alternativas": {
+      "A": "1 – 2 – 3.",
+      "B": "2 – 1 – 3.",
+      "C": "3 – 2 – 1.",
+      "D": "2 – 3 – 1.",
+      "E": "1 – 3 – 2."
+    },
+    "gabarito": "D",
+    "comentario": "Substitutos têm elasticidade cruzada positiva (o preço de um sobe, a demanda do outro sobe). Complementares, cruzada negativa. Bem inferior tem elasticidade-renda negativa.",
+    "distratores": {
+      "A": "Seguiu a ordem numérica.",
+      "B": "Associou o bem inferior à elasticidade cruzada.",
+      "C": "Trocou substitutos e complementares e associou o bem inferior à cruzada positiva.",
+      "E": "Associou o bem inferior à elasticidade cruzada positiva."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "MIC-0007",
+    "materia": "micro",
+    "topico": "consumidor/elasticidade-receita",
+    "prioridade": "A",
+    "formato": "vf",
+    "dificuldade": 1,
+    "enunciado": "Avalie se as afirmativas a seguir, sobre a relação entre elasticidade-preço da demanda e receita total, são verdadeiras (V) ou falsas (F).\n\nAs afirmativas são, respectivamente,",
+    "afirmativas": [
+      "Se a demanda é elástica, uma redução de preço aumenta a receita total.",
+      "A receita total é máxima no ponto em que a elasticidade-preço é unitária.",
+      "Se a demanda é inelástica, um aumento de preço reduz a receita total."
+    ],
+    "alternativas": {
+      "A": "V – V – V.",
+      "B": "V – F – V.",
+      "C": "F – V – F.",
+      "D": "V – V – F.",
+      "E": "F – F – V."
+    },
+    "gabarito": "D",
+    "comentario": "I e II são verdadeiras. III é falsa: com demanda inelástica, a quantidade cai proporcionalmente menos que o aumento do preço, e a receita total sobe.",
+    "distratores": {
+      "A": "Aceitou III, que inverte o efeito da demanda inelástica.",
+      "B": "Rejeitou o máximo da receita na elasticidade unitária.",
+      "C": "Rejeitou o efeito da demanda elástica.",
+      "E": "Inverteu as avaliações."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "MIC-0008",
+    "materia": "micro",
+    "topico": "estruturas-mercado/monopolio",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 1,
+    "enunciado": "Um monopolista enfrenta a demanda P = 100 − Q e tem custo marginal constante de 20, sem custo fixo.\n\nO preço que maximiza o lucro do monopolista é",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "20.",
+      "B": "40.",
+      "C": "80.",
+      "D": "60.",
+      "E": "50."
+    },
+    "gabarito": "D",
+    "comentario": "A receita marginal é 100 − 2Q. Igualando ao custo marginal: 100 − 2Q = 20, logo Q = 40. Na demanda, P = 100 − 40 = 60.",
+    "distratores": {
+      "A": "Igualou preço ao custo marginal, como em concorrência perfeita.",
+      "B": "Informou a quantidade, e não o preço.",
+      "C": "Igualou a demanda ao custo marginal e tomou o preço errado.",
+      "E": "Escolheu o ponto de elasticidade unitária, que maximiza a receita, e não o lucro."
+    },
+    "verificacao": "Q=(100-20)/2\nP=100-Q\nassert Q==40 and P==60",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "MIC-0009",
+    "materia": "micro",
+    "topico": "estruturas-mercado/peso-morto",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 2,
+    "enunciado": "Um monopolista enfrenta a demanda P = 100 − Q e tem custo marginal constante de 20.\n\nO peso morto gerado pelo monopólio, em comparação com a concorrência perfeita, é de",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "1.600.",
+      "B": "400.",
+      "C": "800.",
+      "D": "3.200.",
+      "E": "1.200."
+    },
+    "gabarito": "C",
+    "comentario": "Monopólio: Q = 40 e P = 60. Concorrência: P = CMg = 20 e Q = 80. O peso morto é o triângulo 0,5 × (80 − 40) × (60 − 20) = 800.",
+    "distratores": {
+      "A": "Calculou o lucro do monopolista, (60 − 20) × 40, ou esqueceu o fator 1/2.",
+      "B": "Usou metade da diferença de quantidades.",
+      "D": "Calculou o excedente total da concorrência perfeita.",
+      "E": "Somou o lucro e a metade do peso morto, por erro na área."
+    },
+    "verificacao": "qm,pm,qc=40,60,80\ndwl=0.5*(qc-qm)*(pm-20)\nassert dwl==800\nassert (pm-20)*qm==1600\nassert 0.5*qc*(100-20)==3200",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "MIC-0010",
+    "materia": "micro",
+    "topico": "estruturas-mercado/cournot",
+    "prioridade": "A",
+    "formato": "caso",
+    "dificuldade": 3,
+    "enunciado": "Duas empresas, Alfa e Beta, produzem um bem homogêneo e competem em quantidades simultaneamente (Cournot). A demanda de mercado é P = 100 − Q, com Q = qA + qB, e cada empresa tem custo marginal constante de 10.\n\nNo equilíbrio de Nash-Cournot, o preço de mercado é",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "55.",
+      "B": "10.",
+      "C": "40.",
+      "D": "32,5.",
+      "E": "70."
+    },
+    "gabarito": "C",
+    "comentario": "Função de reação de Alfa: qA = (90 − qB) ÷ 2, e o mesmo para Beta. No equilíbrio simétrico, q = 30 para cada uma, Q = 60 e P = 100 − 60 = 40, entre o preço de monopólio (55) e o competitivo (10).",
+    "distratores": {
+      "A": "Calculou o preço de monopólio (cartel perfeito).",
+      "B": "Calculou o preço de Bertrand com produto homogêneo.",
+      "D": "Calculou o preço do modelo de Stackelberg.",
+      "E": "Considerou só a produção de uma empresa no preço."
+    },
+    "verificacao": "q=90/3\nP=100-2*q\nassert q==30 and P==40\nassert (100+10)/2==55\nql=45; qf=(90-ql)/2\nassert 100-ql-qf==32.5",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "MIC-0011",
+    "materia": "micro",
+    "topico": "estruturas-mercado/bertrand",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 1,
+    "enunciado": "Duas empresas com custos marginais iguais e constantes vendem um produto homogêneo e competem em preços, de forma simultânea, sem restrição de capacidade. Sobre o equilíbrio desse modelo de Bertrand, assinale a afirmativa correta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "O preço de equilíbrio é igual ao custo marginal, e o lucro econômico é nulo.",
+      "B": "O preço de equilíbrio fica entre o custo marginal e o preço de monopólio, como em Cournot.",
+      "C": "As empresas fixam o preço de monopólio e dividem o mercado igualmente.",
+      "D": "Uma empresa fixa preço acima do custo marginal e a outra sai do mercado.",
+      "E": "Não há equilíbrio de Nash em estratégias puras nesse modelo."
+    },
+    "gabarito": "A",
+    "comentario": "Com produto homogêneo e custos iguais, qualquer preço acima do custo marginal é superado por um preço ligeiramente menor do rival. O equilíbrio é P = CMg, com lucro nulo: o paradoxo de Bertrand.",
+    "distratores": {
+      "B": "O resultado intermediário é próprio de Cournot.",
+      "C": "Fixar o preço de monopólio daria incentivo ao rival para reduzir o preço.",
+      "D": "Com custos iguais, ambas fixam P = CMg.",
+      "E": "Há equilíbrio em estratégias puras: P = CMg."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "MIC-0012",
+    "materia": "micro",
+    "topico": "estruturas-mercado/discriminacao",
+    "prioridade": "A",
+    "formato": "incorreta",
+    "dificuldade": 2,
+    "enunciado": "Um monopolista pratica discriminação de preços de terceiro grau entre dois mercados separados, com o mesmo custo marginal. Assinale a afirmativa incorreta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "Em cada mercado, a receita marginal é igualada ao custo marginal.",
+      "B": "O preço é maior no mercado com demanda mais inelástica.",
+      "C": "A margem de Lerner em cada mercado é o inverso do módulo da elasticidade.",
+      "D": "A discriminação exige que a revenda entre os mercados seja impedida.",
+      "E": "O preço é maior no mercado com demanda mais elástica."
+    },
+    "gabarito": "E",
+    "comentario": "Na discriminação de terceiro grau, RMg = CMg em cada mercado e (P − CMg)/P = 1/|ε|. Quanto mais inelástica a demanda, maior a margem e o preço.",
+    "distratores": {
+      "A": "Correta: é a condição de lucro máximo em cada mercado.",
+      "B": "Correta: menor elasticidade, maior margem.",
+      "C": "Correta: é a regra do markup inverso.",
+      "D": "Correta: sem separação, a arbitragem anula a discriminação."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "MIC-0013",
+    "materia": "micro",
+    "topico": "estruturas-mercado/lerner",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 2,
+    "enunciado": "Um monopolista maximiza lucro em um ponto da demanda em que a elasticidade-preço é −4. Seu custo marginal é de R$ 30,00.\n\nO preço cobrado pelo monopolista é",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "R$ 37,50.",
+      "B": "R$ 40,00.",
+      "C": "R$ 120,00.",
+      "D": "R$ 22,50.",
+      "E": "R$ 30,00."
+    },
+    "gabarito": "B",
+    "comentario": "Pela regra do markup, (P − CMg)/P = 1/|ε| = 0,25. Logo, P = CMg ÷ (1 − 1/|ε|) = 30 ÷ 0,75 = R$ 40,00.",
+    "distratores": {
+      "A": "Aplicou a margem de 25% sobre o custo, e não sobre o preço.",
+      "C": "Multiplicou o custo marginal pelo módulo da elasticidade.",
+      "D": "Subtraiu 25% do custo marginal.",
+      "E": "Igualou o preço ao custo marginal."
+    },
+    "verificacao": "P=30/(1-1/4)\nassert P==40\nassert round((P-30)/P,2)==0.25\nassert 30*1.25==37.5 and 30*0.75==22.5",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "MIC-0014",
+    "materia": "micro",
+    "topico": "estruturas-mercado/concorrencia-monopolistica",
+    "prioridade": "A",
+    "formato": "afirmativas",
+    "dificuldade": 2,
+    "enunciado": "Analise as afirmativas a seguir, sobre o equilíbrio de longo prazo em concorrência monopolística.\n\nEstá correto o que se afirma em",
+    "afirmativas": [
+      "A livre entrada leva o lucro econômico a zero.",
+      "O preço supera o custo marginal, pois cada empresa enfrenta demanda negativamente inclinada.",
+      "Cada empresa produz no ponto mínimo do custo médio."
+    ],
+    "alternativas": {
+      "A": "I, apenas.",
+      "B": "II, apenas.",
+      "C": "I e III, apenas.",
+      "D": "I e II, apenas.",
+      "E": "I, II e III."
+    },
+    "gabarito": "D",
+    "comentario": "I e II estão corretas. III é falsa: a demanda inclinada tangencia o custo médio em seu trecho decrescente, antes do mínimo: há excesso de capacidade.",
+    "distratores": {
+      "A": "Rejeitou o markup sobre o custo marginal.",
+      "B": "Rejeitou o lucro nulo no longo prazo.",
+      "C": "Aceitou a produção no mínimo do custo médio.",
+      "E": "Aceitou a produção no mínimo do custo médio."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "MIC-0015",
+    "materia": "micro",
+    "topico": "jogos/dilema-prisioneiros",
+    "prioridade": "A",
+    "formato": "grafico",
+    "dificuldade": 1,
+    "tabela": [
+      [
+        "Alfa \\ Beta",
+        "Manter",
+        "Cortar"
+      ],
+      [
+        "Manter",
+        "(10, 10)",
+        "(2, 14)"
+      ],
+      [
+        "Cortar",
+        "(14, 2)",
+        "(5, 5)"
+      ]
+    ],
+    "enunciado": "Dois bancos, Alfa e Beta, decidem simultaneamente entre manter tarifas altas ou cortar tarifas. A tabela a seguir mostra os lucros (Alfa, Beta), em milhões de reais.\n\nO equilíbrio de Nash em estratégias puras é",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "(Manter, Manter), pois maximiza o lucro conjunto.",
+      "B": "(Cortar, Manter), pois Alfa tem a melhor resposta.",
+      "C": "(Manter, Cortar), pois Beta tem a melhor resposta.",
+      "D": "(Cortar, Cortar), pois cortar é estratégia dominante para ambos.",
+      "E": "inexistente, pois não há estratégia dominante para os bancos."
+    },
+    "gabarito": "D",
+    "comentario": "Para Alfa, cortar rende 14 > 10 (se Beta mantém) e 5 > 2 (se Beta corta): estratégia dominante. O mesmo vale para Beta. O equilíbrio (Cortar, Cortar) é ineficiente frente a (Manter, Manter): um dilema dos prisioneiros.",
+    "distratores": {
+      "A": "O resultado cooperativo não é equilíbrio: cada banco ganha ao desviar.",
+      "B": "Beta tem incentivo a cortar diante de Alfa cortando.",
+      "C": "Alfa tem incentivo a cortar diante de Beta cortando.",
+      "E": "Há estratégia dominante para os dois bancos."
+    },
+    "verificacao": "A={('M','M'):10,('M','C'):2,('C','M'):14,('C','C'):5}\nassert A[('C','M')]>A[('M','M')] and A[('C','C')]>A[('M','C')]",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "MIC-0016",
+    "materia": "micro",
+    "topico": "jogos/dominancia-iterada",
+    "prioridade": "A",
+    "formato": "grafico",
+    "dificuldade": 2,
+    "tabela": [
+      [
+        "Linha \\ Coluna",
+        "Esquerda",
+        "Centro",
+        "Direita"
+      ],
+      [
+        "Alto",
+        "(4, 3)",
+        "(5, 1)",
+        "(6, 2)"
+      ],
+      [
+        "Médio",
+        "(2, 1)",
+        "(8, 4)",
+        "(3, 6)"
+      ],
+      [
+        "Baixo",
+        "(3, 0)",
+        "(9, 6)",
+        "(2, 8)"
+      ]
+    ],
+    "enunciado": "Considere o jogo simultâneo da tabela a seguir, com payoffs (Linha, Coluna).\n\nPela eliminação iterada de estratégias estritamente dominadas, o resultado do jogo é",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "(Baixo, Centro).",
+      "B": "(Médio, Direita).",
+      "C": "(Alto, Direita).",
+      "D": "(Alto, Esquerda).",
+      "E": "(Médio, Centro)."
+    },
+    "gabarito": "D",
+    "comentario": "Centro é dominada por Direita para Coluna (1 < 2, 4 < 6, 6 < 8). Sem Centro, Médio e Baixo são dominadas por Alto (4 > 2 e 4 > 3; 6 > 3 e 6 > 2). Com só Alto, Coluna escolhe Esquerda (3 > 2): (Alto, Esquerda).",
+    "distratores": {
+      "A": "Centro é eliminada na primeira rodada.",
+      "B": "Médio é dominada por Alto depois de eliminada Centro.",
+      "C": "Diante de Alto, Coluna prefere Esquerda.",
+      "E": "Centro é estritamente dominada por Direita."
+    },
+    "verificacao": "L={('A','E'):4,('A','C'):5,('A','D'):6,('M','E'):2,('M','C'):8,('M','D'):3,('B','E'):3,('B','C'):9,('B','D'):2}\nC={('A','E'):3,('A','C'):1,('A','D'):2,('M','E'):1,('M','C'):4,('M','D'):6,('B','E'):0,('B','C'):6,('B','D'):8}\nassert all(C[(r,'D')]>C[(r,'C')] for r in 'AMB')\nassert all(L[('A',c)]>L[('M',c)] and L[('A',c)]>L[('B',c)] for c in 'ED')\nassert C[('A','E')]>C[('A','D')]",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "MIC-0017",
+    "materia": "micro",
+    "topico": "jogos/nash-misto",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 3,
+    "enunciado": "No jogo simultâneo a seguir, os payoffs são (Linha, Coluna): (Alto, Esquerda) = (1, 2); (Alto, Direita) = (0, 0); (Baixo, Esquerda) = (0, 0); (Baixo, Direita) = (2, 1).\n\nNo equilíbrio de Nash em estratégias mistas, a probabilidade com que o jogador Linha escolhe Alto é",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "2/3.",
+      "B": "1/3.",
+      "C": "1/2.",
+      "D": "1/4.",
+      "E": "3/4."
+    },
+    "gabarito": "B",
+    "comentario": "Linha mistura de modo a tornar Coluna indiferente. Seja p a probabilidade de Alto: Esquerda rende 2p e Direita rende 1 − p. Igualando, 2p = 1 − p, logo p = 1/3.",
+    "distratores": {
+      "A": "Usou os payoffs do próprio jogador Linha para calcular sua mistura.",
+      "C": "Supôs mistura uniforme, sem a condição de indiferença.",
+      "D": "Dividiu o payoff de Direita pela soma de todos os payoffs de Coluna mais um.",
+      "E": "Calculou a probabilidade de Baixo somada à metade da de Alto."
+    },
+    "verificacao": "from fractions import Fraction as F\np=F(1,3)\nassert 2*p==1-p\nq=F(2,3)\nassert 1*q==2*(1-q)",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "MIC-0018",
+    "materia": "micro",
+    "topico": "jogos/inducao-retroativa",
+    "prioridade": "A",
+    "formato": "caso",
+    "dificuldade": 3,
+    "enunciado": "A empresa Entrante decide entrar ou não no mercado da Incumbente. Se não entrar, os payoffs são (Entrante, Incumbente) = (0, 10). Se entrar, a Incumbente escolhe acomodar, com payoffs (3, 5), ou travar guerra de preços, com payoffs (−2, 2). A Incumbente anuncia que fará guerra de preços se houver entrada.\n\nPelo equilíbrio perfeito em subjogos, assinale a afirmativa correta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "A Entrante não entra, pois a ameaça de guerra de preços é crível.",
+      "B": "A Entrante entra e a Incumbente faz guerra de preços, cumprindo a ameaça.",
+      "C": "A Entrante entra e a Incumbente acomoda, pois a ameaça não é crível.",
+      "D": "O jogo não tem equilíbrio perfeito em subjogos em estratégias puras.",
+      "E": "A Entrante não entra, e a Incumbente obtém payoff de 5 nesse equilíbrio."
+    },
+    "gabarito": "C",
+    "comentario": "Por indução retroativa, após a entrada a Incumbente prefere acomodar (5 > 2). Antecipando isso, a Entrante entra (3 > 0). A ameaça de guerra de preços não é crível.",
+    "distratores": {
+      "A": "(Não entrar, guerra) é equilíbrio de Nash, mas apoiado em ameaça não crível.",
+      "B": "Depois da entrada, a guerra rende menos à Incumbente.",
+      "D": "Há equilíbrio perfeito em subjogos: (Entrar, Acomodar).",
+      "E": "Sem entrada, a Incumbente obtém 10, e o equilíbrio perfeito tem entrada."
+    },
+    "verificacao": "acomodar,guerra=5,2\nassert acomodar>guerra\nassert 3>0",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "MIC-0019",
+    "materia": "micro",
+    "topico": "jogos/jogos-repetidos",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 2,
+    "enunciado": "Sobre jogos repetidos baseados em um dilema dos prisioneiros com equilíbrio de Nash único no jogo de estágio, assinale a afirmativa correta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "Com repetição infinita e fator de desconto suficientemente alto, estratégias de gatilho podem sustentar a cooperação.",
+      "B": "Com repetição infinita, a cooperação nunca pode ser sustentada em equilíbrio.",
+      "C": "Com número finito e conhecido de repetições, a cooperação se sustenta em todos os períodos.",
+      "D": "A cooperação depende só do número de jogadores, e não do fator de desconto.",
+      "E": "Estratégias de gatilho exigem que os jogadores não observem as ações passadas."
+    },
+    "gabarito": "A",
+    "comentario": "Com repetição finita e conhecida, a indução retroativa leva à não cooperação em todos os períodos. Com horizonte infinito e jogadores pacientes, a ameaça de punição futura sustenta a cooperação (teorema popular).",
+    "distratores": {
+      "B": "No caso infinito, a cooperação é possível com desconto alto.",
+      "C": "A indução retroativa desfaz a cooperação no caso finito.",
+      "D": "O fator de desconto é central para sustentar a cooperação.",
+      "E": "As estratégias de gatilho reagem às ações passadas observadas."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "MIC-0020",
+    "materia": "micro",
+    "topico": "jogos/conceitos",
+    "prioridade": "A",
+    "formato": "lacunas",
+    "dificuldade": 1,
+    "enunciado": "Em um equilíbrio de Nash, nenhum jogador tem incentivo a mudar ______ sua estratégia, dadas as estratégias dos demais. Uma estratégia é ______ quando é a melhor resposta a qualquer estratégia dos outros jogadores.\n\nAs lacunas do texto acima são, correta e respectivamente, preenchidas por",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "unilateralmente – dominante.",
+      "B": "conjuntamente – dominante.",
+      "C": "unilateralmente – dominada.",
+      "D": "conjuntamente – mista.",
+      "E": "unilateralmente – mista."
+    },
+    "gabarito": "A",
+    "comentario": "No equilíbrio de Nash, nenhum jogador ganha ao desviar sozinho. Estratégia dominante é a melhor resposta independentemente do que os outros façam.",
+    "distratores": {
+      "B": "O conceito de Nash considera desvios unilaterais.",
+      "C": "Estratégia dominada é a que nunca é melhor resposta.",
+      "D": "Errou as duas lacunas.",
+      "E": "Estratégia mista é uma distribuição de probabilidade sobre estratégias puras."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "MIC-0021",
+    "materia": "micro",
+    "topico": "falhas-regulacao/pigou",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 2,
+    "enunciado": "Em um mercado competitivo, a demanda é P = 100 − Q e o custo marginal privado é CMgP = 10 + Q. A produção gera poluição com dano marginal constante de 10 por unidade.\n\nO imposto de Pigou por unidade e a quantidade socialmente ótima são, respectivamente,",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "10 e 45.",
+      "B": "20 e 40.",
+      "C": "10 e 40.",
+      "D": "5 e 42,5.",
+      "E": "10 e 50."
+    },
+    "gabarito": "C",
+    "comentario": "Sem intervenção, 100 − Q = 10 + Q dá Q = 45. O ótimo social iguala demanda e custo marginal social (20 + Q): Q = 40. O imposto de Pigou igual ao dano marginal, 10 por unidade, leva o mercado a esse ponto.",
+    "distratores": {
+      "A": "Informou a quantidade de mercado sem imposto.",
+      "B": "Somou o dano marginal duas vezes no imposto.",
+      "D": "Usou metade do dano marginal.",
+      "E": "Somou o dano marginal à quantidade, em vez de deslocar o custo."
+    },
+    "verificacao": "qm=(100-10)/2\nqs=(100-20)/2\nassert qm==45 and qs==40\nassert (100-15)/2==42.5",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "MIC-0022",
+    "materia": "micro",
+    "topico": "falhas-regulacao/bens-publicos",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 1,
+    "enunciado": "Sobre bens públicos puros, assinale a afirmativa correta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "São bens rivais e excludentes, ofertados exclusivamente pelo Estado.",
+      "B": "Sua provisão eficiente iguala o custo marginal à menor disposição a pagar entre os consumidores.",
+      "C": "São excludentes, mas não rivais, como os serviços de televisão por assinatura.",
+      "D": "São rivais e não excludentes, como os recursos pesqueiros em águas abertas.",
+      "E": "São não rivais e não excludentes, o que favorece o comportamento de carona e a oferta insuficiente pelo mercado."
+    },
+    "gabarito": "E",
+    "comentario": "Bens públicos puros são não rivais e não excludentes. Como ninguém pode ser excluído, cada um tende a pegar carona, e o mercado oferta pouco. A condição de Samuelson iguala o custo marginal à soma das disposições marginais a pagar.",
+    "distratores": {
+      "A": "Rivais e excludentes são bens privados.",
+      "B": "Soma-se a disposição a pagar de todos os consumidores.",
+      "C": "Excludentes e não rivais são bens de clube.",
+      "D": "Rivais e não excludentes são recursos comuns."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "MIC-0023",
+    "materia": "micro",
+    "topico": "falhas-regulacao/coase",
+    "prioridade": "A",
+    "formato": "caso",
+    "dificuldade": 2,
+    "enunciado": "Uma fábrica polui um rio usado por uma fazenda de peixes. Os direitos de propriedade sobre o rio estão bem definidos, e as duas partes podem negociar a custo praticamente nulo.\n\nDe acordo com o teorema de Coase, assinale a afirmativa correta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "A negociação leva ao nível eficiente de poluição, qualquer que seja a parte titular do direito.",
+      "B": "O resultado eficiente exige que o direito seja atribuído à fazenda, parte prejudicada.",
+      "C": "O resultado eficiente exige imposto de Pigou, pois a negociação privada não internaliza a externalidade.",
+      "D": "A negociação elimina toda a poluição, pois a fazenda sempre compra o direito de poluir.",
+      "E": "A alocação inicial do direito não afeta a distribuição de renda entre as partes."
+    },
+    "gabarito": "A",
+    "comentario": "Com direitos bem definidos e custos de transação baixos, a negociação leva ao resultado eficiente independentemente de quem detém o direito. A alocação inicial afeta só a distribuição de renda.",
+    "distratores": {
+      "B": "A eficiência independe da titularidade do direito.",
+      "C": "Nas condições de Coase, a negociação privada basta.",
+      "D": "O nível eficiente de poluição em geral não é zero.",
+      "E": "A alocação inicial afeta quem paga a quem."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "MIC-0024",
+    "materia": "micro",
+    "topico": "falhas-regulacao/monopolio-natural",
+    "prioridade": "A",
+    "formato": "afirmativas",
+    "dificuldade": 3,
+    "enunciado": "Considere um monopólio natural, com custo médio decrescente em toda a faixa relevante de produção. Analise as afirmativas a seguir.\n\nEstá correto o que se afirma em",
+    "afirmativas": [
+      "Fixar o preço igual ao custo marginal gera prejuízo à empresa, exigindo subsídio para mantê-la.",
+      "Fixar o preço igual ao custo médio permite lucro econômico nulo, ao custo de alguma perda de eficiência alocativa.",
+      "A regulação por preço-teto (price cap) dá à empresa incentivo para reduzir custos durante o período tarifário."
+    ],
+    "alternativas": {
+      "A": "I, apenas.",
+      "B": "I e II, apenas.",
+      "C": "II e III, apenas.",
+      "D": "I e III, apenas.",
+      "E": "I, II e III."
+    },
+    "gabarito": "E",
+    "comentario": "Com custo médio decrescente, o custo marginal fica abaixo do médio: P = CMg gera prejuízo. P = CMe zera o lucro, mas a quantidade fica abaixo da eficiente. No price cap, a empresa retém ganhos de eficiência durante o ciclo.",
+    "distratores": {
+      "A": "Rejeitou a regra do custo médio e os incentivos do preço-teto.",
+      "B": "Rejeitou os incentivos do preço-teto.",
+      "C": "Rejeitou o prejuízo com preço igual ao custo marginal.",
+      "D": "Rejeitou a regra do custo médio."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "MIC-0025",
+    "materia": "micro",
+    "topico": "falhas-regulacao/captura",
+    "prioridade": "A",
+    "formato": "incorreta",
+    "dificuldade": 2,
+    "enunciado": "A teoria da captura regulatória sustenta que o regulador pode passar a atuar em favor dos regulados. Assinale a afirmativa incorreta sobre mecanismos que mitigam esse risco.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "Mandatos fixos e não coincidentes dos dirigentes reduzem a pressão política de curto prazo.",
+      "B": "Períodos de quarentena após o mandato reduzem o incentivo a favorecer futuros empregadores.",
+      "C": "Transparência das decisões e consultas públicas ampliam o controle social.",
+      "D": "Decisões colegiadas dificultam que um único dirigente seja capturado.",
+      "E": "Permitir que dirigentes migrem sem restrição para as empresas reguladas reduz a captura."
+    },
+    "gabarito": "E",
+    "comentario": "A migração sem restrição entre regulador e regulados (porta giratória) aumenta, e não reduz, o risco de captura. Mandatos fixos, quarentena, transparência e decisões colegiadas são mitigadores.",
+    "distratores": {
+      "A": "Correta: mandatos fixos protegem a autonomia.",
+      "B": "Correta: a quarentena combate a porta giratória.",
+      "C": "Correta: transparência eleva o custo de decisões enviesadas.",
+      "D": "Correta: a colegialidade dilui a influência individual."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "MIC-0026",
+    "materia": "micro",
+    "topico": "falhas-regulacao/pix",
+    "prioridade": "A",
+    "formato": "caso",
+    "dificuldade": 2,
+    "enunciado": "O Banco Central do Brasil é, ao mesmo tempo, regulador e operador do Pix, infraestrutura pública de pagamentos instantâneos. Em 2026, foi cobrada no Senado proposta de incluir o Pix na Constituição, e o Banco Central editou novas regras antifraude para o sistema.\n\nDo ponto de vista da economia da regulação, assinale a afirmativa correta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "Por ter efeitos de rede, o mercado de pagamentos tende à fragmentação, e a infraestrutura pública é desnecessária.",
+      "B": "Os efeitos de rede fazem com que cada novo usuário reduza o valor do sistema para os demais.",
+      "C": "A atuação do regulador como operador elimina qualquer conflito de interesse, pois ele não tem fins lucrativos.",
+      "D": "Regras antifraude reduzem a eficiência do sistema e não se justificam por falhas de mercado.",
+      "E": "Uma infraestrutura pública aberta reduz barreiras à entrada e custos de troca, ampliando a contestabilidade dos pagamentos."
+    },
+    "gabarito": "E",
+    "comentario": "Pagamentos têm fortes efeitos de rede, que favorecem a concentração. Uma infraestrutura pública aberta, com custo baixo, reduz barreiras à entrada e custos de troca e torna o mercado mais contestável. Fraudes são externalidades e assimetrias que justificam regulação.",
+    "distratores": {
+      "A": "Efeitos de rede tendem à concentração, e não à fragmentação.",
+      "B": "Com efeitos de rede positivos, cada usuário aumenta o valor da rede.",
+      "C": "Acumular regulação e operação pode gerar conflitos, como na concorrência com agentes privados.",
+      "D": "Fraudes geram externalidades e problemas de informação que justificam regras."
+    },
+    "base_legal": [],
+    "tema_atual": true,
+    "data_corte": "2026-12",
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "MIC-0027",
+    "materia": "micro",
+    "topico": "informacao-assimetrica/racionamento-credito",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 2,
+    "enunciado": "Sobre seleção adversa no mercado de crédito, no sentido do modelo de Stiglitz e Weiss, assinale a afirmativa correta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "Elevar a taxa de juros sempre aumenta o retorno esperado do banco, pois a inadimplência não depende da taxa.",
+      "B": "Taxas de juros mais altas podem atrair tomadores mais arriscados, e o banco pode preferir racionar o crédito.",
+      "C": "O racionamento de crédito só ocorre quando o banco central fixa teto para as taxas de juros.",
+      "D": "Seleção adversa ocorre depois da contratação, quando o tomador muda de comportamento.",
+      "E": "Com seleção adversa, o mercado de crédito sempre se equilibra pelo preço, sem excesso de demanda."
+    },
+    "gabarito": "B",
+    "comentario": "Como o banco não distingue bem os tomadores, juros mais altos afastam os bons pagadores e atraem projetos mais arriscados. O retorno esperado pode cair, e o banco prefere racionar o crédito a taxa abaixo da de equilíbrio.",
+    "distratores": {
+      "A": "Juros mais altos mudam a composição dos tomadores e a inadimplência.",
+      "C": "O racionamento surge do próprio problema de informação.",
+      "D": "Mudança de comportamento após o contrato é risco moral.",
+      "E": "O modelo mostra equilíbrio com excesso de demanda por crédito."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "MIC-0028",
+    "materia": "micro",
+    "topico": "informacao-assimetrica/risco-moral-fgc",
+    "prioridade": "A",
+    "formato": "caso",
+    "dificuldade": 2,
+    "enunciado": "O Banco Master teve a liquidação extrajudicial decretada em 18/11/2025, e o FGC pagou cerca de R$ 40 bilhões aos depositantes cobertos. Suponha um banco que cresce rapidamente captando CDBs com taxas bem acima do mercado, vendidos com destaque à cobertura do FGC, e aplicando em ativos de alto risco.\n\nDo ponto de vista da teoria econômica, assinale a afirmativa correta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "A cobertura reduz o incentivo dos depositantes a monitorar o banco, o que permite captar caro e assumir risco excessivo.",
+      "B": "O seguro de depósitos elimina o risco moral, pois os depositantes passam a monitorar o banco com mais cuidado.",
+      "C": "O caso ilustra seleção adversa pura, pois o problema surge antes de qualquer contrato de depósito.",
+      "D": "A cobertura do FGC aumenta a disciplina de mercado, pois sinaliza a solidez das instituições associadas.",
+      "E": "O risco moral recai apenas sobre o FGC, sem efeito sobre as demais instituições associadas."
+    },
+    "gabarito": "A",
+    "comentario": "Com depósitos garantidos, o depositante não exige prêmio pelo risco do banco nem o monitora: a disciplina de mercado enfraquece. O banco capta caro e assume risco, transferindo perdas ao fundo e, por meio das contribuições, às demais associadas.",
+    "distratores": {
+      "B": "O seguro reduz, e não aumenta, o monitoramento.",
+      "C": "O comportamento arriscado após a garantia caracteriza risco moral.",
+      "D": "A garantia enfraquece a disciplina de mercado.",
+      "E": "As associadas arcam com contribuições maiores ao fundo."
+    },
+    "base_legal": [],
+    "tema_atual": true,
+    "data_corte": "2026-12",
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "MIC-0029",
+    "materia": "micro",
+    "topico": "informacao-assimetrica/sinalizacao-triagem",
+    "prioridade": "A",
+    "formato": "colunas",
+    "dificuldade": 1,
+    "enunciado": "Relacione cada conceito à situação que o ilustra, utilizando cada conceito uma única vez.\n\n1. Sinalização\n2. Triagem (screening)\n3. Risco moral\n\nA relação correta, de cima para baixo, é",
+    "afirmativas": [
+      "( ) Seguradora oferece um menu de apólices com franquias diferentes para que os clientes revelem seu tipo de risco.",
+      "( ) Segurado passa a dirigir com menos cuidado depois de contratar seguro total do veículo.",
+      "( ) Trabalhador de alta produtividade obtém um diploma custoso para se distinguir dos demais."
+    ],
+    "alternativas": {
+      "A": "1 – 2 – 3.",
+      "B": "2 – 3 – 1.",
+      "C": "3 – 1 – 2.",
+      "D": "2 – 1 – 3.",
+      "E": "1 – 3 – 2."
+    },
+    "gabarito": "B",
+    "comentario": "Na triagem, a parte desinformada oferece contratos que levam a outra a revelar seu tipo. Risco moral é a mudança de comportamento após o contrato. Na sinalização, a parte informada age para revelar seu tipo.",
+    "distratores": {
+      "A": "Seguiu a ordem numérica.",
+      "C": "Associou o menu de apólices ao risco moral.",
+      "D": "Associou a mudança de comportamento à sinalização.",
+      "E": "Associou o menu de apólices à sinalização."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "MIC-0030",
+    "materia": "micro",
+    "topico": "informacao-assimetrica/limoes",
+    "prioridade": "A",
+    "formato": "caso",
+    "dificuldade": 3,
+    "enunciado": "Em um mercado de carros usados, metade dos carros é boa e metade é ruim. Os compradores, neutros ao risco e em grande número, valorizam um carro bom em R$ 20 mil e um ruim em R$ 10 mil; os vendedores aceitam vender por, no mínimo, R$ 16 mil um carro bom e R$ 8 mil um ruim. Só o vendedor conhece a qualidade.\n\nNo equilíbrio competitivo com informação assimétrica, assinale a afirmativa correta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "Todos os carros são vendidos a R$ 15 mil, valor esperado para o comprador.",
+      "B": "Só os carros ruins são vendidos, ao preço de R$ 10 mil.",
+      "C": "Todos os carros são vendidos a R$ 16 mil, preço mínimo do vendedor de carro bom.",
+      "D": "Só os carros bons são vendidos, ao preço de R$ 20 mil.",
+      "E": "Nenhum carro é vendido, pois não há preço que satisfaça as duas partes."
+    },
+    "gabarito": "B",
+    "comentario": "Com os dois tipos no mercado, o comprador paga até 15 mil (média). Esse valor é menor que os 16 mil exigidos pelo dono do carro bom, que sai do mercado. Sabendo que só restam carros ruins, o comprador paga 10 mil, acima dos 8 mil do vendedor.",
+    "distratores": {
+      "A": "A 15 mil, os carros bons saem do mercado.",
+      "C": "O comprador não paga 16 mil por um carro de qualidade média de 15 mil.",
+      "D": "Os compradores não distinguem os carros bons.",
+      "E": "Há negociação dos carros ruins entre 8 mil e 10 mil."
+    },
+    "verificacao": "media=0.5*20+0.5*10\nassert media==15 and media<16\nassert 10>8",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "MIC-0031",
+    "materia": "micro",
+    "topico": "informacao-assimetrica/principal-agente",
+    "prioridade": "A",
+    "formato": "vf",
+    "dificuldade": 2,
+    "enunciado": "Avalie se as afirmativas a seguir, sobre o problema do principal-agente com ação oculta, são verdadeiras (V) ou falsas (F).\n\nAs afirmativas são, respectivamente,",
+    "afirmativas": [
+      "Atrelar parte da remuneração do agente ao resultado alinha incentivos quando o esforço não é observável.",
+      "Se o agente é avesso ao risco, há troca entre dar incentivos e oferecer seguro contra a variabilidade da remuneração.",
+      "Com esforço perfeitamente observável e contratável, o problema de incentivos persiste da mesma forma."
+    ],
+    "alternativas": {
+      "A": "V – F – V.",
+      "B": "V – V – F.",
+      "C": "F – V – F.",
+      "D": "V – V – V.",
+      "E": "F – F – V."
+    },
+    "gabarito": "B",
+    "comentario": "I e II são verdadeiras: a remuneração variável dá incentivo, mas transfere risco ao agente avesso, o que tem custo. III é falsa: se o esforço é observável e contratável, basta contratá-lo diretamente.",
+    "distratores": {
+      "A": "Rejeitou a troca entre incentivo e seguro e aceitou III.",
+      "C": "Rejeitou o papel da remuneração variável.",
+      "D": "Aceitou III, que ignora a origem do problema.",
+      "E": "Inverteu as avaliações."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "MIC-0032",
+    "materia": "micro",
+    "topico": "informacao-assimetrica/mitigacao-credito",
+    "prioridade": "A",
+    "formato": "incorreta",
+    "dificuldade": 1,
+    "enunciado": "Bancos e reguladores usam diversos instrumentos para reduzir a assimetria de informação no crédito. Assinale a afirmativa incorreta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "Garantias reais reduzem a perda do credor e funcionam como mecanismo de autosseleção.",
+      "B": "O cadastro positivo amplia a informação sobre o histórico de pagamento dos tomadores.",
+      "C": "O Open Finance permite compartilhar dados com consentimento do cliente, facilitando a análise de risco.",
+      "D": "Cláusulas contratuais e monitoramento reduzem o risco moral após a concessão do crédito.",
+      "E": "Eliminar as informações sobre inadimplência passada reduz a seleção adversa no crédito."
+    },
+    "gabarito": "E",
+    "comentario": "Eliminar a informação sobre o histórico de pagamento aumenta a assimetria e, portanto, a seleção adversa. Garantias, cadastro positivo, Open Finance e cláusulas de monitoramento reduzem os problemas de informação.",
+    "distratores": {
+      "A": "Correta: garantias reduzem perdas e selecionam tomadores.",
+      "B": "Correta: o cadastro positivo amplia a informação.",
+      "C": "Correta: o compartilhamento com consentimento reduz a assimetria.",
+      "D": "Correta: covenants e monitoramento atacam o risco moral."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "MIC-0033",
+    "materia": "micro",
+    "topico": "incerteza/premio-risco",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 2,
+    "enunciado": "Um investidor tem utilidade U(W) = √W e enfrenta uma loteria que paga R$ 100,00 com probabilidade de 50% e R$ 0,00 com probabilidade de 50%.\n\nO prêmio de risco dessa loteria para o investidor é de",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "R$ 25,00.",
+      "B": "R$ 50,00.",
+      "C": "R$ 5,00.",
+      "D": "R$ 75,00.",
+      "E": "R$ 0,00."
+    },
+    "gabarito": "A",
+    "comentario": "Utilidade esperada = 0,5 × 10 + 0,5 × 0 = 5. Equivalente certeza = 5² = 25. Valor esperado = 50. Prêmio de risco = 50 − 25 = R$ 25,00.",
+    "distratores": {
+      "B": "Informou o valor esperado da loteria.",
+      "C": "Informou a utilidade esperada.",
+      "D": "Somou o valor esperado e o equivalente certeza.",
+      "E": "Supôs neutralidade ao risco."
+    },
+    "verificacao": "ue=0.5*100**0.5\nce=ue**2\nassert ce==25 and 50-ce==25",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "MIC-0034",
+    "materia": "micro",
+    "topico": "incerteza/seguro",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 3,
+    "enunciado": "Um indivíduo com utilidade U(W) = √W tem riqueza de R$ 100,00 e corre risco de perder R$ 64,00 com probabilidade de 25%.\n\nO prêmio máximo que ele aceita pagar por um seguro que cubra integralmente a perda é de",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "R$ 16,00.",
+      "B": "R$ 25,00.",
+      "C": "R$ 9,00.",
+      "D": "R$ 19,00.",
+      "E": "R$ 36,00."
+    },
+    "gabarito": "D",
+    "comentario": "Sem seguro, a utilidade esperada é 0,75 × √100 + 0,25 × √36 = 7,5 + 1,5 = 9, cujo equivalente certeza é 81. Com seguro total, a riqueza certa é 100 − prêmio; o máximo é 100 − 81 = R$ 19,00, acima da perda esperada de 16.",
+    "distratores": {
+      "A": "Calculou a perda esperada, o prêmio atuarialmente justo.",
+      "B": "Usou 1 − 0,75 de forma errada no cálculo da riqueza.",
+      "C": "Informou a utilidade esperada, e não o prêmio.",
+      "E": "Informou a riqueza no estado de perda."
+    },
+    "verificacao": "ue=0.75*100**0.5+0.25*36**0.5\nassert ue==9 and 100-ue**2==19\nassert 0.25*64==16",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "MIC-0035",
+    "materia": "micro",
+    "topico": "incerteza/aversao-risco",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 1,
+    "enunciado": "Sobre a atitude diante do risco na teoria da utilidade esperada, assinale a afirmativa correta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "Um indivíduo avesso ao risco tem função de utilidade convexa na riqueza.",
+      "B": "Para um indivíduo avesso ao risco, o equivalente certeza de uma loteria é menor que seu valor esperado.",
+      "C": "Um indivíduo neutro ao risco sempre prefere a renda certa à loteria de mesmo valor esperado.",
+      "D": "O prêmio de risco é negativo para o indivíduo avesso ao risco.",
+      "E": "Um amante do risco tem utilidade marginal da riqueza decrescente."
+    },
+    "gabarito": "B",
+    "comentario": "Com utilidade côncava, a utilidade do valor esperado supera a utilidade esperada (Jensen). Por isso o equivalente certeza é menor que o valor esperado, e o prêmio de risco é positivo.",
+    "distratores": {
+      "A": "A aversão ao risco corresponde à utilidade côncava.",
+      "C": "O neutro ao risco é indiferente entre as duas opções.",
+      "D": "O prêmio de risco é positivo para o avesso.",
+      "E": "Utilidade marginal decrescente caracteriza aversão, e não amor ao risco."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "MIC-0036",
+    "materia": "micro",
+    "topico": "incerteza/arrow-pratt",
+    "prioridade": "A",
+    "formato": "lacunas",
+    "dificuldade": 3,
+    "enunciado": "Para a função de utilidade U(W) = ln W, o coeficiente de aversão absoluta ao risco de Arrow-Pratt é ______ na riqueza, e o coeficiente de aversão relativa ao risco é ______.\n\nAs lacunas do texto acima são, correta e respectivamente, preenchidas por",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "crescente – decrescente.",
+      "B": "constante – crescente.",
+      "C": "decrescente – constante.",
+      "D": "decrescente – crescente.",
+      "E": "constante – constante."
+    },
+    "gabarito": "C",
+    "comentario": "Com U = ln W, U' = 1/W e U'' = −1/W². A aversão absoluta, −U''/U' = 1/W, decresce com a riqueza; a relativa, W × (1/W) = 1, é constante.",
+    "distratores": {
+      "A": "Errou os dois coeficientes.",
+      "B": "Aversão absoluta constante é a da utilidade exponencial.",
+      "D": "A aversão relativa é constante e igual a 1.",
+      "E": "A aversão absoluta varia com a riqueza."
+    },
+    "verificacao": "for W in (1.0,5.0,20.0):\n    up=1/W; upp=-1/W**2\n    assert abs(-upp/up-1/W)<1e-12 and abs(-W*upp/up-1)<1e-12",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "MIC-0037",
+    "materia": "micro",
+    "topico": "incerteza/valor-esperado",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 1,
+    "enunciado": "Um projeto rende R$ 200 mil com probabilidade de 30% e R$ 50 mil com probabilidade de 70%.\n\nO valor esperado do retorno do projeto é de",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "R$ 125 mil.",
+      "B": "R$ 60 mil.",
+      "C": "R$ 95 mil.",
+      "D": "R$ 35 mil.",
+      "E": "R$ 155 mil."
+    },
+    "gabarito": "C",
+    "comentario": "Valor esperado = 0,30 × 200 + 0,70 × 50 = 60 + 35 = R$ 95 mil.",
+    "distratores": {
+      "A": "Fez a média simples dos resultados.",
+      "B": "Considerou só o resultado favorável ponderado.",
+      "D": "Considerou só o resultado desfavorável ponderado.",
+      "E": "Trocou as probabilidades dos resultados."
+    },
+    "verificacao": "assert 0.3*200+0.7*50==95\nassert (200+50)/2==125 and 0.7*200+0.3*50==155",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "MIC-0038",
+    "materia": "micro",
+    "topico": "incerteza/seguro-justo",
+    "prioridade": "A",
+    "formato": "vf",
+    "dificuldade": 2,
+    "enunciado": "Avalie se as afirmativas a seguir, sobre a demanda por seguro atuarialmente justo, são verdadeiras (V) ou falsas (F).\n\nAs afirmativas são, respectivamente,",
+    "afirmativas": [
+      "Um indivíduo avesso ao risco contrata cobertura total quando o seguro é atuarialmente justo.",
+      "Um indivíduo neutro ao risco é indiferente entre contratar ou não o seguro atuarialmente justo.",
+      "Um amante do risco contrata cobertura total quando o seguro é atuarialmente justo."
+    ],
+    "alternativas": {
+      "A": "V – V – F.",
+      "B": "V – F – V.",
+      "C": "F – V – F.",
+      "D": "V – V – V.",
+      "E": "F – F – V."
+    },
+    "gabarito": "A",
+    "comentario": "I e II são verdadeiras: o avesso elimina o risco sem custo adicional; o neutro só olha o valor esperado, que não muda. III é falsa: o amante do risco prefere permanecer exposto.",
+    "distratores": {
+      "B": "Rejeitou a indiferença do neutro e aceitou III.",
+      "C": "Rejeitou a cobertura total do avesso ao risco.",
+      "D": "Aceitou que o amante do risco segura totalmente.",
+      "E": "Inverteu as avaliações."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  }
+]

@@ -1,7 +1,7 @@
 # Progresso do banco de questões
 
 Última sessão: 2026-12-09
-Próximo passo: Lote 1 — Direito (52), depois Micro, Setor Público, Português e RLM; em seguida D02 a D08 e fechamento do lote.
+Próximo passo: Lote 1 — Setor Público (26), depois Português e RLM; em seguida D02 a D08 e fechamento do lote.
 
 ## Etapas
 - [x] Etapa 0 — preparação
@@ -20,6 +20,8 @@ Próximo passo: Lote 1 — Direito (52), depois Micro, Setor Público, Portuguê
 | macro | 0 | 64 | 0 | 0 | 0 | 0 |
 | estatistica | 0 | 52 | 0 | 0 | 0 | 0 |
 | cosif | 0 | 46 | 0 | 0 | 0 | 0 |
+| direito | 0 | 52 | 0 | 0 | 0 | 13 |
+| micro | 0 | 38 | 0 | 0 | 0 | 0 |
 | demais matérias | 0 | 0 | 0 | 0 | 0 | 0 |
 | Discursivas | D01 | — | — | — | — | 0 |
 
@@ -48,6 +50,9 @@ Validador (`validar.py --calc`): 0 erros. Testes do aplicativo (`ferramentas/tes
 - 2026-12-09: alternativas numéricas não são postas em ordem crescente. O revisor lembrou que a FGV costuma ordenar, mas a ordem livre permite equilibrar o gabarito; fica para reavaliar no lote 2.
 - 2026-12-09: COSIF do lote 1 usa só os dois tópicos A (res-4966 e operacoes-credito, 23 cada), conferidos na API do BC: Resolução CMN 4.966/2021 (redação vigente, com as Resoluções CMN 5.100, 5.146 e 5.244) e Resolução BCB 352/2023 (arts. 76 a 81). Os percentuais do Anexo I da 352 não vêm no texto da API; questões que precisam deles dão o percentual no enunciado ("suponha que...").
 - 2026-12-09: revisão independente de COSIF (COS-0017, 0023, 0040, 0042, 0045) sem erro de gabarito; COS-0040 restringiu a contrapartida "conta do ativo" a ativos financeiros (art. 46 manda garantias e compromissos ao passivo); COS-0042 alinhada ao art. 37, § 3º, I ("reconhecimento inicial").
+- 2026-12-09: leis federais são conferidas no texto compilado do Senado (LexML), já que o Planalto não abre: LC 179/2021, Leis 13.506/2017, 6.024/1974, 4.595/1964, LC 105/2001, Leis 9.784/1999, 8.112/1990, 8.429/1992 (com a Lei 14.230/2021) e a Constituição. Da Lei 14.133/2021 o Senado só oferece o texto original, sem as alterações posteriores; por isso DIR-0027 a DIR-0039 (licitações) saem com `conferido: false`.
+- 2026-12-09: revisão independente de Direito (sorteio de 5) apontou falhas que foram corrigidas: DIR-0010 passou a dizer "infração não enquadrada como grave nos termos do art. 4º" (base legal arts. 4º, 5º e 9º da Lei 13.506); DIR-0026 virou caso de inassiduidade habitual (70 faltas interpoladas em 12 meses, arts. 132, III, 139 e 142, I, § 1º da Lei 8.112); DIR-0042 trocou a alternativa B por "multa civil equivalente ao valor do dano" (art. 12, II, da Lei 8.429); o comentário de DIR-0004 passou a citar o art. 10 da Lei 4.595.
+- 2026-12-09: Micro do lote 1 cobre os seis tópicos A (consumidor 7, estruturas de mercado 7, jogos 6, falhas e regulação 6, informação assimétrica 6, incerteza 6); 18 das 38 têm `verificacao` (11 no formato `calculo`), um pouco acima dos 35% de cálculo previstos; Setor Público e Português compensam no lote. Temas atuais da seção 7 usados: caso Master/FGC (risco moral) e Pix (efeitos de rede, BC regulador e operador).
 
 ## Pendências de conferência
-- Nenhuma.
+- DIR-0027 a DIR-0039 (Lei 14.133/2021): conferir artigos na redação vigente quando o Planalto ou outro texto compilado atualizado estiver acessível.
