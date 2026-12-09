@@ -1,7 +1,7 @@
 # Progresso do banco de questões
 
 Última sessão: 2026-12-09
-Próximo passo: Lote 1 — COSIF (46), depois Direito, Micro, Setor Público, Português e RLM; em seguida D02 a D08 e fechamento do lote.
+Próximo passo: Lote 1 — Direito (52), depois Micro, Setor Público, Português e RLM; em seguida D02 a D08 e fechamento do lote.
 
 ## Etapas
 - [x] Etapa 0 — preparação
@@ -19,6 +19,7 @@ Próximo passo: Lote 1 — COSIF (46), depois Direito, Micro, Setor Público, Po
 | financas | 1 | 72 | 0 | 0 | 0 | 0 |
 | macro | 0 | 64 | 0 | 0 | 0 | 0 |
 | estatistica | 0 | 52 | 0 | 0 | 0 | 0 |
+| cosif | 0 | 46 | 0 | 0 | 0 | 0 |
 | demais matérias | 0 | 0 | 0 | 0 | 0 | 0 |
 | Discursivas | D01 | — | — | — | — | 0 |
 
@@ -45,6 +46,8 @@ Validador (`validar.py --calc`): 0 erros. Testes do aplicativo (`ferramentas/tes
 - 2026-12-09: o formato `calculo` está acima de 35% no lote parcial (Finanças e Macro). Nas matérias seguintes, contas também vão em `caso` e `grafico` com `verificacao`, para o lote fechar abaixo de 35%. Dificuldade: compensar o excesso de nível 2 de Finanças com mais níveis 1 e 3.
 - 2026-12-09: revisão independente de Estatística (EST-0009, 0016, 0024, 0035, 0038) sem erro de gabarito; EST-0016 passou a dizer "teste bilateral" (no unilateral a afirmativa III seria discutível); EST-0009 ganhou "utilizando cada distribuição uma única vez".
 - 2026-12-09: alternativas numéricas não são postas em ordem crescente. O revisor lembrou que a FGV costuma ordenar, mas a ordem livre permite equilibrar o gabarito; fica para reavaliar no lote 2.
+- 2026-12-09: COSIF do lote 1 usa só os dois tópicos A (res-4966 e operacoes-credito, 23 cada), conferidos na API do BC: Resolução CMN 4.966/2021 (redação vigente, com as Resoluções CMN 5.100, 5.146 e 5.244) e Resolução BCB 352/2023 (arts. 76 a 81). Os percentuais do Anexo I da 352 não vêm no texto da API; questões que precisam deles dão o percentual no enunciado ("suponha que...").
+- 2026-12-09: revisão independente de COSIF (COS-0017, 0023, 0040, 0042, 0045) sem erro de gabarito; COS-0040 restringiu a contrapartida "conta do ativo" a ativos financeiros (art. 46 manda garantias e compromissos ao passivo); COS-0042 alinhada ao art. 37, § 3º, I ("reconhecimento inicial").
 
 ## Pendências de conferência
 - Nenhuma.
