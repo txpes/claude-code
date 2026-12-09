@@ -1,7 +1,7 @@
 # Progresso do banco de questões
 
 Última sessão: 2026-12-09
-Próximo passo: Lote 1 — gerar as 72 objetivas de Finanças (só tópicos A), depois Macro, Estatística, COSIF, Direito, Micro, Setor Público, Português e RLM; em seguida D02 a D08.
+Próximo passo: Lote 1 — Estatística (52), depois COSIF, Direito, Micro, Setor Público, Português e RLM; em seguida D02 a D08 e fechamento do lote.
 
 ## Etapas
 - [x] Etapa 0 — preparação
@@ -16,7 +16,8 @@ Próximo passo: Lote 1 — gerar as 72 objetivas de Finanças (só tópicos A), 
 ## Contagem atual
 | Matéria | Lote 0 (exemplos) | Lote 1 | Lote 2 | Lote 3 | Lote 4 | A conferir |
 |---|---|---|---|---|---|---|
-| financas | 1 | 0 | 0 | 0 | 0 | 0 |
+| financas | 1 | 72 | 0 | 0 | 0 | 0 |
+| macro | 0 | 64 | 0 | 0 | 0 | 0 |
 | demais matérias | 0 | 0 | 0 | 0 | 0 | 0 |
 | Discursivas | D01 | — | — | — | — | 0 |
 
@@ -35,6 +36,12 @@ Validador (`validar.py --calc`): 0 erros. Testes do aplicativo (`ferramentas/tes
 - 2026-12-09: provas reais contam questão anulada como acerto, como na correção oficial.
 - 2026-12-09: a sessão em andamento, os rascunhos das discursivas, os filtros e o tema ficam em `bt.cfg`; o histórico de respostas guarda matéria e tópico, para que questões removidas continuem no painel.
 - 2026-12-09: Playwright do Python instalado por pip; o teste usa o Chromium do sistema (`/opt/pw-browsers/chromium`) se o próprio Playwright não tiver um navegador. O teste usa um `dados.js` temporário com cópias sintéticas quando o banco tem menos de 3 questões.
+
+- 2026-12-09: questões novas entram por `ferramentas/incluir.py MATERIA LOTE bloco.json`, que numera os ids, completa campos padrão e recusa o bloco inteiro se houver alternativa sem ponto final, comentário ou distrator citando letra, "recentemente", campo desconhecido ou alternativa correta mais de 1,3 vez maior que a maior errada (exceto em `calculo`). `--balancear` troca a posição da correta (só nos formatos correta, incorreta, caso, grafico e lacunas) até cada letra ficar com n/5 ± 1 na matéria.
+- 2026-12-09: o Planalto não abre nesta sessão; normas do CMN e do BC são conferidas pela API de normativos do BC. Questões com artigo de lei não conferido saem com `conferido: false`.
+- 2026-12-09: revisão independente de Finanças (7 questões) apontou pista de tamanho e um caso com dado ambíguo (FIN-0064, reescrita). A correção de tamanho foi estendida a FIN-0019, 0057, 0063, 0065, 0066, 0069, 0070 e 0072.
+- 2026-12-09: revisão independente de Macro (sorteio: 0006, 0008, 0011, 0024, 0048, 0054, 0063) sem erro de gabarito; ajustes de redação em MAC-0006, 0048 e 0054 (unidade do hiato em pontos percentuais).
+- 2026-12-09: o formato `calculo` está acima de 35% no lote parcial (Finanças e Macro). Nas matérias seguintes, contas também vão em `caso` e `grafico` com `verificacao`, para o lote fechar abaixo de 35%. Dificuldade: compensar o excesso de nível 2 de Finanças com mais níveis 1 e 3.
 
 ## Pendências de conferência
 - Nenhuma.

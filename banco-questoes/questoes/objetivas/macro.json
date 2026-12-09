@@ -1,0 +1,2012 @@
+[
+  {
+    "id": "MAC-0001",
+    "materia": "macro",
+    "topico": "politica-monetaria/regra-de-taylor",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 2,
+    "enunciado": "Considere que o banco central de uma economia fictícia siga a regra de Taylor i = r* + π + 0,5 × (π − π*) + 0,5 × h, em que i é a taxa nominal de juros, r* = 5% é a taxa real neutra, π = 5% é a inflação corrente, π* = 3% é a meta de inflação e h = −1% é o hiato do produto.\n\nA taxa nominal de juros indicada pela regra é de",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "11,5% ao ano.",
+      "B": "10,5% ao ano.",
+      "C": "11,0% ao ano.",
+      "D": "5,5% ao ano.",
+      "E": "8,5% ao ano."
+    },
+    "gabarito": "B",
+    "comentario": "i = 5 + 5 + 0,5 × (5 − 3) + 0,5 × (−1) = 10 + 1 − 0,5 = 10,5% ao ano. O hiato negativo reduz a taxa recomendada; a inflação acima da meta a eleva.",
+    "distratores": {
+      "A": "Somou o termo do hiato com o sinal trocado.",
+      "C": "Ignorou o termo do hiato do produto.",
+      "D": "Esqueceu de somar a inflação corrente, chegando a uma taxa real.",
+      "E": "Usou a meta, e não a inflação corrente, como segundo termo."
+    },
+    "verificacao": "assert 5+5+0.5*(5-3)+0.5*(-1)==10.5\nassert 5+5+1+0.5==11.5\nassert 5+0.5*2-0.5==5.5\nassert 5+3+1-0.5==8.5",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0002",
+    "materia": "macro",
+    "topico": "politica-monetaria/meta-continua",
+    "prioridade": "A",
+    "formato": "caso",
+    "dificuldade": 1,
+    "enunciado": "Desde 2025 vigora no Brasil o regime de meta contínua de inflação, com meta de 3% e intervalo de tolerância de 1,5 ponto percentual, aferida pelo IPCA acumulado em 12 meses. Suponha que esse indicador tenha ficado acima de 4,5% em todos os meses de janeiro a junho de determinado ano.\n\nNesse caso,",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "configura-se o descumprimento da meta, e o Banco Central deve divulgar nota no Relatório de Política Monetária e carta aberta ao Ministro da Fazenda.",
+      "B": "o descumprimento só pode ser apurado em dezembro, com base no IPCA acumulado no ano-calendário, como no regime anterior.",
+      "C": "configura-se o descumprimento da meta, e o Banco Central deve enviar carta aberta ao Presidente da República, com as causas e as providências.",
+      "D": "há descumprimento desde o primeiro mês fora do intervalo, com obrigação de elevar a taxa Selic na reunião seguinte do Copom.",
+      "E": "não há descumprimento, pois o regime de meta contínua só considera a inflação projetada no horizonte relevante da política."
+    },
+    "gabarito": "A",
+    "comentario": "Na meta contínua, há descumprimento quando a inflação em 12 meses fica fora do intervalo por seis meses consecutivos. O Banco Central divulga nota no Relatório de Política Monetária e carta aberta ao Ministro da Fazenda com causas, providências e prazo de retorno.",
+    "distratores": {
+      "B": "Descreve a regra antiga do ano-calendário, substituída pela meta contínua em 2025.",
+      "C": "A carta aberta é dirigida ao Ministro da Fazenda.",
+      "D": "O descumprimento exige seis meses consecutivos, e não há obrigação automática de ajuste da Selic.",
+      "E": "A verificação usa a inflação observada em 12 meses; o horizonte relevante orienta as decisões, não a aferição."
+    },
+    "base_legal": [],
+    "tema_atual": true,
+    "data_corte": "2026-12",
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0003",
+    "materia": "macro",
+    "topico": "politica-monetaria/canais-de-transmissao",
+    "prioridade": "A",
+    "formato": "afirmativas",
+    "dificuldade": 1,
+    "enunciado": "Analise as afirmativas a seguir sobre os canais de transmissão de uma elevação da taxa básica de juros.\n\nEstá correto o que se afirma em",
+    "afirmativas": [
+      "A alta dos juros encarece o crédito e reduz consumo e investimento, abrindo hiato do produto negativo.",
+      "A alta dos juros tende a apreciar a moeda doméstica, o que barateia os bens comercializáveis.",
+      "A alta dos juros eleva o preço dos ativos financeiros e gera efeito riqueza positivo, que reforça a desinflação."
+    ],
+    "alternativas": {
+      "A": "I, apenas.",
+      "B": "I e II, apenas.",
+      "C": "I e III, apenas.",
+      "D": "II e III, apenas.",
+      "E": "I, II e III."
+    },
+    "gabarito": "B",
+    "comentario": "I e II descrevem os canais do crédito e da demanda e o do câmbio. III é falsa: juros maiores reduzem o preço dos ativos, e o efeito riqueza é negativo; é essa queda que ajuda a desinflação.",
+    "distratores": {
+      "A": "Deixou de reconhecer o canal do câmbio.",
+      "C": "Aceitou o efeito riqueza com o sinal trocado e rejeitou o canal do câmbio.",
+      "D": "Rejeitou o canal do crédito, o mais tradicional.",
+      "E": "Aceitou a afirmativa III, que inverte o efeito sobre o preço dos ativos."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0004",
+    "materia": "macro",
+    "topico": "politica-monetaria/juro-neutro",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 2,
+    "enunciado": "A respeito da taxa de juros neutra, assinale a afirmativa correta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "É a taxa nominal fixada pelo Copom quando a inflação corrente coincide exatamente com a meta.",
+      "B": "É a taxa real compatível com produto no potencial e inflação estável, referência para medir o aperto monetário.",
+      "C": "É diretamente observável no mercado de títulos públicos, pela taxa da NTN-B de prazo mais longo.",
+      "D": "Indica política contracionista sempre que a Selic nominal supera a inflação dos últimos 12 meses.",
+      "E": "É constante ao longo do tempo, pois é determinada apenas pela meta de inflação fixada pelo CMN."
+    },
+    "gabarito": "B",
+    "comentario": "O juro neutro é um conceito real e não observável: é a taxa que não estimula nem contrai a economia. O grau de aperto da política se mede comparando o juro real ex-ante com essa referência.",
+    "distratores": {
+      "A": "O juro neutro é uma taxa real, não a taxa nominal decidida pelo Copom.",
+      "C": "O juro neutro não é observável; é estimado com incerteza.",
+      "D": "A comparação relevante é entre o juro real ex-ante e o neutro, não entre a Selic e a inflação passada.",
+      "E": "O juro neutro varia com fatores estruturais, como poupança, produtividade e prêmio de risco."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0005",
+    "materia": "macro",
+    "topico": "politica-monetaria/instrumentos",
+    "prioridade": "A",
+    "formato": "colunas",
+    "dificuldade": 1,
+    "enunciado": "Relacione cada instrumento de política monetária à sua descrição.\n\n1. Recolhimento compulsório\n2. Redesconto\n3. Operações compromissadas\n\nA relação correta, de cima para baixo, é",
+    "afirmativas": [
+      "( ) Compra ou venda de títulos com compromisso de revenda ou recompra, usada para manter a taxa de curtíssimo prazo próxima da meta.",
+      "( ) Parcela dos depósitos que as instituições financeiras devem manter recolhida no Banco Central.",
+      "( ) Empréstimo do Banco Central a instituições financeiras para atender a necessidades de liquidez."
+    ],
+    "alternativas": {
+      "A": "3 – 2 – 1.",
+      "B": "1 – 2 – 3.",
+      "C": "2 – 1 – 3.",
+      "D": "3 – 1 – 2.",
+      "E": "1 – 3 – 2."
+    },
+    "gabarito": "D",
+    "comentario": "As compromissadas ajustam a liquidez diária do mercado de reservas; o compulsório retém parte dos depósitos; o redesconto é a assistência de liquidez do Banco Central.",
+    "distratores": {
+      "A": "Trocou compulsório e redesconto.",
+      "B": "Seguiu a ordem numérica, sem relacionar os conteúdos.",
+      "C": "Trocou compromissadas e redesconto.",
+      "E": "Associou o compulsório às compromissadas."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0006",
+    "materia": "macro",
+    "topico": "politica-monetaria/multiplicador-monetario",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 3,
+    "enunciado": "Em uma economia, o público retém papel-moeda equivalente a 30% dos depósitos à vista, e os bancos mantêm reservas equivalentes a 20% dos depósitos à vista. A base monetária é de R$ 100 bilhões.\n\nOs meios de pagamento (M1), soma do papel-moeda em poder do público e dos depósitos à vista, totalizam",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "R$ 200 bilhões.",
+      "B": "R$ 433 bilhões.",
+      "C": "R$ 260 bilhões.",
+      "D": "R$ 500 bilhões.",
+      "E": "R$ 650 bilhões."
+    },
+    "gabarito": "C",
+    "comentario": "Com c = 0,3 e r = 0,2, o multiplicador é (1 + c) ÷ (c + r) = 1,3 ÷ 0,5 = 2,6. M1 = 2,6 × 100 = R$ 260 bilhões.",
+    "distratores": {
+      "A": "Omitiu o termo 1 + c do numerador.",
+      "B": "Omitiu as reservas bancárias no denominador.",
+      "D": "Usou o multiplicador simples 1 ÷ r, como se o público não retivesse papel-moeda.",
+      "E": "Omitiu a retenção do público no denominador."
+    },
+    "verificacao": "assert round(1.3/0.5*100)==260\nassert round(1/0.5*100)==200\nassert round(1.3/0.3*100)==433\nassert round(1/0.2*100)==500\nassert round(1.3/0.2*100)==650",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0007",
+    "materia": "macro",
+    "topico": "politica-monetaria/comunicacao",
+    "prioridade": "A",
+    "formato": "vf",
+    "dificuldade": 2,
+    "enunciado": "Avalie se as afirmativas a seguir, sobre a orientação futura (forward guidance) na política monetária, são verdadeiras (V) ou falsas (F).\n\nAs afirmativas são, respectivamente,",
+    "afirmativas": [
+      "A orientação futura busca influenciar as expectativas sobre a trajetória dos juros, afetando as taxas mais longas.",
+      "A eficácia da orientação futura depende da credibilidade do banco central.",
+      "Ao adotar orientação futura, o banco central fica legalmente impedido de alterar a taxa antes do prazo anunciado."
+    ],
+    "alternativas": {
+      "A": "V – F – F.",
+      "B": "V – V – F.",
+      "C": "F – V – F.",
+      "D": "V – V – V.",
+      "E": "F – F – V."
+    },
+    "gabarito": "B",
+    "comentario": "As duas primeiras são verdadeiras: a sinalização atua pelas expectativas e só funciona se for crível. A terceira é falsa: a orientação futura é, em geral, condicional aos dados e não cria obrigação legal.",
+    "distratores": {
+      "A": "Rejeitou o papel da credibilidade.",
+      "C": "Rejeitou o efeito sobre as taxas longas, que é o objetivo do instrumento.",
+      "D": "Aceitou um vínculo legal que não existe.",
+      "E": "Inverteu as três avaliações."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0008",
+    "materia": "macro",
+    "topico": "politica-monetaria/instrumentos",
+    "prioridade": "A",
+    "formato": "incorreta",
+    "dificuldade": 2,
+    "enunciado": "Sobre a operação da política monetária no regime de metas de inflação, assinale a afirmativa incorreta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "O redesconto é um instrumento de assistência de liquidez às instituições financeiras.",
+      "B": "A elevação da alíquota do compulsório sobre depósitos à vista reduz o multiplicador monetário.",
+      "C": "As operações compromissadas ajustam a liquidez do mercado de reservas para manter a taxa próxima da meta.",
+      "D": "Com a taxa de juros como instrumento, a base monetária se ajusta de forma endógena à demanda por moeda.",
+      "E": "O banco central fixa a base monetária, e a taxa de juros de curto prazo é determinada livremente pelo mercado."
+    },
+    "gabarito": "E",
+    "comentario": "No regime de metas, o instrumento é a taxa de juros de curto prazo. Para mantê-la na meta, o banco central acomoda a demanda por reservas, e a base monetária se torna endógena. Não é possível fixar, ao mesmo tempo, a base e a taxa de juros.",
+    "distratores": {
+      "A": "Correta: o redesconto provê liquidez às instituições.",
+      "B": "Correta: compulsório maior reduz a criação de moeda pelos bancos.",
+      "C": "Correta: é a função das compromissadas.",
+      "D": "Correta: a base passa a ser determinada pela demanda, dada a taxa."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0009",
+    "materia": "macro",
+    "topico": "politica-monetaria/decisao-do-copom",
+    "prioridade": "A",
+    "formato": "caso",
+    "dificuldade": 3,
+    "enunciado": "Em 4 de novembro de 2026, o Copom manteve a Selic em 13,75% ao ano, por unanimidade, e encerrou o ciclo de cortes que chamava de calibração. Suas projeções indicavam IPCA de 5,6% em 2026, de 4,7% em 2027 e de 3,5% no horizonte relevante (segundo trimestre de 2028), com balanço de riscos assimétrico para cima.\n\nA respeito desse cenário, assinale a afirmativa correta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "Com projeção acima da meta no horizonte relevante e riscos para cima, a pausa preserva uma política ainda contracionista.",
+      "B": "Como a inflação projetada para 2026 é de 5,6%, o regime de meta contínua obrigava o Copom a elevar a Selic.",
+      "C": "O horizonte relevante é o ano-calendário corrente, de modo que a projeção de 5,6% é a que orienta a decisão.",
+      "D": "Riscos assimétricos para cima significam que a inflação tende a ficar abaixo da projeção central do Copom.",
+      "E": "A decisão unânime indica que o Copom já considera a inflação ancorada na meta e prepara novos cortes."
+    },
+    "gabarito": "A",
+    "comentario": "O Copom decide olhando o horizonte relevante, em que a política tem efeito máximo. Projeção de 3,5%, acima da meta de 3%, com riscos para cima, desaconselha novos cortes e é compatível com manter juros reais elevados.",
+    "distratores": {
+      "B": "O regime não impõe reação automática; a decisão se orienta pelo horizonte relevante.",
+      "C": "O horizonte relevante fica cerca de seis trimestres à frente, e não no ano corrente.",
+      "D": "Riscos para cima indicam maior chance de a inflação superar a projeção central.",
+      "E": "Projeção acima da meta e riscos para cima são incompatíveis com a leitura de inflação ancorada na meta."
+    },
+    "base_legal": [],
+    "tema_atual": true,
+    "data_corte": "2026-12",
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0010",
+    "materia": "macro",
+    "topico": "politica-monetaria/juro-real",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 1,
+    "enunciado": "Em novembro de 2026, a meta da Selic estava em 13,75% ao ano. Suponha que a expectativa de inflação para os 12 meses seguintes fosse de 4,5%.\n\nPela equação de Fisher, a taxa real de juros ex-ante é de, aproximadamente,",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "8,85% ao ano.",
+      "B": "9,25% ao ano.",
+      "C": "18,87% ao ano.",
+      "D": "8,13% ao ano.",
+      "E": "13,75% ao ano."
+    },
+    "gabarito": "A",
+    "comentario": "(1 + nominal) = (1 + real) × (1 + inflação esperada). Logo, real = 1,1375 ÷ 1,045 − 1 ≈ 8,85% ao ano.",
+    "distratores": {
+      "B": "Subtraiu as taxas, o que é só uma aproximação.",
+      "C": "Multiplicou os fatores em vez de dividir.",
+      "D": "Dividiu a diferença entre as taxas pelo fator da taxa nominal.",
+      "E": "Ignorou a inflação esperada."
+    },
+    "verificacao": "assert round((1.1375/1.045-1)*100,2)==8.85\nassert round((1.1375*1.045-1)*100,2)==18.87\nassert round((0.1375-0.045)/1.1375*100,2)==8.13",
+    "base_legal": [],
+    "tema_atual": true,
+    "data_corte": "2026-12",
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0011",
+    "materia": "macro",
+    "topico": "politica-monetaria/operacoes-de-mercado-aberto",
+    "prioridade": "A",
+    "formato": "lacunas",
+    "dificuldade": 1,
+    "enunciado": "Quando o Banco Central vende títulos públicos em operações compromissadas, ele ______ reservas bancárias do sistema, o que tende a ______ a taxa de juros do mercado interbancário.\n\nAs lacunas do texto acima são, correta e respectivamente, preenchidas por",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "retira – elevar.",
+      "B": "injeta – reduzir.",
+      "C": "retira – reduzir.",
+      "D": "injeta – elevar.",
+      "E": "mantém – elevar."
+    },
+    "gabarito": "A",
+    "comentario": "Ao vender títulos, o Banco Central recebe reservas dos bancos, retirando liquidez. Com menos reservas, a taxa interbancária tende a subir.",
+    "distratores": {
+      "B": "Descreve a compra de títulos, que injeta liquidez.",
+      "C": "Acertou o efeito sobre as reservas, mas inverteu o efeito sobre a taxa.",
+      "D": "Inverteu o efeito sobre as reservas.",
+      "E": "A venda de títulos altera as reservas do sistema."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0012",
+    "materia": "macro",
+    "topico": "phillips-expectativas/aceleracionista",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 2,
+    "enunciado": "A curva de Phillips de uma economia é dada por πt = πt−1 − 0,5 × (ut − un), em que π é a inflação, u é a taxa de desemprego e un = 8% é a taxa natural. No período anterior, a inflação foi de 6%. No período corrente, o desemprego é de 10%.\n\nA inflação do período corrente é de",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "7,0%.",
+      "B": "4,0%.",
+      "C": "6,0%.",
+      "D": "1,0%.",
+      "E": "5,0%."
+    },
+    "gabarito": "E",
+    "comentario": "πt = 6 − 0,5 × (10 − 8) = 6 − 1 = 5%. Com desemprego acima da taxa natural, a inflação cai em relação ao período anterior.",
+    "distratores": {
+      "A": "Trocou o sinal do efeito do desemprego.",
+      "B": "Usou coeficiente 1 em vez de 0,5.",
+      "C": "Ignorou o desvio do desemprego em relação à taxa natural.",
+      "D": "Informou apenas a variação da inflação."
+    },
+    "verificacao": "assert 6-0.5*(10-8)==5\nassert 6+0.5*2==7\nassert 6-1*2==4",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0013",
+    "materia": "macro",
+    "topico": "phillips-expectativas/taxa-de-sacrificio",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 1,
+    "enunciado": "Estima-se que a taxa de sacrifício de uma economia seja igual a 2: cada ponto percentual de redução permanente da inflação custa 2% do PIB de um ano. O banco central pretende reduzir a inflação de 7% para 3% ao ano.\n\nA perda acumulada de produto associada a essa desinflação é de",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "2% do PIB.",
+      "B": "4% do PIB.",
+      "C": "6% do PIB.",
+      "D": "8% do PIB.",
+      "E": "0,5% do PIB."
+    },
+    "gabarito": "D",
+    "comentario": "A redução pretendida é de 4 pontos percentuais. Perda = taxa de sacrifício × redução = 2 × 4 = 8% do PIB.",
+    "distratores": {
+      "A": "Informou apenas a taxa de sacrifício.",
+      "B": "Informou apenas a redução da inflação.",
+      "C": "Somou a taxa de sacrifício à redução.",
+      "E": "Dividiu a taxa de sacrifício pela redução."
+    },
+    "verificacao": "assert 2*(7-3)==8\nassert 2/(7-3)==0.5",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0014",
+    "materia": "macro",
+    "topico": "phillips-expectativas/formacao-de-expectativas",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 2,
+    "enunciado": "Sobre as hipóteses de expectativas adaptativas e de expectativas racionais, assinale a afirmativa correta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "Sob expectativas adaptativas, os agentes não cometem erros sistemáticos, pois corrigem as previsões a cada período.",
+      "B": "Sob expectativas racionais, os agentes usam toda a informação disponível, inclusive a política anunciada, sem erros sistemáticos.",
+      "C": "Expectativas racionais implicam previsão perfeita, de modo que os agentes nunca erram a inflação futura.",
+      "D": "Com expectativas adaptativas, uma desinflação anunciada e crível não tem nenhum custo em termos de produto.",
+      "E": "Expectativas racionais tornam a curva de Phillips negativamente inclinada também no longo prazo."
+    },
+    "gabarito": "B",
+    "comentario": "Expectativas racionais não significam acertar sempre, e sim não errar de forma sistemática, usando todo o conjunto de informação, inclusive a política anunciada.",
+    "distratores": {
+      "A": "Com expectativas adaptativas, os erros são sistemáticos quando a inflação muda de patamar.",
+      "C": "Os agentes erram, mas os erros são imprevisíveis.",
+      "D": "Com expectativas adaptativas, o anúncio não muda as expectativas, e a desinflação tem custo.",
+      "E": "Com expectativas racionais, a curva de longo prazo é vertical."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0015",
+    "materia": "macro",
+    "topico": "phillips-expectativas/inconsistencia-temporal",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 3,
+    "enunciado": "A respeito do problema de inconsistência temporal da política monetária, assinale a afirmativa correta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "Decorre de erros de previsão do banco central sobre a inflação futura, corrigíveis com modelos melhores.",
+      "B": "A política discricionária gera produto permanentemente acima do potencial, à custa de inflação mais alta.",
+      "C": "A delegação da política a um banqueiro central mais avesso à inflação que a sociedade aumenta o viés inflacionário.",
+      "D": "Quando os agentes antecipam o incentivo a gerar inflação surpresa, a discricionariedade produz inflação maior sem ganho de produto.",
+      "E": "O problema desaparece quando o banco central adota política discricionária com plena informação sobre a economia."
+    },
+    "gabarito": "D",
+    "comentario": "Anunciada a inflação baixa, o banco central tem incentivo a surpreender para elevar o produto. Agentes racionais antecipam isso, e o equilíbrio tem inflação alta e produto no potencial. Regras, reputação e autonomia mitigam o viés.",
+    "distratores": {
+      "A": "O problema é de incentivos, e não de previsão.",
+      "B": "No equilíbrio, o produto fica no potencial; só a inflação é maior.",
+      "C": "O banqueiro central conservador, de Rogoff, reduz o viés inflacionário.",
+      "E": "Com discricionariedade, o viés persiste mesmo com plena informação."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0016",
+    "materia": "macro",
+    "topico": "phillips-expectativas/credibilidade",
+    "prioridade": "A",
+    "formato": "vf",
+    "dificuldade": 2,
+    "enunciado": "Avalie se as afirmativas a seguir, sobre credibilidade e desinflação, são verdadeiras (V) ou falsas (F).\n\nAs afirmativas são, respectivamente,",
+    "afirmativas": [
+      "Uma desinflação crível tende a reduzir a taxa de sacrifício.",
+      "Com expectativas desancoradas, a mesma queda da inflação pode ser obtida com juros reais mais baixos.",
+      "A comunicação transparente do banco central contribui para ancorar as expectativas de inflação."
+    ],
+    "alternativas": {
+      "A": "V – V – F.",
+      "B": "F – V – V.",
+      "C": "V – F – V.",
+      "D": "V – V – V.",
+      "E": "F – F – V."
+    },
+    "gabarito": "C",
+    "comentario": "A primeira e a terceira são verdadeiras: credibilidade e transparência aproximam as expectativas da meta e reduzem o custo da desinflação. A segunda é falsa: expectativas desancoradas exigem juros reais mais altos ou por mais tempo.",
+    "distratores": {
+      "A": "Aceitou que expectativas desancoradas facilitam a desinflação.",
+      "B": "Rejeitou o efeito da credibilidade sobre a taxa de sacrifício.",
+      "D": "Aceitou a afirmativa II, que é falsa.",
+      "E": "Rejeitou o efeito da credibilidade sobre a taxa de sacrifício."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0017",
+    "materia": "macro",
+    "topico": "phillips-expectativas/taxa-natural",
+    "prioridade": "A",
+    "formato": "afirmativas",
+    "dificuldade": 1,
+    "enunciado": "Analise as afirmativas a seguir sobre a curva de Phillips com expectativas, na formulação de Friedman e Phelps.\n\nEstá correto o que se afirma em",
+    "afirmativas": [
+      "No longo prazo, a curva de Phillips é vertical na taxa natural de desemprego.",
+      "No curto prazo, com expectativas dadas, há um dilema entre inflação e desemprego.",
+      "É possível manter o desemprego abaixo da taxa natural, no longo prazo, com inflação constante."
+    ],
+    "alternativas": {
+      "A": "I e II, apenas.",
+      "B": "I, apenas.",
+      "C": "II, apenas.",
+      "D": "I e III, apenas.",
+      "E": "I, II e III."
+    },
+    "gabarito": "A",
+    "comentario": "I e II são corretas: há dilema no curto prazo, mas, quando as expectativas se ajustam, o desemprego volta à taxa natural. III é falsa: manter o desemprego abaixo da taxa natural exige inflação crescente.",
+    "distratores": {
+      "B": "Deixou de reconhecer o dilema de curto prazo.",
+      "C": "Deixou de reconhecer a verticalidade de longo prazo.",
+      "D": "Aceitou a afirmativa III, que é falsa.",
+      "E": "Aceitou a afirmativa III, que contraria a hipótese da taxa natural."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0018",
+    "materia": "macro",
+    "topico": "phillips-expectativas/choques-de-oferta",
+    "prioridade": "A",
+    "formato": "caso",
+    "dificuldade": 2,
+    "enunciado": "Desde 2025, choques geopolíticos e de energia, além de tarifas impostas pelos Estados Unidos a produtos brasileiros, afetaram os preços internacionais. Suponha que uma alta do preço internacional da energia eleve a inflação corrente de uma economia sem alterar, no primeiro momento, o hiato do produto.\n\nA respeito da reação do banco central, assinale a afirmativa correta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "Deve elevar os juros na mesma proporção do impacto do choque sobre a inflação corrente, para neutralizá-lo de imediato.",
+      "B": "Deve concentrar-se nos efeitos secundários do choque e no risco de contaminação das expectativas, e não só no impacto direto.",
+      "C": "Choques de oferta adversos deslocam a curva de Phillips para baixo, o que reduz a inflação para cada nível de hiato.",
+      "D": "Não há dilema, pois um choque de oferta adverso eleva, ao mesmo tempo, a inflação e o nível de produto.",
+      "E": "Choques de oferta não afetam as expectativas de inflação, pois são temporários por definição."
+    },
+    "gabarito": "B",
+    "comentario": "O choque de oferta cria dilema: combater o impacto primário custaria produto. A boa prática é olhar os efeitos secundários, como indexação e expectativas, e reagir se houver risco de desancoragem.",
+    "distratores": {
+      "A": "Reagir ao impacto primário amplifica a perda de produto sem ganho duradouro de inflação.",
+      "C": "Choque adverso desloca a curva para cima.",
+      "D": "O choque adverso eleva a inflação e reduz o produto: há dilema.",
+      "E": "Choques persistentes ou recorrentes podem contaminar as expectativas."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0019",
+    "materia": "macro",
+    "topico": "phillips-expectativas/phillips-com-choque",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 2,
+    "enunciado": "A curva de Phillips de uma economia é π = πe − 0,5 × (u − un) + ε, em que πe = 4% é a inflação esperada, u = 6% é a taxa de desemprego, un = 8% é a taxa natural e ε = 1 ponto percentual é um choque de oferta.\n\nA inflação corrente é de",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "4,0%.",
+      "B": "5,0%.",
+      "C": "6,0%.",
+      "D": "7,0%.",
+      "E": "2,0%."
+    },
+    "gabarito": "C",
+    "comentario": "π = 4 − 0,5 × (6 − 8) + 1 = 4 + 1 + 1 = 6%. O desemprego abaixo da taxa natural e o choque de oferta somam-se à inflação esperada.",
+    "distratores": {
+      "A": "Trocou o sinal do efeito do desemprego.",
+      "B": "Ignorou o choque de oferta.",
+      "D": "Usou coeficiente 1 em vez de 0,5.",
+      "E": "Omitiu a inflação esperada."
+    },
+    "verificacao": "assert 4-0.5*(6-8)+1==6\nassert 4+0.5*(6-8)+1==4\nassert 4+1==5\nassert 4+2+1==7\nassert 1+1==2",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0020",
+    "materia": "macro",
+    "topico": "phillips-expectativas/critica-de-lucas",
+    "prioridade": "A",
+    "formato": "incorreta",
+    "dificuldade": 3,
+    "enunciado": "Em relação às contribuições teóricas sobre expectativas e política monetária, assinale a afirmativa incorreta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "A crítica de Lucas afirma que os parâmetros estimados sob uma política podem mudar quando a política muda.",
+      "B": "Pela proposição de Sargent e Wallace, a política sistemática e antecipada não afeta o produto, com preços flexíveis.",
+      "C": "A formulação de Friedman e Phelps introduziu as expectativas de inflação na curva de Phillips.",
+      "D": "Com rigidez de preços, a política monetária afeta o produto no curto prazo mesmo com expectativas racionais.",
+      "E": "Pela crítica de Lucas, modelos com expectativas racionais são inadequados para avaliar mudanças de política."
+    },
+    "gabarito": "E",
+    "comentario": "A crítica de Lucas aponta o contrário: modelos com relações estimadas sob um regime falham quando a política muda, porque as expectativas se ajustam. Modelos com fundamentos e expectativas racionais são a resposta proposta.",
+    "distratores": {
+      "A": "Correta: é o núcleo da crítica de Lucas.",
+      "B": "Correta: é a proposição da ineficácia da política antecipada.",
+      "C": "Correta: é a curva de Phillips aumentada pelas expectativas.",
+      "D": "Correta: é a base dos modelos novo-keynesianos."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0021",
+    "materia": "macro",
+    "topico": "phillips-expectativas/ancoragem",
+    "prioridade": "A",
+    "formato": "caso",
+    "dificuldade": 2,
+    "enunciado": "Ao longo de 2026, as expectativas do boletim Focus para o IPCA do ano permaneceram acima do teto de 4,5% do intervalo de tolerância da meta.\n\nA respeito das implicações dessa desancoragem, assinale a afirmativa correta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "Expectativas não influenciam a inflação corrente, que depende apenas do hiato do produto e dos choques.",
+      "B": "Expectativas acima do teto obrigam o Conselho Monetário Nacional a elevar a meta de inflação.",
+      "C": "Expectativas acima da meta elevam a inflação corrente e exigem política mais restritiva para levá-la à meta.",
+      "D": "Com expectativas desancoradas, cortes de juros ajudam a reancorá-las, ao estimular o crescimento econômico.",
+      "E": "A desancoragem só tem efeito quando o desemprego está acima da taxa natural de desemprego."
+    },
+    "gabarito": "C",
+    "comentario": "Pela curva de Phillips com expectativas, a inflação esperada entra diretamente na inflação corrente, por preços e salários. Expectativas acima da meta exigem juros reais mais altos ou por mais tempo.",
+    "distratores": {
+      "A": "A inflação esperada é determinante central da inflação corrente.",
+      "B": "Não há regra que vincule a meta às expectativas; elevar a meta minaria a credibilidade.",
+      "D": "Cortes com expectativas desancoradas tendem a piorá-las.",
+      "E": "As expectativas afetam a inflação qualquer que seja o nível de desemprego."
+    },
+    "base_legal": [],
+    "tema_atual": true,
+    "data_corte": "2026-12",
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0022",
+    "materia": "macro",
+    "topico": "phillips-expectativas/historia-do-pensamento",
+    "prioridade": "A",
+    "formato": "colunas",
+    "dificuldade": 1,
+    "enunciado": "Relacione cada autor à contribuição correspondente.\n\n1. A. W. Phillips\n2. Milton Friedman e Edmund Phelps\n3. Robert Lucas\n4. Finn Kydland e Edward Prescott\n\nA relação correta, de cima para baixo, é",
+    "afirmativas": [
+      "( ) Inconsistência temporal da política ótima e viés inflacionário.",
+      "( ) Relação empírica negativa entre a variação dos salários nominais e o desemprego.",
+      "( ) Taxa natural de desemprego e papel das expectativas na curva de Phillips.",
+      "( ) Crítica à avaliação de políticas com parâmetros estimados sob outro regime."
+    ],
+    "alternativas": {
+      "A": "1 – 4 – 2 – 3.",
+      "B": "4 – 2 – 1 – 3.",
+      "C": "4 – 1 – 2 – 3.",
+      "D": "3 – 1 – 2 – 4.",
+      "E": "4 – 1 – 3 – 2."
+    },
+    "gabarito": "C",
+    "comentario": "Kydland e Prescott formularam a inconsistência temporal; Phillips, a relação empírica salários-desemprego; Friedman e Phelps, a taxa natural; Lucas, a crítica à avaliação de políticas.",
+    "distratores": {
+      "A": "Trocou Phillips e Kydland-Prescott.",
+      "B": "Trocou Phillips e Friedman-Phelps.",
+      "D": "Trocou Lucas e Kydland-Prescott.",
+      "E": "Trocou Friedman-Phelps e Lucas."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0023",
+    "materia": "macro",
+    "topico": "islm-mundell-fleming/multiplicador",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 2,
+    "enunciado": "Em uma economia fechada, com investimento e taxa de juros dados, a propensão marginal a consumir é de 0,8 da renda disponível, e a alíquota do imposto proporcional à renda é de 25%. O governo eleva seus gastos em R$ 10 bilhões.\n\nO aumento da renda de equilíbrio é de",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "R$ 50 bilhões.",
+      "B": "R$ 37,5 bilhões.",
+      "C": "R$ 25 bilhões.",
+      "D": "R$ 8 bilhões.",
+      "E": "R$ 10 bilhões."
+    },
+    "gabarito": "C",
+    "comentario": "Com imposto proporcional, o multiplicador é 1 ÷ [1 − c(1 − t)] = 1 ÷ (1 − 0,8 × 0,75) = 1 ÷ 0,4 = 2,5. ΔY = 2,5 × 10 = R$ 25 bilhões.",
+    "distratores": {
+      "A": "Ignorou o imposto proporcional e usou 1 ÷ (1 − c).",
+      "B": "Multiplicou 1 ÷ (1 − c) por (1 − t), fora do denominador.",
+      "D": "Calculou apenas a primeira rodada de consumo (c × ΔG).",
+      "E": "Supôs multiplicador igual a 1."
+    },
+    "verificacao": "assert round(10/(1-0.8*0.75),2)==25\nassert round(10/(1-0.8),2)==50\nassert round(10/(1-0.8)*0.75,2)==37.5",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0024",
+    "materia": "macro",
+    "topico": "islm-mundell-fleming/equilibrio-is-lm",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 1,
+    "enunciado": "Em uma economia fechada, a curva IS é dada por Y = 1.200 − 40r e a curva LM, por Y = 600 + 20r, em que Y é a renda e r é a taxa de juros, em pontos percentuais.\n\nA renda de equilíbrio é de",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "600.",
+      "B": "1.200.",
+      "C": "900.",
+      "D": "800.",
+      "E": "10."
+    },
+    "gabarito": "D",
+    "comentario": "Igualando IS e LM: 1.200 − 40r = 600 + 20r, logo 60r = 600 e r = 10. Substituindo: Y = 600 + 20 × 10 = 800.",
+    "distratores": {
+      "A": "Usou a LM com taxa de juros nula.",
+      "B": "Usou a IS com taxa de juros nula.",
+      "C": "Fez a média dos interceptos das duas curvas.",
+      "E": "Informou a taxa de juros de equilíbrio, e não a renda."
+    },
+    "verificacao": "r=(1200-600)/60\nassert r==10\nassert 600+20*r==800 and 1200-40*r==800",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0025",
+    "materia": "macro",
+    "topico": "islm-mundell-fleming/casos-extremos",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 2,
+    "enunciado": "No modelo IS-LM de economia fechada, considere o caso em que a demanda por moeda é totalmente insensível à taxa de juros, de modo que a curva LM é vertical.\n\nNesse caso, assinale a afirmativa correta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "Uma expansão fiscal eleva apenas a taxa de juros, com deslocamento integral do investimento privado.",
+      "B": "Uma expansão fiscal eleva a renda no montante integral do multiplicador keynesiano.",
+      "C": "A política monetária é ineficaz para alterar a renda de equilíbrio da economia.",
+      "D": "Uma expansão fiscal reduz a taxa de juros, pois aumenta a poupança do governo.",
+      "E": "A política fiscal tem eficácia máxima, pois não há efeito sobre a taxa de juros."
+    },
+    "gabarito": "A",
+    "comentario": "Com LM vertical, a renda é determinada pela oferta de moeda. A expansão fiscal só eleva os juros até que o investimento privado caia na mesma medida do gasto público: crowding out total. Nesse caso, a política monetária é que tem eficácia máxima.",
+    "distratores": {
+      "B": "O multiplicador integral ocorreria com LM horizontal.",
+      "C": "Com LM vertical, a política monetária tem eficácia máxima.",
+      "D": "Expansão fiscal desloca a IS para a direita e eleva os juros.",
+      "E": "Com LM vertical, a política fiscal é totalmente ineficaz."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0026",
+    "materia": "macro",
+    "topico": "islm-mundell-fleming/armadilha-da-liquidez",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 1,
+    "enunciado": "A respeito da armadilha da liquidez no modelo IS-LM, assinale a afirmativa correta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "Na armadilha, a LM é horizontal, e a expansão monetária não reduz os juros nem eleva a renda.",
+      "B": "Ocorre quando a demanda por moeda é totalmente insensível à taxa de juros, o que torna a LM vertical.",
+      "C": "Na armadilha da liquidez, a política fiscal é ineficaz, pois provoca deslocamento integral do investimento.",
+      "D": "Na armadilha, a expansão monetária eleva fortemente a renda, porque os juros já estão muito baixos.",
+      "E": "A armadilha da liquidez torna horizontal a curva IS, e não a curva LM, no trecho de juros baixos."
+    },
+    "gabarito": "A",
+    "comentario": "Na armadilha da liquidez, a demanda por moeda é infinitamente elástica aos juros: a LM fica horizontal. Moeda adicional é entesourada, os juros não caem e a renda não muda. A política fiscal, por outro lado, tem eficácia máxima.",
+    "distratores": {
+      "B": "Descreve o caso clássico, de LM vertical, que é o oposto.",
+      "C": "Na armadilha, não há crowding out: a política fiscal é muito eficaz.",
+      "D": "A expansão monetária não afeta juros nem renda na armadilha.",
+      "E": "A armadilha diz respeito à demanda por moeda, que define a LM."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0027",
+    "materia": "macro",
+    "topico": "islm-mundell-fleming/mundell-fleming-flutuante",
+    "prioridade": "A",
+    "formato": "afirmativas",
+    "dificuldade": 2,
+    "enunciado": "Considere o modelo Mundell-Fleming para uma pequena economia aberta, com perfeita mobilidade de capitais e câmbio flutuante. Analise as afirmativas a seguir.\n\nEstá correto o que se afirma em",
+    "afirmativas": [
+      "A expansão monetária deprecia a moeda doméstica e eleva a renda.",
+      "A expansão fiscal aprecia a moeda doméstica e não altera a renda, pois as exportações líquidas caem na mesma medida.",
+      "A expansão fiscal é mais eficaz que a monetária para elevar a renda nesse regime."
+    ],
+    "alternativas": {
+      "A": "I, apenas.",
+      "B": "I e III, apenas.",
+      "C": "I e II, apenas.",
+      "D": "II e III, apenas.",
+      "E": "I, II e III."
+    },
+    "gabarito": "C",
+    "comentario": "Sob câmbio flutuante e mobilidade perfeita, a política monetária é eficaz (via depreciação) e a fiscal é ineficaz: a pressão sobre os juros atrai capitais, aprecia a moeda e reduz as exportações líquidas na mesma medida do gasto. III é falsa.",
+    "distratores": {
+      "A": "Deixou de reconhecer a ineficácia da política fiscal nesse regime.",
+      "B": "Inverteu a eficácia relativa das políticas.",
+      "D": "Rejeitou a eficácia da política monetária, que é o resultado central.",
+      "E": "Aceitou a afirmativa III, que é falsa."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0028",
+    "materia": "macro",
+    "topico": "islm-mundell-fleming/mundell-fleming-fixo",
+    "prioridade": "A",
+    "formato": "caso",
+    "dificuldade": 3,
+    "enunciado": "O banco central de Ômega, pequena economia aberta com perfeita mobilidade de capitais e câmbio fixo, compra títulos públicos no mercado aberto para estimular a atividade econômica.\n\nDe acordo com o modelo Mundell-Fleming, assinale a afirmativa correta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "A queda dos juros provoca saída de capitais; para defender a paridade, o banco central vende reservas e a moeda volta ao nível inicial.",
+      "B": "A moeda doméstica se deprecia, o que eleva as exportações líquidas e a renda, como no câmbio flutuante.",
+      "C": "A renda aumenta, pois a queda dos juros estimula o investimento e o câmbio fixo preserva a competitividade.",
+      "D": "A renda aumenta de forma permanente, porque o banco central consegue esterilizar toda a perda de reservas.",
+      "E": "A política monetária seria a única capaz de elevar a renda nesse regime, e a política fiscal, ineficaz."
+    },
+    "gabarito": "A",
+    "comentario": "Sob câmbio fixo e mobilidade perfeita, qualquer pressão de queda dos juros gera saída de capitais. Para manter a paridade, o banco central vende divisas e recolhe moeda, desfazendo a expansão: a política monetária é ineficaz; a fiscal é eficaz.",
+    "distratores": {
+      "B": "O câmbio é fixo; não há depreciação sem mudança de paridade.",
+      "C": "Os juros não podem ficar abaixo dos internacionais com mobilidade perfeita.",
+      "D": "Com mobilidade perfeita, a esterilização não se sustenta.",
+      "E": "Inverteu a eficácia: no câmbio fixo, a fiscal é eficaz e a monetária, não."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0029",
+    "materia": "macro",
+    "topico": "islm-mundell-fleming/inclinacoes",
+    "prioridade": "A",
+    "formato": "incorreta",
+    "dificuldade": 3,
+    "enunciado": "Em relação às inclinações das curvas IS e LM e à eficácia das políticas econômicas, assinale a afirmativa incorreta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "Quanto maior a sensibilidade do investimento aos juros, mais horizontal é a curva IS.",
+      "B": "Quanto maior o multiplicador keynesiano, mais horizontal é a curva IS.",
+      "C": "Quanto maior a sensibilidade da demanda por moeda à renda, mais inclinada é a curva LM.",
+      "D": "Quanto maior a sensibilidade da demanda por moeda aos juros, mais horizontal é a curva LM.",
+      "E": "Quanto maior a sensibilidade do investimento aos juros, maior a eficácia da política fiscal sobre a renda."
+    },
+    "gabarito": "E",
+    "comentario": "Investimento mais sensível aos juros significa que a alta dos juros provocada pela expansão fiscal desloca mais investimento privado. O crowding out é maior, e a eficácia da política fiscal é menor.",
+    "distratores": {
+      "A": "Correta: uma pequena variação dos juros muda muito a demanda.",
+      "B": "Correta: o multiplicador amplifica o efeito dos juros sobre a renda.",
+      "C": "Correta: a renda precisa variar pouco para alterar a demanda por moeda.",
+      "D": "Correta: no limite, tem-se a armadilha da liquidez."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0030",
+    "materia": "macro",
+    "topico": "islm-mundell-fleming/choque-externo",
+    "prioridade": "A",
+    "formato": "caso",
+    "dificuldade": 2,
+    "enunciado": "Desde 2025, os Estados Unidos impõem tarifas sobre produtos brasileiros. Considere o modelo Mundell-Fleming para uma pequena economia aberta com câmbio flutuante e perfeita mobilidade de capitais, e suponha que as tarifas reduzam a demanda externa pelas exportações do país.\n\nDe acordo com o modelo, assinale a afirmativa correta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "A renda cai na magnitude do multiplicador keynesiano, pois o câmbio flutuante não reage a choques comerciais.",
+      "B": "A queda da demanda externa deprecia a moeda doméstica, e a depreciação recompõe as exportações líquidas e a renda.",
+      "C": "A moeda doméstica se aprecia, o que amplia a queda das exportações líquidas e aprofunda a recessão.",
+      "D": "A taxa de juros doméstica cai de forma permanente para abaixo da taxa de juros internacional.",
+      "E": "O banco central precisa vender reservas para impedir a depreciação, o que contrai a base monetária."
+    },
+    "gabarito": "B",
+    "comentario": "O choque desloca a IS para a esquerda. Com mobilidade perfeita, os juros não podem cair abaixo dos internacionais: a saída de capitais deprecia a moeda, o que estimula as exportações líquidas e devolve a renda ao nível inicial.",
+    "distratores": {
+      "A": "No câmbio flutuante, o câmbio é a variável que absorve o choque.",
+      "C": "A pressão de queda dos juros provoca depreciação, e não apreciação.",
+      "D": "Com mobilidade perfeita, os juros domésticos igualam os internacionais.",
+      "E": "Vender reservas para defender o câmbio é a lógica do câmbio fixo."
+    },
+    "base_legal": [],
+    "tema_atual": true,
+    "data_corte": "2026-12",
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0031",
+    "materia": "macro",
+    "topico": "islm-mundell-fleming/oferta-agregada",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 1,
+    "enunciado": "No modelo de oferta e demanda agregadas, assinale a afirmativa correta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "Um choque de oferta adverso desloca a demanda agregada para a direita, elevando os preços e o produto.",
+      "B": "No longo prazo, com oferta agregada vertical, um choque de demanda altera o produto potencial.",
+      "C": "Um choque de oferta adverso desloca a oferta de curto prazo para a esquerda, elevando os preços e reduzindo o produto.",
+      "D": "A curva de oferta agregada de longo prazo é horizontal no nível de preços esperado pelos agentes.",
+      "E": "Com oferta agregada vertical no longo prazo, a expansão monetária eleva o produto de forma permanente."
+    },
+    "gabarito": "C",
+    "comentario": "O choque de oferta adverso (por exemplo, alta do petróleo) eleva custos e desloca a oferta de curto prazo para a esquerda: preços sobem e o produto cai, a chamada estagflação.",
+    "distratores": {
+      "A": "Choque de oferta afeta a curva de oferta, não a de demanda.",
+      "B": "Com oferta vertical, choques de demanda afetam só os preços no longo prazo.",
+      "D": "A oferta de longo prazo é vertical no produto potencial.",
+      "E": "Com oferta vertical, a moeda é neutra no longo prazo."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0032",
+    "materia": "macro",
+    "topico": "islm-mundell-fleming/crowding-out",
+    "prioridade": "A",
+    "formato": "lacunas",
+    "dificuldade": 1,
+    "enunciado": "Um aumento dos gastos do governo desloca a curva IS para a ______ e, com a curva LM positivamente inclinada, eleva a taxa de juros e ______ parcialmente o investimento privado.\n\nAs lacunas do texto acima são, correta e respectivamente, preenchidas por",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "esquerda – reduz.",
+      "B": "direita – eleva.",
+      "C": "direita – reduz.",
+      "D": "esquerda – eleva.",
+      "E": "direita – mantém."
+    },
+    "gabarito": "C",
+    "comentario": "A expansão fiscal desloca a IS para a direita. A maior renda eleva a demanda por moeda e os juros, que reduzem parte do investimento privado: é o efeito deslocamento (crowding out).",
+    "distratores": {
+      "A": "Expansão fiscal desloca a IS para a direita.",
+      "B": "Juros maiores reduzem o investimento.",
+      "D": "Errou as duas lacunas.",
+      "E": "Com LM positivamente inclinada, os juros sobem e afetam o investimento."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0033",
+    "materia": "macro",
+    "topico": "cambio/ppc-relativa",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 2,
+    "enunciado": "A taxa de câmbio nominal é de R$ 5,00/US$. Ao longo do próximo ano, espera-se inflação de 10% no Brasil e de 2% nos Estados Unidos.\n\nPela paridade relativa do poder de compra, a taxa de câmbio esperada ao fim do ano é de, aproximadamente,",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "R$ 5,4000/US$.",
+      "B": "R$ 4,6364/US$.",
+      "C": "R$ 5,5000/US$.",
+      "D": "R$ 5,1000/US$.",
+      "E": "R$ 5,3922/US$."
+    },
+    "gabarito": "E",
+    "comentario": "Pela PPC relativa, a moeda do país com inflação maior se deprecia pelo diferencial: E1 = 5,00 × 1,10 ÷ 1,02 ≈ R$ 5,3922/US$.",
+    "distratores": {
+      "A": "Usou a aproximação linear, somando o diferencial de 8 pontos.",
+      "B": "Inverteu as inflações doméstica e externa.",
+      "C": "Considerou apenas a inflação doméstica.",
+      "D": "Considerou apenas a inflação externa."
+    },
+    "verificacao": "assert round(5*1.10/1.02,4)==5.3922\nassert round(5*1.02/1.10,4)==4.6364\nassert round(5*1.08,4)==5.4",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0034",
+    "materia": "macro",
+    "topico": "cambio/cambio-real",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 3,
+    "enunciado": "Em um ano, a moeda doméstica se depreciou 8% em termos nominais frente ao dólar. No mesmo período, a inflação doméstica foi de 5% e a inflação nos Estados Unidos, de 2%. A taxa de câmbio real é definida como q = E × P* ÷ P.\n\nA variação da taxa de câmbio real no período foi de, aproximadamente,",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "depreciação real de 5,00%.",
+      "B": "depreciação real de 4,91%.",
+      "C": "depreciação real de 11,00%.",
+      "D": "depreciação real de 1,00%.",
+      "E": "depreciação real de 2,86%."
+    },
+    "gabarito": "B",
+    "comentario": "q1 ÷ q0 = 1,08 × 1,02 ÷ 1,05 ≈ 1,0491. A taxa de câmbio real subiu cerca de 4,91%: houve depreciação real, menor que a nominal porque a inflação doméstica superou a externa.",
+    "distratores": {
+      "A": "Usou a aproximação linear (8 + 2 − 5).",
+      "C": "Somou a inflação doméstica e subtraiu a externa, invertendo os papéis.",
+      "D": "Subtraiu as duas inflações da depreciação nominal.",
+      "E": "Ignorou a inflação externa."
+    },
+    "verificacao": "assert round((1.08*1.02/1.05-1)*100,2)==4.91\nassert round((1.08/1.05-1)*100,2)==2.86",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0035",
+    "materia": "macro",
+    "topico": "cambio/paridade-descoberta",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 1,
+    "enunciado": "A taxa de juros para um ano é de 12% ao ano no Brasil e de 4% ao ano nos Estados Unidos, ambas com capitalização anual. Suponha investidores neutros ao risco e ausência de prêmio de risco.\n\nPela paridade descoberta de juros, a variação esperada do real frente ao dólar em um ano é de, aproximadamente,",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "depreciação de 8,00%.",
+      "B": "apreciação de 7,14%.",
+      "C": "depreciação de 7,69%.",
+      "D": "depreciação de 12,00%.",
+      "E": "depreciação de 4,00%."
+    },
+    "gabarito": "C",
+    "comentario": "Pela paridade descoberta, E(S1) ÷ S0 = 1,12 ÷ 1,04 ≈ 1,0769: espera-se depreciação do real de cerca de 7,69%, que iguala o retorno esperado das aplicações nos dois países.",
+    "distratores": {
+      "A": "Usou a aproximação linear pela diferença de juros.",
+      "B": "Inverteu a razão entre as taxas.",
+      "D": "Considerou apenas a taxa doméstica.",
+      "E": "Considerou apenas a taxa externa."
+    },
+    "verificacao": "assert round((1.12/1.04-1)*100,2)==7.69\nassert round((1.04/1.12-1)*100,2)==-7.14",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0036",
+    "materia": "macro",
+    "topico": "cambio/intervencao-esterilizada",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 2,
+    "enunciado": "A respeito das intervenções do banco central no mercado de câmbio, assinale a afirmativa correta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "A intervenção esterilizada altera a base monetária na mesma proporção da variação das reservas internacionais.",
+      "B": "Na compra esterilizada de divisas, o banco central também compra títulos públicos, para enxugar a liquidez gerada.",
+      "C": "Com mobilidade perfeita e ativos substitutos perfeitos, a intervenção esterilizada tem grande efeito sobre o câmbio.",
+      "D": "Na intervenção esterilizada, operações de mercado aberto anulam o efeito da compra ou venda de divisas sobre a base monetária.",
+      "E": "A intervenção esterilizada só é possível no regime de câmbio fixo, e não em regime de flutuação administrada."
+    },
+    "gabarito": "D",
+    "comentario": "Esterilizar é compensar o efeito monetário da intervenção: ao comprar dólares, o banco central injeta reais e, em seguida, vende títulos para retirá-los, mantendo a taxa de juros na meta.",
+    "distratores": {
+      "A": "Isso descreve a intervenção não esterilizada.",
+      "B": "Para enxugar a liquidez, o banco central vende títulos, e não compra.",
+      "C": "Com substituição perfeita entre ativos, a intervenção esterilizada tem pouco ou nenhum efeito.",
+      "E": "A esterilização é comum em regimes de flutuação administrada."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0037",
+    "materia": "macro",
+    "topico": "cambio/swap-cambial",
+    "prioridade": "A",
+    "formato": "caso",
+    "dificuldade": 3,
+    "enunciado": "Em um período de forte demanda por proteção cambial, o Banco Central do Brasil realiza leilões de swap cambial tradicional, assumindo posição vendida em dólar nesses contratos.\n\nA respeito desse instrumento, assinale a afirmativa correta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "O Banco Central paga a variação cambial mais cupom e recebe a taxa DI, oferecendo hedge sem usar reservas diretamente.",
+      "B": "O Banco Central entrega dólares das reservas internacionais aos compradores no vencimento de cada contrato.",
+      "C": "O instrumento retira reais da economia e eleva a taxa Selic, pois os contratos são liquidados em moeda estrangeira.",
+      "D": "O Banco Central ganha com a depreciação do real, pois recebe a variação cambial e paga a taxa de juros doméstica.",
+      "E": "O instrumento é equivalente a uma venda definitiva de dólares no mercado à vista, com redução imediata das reservas."
+    },
+    "gabarito": "A",
+    "comentario": "No swap cambial tradicional, o Banco Central fica passivo em variação cambial mais cupom e ativo em DI. Os contratos são liquidados em reais: o mercado obtém proteção contra a depreciação sem que as reservas sejam vendidas.",
+    "distratores": {
+      "B": "A liquidação é financeira, em reais, sem entrega de dólares.",
+      "C": "A liquidação é em reais, e o instrumento não altera a meta da Selic.",
+      "D": "Na posição vendida, o Banco Central perde com a depreciação do real.",
+      "E": "Não há venda de reservas; o efeito é de oferta de hedge."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0038",
+    "materia": "macro",
+    "topico": "cambio/trilema",
+    "prioridade": "A",
+    "formato": "afirmativas",
+    "dificuldade": 1,
+    "enunciado": "Analise as afirmativas a seguir sobre o trilema da política macroeconômica em economia aberta.\n\nEstá correto o que se afirma em",
+    "afirmativas": [
+      "Não é possível manter, ao mesmo tempo, câmbio fixo, livre mobilidade de capitais e política monetária autônoma.",
+      "Com câmbio flutuante e livre mobilidade de capitais, a política monetária pode ser autônoma.",
+      "Com controles de capital, é possível combinar câmbio fixo e política monetária autônoma."
+    ],
+    "alternativas": {
+      "A": "I, apenas.",
+      "B": "I e II, apenas.",
+      "C": "I e III, apenas.",
+      "D": "II e III, apenas.",
+      "E": "I, II e III."
+    },
+    "gabarito": "E",
+    "comentario": "As três afirmativas são corretas. O trilema diz que só dois dos três objetivos são compatíveis; abrir mão de qualquer um deles (fixação do câmbio ou mobilidade de capitais) libera os outros dois.",
+    "distratores": {
+      "A": "Deixou de reconhecer as combinações viáveis.",
+      "B": "Rejeitou a combinação de câmbio fixo com controles de capital.",
+      "C": "Rejeitou a combinação adotada pelo regime de metas com câmbio flutuante.",
+      "D": "Rejeitou o enunciado do próprio trilema."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0039",
+    "materia": "macro",
+    "topico": "cambio/regimes-e-reservas",
+    "prioridade": "A",
+    "formato": "incorreta",
+    "dificuldade": 2,
+    "enunciado": "Sobre regimes cambiais e balanço de pagamentos, assinale a afirmativa incorreta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "No câmbio flutuante, o ajuste do balanço de pagamentos se dá principalmente pela taxa de câmbio.",
+      "B": "O acúmulo de reservas internacionais funciona como seguro contra paradas súbitas de capitais.",
+      "C": "No câmbio fixo, um déficit no balanço de pagamentos reduz as reservas e, sem esterilização, a base monetária.",
+      "D": "Na flutuação administrada, o banco central intervém ocasionalmente para conter volatilidade excessiva.",
+      "E": "No câmbio flutuante puro, o banco central usa reservas de forma contínua para equilibrar o balanço de pagamentos."
+    },
+    "gabarito": "E",
+    "comentario": "No câmbio flutuante puro, não há intervenção: a taxa de câmbio se ajusta para equilibrar o balanço de pagamentos, e as reservas não variam por esse motivo.",
+    "distratores": {
+      "A": "Correta: o câmbio é o preço que equilibra o mercado.",
+      "B": "Correta: reservas reduzem a vulnerabilidade externa.",
+      "C": "Correta: vender reservas para manter a paridade retira moeda.",
+      "D": "Correta: é a definição de flutuação administrada (suja)."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0040",
+    "materia": "macro",
+    "topico": "cambio/instrumentos-cambiais",
+    "prioridade": "A",
+    "formato": "colunas",
+    "dificuldade": 1,
+    "enunciado": "Relacione cada instrumento de atuação do banco central no mercado de câmbio à sua característica.\n\n1. Venda de dólares no mercado à vista\n2. Leilão de linha (venda com compromisso de recompra)\n3. Swap cambial\n\nA relação correta, de cima para baixo, é",
+    "afirmativas": [
+      "( ) Oferece proteção contra a variação cambial, com liquidação em reais, sem uso direto de reservas.",
+      "( ) Provê liquidez temporária em dólar, com reservas que retornam ao banco central em data futura.",
+      "( ) Reduz as reservas de forma definitiva para atender à demanda por moeda estrangeira."
+    ],
+    "alternativas": {
+      "A": "1 – 2 – 3.",
+      "B": "3 – 1 – 2.",
+      "C": "2 – 3 – 1.",
+      "D": "3 – 2 – 1.",
+      "E": "2 – 1 – 3."
+    },
+    "gabarito": "D",
+    "comentario": "O swap oferece hedge liquidado em reais; o leilão de linha empresta dólares por prazo determinado; a venda à vista reduz as reservas de modo definitivo.",
+    "distratores": {
+      "A": "Seguiu a ordem numérica, sem relacionar os conteúdos.",
+      "B": "Trocou a venda à vista e o leilão de linha.",
+      "C": "Associou o swap à liquidez temporária em dólar.",
+      "E": "Associou a venda à vista à liquidez temporária."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0041",
+    "materia": "macro",
+    "topico": "cambio/overshooting",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 3,
+    "enunciado": "A respeito do modelo de overshooting cambial de Dornbusch, assinale a afirmativa correta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "O overshooting decorre de preços flexíveis, que se ajustam mais rapidamente que a taxa de câmbio.",
+      "B": "Após uma expansão monetária, o câmbio se aprecia no curto prazo e se deprecia no longo prazo.",
+      "C": "No longo prazo, a expansão monetária não altera o câmbio nominal, pois vale a neutralidade da moeda.",
+      "D": "Com preços rígidos, uma expansão monetária deprecia o câmbio no curto prazo além de seu nível de longo prazo.",
+      "E": "O overshooting só ocorre sob câmbio fixo, quando a mobilidade de capitais é imperfeita."
+    },
+    "gabarito": "D",
+    "comentario": "Com preços rígidos, a expansão monetária reduz os juros domésticos. Pela paridade descoberta, o mercado precisa esperar apreciação futura; para isso, o câmbio deprecia de imediato além do nível de longo prazo e depois se aprecia gradualmente.",
+    "distratores": {
+      "A": "O overshooting depende justamente da rigidez de preços.",
+      "B": "A sequência é a inversa: depreciação imediata e apreciação posterior.",
+      "C": "No longo prazo, o câmbio nominal se deprecia na proporção da expansão monetária.",
+      "E": "O modelo supõe câmbio flutuante e mobilidade perfeita de capitais."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0042",
+    "materia": "macro",
+    "topico": "cambio/cambio-flutuante",
+    "prioridade": "A",
+    "formato": "vf",
+    "dificuldade": 2,
+    "enunciado": "Avalie se as afirmativas a seguir, sobre o regime de câmbio flutuante, são verdadeiras (V) ou falsas (F).\n\nAs afirmativas são, respectivamente,",
+    "afirmativas": [
+      "O câmbio flutuante atua como amortecedor de choques externos.",
+      "O repasse da depreciação cambial para os preços tende a ser maior quando as expectativas de inflação estão desancoradas.",
+      "Sob câmbio flutuante, o país fica imune a choques nos termos de troca."
+    ],
+    "alternativas": {
+      "A": "V – F – F.",
+      "B": "F – V – F.",
+      "C": "V – V – V.",
+      "D": "V – V – F.",
+      "E": "F – F – V."
+    },
+    "gabarito": "D",
+    "comentario": "As duas primeiras são verdadeiras: o câmbio absorve parte dos choques, e o repasse cresce quando a credibilidade é baixa. A terceira é falsa: o câmbio amortece, mas não elimina, os efeitos de choques nos termos de troca.",
+    "distratores": {
+      "A": "Rejeitou a relação entre credibilidade e repasse cambial.",
+      "B": "Rejeitou o papel amortecedor do câmbio flutuante.",
+      "C": "Aceitou que o câmbio flutuante elimina choques externos.",
+      "E": "Inverteu as três avaliações."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0043",
+    "materia": "macro",
+    "topico": "divida-fiscal/dinamica-divida",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 2,
+    "enunciado": "A dívida pública de um país corresponde a 60% do PIB. Para o próximo ano, projetam-se taxa real de juros implícita da dívida de 8%, crescimento real do PIB de 2% e superávit primário de 1% do PIB. Use a dinâmica exata da razão dívida/PIB, sem aproximações.\n\nAo fim do ano, a dívida corresponderá a, aproximadamente,",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "62,53% do PIB.",
+      "B": "62,60% do PIB.",
+      "C": "63,80% do PIB.",
+      "D": "64,53% do PIB.",
+      "E": "59,00% do PIB."
+    },
+    "gabarito": "A",
+    "comentario": "b1 = b0 × (1 + r) ÷ (1 + g) − s = 60 × 1,08 ÷ 1,02 − 1 ≈ 63,53 − 1 = 62,53% do PIB. O diferencial positivo entre juros e crescimento faz a dívida subir, apesar do superávit.",
+    "distratores": {
+      "B": "Usou a aproximação b0 + (r − g) × b0 − s.",
+      "C": "Ignorou o crescimento do PIB no denominador.",
+      "D": "Somou o superávit primário, como se fosse déficit.",
+      "E": "Abateu apenas o superávit, ignorando juros e crescimento."
+    },
+    "verificacao": "b1=60*1.08/1.02-1\nassert round(b1,2)==62.53\nassert round(60+0.06*60-1,2)==62.6\nassert round(60*1.08-1,2)==63.8\nassert round(60*1.08/1.02+1,2)==64.53",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0044",
+    "materia": "macro",
+    "topico": "divida-fiscal/primario-estabilizador",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 2,
+    "enunciado": "A dívida pública de um país equivale a 70% do PIB. A taxa real de juros implícita é de 6% ao ano, e o crescimento real esperado do PIB, de 2% ao ano. Use a fórmula exata do resultado primário que estabiliza a razão dívida/PIB.\n\nO superávit primário necessário para estabilizar a dívida é de, aproximadamente,",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "2,80% do PIB.",
+      "B": "4,20% do PIB.",
+      "C": "5,49% do PIB.",
+      "D": "2,75% do PIB.",
+      "E": "1,40% do PIB."
+    },
+    "gabarito": "D",
+    "comentario": "O primário estabilizador é s* = b × (r − g) ÷ (1 + g) = 70 × 0,04 ÷ 1,02 ≈ 2,75% do PIB. Quanto maior o diferencial r − g e a dívida, maior o esforço exigido.",
+    "distratores": {
+      "A": "Usou a aproximação b × (r − g), sem dividir por (1 + g).",
+      "B": "Ignorou o crescimento e usou apenas b × r.",
+      "C": "Somou o crescimento aos juros, em vez de subtraí-lo.",
+      "E": "Usou apenas b × g."
+    },
+    "verificacao": "s=70*0.04/1.02\nassert round(s,2)==2.75\nassert round(70*0.04,2)==2.8\nassert round(70*0.06,2)==4.2\nassert round(70*0.08/1.02,2)==5.49",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0045",
+    "materia": "macro",
+    "topico": "divida-fiscal/resultado-nominal",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 1,
+    "enunciado": "No último ano, o setor público consolidado registrou superávit primário de 0,5% do PIB e despesa com juros nominais de 7,0% do PIB.\n\nO resultado nominal do setor público no ano foi",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "déficit de 7,5% do PIB.",
+      "B": "déficit de 6,5% do PIB.",
+      "C": "déficit de 7,0% do PIB.",
+      "D": "superávit de 0,5% do PIB.",
+      "E": "superávit de 6,5% do PIB."
+    },
+    "gabarito": "B",
+    "comentario": "O resultado nominal soma o resultado primário e os juros nominais: 0,5 − 7,0 = −6,5% do PIB, ou seja, déficit nominal de 6,5% do PIB, que corresponde às necessidades de financiamento do setor público no conceito nominal.",
+    "distratores": {
+      "A": "Somou o superávit primário aos juros, como se fosse déficit.",
+      "C": "Considerou apenas os juros nominais.",
+      "D": "Informou o resultado primário, e não o nominal.",
+      "E": "Trocou o sinal do resultado."
+    },
+    "verificacao": "assert round(0.5-7.0,1)==-6.5\nassert round(7.0+0.5,1)==7.5",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0046",
+    "materia": "macro",
+    "topico": "divida-fiscal/r-menor-que-g",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 3,
+    "enunciado": "Em um país, a taxa real de juros implícita da dívida é de 1% ao ano, e o PIB cresce 3% ao ano em termos reais. O governo mantém, de forma permanente, déficit primário de 1% do PIB. Considere a dinâmica exata b(t+1) = b(t) × (1 + r) ÷ (1 + g) + d, em que d é o déficit primário em proporção do PIB.\n\nA razão dívida/PIB converge para, aproximadamente,",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "50,0% do PIB.",
+      "B": "33,3% do PIB.",
+      "C": "100,0% do PIB.",
+      "D": "25,0% do PIB.",
+      "E": "51,5% do PIB."
+    },
+    "gabarito": "E",
+    "comentario": "No estado estacionário, b = b × (1 + r) ÷ (1 + g) + d, logo b = d × (1 + g) ÷ (g − r) = 1 × 1,03 ÷ 0,02 = 51,5% do PIB. Com r menor que g, a dívida converge mesmo com déficit primário permanente.",
+    "distratores": {
+      "A": "Usou a aproximação d ÷ (g − r).",
+      "B": "Dividiu o déficit apenas pelo crescimento.",
+      "C": "Dividiu o déficit apenas pelos juros.",
+      "D": "Dividiu o déficit pela soma de juros e crescimento."
+    },
+    "verificacao": "b=1*1.03/0.02\nassert round(b,1)==51.5\nx=0\nfor _ in range(5000): x=x*1.01/1.03+1\nassert abs(x-51.5)<0.01\nassert round(1/0.02,1)==50.0",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0047",
+    "materia": "macro",
+    "topico": "divida-fiscal/dominancia-fiscal",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 2,
+    "enunciado": "A respeito da dominância fiscal, assinale a afirmativa correta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "Sob dominância fiscal, a alta dos juros pode elevar o risco de default e depreciar o câmbio, alimentando a inflação.",
+      "B": "Dominância fiscal ocorre quando a autoridade monetária fixa o resultado primário e o Tesouro ajusta a taxa de juros.",
+      "C": "Sob dominância fiscal, a alta da Selic sempre reduz a inflação, pois o canal do crédito prevalece sobre os demais.",
+      "D": "A dominância fiscal é afastada por completo quando a lei garante autonomia operacional ao banco central.",
+      "E": "Na dominância fiscal, o resultado primário se ajusta para garantir a sustentabilidade da dívida a qualquer taxa de juros."
+    },
+    "gabarito": "A",
+    "comentario": "Na dominância fiscal, o primário não reage para estabilizar a dívida. Juros mais altos aumentam o custo da dívida e o risco percebido, provocam saída de capitais e depreciação, e o efeito líquido sobre a inflação pode ser perverso.",
+    "distratores": {
+      "B": "Inverteu os papéis das autoridades fiscal e monetária.",
+      "C": "Sob dominância fiscal, a eficácia dos juros fica comprometida.",
+      "D": "A autonomia legal não impede, por si só, a dominância fiscal.",
+      "E": "Descreve o regime de dominância monetária."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0048",
+    "materia": "macro",
+    "topico": "divida-fiscal/aritmetica-desagradavel",
+    "prioridade": "A",
+    "formato": "afirmativas",
+    "dificuldade": 3,
+    "enunciado": "Analise as afirmativas a seguir, sobre a aritmética monetarista desagradável de Sargent e Wallace.\n\nEstá correto o que se afirma em",
+    "afirmativas": [
+      "Se a política fiscal é dominante, uma política monetária mais apertada hoje pode exigir mais senhoriagem e inflação no futuro.",
+      "O resultado pressupõe que a taxa real de juros supere a taxa de crescimento da economia.",
+      "Com dominância monetária, a autoridade fiscal ajusta o resultado primário, e o banco central controla a inflação."
+    ],
+    "alternativas": {
+      "A": "I, apenas.",
+      "B": "II, apenas.",
+      "C": "I e III, apenas.",
+      "D": "I, II e III.",
+      "E": "II e III, apenas."
+    },
+    "gabarito": "D",
+    "comentario": "As três estão corretas. Com r maior que g e primário rígido, menos moeda hoje significa mais dívida, mais juros e mais senhoriagem futura. Se o fiscal ajusta o primário (dominância monetária), o banco central controla a inflação.",
+    "distratores": {
+      "A": "Rejeitou a condição r > g e o caso de dominância monetária.",
+      "B": "Rejeitou o resultado central do modelo e o caso de dominância monetária.",
+      "C": "Rejeitou a condição sobre juros e crescimento.",
+      "E": "Rejeitou o resultado central do modelo."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0049",
+    "materia": "macro",
+    "topico": "divida-fiscal/indicadores",
+    "prioridade": "A",
+    "formato": "incorreta",
+    "dificuldade": 1,
+    "enunciado": "Sobre os indicadores fiscais e de endividamento público, assinale a afirmativa incorreta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "A dívida líquida desconta da dívida bruta os ativos financeiros do setor público, como as reservas internacionais.",
+      "B": "O resultado primário exclui as despesas e receitas com juros da dívida pública.",
+      "C": "O resultado nominal inclui os juros nominais apropriados sobre a dívida pública.",
+      "D": "Um superávit primário garante, por si só, a queda da razão dívida/PIB em qualquer cenário.",
+      "E": "Títulos pós-fixados, como as LFT, transmitem rapidamente ao custo da dívida a alta da taxa Selic."
+    },
+    "gabarito": "D",
+    "comentario": "O superávit primário não garante a queda da razão dívida/PIB: se o diferencial entre juros e crescimento for elevado, o superávit pode ser insuficiente, e a dívida continua a subir.",
+    "distratores": {
+      "A": "Correta: é a definição de dívida líquida.",
+      "B": "Correta: o primário exclui os juros.",
+      "C": "Correta: o nominal soma primário e juros.",
+      "E": "Correta: as LFT são indexadas à Selic."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0050",
+    "materia": "macro",
+    "topico": "divida-fiscal/alerta-ifi",
+    "prioridade": "A",
+    "formato": "caso",
+    "dificuldade": 2,
+    "enunciado": "Em 2026, a Instituição Fiscal Independente (IFI) alertou que o próximo mandato presidencial enfrentará decisões fiscais difíceis. Suponha que, nesse cenário, a taxa real de juros implícita da dívida supere com folga o crescimento do PIB, e o resultado primário fique abaixo do nível que estabiliza a dívida.\n\nCom base na dinâmica da dívida pública, assinale a afirmativa correta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "A razão dívida/PIB tende a cair, porque a inflação reduz automaticamente o valor real de toda a dívida.",
+      "B": "A razão dívida/PIB tende a subir, e a estabilização exige primário maior, juros menores ou crescimento mais forte.",
+      "C": "A razão dívida/PIB permanece estável, porque juros altos atraem capital externo e financiam o Tesouro.",
+      "D": "A razão dívida/PIB só sobe se a dívida for externa, pois a interna não exige esforço fiscal.",
+      "E": "A razão dívida/PIB tende a cair se o banco central elevar a Selic, pois cresce a demanda pelos títulos."
+    },
+    "gabarito": "B",
+    "comentario": "Com r maior que g e primário abaixo do estabilizador, a dívida cresce como proporção do PIB. Estabilizá-la exige elevar o primário, reduzir o custo da dívida ou acelerar o crescimento.",
+    "distratores": {
+      "A": "A erosão inflacionária não alcança títulos pós-fixados e indexados.",
+      "C": "Financiamento externo não altera a dinâmica da razão dívida/PIB.",
+      "D": "A dívida interna também segue a dinâmica r − g.",
+      "E": "Selic maior eleva o custo da dívida e acelera seu crescimento."
+    },
+    "base_legal": [],
+    "tema_atual": true,
+    "data_corte": "2026-12",
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0051",
+    "materia": "macro",
+    "topico": "divida-fiscal/equivalencia-ricardiana",
+    "prioridade": "A",
+    "formato": "vf",
+    "dificuldade": 2,
+    "enunciado": "Avalie se as afirmativas a seguir, sobre a equivalência ricardiana, são verdadeiras (V) ou falsas (F).\n\nAs afirmativas são, respectivamente,",
+    "afirmativas": [
+      "Sob a equivalência ricardiana, um corte de impostos financiado por dívida não altera o consumo das famílias.",
+      "Restrições de crédito das famílias enfraquecem a validade da equivalência ricardiana.",
+      "Pela equivalência ricardiana, a poupança privada cai quando o governo aumenta o déficit."
+    ],
+    "alternativas": {
+      "A": "V – V – F.",
+      "B": "V – F – V.",
+      "C": "F – V – F.",
+      "D": "V – V – V.",
+      "E": "F – F – V."
+    },
+    "gabarito": "A",
+    "comentario": "I e II são verdadeiras: famílias racionais poupam o corte de impostos para pagar os tributos futuros, e restrições de crédito quebram esse raciocínio. III é falsa: a poupança privada sobe, compensando a queda da poupança pública.",
+    "distratores": {
+      "B": "Errou o sentido da poupança privada e rejeitou o efeito das restrições de crédito.",
+      "C": "Rejeitou a proposição central da equivalência ricardiana.",
+      "D": "Errou o sentido da poupança privada.",
+      "E": "Inverteu as três avaliações."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0052",
+    "materia": "macro",
+    "topico": "divida-fiscal/composicao-divida",
+    "prioridade": "A",
+    "formato": "colunas",
+    "dificuldade": 1,
+    "enunciado": "Relacione cada título público federal ao seu indexador.\n\n1. LTN\n2. LFT\n3. NTN-B\n\nA relação correta, de cima para baixo, é",
+    "afirmativas": [
+      "( ) Taxa Selic.",
+      "( ) IPCA, com juros reais.",
+      "( ) Prefixado, sem indexador."
+    ],
+    "alternativas": {
+      "A": "1 – 2 – 3.",
+      "B": "2 – 3 – 1.",
+      "C": "3 – 1 – 2.",
+      "D": "2 – 1 – 3.",
+      "E": "3 – 2 – 1."
+    },
+    "gabarito": "B",
+    "comentario": "A LFT é pós-fixada à Selic, a NTN-B paga IPCA mais juros reais, e a LTN é prefixada. A composição da dívida define a sensibilidade do custo à política monetária e à inflação.",
+    "distratores": {
+      "A": "Seguiu a ordem numérica.",
+      "C": "Associou a NTN-B à Selic e a LTN ao IPCA.",
+      "D": "Associou a LTN ao IPCA.",
+      "E": "Associou a NTN-B à Selic e a LFT ao IPCA."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0053",
+    "materia": "macro",
+    "topico": "divida-fiscal/financiamento-deficit",
+    "prioridade": "A",
+    "formato": "lacunas",
+    "dificuldade": 1,
+    "enunciado": "O déficit nominal do governo pode ser financiado pela emissão de ______ ou pela emissão de moeda; esta última fonte de receita é chamada de ______.\n\nAs lacunas do texto acima são, correta e respectivamente, preenchidas por",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "títulos – senhoriagem.",
+      "B": "impostos – senhoriagem.",
+      "C": "títulos – imposto inflacionário seletivo.",
+      "D": "reservas – senhoriagem.",
+      "E": "títulos – resultado primário."
+    },
+    "gabarito": "A",
+    "comentario": "O déficit é financiado por dívida (títulos) ou por moeda. A receita obtida com a emissão de moeda chama-se senhoriagem, que se relaciona ao imposto inflacionário.",
+    "distratores": {
+      "B": "Impostos são receita, e não forma de financiar o déficit.",
+      "C": "O termo correto é senhoriagem; o qualificativo seletivo não se aplica.",
+      "D": "Venda de reservas não é a forma usual de financiar o déficit.",
+      "E": "O resultado primário não é fonte de financiamento."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0054",
+    "materia": "macro",
+    "topico": "novo-keynesiano/phillips-nk",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 2,
+    "enunciado": "Em um modelo novo-keynesiano, a curva de Phillips é π(t) = β × E[π(t+1)] + κ × x(t), em que x é o hiato do produto, em pontos percentuais. Considere β = 0,99, κ = 0,1, inflação esperada para o período seguinte de 4% e hiato do produto de −2 pontos percentuais.\n\nA inflação corrente é de",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "3,80%.",
+      "B": "4,00%.",
+      "C": "3,76%.",
+      "D": "4,16%.",
+      "E": "3,96%."
+    },
+    "gabarito": "C",
+    "comentario": "π = 0,99 × 4 + 0,1 × (−2) = 3,96 − 0,20 = 3,76%. Na curva de Phillips novo-keynesiana, a inflação depende da inflação esperada para o futuro, e não da passada.",
+    "distratores": {
+      "A": "Usou β = 1.",
+      "B": "Ignorou o hiato e o fator de desconto.",
+      "D": "Trocou o sinal do hiato.",
+      "E": "Ignorou o hiato do produto."
+    },
+    "verificacao": "assert round(0.99*4+0.1*(-2),2)==3.76\nassert round(4-0.2,2)==3.8\nassert round(0.99*4+0.2,2)==4.16",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0055",
+    "materia": "macro",
+    "topico": "novo-keynesiano/principio-taylor",
+    "prioridade": "A",
+    "formato": "caso",
+    "dificuldade": 3,
+    "enunciado": "O banco central de Sigma segue a regra i = r* + π + 0,5 × (π − π*) + 0,5 × x, em que r* é o juro real neutro, π é a inflação, π* é a meta e x é o hiato do produto. A inflação sobe 1 ponto percentual, sem alteração do hiato.\n\nCom base no princípio de Taylor, assinale a afirmativa correta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "A taxa nominal sobe 0,5 ponto, o juro real cai, e a regra viola o princípio de Taylor.",
+      "B": "A taxa nominal sobe 1 ponto, o juro real fica constante, e a regra satisfaz o princípio.",
+      "C": "A taxa nominal sobe 1,5 ponto, o juro real cai, e a regra viola o princípio de Taylor.",
+      "D": "A taxa nominal sobe 2 pontos, o juro real sobe 1 ponto, e a regra satisfaz o princípio.",
+      "E": "A taxa nominal sobe 1,5 ponto, o juro real sobe, e a regra satisfaz o princípio de Taylor."
+    },
+    "gabarito": "E",
+    "comentario": "A resposta da taxa nominal à inflação é 1 + 0,5 = 1,5. Como o juro nominal sobe mais que a inflação, o juro real aumenta em 0,5 ponto: a regra satisfaz o princípio de Taylor, condição para a determinação da inflação.",
+    "distratores": {
+      "A": "Considerou só o coeficiente sobre o desvio da meta.",
+      "B": "Esqueceu o termo do desvio da inflação em relação à meta.",
+      "C": "Calculou bem a alta nominal, mas concluiu errado sobre o juro real.",
+      "D": "Dobrou o coeficiente de resposta à inflação."
+    },
+    "verificacao": "di=1+0.5\nassert di==1.5\nassert di-1==0.5",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0056",
+    "materia": "macro",
+    "topico": "novo-keynesiano/is-dinamica",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 2,
+    "enunciado": "Sobre a curva IS dinâmica do modelo novo-keynesiano, assinale a afirmativa correta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "O hiato corrente depende apenas da taxa de juros nominal corrente, e não das expectativas.",
+      "B": "O hiato corrente depende do hiato esperado e do desvio do juro real em relação ao juro natural.",
+      "C": "A IS dinâmica deriva da curva de Phillips com indexação à inflação passada dos contratos.",
+      "D": "Na IS dinâmica, uma alta do juro real esperado eleva o hiato do produto corrente.",
+      "E": "A IS dinâmica dispensa a equação de Euler do consumo das famílias e o juro natural."
+    },
+    "gabarito": "B",
+    "comentario": "A IS dinâmica vem da equação de Euler do consumo: o hiato corrente depende do hiato esperado e do desvio entre o juro real e o juro natural. Juro real acima do natural reduz o hiato.",
+    "distratores": {
+      "A": "Expectativas são centrais na IS dinâmica.",
+      "C": "A IS deriva da equação de Euler, e não da curva de Phillips.",
+      "D": "Juro real mais alto reduz o hiato.",
+      "E": "A equação de Euler é justamente sua base microeconômica."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0057",
+    "materia": "macro",
+    "topico": "novo-keynesiano/orientacao-futura",
+    "prioridade": "A",
+    "formato": "caso",
+    "dificuldade": 2,
+    "enunciado": "O Prêmio Nobel de Economia de 2026 foi concedido a Robert Hall e Michael Woodford, pelos fundamentos microeconômicos da estabilização macroeconômica. A obra de Woodford é associada à orientação futura (forward guidance). Considere um banco central com a taxa básica no limite inferior efetivo.\n\nDe acordo com o modelo novo-keynesiano, assinale a afirmativa correta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "A orientação futura é ineficaz, pois só a taxa de juros corrente afeta as decisões de consumo e investimento.",
+      "B": "A orientação futura funciona porque dispensa a credibilidade do banco central perante o mercado.",
+      "C": "O compromisso crível de manter juros baixos no futuro reduz o juro real esperado e estimula a demanda hoje.",
+      "D": "A orientação futura atua apenas pelo canal do crédito bancário, sem efeito sobre as expectativas.",
+      "E": "O compromisso de juros baixos no futuro reduz a demanda hoje, pois sinaliza recessão prolongada."
+    },
+    "gabarito": "C",
+    "comentario": "Pela IS dinâmica, o hiato corrente depende de toda a trajetória esperada dos juros reais. Um compromisso crível de juros baixos no futuro reduz os juros longos e estimula a demanda já no presente.",
+    "distratores": {
+      "A": "O modelo é prospectivo: juros futuros importam para o hiato atual.",
+      "B": "Sem credibilidade, a orientação futura perde efeito.",
+      "D": "O canal principal é o das expectativas.",
+      "E": "O efeito de sinalização negativa não é o mecanismo previsto no modelo."
+    },
+    "base_legal": [],
+    "tema_atual": true,
+    "data_corte": "2026-12",
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0058",
+    "materia": "macro",
+    "topico": "novo-keynesiano/consumo-hall",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 3,
+    "enunciado": "Um dos laureados com o Nobel de Economia de 2026, Robert Hall, é conhecido pela hipótese de consumo com expectativas racionais. Sobre essa hipótese, assinale a afirmativa correta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "As variações do consumo podem ser previstas pela renda passada, porque as famílias olham para trás.",
+      "B": "O consumo corrente reage integralmente a choques de renda transitórios e previstos.",
+      "C": "A hipótese prevê que mudanças anunciadas de impostos só afetam o consumo quando entram em vigor.",
+      "D": "A hipótese implica que o consumo depende apenas da renda corrente, como na função keynesiana.",
+      "E": "O consumo segue aproximadamente um passeio aleatório, e só informações novas alteram sua trajetória."
+    },
+    "gabarito": "E",
+    "comentario": "Com renda permanente e expectativas racionais, o consumo corrente já incorpora toda a informação disponível. Por isso, segue aproximadamente um passeio aleatório: só surpresas alteram sua trajetória.",
+    "distratores": {
+      "A": "Se fosse previsível pela renda passada, a hipótese seria rejeitada.",
+      "B": "Choques transitórios e previstos têm pouco efeito sobre o consumo.",
+      "C": "Mudanças anunciadas afetam o consumo quando são anunciadas.",
+      "D": "Descreve a função keynesiana, que a hipótese contesta."
+    },
+    "base_legal": [],
+    "tema_atual": true,
+    "data_corte": "2026-12",
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0059",
+    "materia": "macro",
+    "topico": "novo-keynesiano/coincidencia-divina",
+    "prioridade": "A",
+    "formato": "afirmativas",
+    "dificuldade": 3,
+    "enunciado": "Analise as afirmativas a seguir, sobre o modelo novo-keynesiano básico.\n\nEstá correto o que se afirma em",
+    "afirmativas": [
+      "Na ausência de choques de custo, estabilizar a inflação também estabiliza o hiato do produto.",
+      "Com choques de custo, surge um dilema entre estabilizar a inflação e estabilizar o hiato.",
+      "Uma regra que reage menos que um a um à inflação garante equilíbrio único."
+    ],
+    "alternativas": {
+      "A": "I, apenas.",
+      "B": "II, apenas.",
+      "C": "I e II, apenas.",
+      "D": "II e III, apenas.",
+      "E": "I, II e III."
+    },
+    "gabarito": "C",
+    "comentario": "I descreve a coincidência divina; II, o dilema criado por choques de custo. III é falsa: a determinação do equilíbrio exige reação mais que proporcional à inflação (princípio de Taylor).",
+    "distratores": {
+      "A": "Rejeitou o dilema provocado por choques de custo.",
+      "B": "Rejeitou a coincidência divina.",
+      "D": "Aceitou III, que contraria o princípio de Taylor.",
+      "E": "Aceitou III, que contraria o princípio de Taylor."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0060",
+    "materia": "macro",
+    "topico": "novo-keynesiano/rigidez-calvo",
+    "prioridade": "A",
+    "formato": "lacunas",
+    "dificuldade": 1,
+    "enunciado": "No modelo de Calvo, a cada período apenas uma fração das firmas pode ______ seus preços. Quanto maior essa fração, mais ______ é a curva de Phillips novo-keynesiana.\n\nAs lacunas do texto acima são, correta e respectivamente, preenchidas por",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "reajustar – horizontal.",
+      "B": "indexar – inclinada.",
+      "C": "congelar – inclinada.",
+      "D": "reajustar – inclinada.",
+      "E": "congelar – horizontal."
+    },
+    "gabarito": "D",
+    "comentario": "No modelo de Calvo, só uma fração aleatória das firmas reajusta preços a cada período. Quanto maior essa fração, mais flexíveis os preços e mais inclinada (mais sensível ao hiato) é a curva de Phillips.",
+    "distratores": {
+      "A": "Mais reajustes tornam a curva mais inclinada, e não mais plana.",
+      "B": "No modelo de Calvo, as firmas reotimizam; não indexam preços.",
+      "C": "A fração descrita é a das firmas que reajustam preços.",
+      "E": "Errou as duas lacunas."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0061",
+    "materia": "macro",
+    "topico": "novo-keynesiano/equacoes-modelo",
+    "prioridade": "A",
+    "formato": "colunas",
+    "dificuldade": 2,
+    "enunciado": "Relacione cada equação do modelo novo-keynesiano de três equações à sua origem.\n\n1. Curva IS dinâmica\n2. Curva de Phillips novo-keynesiana\n3. Regra de juros\n\nA relação correta, de cima para baixo, é",
+    "afirmativas": [
+      "( ) Fixação ótima de preços por firmas com rigidez de preços.",
+      "( ) Comportamento da autoridade monetária.",
+      "( ) Equação de Euler da otimização intertemporal do consumo."
+    ],
+    "alternativas": {
+      "A": "1 – 2 – 3.",
+      "B": "2 – 1 – 3.",
+      "C": "3 – 2 – 1.",
+      "D": "1 – 3 – 2.",
+      "E": "2 – 3 – 1."
+    },
+    "gabarito": "E",
+    "comentario": "A curva de Phillips vem da fixação de preços com rigidez; a regra de juros descreve o banco central; a IS dinâmica vem da equação de Euler do consumo.",
+    "distratores": {
+      "A": "Seguiu a ordem numérica.",
+      "B": "Associou a regra de juros à equação de Euler.",
+      "C": "Associou a regra de juros à fixação de preços.",
+      "D": "Associou a IS à fixação de preços."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0062",
+    "materia": "macro",
+    "topico": "novo-keynesiano/expectativas-credibilidade",
+    "prioridade": "A",
+    "formato": "incorreta",
+    "dificuldade": 2,
+    "enunciado": "Sobre expectativas e credibilidade no modelo novo-keynesiano, assinale a afirmativa incorreta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "Um banco central crível reduz o custo da desinflação, pois ancora as expectativas de inflação.",
+      "B": "Como a inflação é prospectiva, anúncios críveis sobre a política futura afetam a inflação corrente.",
+      "C": "A política discricionária pode gerar viés inflacionário em relação à política com compromisso.",
+      "D": "No modelo, a inflação corrente depende só da inflação passada, e anúncios não têm efeito.",
+      "E": "Sob compromisso, o banco central pode suavizar a resposta a choques ao longo do tempo."
+    },
+    "gabarito": "D",
+    "comentario": "Na curva de Phillips novo-keynesiana, a inflação corrente depende da inflação esperada para o futuro. Por isso, anúncios críveis afetam a inflação hoje; a dependência exclusiva do passado contraria o modelo.",
+    "distratores": {
+      "A": "Correta: expectativas ancoradas reduzem a taxa de sacrifício.",
+      "B": "Correta: decorre do caráter prospectivo da inflação.",
+      "C": "Correta: resultado clássico de inconsistência temporal.",
+      "E": "Correta: o compromisso permite gradualismo crível."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0063",
+    "materia": "macro",
+    "topico": "novo-keynesiano/limite-inferior",
+    "prioridade": "A",
+    "formato": "vf",
+    "dificuldade": 1,
+    "enunciado": "Avalie se as afirmativas a seguir, sobre a política monetária no limite inferior da taxa de juros, são verdadeiras (V) ou falsas (F).\n\nAs afirmativas são, respectivamente,",
+    "afirmativas": [
+      "No limite inferior, o banco central não pode reduzir mais a taxa básica nominal de forma relevante.",
+      "Compras de ativos de longo prazo são instrumento alternativo nesse contexto.",
+      "No limite inferior, expectativas de inflação maiores elevam o juro real."
+    ],
+    "alternativas": {
+      "A": "F – V – F.",
+      "B": "V – F – V.",
+      "C": "V – V – V.",
+      "D": "F – F – V.",
+      "E": "V – V – F."
+    },
+    "gabarito": "E",
+    "comentario": "I e II são verdadeiras. III é falsa: com o juro nominal fixo no limite, inflação esperada maior reduz o juro real, o que estimula a demanda.",
+    "distratores": {
+      "A": "Rejeitou a definição do limite inferior.",
+      "B": "Rejeitou as compras de ativos e aceitou III.",
+      "C": "Aceitou III, que inverte o efeito sobre o juro real.",
+      "D": "Inverteu as avaliações."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0064",
+    "materia": "macro",
+    "topico": "novo-keynesiano/juro-natural",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 1,
+    "enunciado": "No modelo novo-keynesiano, o juro real natural (ou neutro) serve de referência para avaliar a postura da política monetária. Assinale a afirmativa correta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "O juro natural é fixado pelo banco central a cada reunião, de acordo com a meta de inflação vigente.",
+      "B": "O juro natural é o juro real compatível com hiato nulo e inflação estável, na ausência de choques.",
+      "C": "O juro natural é igual à taxa nominal de curto prazo observada no mercado interbancário.",
+      "D": "A política é contracionista quando o juro real fica abaixo do juro natural da economia.",
+      "E": "O juro natural é constante no tempo e não depende da produtividade nem das preferências."
+    },
+    "gabarito": "B",
+    "comentario": "O juro natural é o juro real que mantém o produto no potencial e a inflação estável. Juro real acima dele indica política contracionista; abaixo, expansionista. Ele não é observado e varia com produtividade, demografia e preferências.",
+    "distratores": {
+      "A": "O juro natural não é escolhido pelo banco central; é estimado.",
+      "C": "O juro natural é real e não observável.",
+      "D": "Juro real abaixo do natural indica política expansionista.",
+      "E": "O juro natural varia com fatores estruturais."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  }
+]
