@@ -170,10 +170,10 @@
     "gabarito": "B",
     "comentario": "Se Carla dissesse a verdade, Ana mentiria, e então Bruno diria a verdade, contradizendo Carla. Logo, Carla mente, e Bruno, que afirma isso, diz a verdade. Ana, que diz que Bruno mente, mente. A fala de Carla é de fato falsa, pois Bruno não mente.",
     "distratores": {
-      "A": "Se Ana dissesse a verdade, Bruno mentiria e Carla diria a verdade.",
-      "C": "A hipótese leva a contradição.",
-      "D": "Ana e Carla não podem ser ambas verdadeiras.",
-      "E": "Se todos mentissem, a fala de Carla seria verdadeira."
+      "A": "Supôs Ana verdadeira e parou em Bruno mentiroso; não notou que então Carla seria verdadeira e a fala dela tornaria Ana mentirosa.",
+      "C": "Aceitou a fala de Carla sem testar: se Ana mente, Bruno diz a verdade, o que contradiz Carla.",
+      "D": "Viu Ana e Carla acusando Bruno e supôs ambas verdadeiras, esquecendo que Carla também diz que Ana mente.",
+      "E": "Não verificou que, se todos mentissem, a fala de Carla seria verdadeira."
     },
     "verificacao": "from itertools import product\nsol=[]\nfor a,b,c in product([True,False],repeat=3):\n    if a==(not b) and b==(not c) and c==((not a) and (not b)):\n        sol.append((a,b,c))\nassert sol==[(False,True,False)]",
     "base_legal": [],

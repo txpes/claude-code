@@ -5,3 +5,13 @@
 - `config.json` com os valores padrão da seção 12.6 (versão 1).
 - Exemplos FIN-0001 e D01 gravados com `lote: 0`.
 - `build.py` e `app/treino.html` criados; testes do aplicativo aprovados.
+
+## Lote 1 — 2026-12-09
+- 400 objetivas inéditas, só de tópicos de prioridade A: Finanças 72, Macro 64, Estatística 52, COSIF 46, Direito 52, Micro 38, Setor Público 26, Português 30 (10 textos autorais), RLM 20.
+- Discursivas D02 a D08 (D03 e D06 de cálculo, com verificação).
+- Distribuições do lote: gabarito A 20,0%, B 20,2%, C 20,5%, D 20,0%, E 19,2%; maior formato `calculo` com 24%; dificuldade 29,8% / 49,5% / 20,8%; 135 questões com verificação de cálculo; 22 de tema atual.
+- Revisão independente por amostra em todas as matérias e em duas discursivas; correções registradas no `PROGRESSO.md`.
+- 13 questões de licitações (DIR-0027 a DIR-0039) com `conferido: false`: a Lei 14.133/2021 só foi conferida no texto original.
+- `ferramentas/incluir.py` criado para gravar blocos com numeração e checagens de forma.
+- `ferramentas/testar_app.py` passou a usar fixture próprio (exemplo do lote 0 e cópias), sem depender do banco real.
+- `validar.py --calc --estrito`: zero erros. Formato dos JSON e `config.json` sem mudança (versão 1).

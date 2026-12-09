@@ -1,0 +1,91 @@
+{
+  "id": "D02",
+  "materia": "macro",
+  "formato": "subitens",
+  "enunciado": "Em janeiro de 2026, a Selic estava em 15%. Ao longo do ano, o Copom reduziu a taxa até 13,75% e, em 4/11/2026, decidiu por unanimidade mantê-la, encerrando o que chamou de ciclo de calibração. Suas projeções indicavam IPCA de 5,6% em 2026, 4,7% em 2027 e 3,5% no horizonte relevante (segundo trimestre de 2028), com balanço de riscos assimétrico para cima. As expectativas da pesquisa Focus para 2026 estavam acima do teto de 4,5%. Considerando esse quadro:\n\n(a) explique o conceito de taxa de juros neutra e por que uma Selic de 13,75% pode ser considerada contracionista;\n\n(b) explique por que o Copom interrompe os cortes mesmo com a taxa ainda elevada;\n\n(c) analise o risco de cortar os juros cedo demais quando as expectativas estão desancoradas.",
+  "tabela": [],
+  "linhas_max": 30,
+  "pontos": 20,
+  "espelho": [
+    {
+      "item": "a1",
+      "descricao": "Juro neutro: taxa real que não estimula nem contrai a economia, com hiato nulo e inflação estável; não observável, estimada com incerteza",
+      "pontos": 3.0,
+      "palavras_chave": [
+        "juro neutro",
+        "taxa real",
+        "hiato",
+        "não observável"
+      ],
+      "parcial": "proporcional"
+    },
+    {
+      "item": "a2",
+      "descricao": "Política contracionista: juro real ex-ante (Selic menos expectativa de inflação) acima do neutro",
+      "pontos": 3.0,
+      "palavras_chave": [
+        "juro real",
+        "expectativa de inflação",
+        "acima do neutro"
+      ],
+      "parcial": "proporcional"
+    },
+    {
+      "item": "b1",
+      "descricao": "Defasagens da política monetária e decisão guiada pela projeção no horizonte relevante, não pela inflação corrente",
+      "pontos": 3.0,
+      "palavras_chave": [
+        "defasagens",
+        "horizonte relevante",
+        "projeção"
+      ],
+      "parcial": "proporcional"
+    },
+    {
+      "item": "b2",
+      "descricao": "Projeção de 3,5% acima da meta de 3%, riscos para cima e expectativas desancoradas justificam manter a taxa",
+      "pontos": 3.0,
+      "palavras_chave": [
+        "3,5%",
+        "meta de 3%",
+        "riscos assimétricos",
+        "Focus"
+      ],
+      "parcial": "proporcional"
+    },
+    {
+      "item": "c1",
+      "descricao": "Corte prematuro reforça a desancoragem e reduz a credibilidade; a inflação esperada realimenta preços e salários",
+      "pontos": 4.0,
+      "palavras_chave": [
+        "credibilidade",
+        "desancoragem",
+        "inércia"
+      ],
+      "parcial": "proporcional"
+    },
+    {
+      "item": "c2",
+      "descricao": "Custo: necessidade de reverter o movimento (stop and go), juros mais altos por mais tempo e maior taxa de sacrifício",
+      "pontos": 4.0,
+      "palavras_chave": [
+        "reversão",
+        "taxa de sacrifício",
+        "mais tempo"
+      ],
+      "parcial": "proporcional"
+    }
+  ],
+  "resposta_modelo": "(a) A taxa de juros neutra é a taxa real compatível com hiato do produto nulo e inflação estável: não estimula nem contrai a economia. Não é observável e é estimada com incerteza. A política é contracionista quando o juro real ex-ante, isto é, a Selic descontada da inflação esperada, supera o neutro. Com Selic de 13,75%, mesmo descontando expectativas de inflação acima do teto de 4,5%, o juro real ex-ante fica bem acima das estimativas usuais de neutro. Mesmo depois dos cortes, a política continua restritiva.\n\n(b) A política monetária age com defasagens longas e variáveis, por isso o Copom decide olhando a inflação projetada no horizonte relevante, e não a inflação corrente. Em novembro de 2026, a projeção para o segundo trimestre de 2028 era de 3,5%, ainda acima da meta de 3%, e os riscos estavam assimétricos para cima. As expectativas da pesquisa Focus para 2026 estavam acima do teto de 4,5%. Nesse quadro, interromper os cortes preserva o grau de aperto necessário para levar a inflação à meta. Encerrar o ciclo de calibração sinaliza que a taxa ficará nesse nível por um período prolongado.\n\n(c) Com expectativas desancoradas, um corte prematuro pode ser lido como tolerância com inflação acima da meta. As expectativas sobem, entram nos reajustes de preços e salários e aumentam a inércia. A credibilidade cai, e a autoridade monetária pode ter de reverter o movimento (stop and go), mantendo juros altos por mais tempo ou elevando-os de novo. O resultado é uma taxa de sacrifício maior: mais desemprego e menos atividade para obter a mesma queda da inflação. Por isso, com expectativas fora da meta, a prudência é manter a taxa até haver convergência consistente.",
+  "erros_comuns": [
+    "Confundir juro neutro com a taxa nominal ou com a meta de inflação.",
+    "Avaliar o aperto pela Selic nominal, sem descontar a inflação esperada.",
+    "Justificar a pausa pela inflação corrente, ignorando defasagens e horizonte relevante.",
+    "Não explicar o mecanismo das expectativas na formação de preços."
+  ],
+  "tema_atual": true,
+  "data_corte": "2026-12",
+  "fonte": "inedita",
+  "lote": 1,
+  "conferido": true
+}

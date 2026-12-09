@@ -1,0 +1,76 @@
+{
+  "id": "D03",
+  "materia": "macro",
+  "formato": "calculo",
+  "enunciado": "Uma economia fictícia adota regime de metas de inflação com meta de 3%. O banco central estima a taxa real de juros neutra em 5% ao ano. A inflação corrente está em 5%, e o hiato do produto é de −1% (produto abaixo do potencial). A taxa básica vigente é de 13% ao ano. Considerando uma regra de Taylor com peso 0,5 sobre o desvio da inflação e 0,5 sobre o hiato:\n\n(a) escreva a regra de Taylor, definindo cada termo;\n\n(b) calcule a taxa nominal implícita pela regra e compare-a com a taxa vigente;\n\n(c) explique o princípio de Taylor e por que ele é necessário para a estabilidade da inflação.",
+  "tabela": [],
+  "linhas_max": 30,
+  "pontos": 20,
+  "espelho": [
+    {
+      "item": "a",
+      "descricao": "Regra: i = r* + π + 0,5(π − π*) + 0,5·hiato, com r* juro neutro, π inflação, π* meta e hiato do produto",
+      "pontos": 5.0,
+      "palavras_chave": [
+        "regra de Taylor",
+        "juro neutro",
+        "meta",
+        "hiato"
+      ],
+      "parcial": "proporcional"
+    },
+    {
+      "item": "b1",
+      "descricao": "Cálculo: 5 + 5 + 0,5 × 2 + 0,5 × (−1) = 10,5%",
+      "pontos": 5.0,
+      "palavras_chave": [
+        "10,5%"
+      ],
+      "parcial": "proporcional"
+    },
+    {
+      "item": "b2",
+      "descricao": "Comparação: a taxa vigente de 13% está 2,5 p.p. acima da regra, indicando política mais apertada que a sugerida pela regra (por exemplo, por expectativas ou riscos)",
+      "pontos": 3.0,
+      "palavras_chave": [
+        "2,5 p.p.",
+        "mais apertada"
+      ],
+      "parcial": "proporcional"
+    },
+    {
+      "item": "c1",
+      "descricao": "Princípio de Taylor: a taxa nominal deve subir mais que um para um com a inflação (coeficiente total 1,5)",
+      "pontos": 4.0,
+      "palavras_chave": [
+        "mais que proporcional",
+        "1,5",
+        "juro real sobe"
+      ],
+      "parcial": "proporcional"
+    },
+    {
+      "item": "c2",
+      "descricao": "Se o juro real cair quando a inflação sobe, a política se torna expansionista e a inflação se autoalimenta (indeterminação, instabilidade)",
+      "pontos": 3.0,
+      "palavras_chave": [
+        "juro real",
+        "instabilidade",
+        "determinação"
+      ],
+      "parcial": "proporcional"
+    }
+  ],
+  "resposta_modelo": "(a) A regra de Taylor pode ser escrita como i = r* + π + 0,5(π − π*) + 0,5h. Nela, i é a taxa nominal de juros, r* é a taxa real neutra, π é a inflação, π* é a meta e h é o hiato do produto, em porcentagem do potencial. A regra soma ao juro real neutro a inflação corrente e reage aos desvios da inflação em relação à meta e do produto em relação ao potencial.\n\n(b) Com os dados, i = 5 + 5 + 0,5 × (5 − 3) + 0,5 × (−1) = 5 + 5 + 1 − 0,5 = 10,5% ao ano. A taxa vigente, de 13%, está 2,5 pontos percentuais acima da sugerida. A política está mais apertada do que a regra indica. Isso pode refletir expectativas desancoradas, riscos inflacionários para cima ou incerteza sobre o juro neutro, que a regra simples não captura. A regra é referência, não comando automático.\n\n(c) O princípio de Taylor exige que a taxa nominal responda mais que um para um à inflação. Na regra acima, cada ponto adicional de inflação eleva a taxa em 1,5 ponto. Assim, o juro real sobe quando a inflação sobe, o que contrai a demanda e traz a inflação de volta à meta. Se o coeficiente fosse menor que um, um aumento da inflação reduziria o juro real, estimularia a demanda e realimentaria a inflação. Nos modelos novo-keynesianos, o princípio garante um equilíbrio determinado e estável, evitando que expectativas autorrealizáveis desloquem a inflação.",
+  "erros_comuns": [
+    "Esquecer de somar a inflação corrente ao juro neutro.",
+    "Usar o hiato com sinal trocado.",
+    "Confundir o princípio de Taylor com o coeficiente 0,5 sobre o desvio da inflação.",
+    "Concluir que a taxa vigente está errada sem considerar expectativas e riscos."
+  ],
+  "verificacao": "i=5+5+0.5*(5-3)+0.5*(-1)\nassert i==10.5 and 13-i==2.5\nassert 1+0.5==1.5",
+  "tema_atual": false,
+  "fonte": "inedita",
+  "lote": 1,
+  "conferido": true
+}

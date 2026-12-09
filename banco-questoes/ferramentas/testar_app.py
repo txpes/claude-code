@@ -40,7 +40,9 @@ def checar(cond, msg):
 def banco_de_teste():
     bruto = (APP / "dados.js").read_text(encoding="utf-8")
     banco = json.loads(bruto[bruto.index("{"):bruto.rindex("}") + 1].replace("<\\/", "</"))
-    objs = banco["objetivas"]
+    # Fixture próprio: só o exemplo do lote 0 e cópias dele, para o teste não depender do banco real.
+    objs = banco["objetivas"] = [q for q in banco["objetivas"] if q["lote"] == 0]
+    banco["textos"] = []
     base = objs[0]
     n = 0
     while len([q for q in objs if q["materia"] == "financas"]) < 3:

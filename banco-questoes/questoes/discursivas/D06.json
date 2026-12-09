@@ -1,0 +1,69 @@
+{
+  "id": "D06",
+  "materia": "macro",
+  "formato": "calculo",
+  "enunciado": "A dívida bruta de um governo fictício equivale a 78% do PIB. A taxa real de juros implícita sobre a dívida é de 6% ao ano, e o PIB cresce 2% ao ano em termos reais. O resultado primário corrente é um déficit de 0,5% do PIB. Desconsidere senhoriagem e ajustes patrimoniais. Com base nesses dados:\n\n(a) escreva a equação de dinâmica da relação dívida/PIB;\n\n(b) calcule o resultado primário que estabiliza a relação dívida/PIB;\n\n(c) calcule a variação aproximada da relação dívida/PIB em um ano, mantido o primário corrente;\n\n(d) explique o papel do diferencial entre juros e crescimento (r − g) na sustentabilidade da dívida e as opções para estabilizá-la.",
+  "tabela": [],
+  "linhas_max": 30,
+  "pontos": 20,
+  "espelho": [
+    {
+      "item": "a",
+      "descricao": "Equação: Δd = [(r − g) / (1 + g)] d(t−1) − s(t), com d dívida/PIB e s primário/PIB",
+      "pontos": 4.0,
+      "palavras_chave": [
+        "dinâmica da dívida",
+        "r − g",
+        "primário"
+      ],
+      "parcial": "proporcional"
+    },
+    {
+      "item": "b",
+      "descricao": "Primário estabilizador: s* = (0,06 − 0,02) / 1,02 × 78% ≈ 3,06% do PIB",
+      "pontos": 5.0,
+      "palavras_chave": [
+        "3,06%",
+        "superávit"
+      ],
+      "parcial": "proporcional"
+    },
+    {
+      "item": "c",
+      "descricao": "Com déficit de 0,5%: Δd ≈ 3,06 + 0,5 ≈ 3,56 p.p. do PIB ao ano",
+      "pontos": 5.0,
+      "palavras_chave": [
+        "3,56",
+        "pontos percentuais"
+      ],
+      "parcial": "proporcional"
+    },
+    {
+      "item": "d",
+      "descricao": "r maior que g faz a dívida crescer sozinha; opções: superávit primário, crescimento maior, juros menores via credibilidade; não usar inflação surpresa",
+      "pontos": 6.0,
+      "palavras_chave": [
+        "r maior que g",
+        "r > g",
+        "r supera g",
+        "crescimento",
+        "credibilidade",
+        "superávit primário",
+        "inflação surpresa"
+      ],
+      "parcial": "proporcional"
+    }
+  ],
+  "resposta_modelo": "(a) Em proporção do PIB, a dinâmica da dívida é Δd = [(r − g) / (1 + g)] × d(t−1) − s(t). Nela, d é a relação dívida/PIB, r é a taxa real de juros implícita, g é o crescimento real do PIB e s é o resultado primário em proporção do PIB, positivo quando há superávit. A dívida aumenta quando os juros superam o crescimento e o primário não compensa a diferença.\n\n(b) Para estabilizar a dívida, Δd = 0, logo s* = [(r − g) / (1 + g)] × d = (0,06 − 0,02) / 1,02 × 78% ≈ 0,0392 × 78% ≈ 3,06% do PIB. O governo precisaria de superávit primário de cerca de 3,1% do PIB.\n\n(c) Com déficit primário de 0,5% do PIB, s = −0,5%. Assim, Δd ≈ 3,06 − (−0,5) ≈ 3,56 pontos percentuais do PIB em um ano. A dívida passaria de 78% para cerca de 81,6% do PIB, e a distância entre o primário corrente e o estabilizador seria de cerca de 3,6 pontos.\n\n(d) Quando r supera g, a dívida cresce por conta própria, porque os juros sobre o estoque crescem mais rápido que a base de comparação. Quanto maior a dívida, maior o primário necessário, o que pode gerar um círculo vicioso: o mercado exige prêmio maior, r sobe e o ajuste fica mais caro. Há três caminhos para estabilizar. O primeiro é elevar o primário, com corte de despesas ou aumento de receitas. O segundo é aumentar o crescimento potencial com reformas. O terceiro é reduzir r por meio de credibilidade fiscal, com uma regra crível que ancore as expectativas. Inflação inesperada reduz a dívida só temporariamente e compromete a credibilidade, por isso não é opção sustentável.",
+  "erros_comuns": [
+    "Usar o juro nominal com crescimento real.",
+    "Esquecer de dividir por (1 + g).",
+    "Somar o déficit com sinal trocado na variação da dívida.",
+    "Tratar a inflação surpresa como solução sustentável."
+  ],
+  "verificacao": "d=78; r=0.06; g=0.02\ns=(r-g)/(1+g)*d\nassert round(s,2)==3.06\ndelta=s-(-0.5)\nassert round(delta,2)==3.56\nassert round(d+delta,1)==81.6",
+  "tema_atual": false,
+  "fonte": "inedita",
+  "lote": 1,
+  "conferido": true
+}

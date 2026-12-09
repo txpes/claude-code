@@ -1,0 +1,90 @@
+{
+  "id": "D04",
+  "materia": "macro",
+  "formato": "subitens",
+  "enunciado": "O Prêmio Nobel de Economia de 2026 foi concedido a Robert Hall e Michael Woodford “pelos fundamentos microeconômicos da estabilização macroeconômica”. Seus trabalhos sustentam os modelos usados por bancos centrais: Hall é associado ao consumo com expectativas racionais, e Woodford, à orientação futura. Com base no modelo novo-keynesiano:\n\n(a) apresente a curva de Phillips novo-keynesiana e explique seus termos;\n\n(b) apresente a curva IS dinâmica e relacione-a à teoria do consumo com expectativas racionais;\n\n(c) explique como funciona a orientação futura (forward guidance) e quais são seus limites.",
+  "tabela": [],
+  "linhas_max": 30,
+  "pontos": 20,
+  "espelho": [
+    {
+      "item": "a1",
+      "descricao": "Phillips NK: π_t = βE_t π_{t+1} + κ x_t; inflação depende da inflação esperada e do hiato",
+      "pontos": 3.0,
+      "palavras_chave": [
+        "inflação esperada",
+        "hiato",
+        "kappa"
+      ],
+      "parcial": "proporcional"
+    },
+    {
+      "item": "a2",
+      "descricao": "Fundamento: rigidez de preços (Calvo), firmas que reajustam olham para o futuro; inflação é prospectiva",
+      "pontos": 2.0,
+      "palavras_chave": [
+        "rigidez de preços",
+        "Calvo",
+        "prospectiva"
+      ],
+      "parcial": "proporcional"
+    },
+    {
+      "item": "b1",
+      "descricao": "IS dinâmica: x_t = E_t x_{t+1} − σ(i_t − E_t π_{t+1} − r^n); hiato depende do hiato futuro e do juro real em relação ao natural",
+      "pontos": 3.0,
+      "palavras_chave": [
+        "IS dinâmica",
+        "juro real",
+        "taxa natural"
+      ],
+      "parcial": "proporcional"
+    },
+    {
+      "item": "b2",
+      "descricao": "Ligação com a equação de Euler: consumo com expectativas racionais (Hall), suavização intertemporal, só choques novos mudam o consumo",
+      "pontos": 2.0,
+      "palavras_chave": [
+        "equação de Euler",
+        "expectativas racionais",
+        "Hall"
+      ],
+      "parcial": "proporcional"
+    },
+    {
+      "item": "c1",
+      "descricao": "Orientação futura: comunicação sobre a trajetória futura dos juros afeta expectativas e, pelo caráter prospectivo das curvas, a demanda e a inflação correntes; útil no limite inferior dos juros (Woodford)",
+      "pontos": 6.0,
+      "palavras_chave": [
+        "orientação futura",
+        "expectativas",
+        "trajetória",
+        "limite inferior"
+      ],
+      "parcial": "proporcional"
+    },
+    {
+      "item": "c2",
+      "descricao": "Limites: depende de credibilidade e de compromisso; inconsistência temporal; efeito exagerado no modelo (forward guidance puzzle); risco de ser lida como sinal ruim sobre a economia",
+      "pontos": 4.0,
+      "palavras_chave": [
+        "credibilidade",
+        "inconsistência temporal",
+        "forward guidance puzzle"
+      ],
+      "parcial": "proporcional"
+    }
+  ],
+  "resposta_modelo": "(a) A curva de Phillips novo-keynesiana é π_t = βE_t π_{t+1} + κx_t. A inflação corrente depende da inflação esperada para o período seguinte, descontada por β, e do hiato do produto x_t, com sensibilidade κ. Ela decorre da rigidez de preços, como no modelo de Calvo: as firmas que podem reajustar levam em conta custos e preços futuros. Por isso a inflação é prospectiva: a expectativa de inflação futura entra diretamente na inflação de hoje.\n\n(b) A IS dinâmica é x_t = E_t x_{t+1} − σ(i_t − E_t π_{t+1} − r^n). O hiato de hoje depende do hiato esperado e da diferença entre o juro real e a taxa natural r^n. Ela vem da equação de Euler do consumo. Hall mostrou que, com expectativas racionais, o consumidor suaviza o consumo ao longo do tempo, e só informações novas alteram sua trajetória. Juros reais mais altos tornam o consumo futuro mais atraente e reduzem a demanda presente.\n\n(c) Como as duas curvas são prospectivas, o banco central influencia a economia não só pela taxa atual, mas pelas expectativas sobre toda a trajetória futura. Na orientação futura, ele comunica por quanto tempo pretende manter os juros, e as taxas longas, a demanda e a inflação reagem hoje. Woodford destacou esse canal sobretudo quando os juros estão no limite inferior. Há limites. A eficácia depende da credibilidade e do compromisso, sujeitos à inconsistência temporal: quando chegar o momento, pode ser ótimo descumprir a promessa. O modelo também exagera os efeitos de promessas distantes, o chamado forward guidance puzzle. E o anúncio pode ser lido como sinal de que a economia está pior do que se pensava.",
+  "erros_comuns": [
+    "Escrever a Phillips com inflação passada no lugar da esperada.",
+    "Omitir a taxa natural na IS dinâmica.",
+    "Tratar a orientação futura como simples previsão, sem compromisso.",
+    "Ignorar a credibilidade como condição de eficácia."
+  ],
+  "tema_atual": true,
+  "data_corte": "2026-12",
+  "fonte": "inedita",
+  "lote": 1,
+  "conferido": true
+}

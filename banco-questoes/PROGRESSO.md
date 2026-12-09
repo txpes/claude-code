@@ -1,12 +1,12 @@
 # Progresso do banco de questões
 
 Última sessão: 2026-12-09
-Próximo passo: Lote 1 — Português (30), depois RLM (20); em seguida D02 a D08 e fechamento do lote.
+Próximo passo: Etapa 5 — fichas de provas reais (CVM 2024 primeiro); depois Lote 2 (600 objetivas + D09 a D16).
 
 ## Etapas
 - [x] Etapa 0 — preparação
 - [x] Etapa 1 — aplicativo
-- [ ] Lote 1 — 400 objetivas (A) + D01 a D08
+- [x] Lote 1 — 400 objetivas (A) + D01 a D08
 - [ ] Etapa 5 — fichas de provas reais
 - [ ] Lote 2 — 600 objetivas + D09 a D16
 - [ ] Lote 3 — 600 objetivas + D17 a D32
@@ -23,10 +23,11 @@ Próximo passo: Lote 1 — Português (30), depois RLM (20); em seguida D02 a D0
 | direito | 0 | 52 | 0 | 0 | 0 | 13 |
 | micro | 0 | 38 | 0 | 0 | 0 | 0 |
 | setor-publico | 0 | 26 | 0 | 0 | 0 | 0 |
-| demais matérias | 0 | 0 | 0 | 0 | 0 | 0 |
-| Discursivas | D01 | — | — | — | — | 0 |
+| portugues | 0 | 30 | 0 | 0 | 0 | 0 |
+| rlm | 0 | 20 | 0 | 0 | 0 | 0 |
+| Discursivas | D01 | D02 a D08 | — | — | — | 0 |
 
-Validador (`validar.py --calc`): 0 erros. Testes do aplicativo (`ferramentas/testar_app.py`): 31 verificações em 1280×800 e 31 em 390×844, todas aprovadas.
+Validador (`validar.py --calc --estrito`): 0 erros, 400 objetivas do lote 1 e 8 discursivas. Testes do aplicativo (`ferramentas/testar_app.py`) aprovados em 1280×800 e 390×844; teste extra com o banco real (baterias de Português, RLM, Setor Público e Direito, lista de discursivas) sem erro no console.
 
 ## Decisões tomadas
 - 2026-12-09: o projeto fica na pasta `banco-questoes/` do repositório `txpes/claude-code`, ao lado dos arquivos do artigo, que não foram tocados. O validador usa essa pasta como raiz.
@@ -58,6 +59,11 @@ Validador (`validar.py --calc`): 0 erros. Testes do aplicativo (`ferramentas/tes
 - 2026-12-09: revisão independente de Micro (MIC-0005, 0007, 0027, 0028) sem erro de gabarito. Ajustes: MIC-0027 tirou palavras absolutas dos distratores, que denunciavam a correta; MIC-0028 teve a alternativa correta e o comentário reescritos (o depositante é atraído pela taxa alta sem olhar o risco); MIC-0007 restringiu a afirmativa II à demanda linear; MIC-0005 ganhou verificação por otimização numérica.
 - 2026-12-09: Setor Público do lote 1 tem 13 questões de tributação e reforma e 13 de orçamento, LRF e arcabouço; 4 com conta (15%). LRF conferida no texto compilado do Senado, já com a LC 224/2025. LC 200/2023 conferida no texto original e na LC 211/2024, que incluiu os arts. 5º-A, 6º-A e 6º-B. Na reforma tributária, os fatos vêm da seção 7 e a base legal cita EC 132/2023 e LC 214/2025 sem artigo.
 - 2026-12-09: revisão independente de Setor Público (SPU-0007, 0022, 0024) sem erro de gabarito. Ajustes: base legal de SPU-0007; afirmativa III de SPU-0007 sem "de uma vez", que era pista; o comentário de distrator de SPU-0024 cita a ADI 2.238; alternativa errada de SPU-0022 alongada. `base_legal` passou a ser sempre lista.
+- 2026-12-09: Português usa 10 textos autorais (T001 a T010), de 140 a 200 palavras, com 3 questões cada. Revisão independente (POR-0010, 0018, 0026) sem erro de gabarito; POR-0026 trocou "os itens já contêm vírgulas" por "alguns dos quais já contêm", e POR-0010 tirou a menção ao Pix, que não está no texto; no T004, "barraca" virou "banca".
+- 2026-12-09: RLM tem 13 das 20 questões com verificação (65%). Revisão independente (RLM-0006, 0008, 0014) sem erro de gabarito; os distratores de RLM-0006 passaram a explicar o caminho do erro. RLM-0009 escreve as operações de conjuntos por extenso, porque o validador normaliza os símbolos ∪ e ∩ e acusava alternativas repetidas.
+- 2026-12-09: discursivas D02 a D08 escritas com os fatos da seção 7; D03 e D06 usam economias fictícias, para não depender de números não conferidos. Revisão independente de D06 e D08 sem erro técnico; ajustes: índice de tempo na equação da dívida e palavras-chave alternativas em D06; descrição da esterilização em D08 (redução do estoque de compromissadas) e subitem (b) mais preciso.
+- 2026-12-09: o teste do aplicativo passou a montar um banco de teste só com o exemplo do lote 0 e cópias, porque as checagens supunham um banco sem Português; com o banco real, ele falhava sem haver defeito no aplicativo.
+- 2026-12-09: fechamento do lote 1 com `validar.py --calc --estrito` sem erros; pacote em `saida/pacote-questoes.zip`.
 
 ## Pendências de conferência
 - DIR-0027 a DIR-0039 (Lei 14.133/2021): conferir artigos na redação vigente quando o Planalto ou outro texto compilado atualizado estiver acessível.

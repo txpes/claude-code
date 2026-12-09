@@ -1,0 +1,70 @@
+{
+  "id": "D05",
+  "materia": "macro",
+  "formato": "subitens",
+  "enunciado": "Em 2026, a Instituição Fiscal Independente alertou que o próximo mandato presidencial enfrentará decisões fiscais difíceis. Analistas discutem se o país corre risco de dominância fiscal. Com base nesse contexto:\n\n(a) explique o conceito de dominância fiscal;\n\n(b) indique sinais que sugerem a aproximação de um regime de dominância fiscal;\n\n(c) explique as consequências da dominância fiscal para a eficácia da política monetária;\n\n(d) relacione o tema ao regime fiscal instituído pela LC 200/2023.",
+  "tabela": [],
+  "linhas_max": 30,
+  "pontos": 20,
+  "espelho": [
+    {
+      "item": "a",
+      "descricao": "Conceito: política fiscal não ajusta o primário à dívida, e a política monetária passa a ser subordinada à solvência do governo (Sargent e Wallace); preços ou inflação acabam ajustando a restrição orçamentária",
+      "pontos": 5.0,
+      "palavras_chave": [
+        "dominância fiscal",
+        "solvência",
+        "Sargent e Wallace"
+      ],
+      "parcial": "proporcional"
+    },
+    {
+      "item": "b",
+      "descricao": "Sinais, 1,25 cada, até quatro: dívida crescente com r maior que g; prêmio de risco e inclinação da curva em alta; depreciação cambial mesmo com alta de juros; expectativas desancoradas; encurtamento da dívida ou mais pós-fixados",
+      "pontos": 5.0,
+      "palavras_chave": [
+        "prêmio de risco",
+        "r maior que g",
+        "câmbio",
+        "expectativas",
+        "prazo da dívida"
+      ],
+      "parcial": "por_elemento"
+    },
+    {
+      "item": "c",
+      "descricao": "Consequências: alta de juros eleva o custo da dívida, aumenta o risco de default e deprecia o câmbio, podendo elevar a inflação; o canal tradicional perde eficácia",
+      "pontos": 5.0,
+      "palavras_chave": [
+        "custo da dívida",
+        "depreciação",
+        "perde eficácia"
+      ],
+      "parcial": "proporcional"
+    },
+    {
+      "item": "d",
+      "descricao": "LC 200/2023: metas de primário compatíveis com a estabilização da DBGG, limite de crescimento da despesa (70% ou 50% da receita, entre 0,6% e 2,5%), gatilhos; credibilidade do arcabouço afasta a dominância",
+      "pontos": 5.0,
+      "palavras_chave": [
+        "LC 200/2023",
+        "meta de primário",
+        "limite de despesa",
+        "credibilidade"
+      ],
+      "parcial": "proporcional"
+    }
+  ],
+  "resposta_modelo": "(a) Há dominância fiscal quando a política fiscal não ajusta o resultado primário para garantir a sustentabilidade da dívida, e a política monetária passa a ficar subordinada à solvência do governo. Na formulação de Sargent e Wallace, se o fiscal não se ajusta, a restrição orçamentária acaba sendo satisfeita por senhoriagem ou por inflação, e o banco central perde a capacidade de controlá-la.\n\n(b) Entre os sinais estão: dívida bruta crescente com juro real acima do crescimento (r maior que g) e primário insuficiente; prêmio de risco e inclinação da curva de juros em alta; depreciação do câmbio mesmo quando os juros sobem; expectativas de inflação desancoradas apesar do aperto monetário; e dificuldade de alongar a dívida, com mais títulos curtos ou pós-fixados.\n\n(c) No regime normal, a alta de juros reduz a demanda e aprecia o câmbio. Sob dominância fiscal, juros mais altos elevam o custo da dívida e o risco de insolvência. Os investidores exigem prêmio maior e retiram recursos, o câmbio se deprecia e a inflação pode subir. A política monetária perde eficácia e, no limite, torna-se contraproducente. Por isso a desinflação depende do ajuste fiscal.\n\n(d) A LC 200/2023 instituiu o regime fiscal sustentável. A LDO fixa metas de resultado primário compatíveis com a estabilização da relação entre a Dívida Bruta do Governo Geral e o PIB. As despesas primárias crescem, em termos reais, 70% do crescimento da receita, ou 50% se a meta for descumprida, entre 0,6% e 2,5% ao ano. O descumprimento aciona vedações. Um arcabouço crível ancora as expectativas sobre a dívida e afasta a dominância fiscal; se for desacreditado, o risco aumenta.",
+  "erros_comuns": [
+    "Definir dominância fiscal como simples déficit elevado.",
+    "Listar sinais sem explicar o mecanismo.",
+    "Afirmar que juros altos sempre reduzem a inflação, ignorando o canal do risco.",
+    "Descrever o arcabouço com parâmetros errados."
+  ],
+  "tema_atual": true,
+  "data_corte": "2026-12",
+  "fonte": "inedita",
+  "lote": 1,
+  "conferido": true
+}

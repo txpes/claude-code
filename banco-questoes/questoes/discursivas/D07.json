@@ -1,0 +1,90 @@
+{
+  "id": "D07",
+  "materia": "macro",
+  "formato": "subitens",
+  "enunciado": "Desde 2025, os Estados Unidos aplicam tarifas sobre produtos brasileiros, e choques geopolíticos têm afetado o preço internacional do petróleo. Considere uma economia aberta, com câmbio flutuante, regime de metas de inflação e mobilidade de capitais. Com base nesse contexto:\n\n(a) explique os efeitos de uma tarifa sobre as exportações do país no balanço de pagamentos e na taxa de câmbio;\n\n(b) explique como uma alta do petróleo afeta a inflação, distinguindo efeitos primários e secundários;\n\n(c) explique como o banco central deve reagir a um choque de oferta sob o regime de metas.",
+  "tabela": [],
+  "linhas_max": 30,
+  "pontos": 20,
+  "espelho": [
+    {
+      "item": "a1",
+      "descricao": "Tarifa reduz exportações e piora o saldo comercial e as transações correntes",
+      "pontos": 3.0,
+      "palavras_chave": [
+        "exportações",
+        "transações correntes",
+        "saldo comercial"
+      ],
+      "parcial": "proporcional"
+    },
+    {
+      "item": "a2",
+      "descricao": "Câmbio flutuante deprecia e funciona como amortecedor, realocando a demanda; pode haver efeito sobre prêmio de risco e conta financeira",
+      "pontos": 3.0,
+      "palavras_chave": [
+        "depreciação",
+        "amortecedor",
+        "conta financeira"
+      ],
+      "parcial": "proporcional"
+    },
+    {
+      "item": "b1",
+      "descricao": "Efeito primário: alta direta dos combustíveis e custos de energia e transporte",
+      "pontos": 3.0,
+      "palavras_chave": [
+        "efeito primário",
+        "combustíveis",
+        "custos"
+      ],
+      "parcial": "proporcional"
+    },
+    {
+      "item": "b2",
+      "descricao": "Efeitos secundários: repasse a outros preços, indexação, salários e expectativas; repasse cambial se houver depreciação",
+      "pontos": 3.0,
+      "palavras_chave": [
+        "efeitos secundários",
+        "repasse",
+        "expectativas"
+      ],
+      "parcial": "proporcional"
+    },
+    {
+      "item": "c1",
+      "descricao": "Choque de oferta gera trade-off: inflação sobe e atividade cai; o BC não deve reagir ao efeito primário de forma mecânica",
+      "pontos": 4.0,
+      "palavras_chave": [
+        "choque de oferta",
+        "trade-off",
+        "efeito primário"
+      ],
+      "parcial": "proporcional"
+    },
+    {
+      "item": "c2",
+      "descricao": "Reagir para conter efeitos secundários e desancoragem das expectativas, considerando o horizonte relevante e a persistência do choque",
+      "pontos": 4.0,
+      "palavras_chave": [
+        "efeitos secundários",
+        "ancoragem",
+        "horizonte relevante",
+        "persistência"
+      ],
+      "parcial": "proporcional"
+    }
+  ],
+  "resposta_modelo": "(a) A tarifa encarece os produtos do país no mercado americano e reduz as exportações. O saldo comercial e as transações correntes pioram. Com câmbio flutuante, a menor entrada de dólares deprecia a moeda doméstica, o que torna as exportações para outros destinos mais competitivas e encarece as importações. O câmbio funciona como amortecedor: redistribui o ajuste por toda a economia em vez de concentrá-lo na atividade. Se o choque elevar a percepção de risco, a conta financeira também pode registrar saída de capitais, reforçando a depreciação.\n\n(b) A alta do petróleo tem efeito primário direto sobre os preços de combustíveis, energia e transporte, que entram no índice de preços. Os efeitos secundários surgem quando esses custos se espalham para outros bens e serviços, quando contratos indexados repassam a inflação passada, quando os salários são reajustados para recompor perdas e quando as expectativas sobem. Se o choque vier junto com depreciação cambial, há também repasse do câmbio para os bens comercializáveis.\n\n(c) O choque de oferta cria um trade-off: eleva a inflação e reduz a atividade ao mesmo tempo. Reagir com força ao efeito primário, que é uma mudança de preço relativo e tende a se dissipar, aprofundaria a perda de produto sem ganho duradouro. No regime de metas, o banco central olha a inflação projetada no horizonte relevante. Por isso deve reagir na medida necessária para conter os efeitos secundários e evitar a desancoragem das expectativas. A resposta é mais forte quando o choque é persistente, quando as expectativas já estão acima da meta ou quando a inflação está disseminada. Com expectativas ancoradas e choque temporário, pode acomodar o efeito primário.",
+  "erros_comuns": [
+    "Dizer que o câmbio flutuante aprecia com a queda das exportações.",
+    "Confundir efeitos primários e secundários.",
+    "Defender reação mecânica ao choque, ignorando o trade-off.",
+    "Esquecer o papel das expectativas."
+  ],
+  "tema_atual": true,
+  "data_corte": "2026-12",
+  "fonte": "inedita",
+  "lote": 1,
+  "conferido": true
+}

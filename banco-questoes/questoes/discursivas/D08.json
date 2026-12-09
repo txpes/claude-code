@@ -1,0 +1,79 @@
+{
+  "id": "D08",
+  "materia": "macro",
+  "formato": "subitens",
+  "enunciado": "Em economias com câmbio flutuante, bancos centrais intervêm no mercado de câmbio em situações específicas. Os instrumentos usuais incluem swaps cambiais, leilões de linha e vendas de reservas no mercado à vista. Com base nesse tema:\n\n(a) explique como funcionam os swaps cambiais e qual demanda eles atendem;\n\n(b) explique os leilões de linha e a necessidade que atendem;\n\n(c) explique o efeito da venda de reservas no mercado à vista sobre a liquidez em reais e o papel da esterilização;\n\n(d) discuta em que situações a intervenção se justifica sob câmbio flutuante.",
+  "tabela": [],
+  "linhas_max": 30,
+  "pontos": 20,
+  "espelho": [
+    {
+      "item": "a",
+      "descricao": "Swap cambial: contrato liquidado em reais que troca a variação cambial por taxa de juros; oferta proteção (hedge) sem afetar a liquidez em reais nem o estoque de reservas, aliviando indiretamente a pressão no mercado à vista",
+      "pontos": 4.0,
+      "palavras_chave": [
+        "swap cambial",
+        "hedge",
+        "liquidado em reais",
+        "sem usar reservas"
+      ],
+      "parcial": "proporcional"
+    },
+    {
+      "item": "b",
+      "descricao": "Leilão de linha: venda de dólares com compromisso de recompra; fornece liquidez temporária em moeda estrangeira sem perda definitiva de reservas",
+      "pontos": 4.0,
+      "palavras_chave": [
+        "compromisso de recompra",
+        "liquidez em dólar",
+        "temporária"
+      ],
+      "parcial": "proporcional"
+    },
+    {
+      "item": "c1",
+      "descricao": "Venda à vista reduz as reservas e retira reais de circulação (contrai a base monetária)",
+      "pontos": 3.0,
+      "palavras_chave": [
+        "reservas",
+        "base monetária",
+        "liquidez"
+      ],
+      "parcial": "proporcional"
+    },
+    {
+      "item": "c2",
+      "descricao": "Esterilização: redução do estoque de compromissadas (ou de depósitos voluntários remunerados) neutraliza o efeito sobre a liquidez para manter a Selic na meta",
+      "pontos": 3.0,
+      "palavras_chave": [
+        "esterilização",
+        "compromissadas",
+        "Selic"
+      ],
+      "parcial": "proporcional"
+    },
+    {
+      "item": "d",
+      "descricao": "Justifica-se em disfuncionalidade, volatilidade excessiva, falta de liquidez ou de hedge; não para defender um nível de câmbio; câmbio continua sendo a primeira linha de ajuste",
+      "pontos": 6.0,
+      "palavras_chave": [
+        "disfuncionalidade",
+        "volatilidade excessiva",
+        "não defende nível",
+        "câmbio flutuante"
+      ],
+      "parcial": "proporcional"
+    }
+  ],
+  "resposta_modelo": "(a) O swap cambial é um contrato liquidado em reais no qual o banco central, ao vender o swap, paga ao comprador a variação do dólar mais um cupom e recebe uma taxa de juros em reais. Na prática, oferece proteção contra a depreciação. Atende à demanda por hedge de empresas e investidores com passivos em moeda estrangeira, sem usar reservas e sem afetar diretamente o mercado à vista ou a liquidez em reais.\n\n(b) No leilão de linha, o banco central vende dólares das reservas com compromisso de recompra em data futura. Fornece liquidez temporária em moeda estrangeira quando há escassez de financiamento externo. Como os dólares retornam, não há perda definitiva de reservas.\n\n(c) Na venda de reservas à vista, o banco central entrega dólares e recebe reais. As reservas caem e a base monetária se contrai, o que pressionaria a taxa de juros de curto prazo para cima. Para manter a Selic na meta, o banco central esteriliza a operação: reduz o estoque de operações compromissadas (ou de depósitos voluntários remunerados), devolvendo ao sistema os reais retirados. Assim, a intervenção afeta o câmbio sem mudar a política monetária.\n\n(d) Sob câmbio flutuante, a taxa de câmbio é a primeira linha de ajuste a choques, e a intervenção não deve defender um nível específico. Ela se justifica quando o mercado está disfuncional: volatilidade excessiva, falta de liquidez ou de hedge, movimentos desordenados que ameacem a estabilidade financeira ou a ancoragem das expectativas de inflação. O instrumento deve corresponder ao problema: swaps para a demanda por hedge, linhas para a falta de dólares, vendas à vista para pressões mais persistentes. Reservas elevadas aumentam a capacidade de atuar, mas têm custo de carregamento.",
+  "erros_comuns": [
+    "Dizer que o swap consome reservas.",
+    "Confundir leilão de linha com venda definitiva.",
+    "Esquecer a esterilização e o efeito sobre a liquidez.",
+    "Defender intervenção para fixar o nível do câmbio."
+  ],
+  "tema_atual": false,
+  "fonte": "inedita",
+  "lote": 1,
+  "conferido": true
+}
