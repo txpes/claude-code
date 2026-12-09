@@ -1,0 +1,618 @@
+[
+  {
+    "id": "RLM-0001",
+    "materia": "rlm",
+    "topico": "logica-proposicional",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 1,
+    "enunciado": "Considere a afirmação “Todo auditor é rigoroso”.\n\nA negação lógica dessa afirmação é",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "Algum auditor não é rigoroso.",
+      "B": "Nenhum auditor é rigoroso.",
+      "C": "Todo auditor não é rigoroso.",
+      "D": "Algum auditor é rigoroso.",
+      "E": "Todo rigoroso é auditor."
+    },
+    "gabarito": "A",
+    "comentario": "A negação de “Todo A é B” é “Algum A não é B”: basta um auditor não rigoroso para tornar a afirmação falsa.",
+    "distratores": {
+      "B": "É a contrária, que pode ser falsa junto com a original.",
+      "C": "Equivale a “Nenhum auditor é rigoroso”.",
+      "D": "É compatível com a afirmação original.",
+      "E": "É a recíproca, que não nega a original."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "RLM-0002",
+    "materia": "rlm",
+    "topico": "logica-proposicional",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 2,
+    "enunciado": "Considere a proposição “Se a inflação sobe, então os juros sobem”.\n\nUma proposição logicamente equivalente a ela é",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "Se os juros não sobem, então a inflação não sobe.",
+      "B": "Se a inflação não sobe, então os juros não sobem.",
+      "C": "Se os juros sobem, então a inflação sobe.",
+      "D": "A inflação sobe e os juros não sobem.",
+      "E": "A inflação sobe ou os juros não sobem."
+    },
+    "gabarito": "A",
+    "comentario": "A contrapositiva de p → q é ~q → ~p, que é equivalente à condicional original.",
+    "distratores": {
+      "B": "É a inversa, que não é equivalente.",
+      "C": "É a recíproca, que não é equivalente.",
+      "D": "É a negação da proposição.",
+      "E": "Equivale a q → p, a recíproca."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "RLM-0003",
+    "materia": "rlm",
+    "topico": "logica-proposicional",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 1,
+    "enunciado": "Considere a proposição “O relatório foi entregue e a auditoria foi concluída”.\n\nA negação lógica dessa proposição é",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "O relatório não foi entregue e a auditoria não foi concluída.",
+      "B": "O relatório não foi entregue se, e somente se, a auditoria não foi concluída.",
+      "C": "Se o relatório foi entregue, então a auditoria foi concluída.",
+      "D": "O relatório foi entregue ou a auditoria foi concluída.",
+      "E": "O relatório não foi entregue ou a auditoria não foi concluída."
+    },
+    "gabarito": "E",
+    "comentario": "Pela lei de De Morgan, ~(p ∧ q) equivale a ~p ∨ ~q.",
+    "distratores": {
+      "A": "Negou as duas partes, mas manteve a conjunção.",
+      "B": "A bicondicional não é a negação.",
+      "C": "Não é a negação da conjunção.",
+      "D": "Não nega as partes."
+    },
+    "verificacao": "from itertools import product\nfor p,q in product([True,False],repeat=2):\n    assert (not (p and q)) == ((not p) or (not q))\nassert any((not (p and q)) != ((not p) and (not q)) for p,q in product([True,False],repeat=2))",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "RLM-0004",
+    "materia": "rlm",
+    "topico": "logica-proposicional",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 2,
+    "enunciado": "Considere a proposição “Se o banco cumpre a meta, então os gerentes recebem bônus”.\n\nA negação lógica dessa proposição é",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "Se o banco não cumpre a meta, então os gerentes não recebem bônus.",
+      "B": "O banco não cumpre a meta e os gerentes recebem bônus.",
+      "C": "Se os gerentes não recebem bônus, então o banco não cumpre a meta.",
+      "D": "O banco não cumpre a meta ou os gerentes recebem bônus.",
+      "E": "O banco cumpre a meta e os gerentes não recebem bônus."
+    },
+    "gabarito": "E",
+    "comentario": "A condicional p → q só é falsa quando p é verdadeira e q é falsa. Por isso, sua negação é p ∧ ~q.",
+    "distratores": {
+      "A": "É a inversa, e não a negação.",
+      "B": "É compatível com a condicional verdadeira.",
+      "C": "É a contrapositiva, equivalente à original.",
+      "D": "É equivalente à própria condicional."
+    },
+    "verificacao": "from itertools import product\nfor p,q in product([True,False],repeat=2):\n    assert (not ((not p) or q)) == (p and not q)",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "RLM-0005",
+    "materia": "rlm",
+    "topico": "argumentacao",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 2,
+    "enunciado": "Assinale a opção que apresenta um argumento válido.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "Todos os economistas são analistas. Alguns analistas são auditores. Logo, alguns economistas são auditores.",
+      "B": "Se chove, a rua fica molhada. A rua está molhada. Logo, choveu.",
+      "C": "Nenhum analista é diretor. Alguns diretores são economistas. Logo, nenhum economista é analista.",
+      "D": "Todos os auditores são servidores. Alguns contadores são auditores. Logo, alguns contadores são servidores.",
+      "E": "Todos os servidores são concursados. Paulo é concursado. Logo, Paulo é servidor."
+    },
+    "gabarito": "D",
+    "comentario": "Se alguns contadores são auditores e todo auditor é servidor, esses contadores são servidores. A conclusão decorre necessariamente das premissas.",
+    "distratores": {
+      "A": "Os analistas auditores podem não ser economistas.",
+      "B": "Afirma o consequente, falácia formal.",
+      "C": "Os economistas que não são diretores podem ser analistas.",
+      "E": "Pode haver concursados que não sejam servidores."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "RLM-0006",
+    "materia": "rlm",
+    "topico": "argumentacao",
+    "prioridade": "A",
+    "formato": "caso",
+    "dificuldade": 3,
+    "enunciado": "Três analistas fizeram as seguintes declarações:\n\nAna: “Bruno mente.”\nBruno: “Carla mente.”\nCarla: “Ana e Bruno mentem.”\n\nCada um deles ou sempre diz a verdade ou sempre mente.\n\nÉ correto concluir que",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "apenas Ana diz a verdade.",
+      "B": "apenas Bruno diz a verdade.",
+      "C": "apenas Carla diz a verdade.",
+      "D": "Ana e Carla dizem a verdade.",
+      "E": "os três mentem."
+    },
+    "gabarito": "B",
+    "comentario": "Se Carla dissesse a verdade, Ana mentiria, e então Bruno diria a verdade, contradizendo Carla. Logo, Carla mente, e Bruno, que afirma isso, diz a verdade. Ana, que diz que Bruno mente, mente. A fala de Carla é de fato falsa, pois Bruno não mente.",
+    "distratores": {
+      "A": "Se Ana dissesse a verdade, Bruno mentiria e Carla diria a verdade.",
+      "C": "A hipótese leva a contradição.",
+      "D": "Ana e Carla não podem ser ambas verdadeiras.",
+      "E": "Se todos mentissem, a fala de Carla seria verdadeira."
+    },
+    "verificacao": "from itertools import product\nsol=[]\nfor a,b,c in product([True,False],repeat=3):\n    if a==(not b) and b==(not c) and c==((not a) and (not b)):\n        sol.append((a,b,c))\nassert sol==[(False,True,False)]",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "RLM-0007",
+    "materia": "rlm",
+    "topico": "conjuntos",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 1,
+    "enunciado": "Em uma unidade com 100 servidores, 60 dominam planilhas eletrônicas, 45 dominam uma linguagem de programação e 20 dominam as duas ferramentas.\n\nO número de servidores que não dominam nenhuma das duas ferramentas é",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "15.",
+      "B": "0.",
+      "C": "35.",
+      "D": "25.",
+      "E": "5."
+    },
+    "gabarito": "A",
+    "comentario": "Dominam pelo menos uma: 60 + 45 − 20 = 85. Nenhuma: 100 − 85 = 15.",
+    "distratores": {
+      "B": "Somou 60 + 45 e concluiu que todos dominam alguma ferramenta.",
+      "C": "Somou apenas quem domina só uma ferramenta, 40 + 25 = 65, e subtraiu de 100.",
+      "D": "Informou quem domina só a linguagem de programação (45 − 20).",
+      "E": "Subtraiu 60 e 45 de 100 e tomou o resultado em módulo."
+    },
+    "verificacao": "assert 100-(60+45-20)==15\nassert 100-((60-20)+(45-20))==35",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "RLM-0008",
+    "materia": "rlm",
+    "topico": "conjuntos",
+    "prioridade": "A",
+    "formato": "caso",
+    "dificuldade": 3,
+    "enunciado": "Em uma pesquisa com 100 clientes de um banco, 40 usam cartão de crédito, 35 usam cheque especial e 30 usam crédito consignado. Usam cartão e cheque especial 12; cartão e consignado 10; cheque especial e consignado 8; e os três produtos 5.\n\nO número de clientes que usam exatamente um dos três produtos é",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "80.",
+      "B": "75.",
+      "C": "45.",
+      "D": "20.",
+      "E": "60."
+    },
+    "gabarito": "E",
+    "comentario": "Só cartão: 40 − 12 − 10 + 5 = 23. Só cheque: 35 − 12 − 8 + 5 = 20. Só consignado: 30 − 10 − 8 + 5 = 17. Total: 23 + 20 + 17 = 60.",
+    "distratores": {
+      "A": "Informou quem usa pelo menos um produto.",
+      "B": "Somou os conjuntos e subtraiu só as interseções duplas: 105 − 30.",
+      "C": "Subtraiu as interseções duplas sem somar de volta os que usam os três.",
+      "D": "Informou quem não usa nenhum produto."
+    },
+    "verificacao": "a,b,c,ab,ac,bc,abc=40,35,30,12,10,8,5\nuni=a+b+c-ab-ac-bc+abc\nassert uni==80 and 100-uni==20\nexato1=(a-ab-ac+abc)+(b-ab-bc+abc)+(c-ac-bc+abc)\nassert exato1==60\nassert (a-ab-ac)+(b-ab-bc)+(c-ac-bc)==45\nassert a+b+c-(ab+ac+bc)==75",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "RLM-0009",
+    "materia": "rlm",
+    "topico": "conjuntos",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 2,
+    "enunciado": "Sejam A e B conjuntos não vazios, com A ⊂ B e A ≠ B.\n\nAssinale a afirmativa correta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "A união de A e B é igual a A.",
+      "B": "A diferença A − B é igual a A.",
+      "C": "A diferença B − A é o conjunto vazio.",
+      "D": "A interseção de A e B é igual a A.",
+      "E": "A interseção de A e B é igual a B."
+    },
+    "gabarito": "D",
+    "comentario": "Se todo elemento de A está em B, os elementos comuns aos dois são exatamente os de A: A ∩ B = A. A união é B, e A − B é vazio.",
+    "distratores": {
+      "A": "A união é B.",
+      "B": "A − B é vazio.",
+      "C": "Como A ≠ B, há elementos de B fora de A.",
+      "E": "A interseção é A, menor que B."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "RLM-0010",
+    "materia": "rlm",
+    "topico": "contagem",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 2,
+    "enunciado": "De um grupo de 8 auditores, será formada uma comissão de 3 membros, sendo um deles o presidente e os outros dois membros sem distinção de função.\n\nO número de comissões diferentes que podem ser formadas é",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "56.",
+      "B": "336.",
+      "C": "168.",
+      "D": "112.",
+      "E": "24."
+    },
+    "gabarito": "C",
+    "comentario": "Escolhe-se o presidente (8 modos) e, entre os 7 restantes, os dois membros sem distinção: C(7,2) = 21. Total: 8 × 21 = 168.",
+    "distratores": {
+      "A": "Ignorou a função de presidente: C(8,3).",
+      "B": "Tratou os três cargos como distintos: 8 × 7 × 6.",
+      "D": "Usou C(8,2) multiplicado por 4.",
+      "E": "Calculou 4!, sem relação com o problema."
+    },
+    "verificacao": "from math import comb,perm\nassert 8*comb(7,2)==168 and comb(8,3)==56 and perm(8,3)==336 and comb(8,2)*4==112",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "RLM-0011",
+    "materia": "rlm",
+    "topico": "contagem",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 2,
+    "enunciado": "Considere os anagramas da palavra BANCO.\n\nO número de anagramas em que as letras B e A aparecem juntas, em qualquer ordem, é",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "24.",
+      "B": "120.",
+      "C": "48.",
+      "D": "96.",
+      "E": "12."
+    },
+    "gabarito": "C",
+    "comentario": "Tratando B e A como um bloco, há 4 elementos para permutar: 4! = 24. O bloco pode ser BA ou AB: 2 × 24 = 48.",
+    "distratores": {
+      "A": "Esqueceu as duas ordens do bloco.",
+      "B": "Calculou todos os anagramas, 5!.",
+      "D": "Multiplicou 48 por 2 mais uma vez.",
+      "E": "Usou 3! × 2."
+    },
+    "verificacao": "from itertools import permutations\nn=sum(1 for p in permutations('BANCO') if abs(p.index('B')-p.index('A'))==1)\nassert n==48",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "RLM-0012",
+    "materia": "rlm",
+    "topico": "contagem",
+    "prioridade": "A",
+    "formato": "caso",
+    "dificuldade": 2,
+    "enunciado": "Um sistema exige senhas de 4 algarismos, escolhidos entre 0 e 9, todos distintos, e a senha não pode começar com 0.\n\nO número de senhas possíveis é",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "5.040.",
+      "B": "3.024.",
+      "C": "9.000.",
+      "D": "4.536.",
+      "E": "6.561."
+    },
+    "gabarito": "D",
+    "comentario": "Primeiro algarismo: 9 opções (1 a 9). Os demais, distintos: 9, 8 e 7 opções. Total: 9 × 9 × 8 × 7 = 4.536.",
+    "distratores": {
+      "A": "Ignorou a restrição do zero: 10 × 9 × 8 × 7.",
+      "B": "Excluiu o zero de todas as posições: 9 × 8 × 7 × 6.",
+      "C": "Ignorou a exigência de algarismos distintos.",
+      "E": "Usou 9⁴."
+    },
+    "verificacao": "from itertools import permutations\nn=sum(1 for p in permutations(range(10),4) if p[0]!=0)\nassert n==4536 and 10*9*8*7==5040 and 9*8*7*6==3024 and 9**4==6561",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "RLM-0013",
+    "materia": "rlm",
+    "topico": "probabilidade",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 2,
+    "enunciado": "Uma urna contém 5 bolas brancas e 3 pretas. Retiram-se 2 bolas ao acaso, sem reposição.\n\nA probabilidade de as duas bolas serem da mesma cor é",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "15/28.",
+      "B": "13/28.",
+      "C": "17/32.",
+      "D": "5/14.",
+      "E": "3/28."
+    },
+    "gabarito": "B",
+    "comentario": "Pares possíveis: C(8,2) = 28. Duas brancas: C(5,2) = 10. Duas pretas: C(3,2) = 3. Probabilidade: (10 + 3) / 28 = 13/28.",
+    "distratores": {
+      "A": "Calculou a probabilidade de cores diferentes.",
+      "C": "Supôs retirada com reposição: (25 + 9) / 64.",
+      "D": "Considerou só as duas brancas.",
+      "E": "Considerou só as duas pretas."
+    },
+    "verificacao": "from fractions import Fraction as F\nfrom math import comb\nassert F(comb(5,2)+comb(3,2),comb(8,2))==F(13,28)\nassert F(25+9,64)==F(17,32) and F(15,28)==F(5*3,28)",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "RLM-0014",
+    "materia": "rlm",
+    "topico": "probabilidade",
+    "prioridade": "A",
+    "formato": "caso",
+    "dificuldade": 3,
+    "enunciado": "Em uma carteira de crédito, 30% dos clientes são classificados como de baixo risco. A taxa de inadimplência é de 2% entre os clientes de baixo risco e de 10% entre os demais. Um cliente é sorteado ao acaso e está inadimplente.\n\nA probabilidade de ele ser de baixo risco é de, aproximadamente,",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "7,9%.",
+      "B": "30,0%.",
+      "C": "2,0%.",
+      "D": "0,6%.",
+      "E": "92,1%."
+    },
+    "gabarito": "A",
+    "comentario": "P(inadimplente) = 0,30 × 0,02 + 0,70 × 0,10 = 0,006 + 0,070 = 0,076. Pelo teorema de Bayes, P(baixo risco | inadimplente) = 0,006 / 0,076 ≈ 7,9%.",
+    "distratores": {
+      "B": "Informou a proporção de clientes de baixo risco.",
+      "C": "Informou a inadimplência dos clientes de baixo risco.",
+      "D": "Informou a probabilidade conjunta, sem condicionar.",
+      "E": "Calculou a probabilidade de ser dos demais clientes."
+    },
+    "verificacao": "p=0.3*0.02/(0.3*0.02+0.7*0.1)\nassert round(p*100,1)==7.9 and round((1-p)*100,1)==92.1",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "RLM-0015",
+    "materia": "rlm",
+    "topico": "probabilidade",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 2,
+    "enunciado": "Dois auditores revisam, de forma independente, o mesmo processo. A probabilidade de o primeiro encontrar um erro existente é de 40%, e a de o segundo encontrá-lo é de 50%.\n\nA probabilidade de pelo menos um deles encontrar o erro é de",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "90%.",
+      "B": "20%.",
+      "C": "30%.",
+      "D": "45%.",
+      "E": "70%."
+    },
+    "gabarito": "E",
+    "comentario": "P(nenhum encontra) = 0,6 × 0,5 = 0,3. P(pelo menos um) = 1 − 0,3 = 0,7 = 70%.",
+    "distratores": {
+      "A": "Somou as probabilidades sem descontar a interseção.",
+      "B": "Calculou a probabilidade de os dois encontrarem.",
+      "C": "Calculou a probabilidade de nenhum encontrar.",
+      "D": "Fez a média das probabilidades."
+    },
+    "verificacao": "assert abs((1-0.6*0.5)-0.7)<1e-12 and abs(0.4*0.5-0.2)<1e-12",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "RLM-0016",
+    "materia": "rlm",
+    "topico": "sequencias",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 1,
+    "enunciado": "A sequência 3, 7, 11, 15, … é uma progressão aritmética.\n\nO 50º termo dessa sequência é",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "203.",
+      "B": "199.",
+      "C": "200.",
+      "D": "196.",
+      "E": "150."
+    },
+    "gabarito": "B",
+    "comentario": "Razão 4. a₅₀ = a₁ + 49r = 3 + 49 × 4 = 199.",
+    "distratores": {
+      "A": "Usou 50 razões em vez de 49.",
+      "C": "Multiplicou 50 por 4.",
+      "D": "Multiplicou 49 pela razão sem somar o primeiro termo.",
+      "E": "Multiplicou 50 por 3."
+    },
+    "verificacao": "assert 3+49*4==199 and 3+50*4==203 and 50*4==200",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "RLM-0017",
+    "materia": "rlm",
+    "topico": "sequencias",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 3,
+    "enunciado": "Considere a sequência 2, 6, 12, 20, 30, …, em que cada termo segue a mesma lei de formação.\n\nO 10º termo dessa sequência é",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "90.",
+      "B": "100.",
+      "C": "110.",
+      "D": "132.",
+      "E": "56."
+    },
+    "gabarito": "C",
+    "comentario": "O termo de ordem n é n(n + 1): 1 × 2, 2 × 3, 3 × 4, e assim por diante. As diferenças, 4, 6, 8, 10, confirmam o padrão. O 10º termo é 10 × 11 = 110.",
+    "distratores": {
+      "A": "Calculou o 9º termo.",
+      "B": "Usou n².",
+      "D": "Calculou o 11º termo.",
+      "E": "Calculou o 7º termo."
+    },
+    "verificacao": "s=[n*(n+1) for n in range(1,12)]\nassert s[:5]==[2,6,12,20,30] and s[9]==110 and s[8]==90 and s[10]==132 and s[6]==56",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "RLM-0018",
+    "materia": "rlm",
+    "topico": "porcentagem",
+    "prioridade": "A",
+    "formato": "caso",
+    "dificuldade": 1,
+    "enunciado": "O preço de um serviço bancário foi reajustado em 20%. Meses depois, sofreu redução de 20% sobre o novo valor.\n\nEm relação ao preço inicial, o preço final é",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "igual ao inicial.",
+      "B": "4% maior.",
+      "C": "2% menor.",
+      "D": "4% menor.",
+      "E": "40% menor."
+    },
+    "gabarito": "D",
+    "comentario": "1,20 × 0,80 = 0,96. O preço final é 4% menor que o inicial.",
+    "distratores": {
+      "A": "Supôs que os percentuais se anulam.",
+      "B": "Inverteu o sentido da variação.",
+      "C": "Errou o cálculo do produto.",
+      "E": "Somou as variações em módulo."
+    },
+    "verificacao": "assert abs(1.2*0.8-0.96)<1e-12",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "RLM-0019",
+    "materia": "rlm",
+    "topico": "porcentagem",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 1,
+    "enunciado": "O preço de um título passou de R$ 80,00 para R$ 100,00.\n\nO aumento percentual e a redução percentual necessária para o preço voltar a R$ 80,00 são, respectivamente,",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "25% e 25%.",
+      "B": "20% e 20%.",
+      "C": "25% e 20%.",
+      "D": "20% e 25%.",
+      "E": "80% e 20%."
+    },
+    "gabarito": "C",
+    "comentario": "Aumento: 20 / 80 = 25%. Redução: 20 / 100 = 20%. As bases são diferentes.",
+    "distratores": {
+      "A": "Usou a mesma base nos dois cálculos.",
+      "B": "Usou o preço final como base do aumento.",
+      "D": "Trocou as bases.",
+      "E": "Usou a razão 80 / 100 como aumento."
+    },
+    "verificacao": "assert 20/80==0.25 and 20/100==0.2",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "RLM-0020",
+    "materia": "rlm",
+    "topico": "porcentagem",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 1,
+    "enunciado": "A taxa de inadimplência de uma carteira passou de 10% para 12% ao longo de um ano.\n\nAssinale a afirmativa correta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "A inadimplência aumentou 2%.",
+      "B": "A inadimplência aumentou 2 pontos percentuais, o que corresponde a uma alta de 20%.",
+      "C": "A inadimplência aumentou 12 pontos percentuais.",
+      "D": "A inadimplência aumentou 20 pontos percentuais.",
+      "E": "A inadimplência aumentou 2 pontos percentuais, o que corresponde a uma alta de 2%."
+    },
+    "gabarito": "B",
+    "comentario": "A diferença entre taxas é de 2 pontos percentuais (12 − 10). Em termos relativos, 2 / 10 = 20%.",
+    "distratores": {
+      "A": "Confundiu pontos percentuais com variação percentual.",
+      "C": "Tomou a taxa final como variação.",
+      "D": "Tratou a variação relativa como pontos percentuais.",
+      "E": "Confundiu as duas medidas."
+    },
+    "verificacao": "assert 12-10==2 and abs((12-10)/10-0.2)<1e-12",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  }
+]
