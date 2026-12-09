@@ -1,0 +1,1753 @@
+[
+  {
+    "id": "EST-0001",
+    "materia": "estatistica",
+    "topico": "probabilidade/binomial",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 2,
+    "enunciado": "Uma instituição financeira concede cinco empréstimos independentes, cada um com probabilidade de inadimplência de 20%.\n\nA probabilidade de que exatamente dois desses empréstimos fiquem inadimplentes é de, aproximadamente,",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "4,00%.",
+      "B": "2,05%.",
+      "C": "20,48%.",
+      "D": "32,77%.",
+      "E": "40,96%."
+    },
+    "gabarito": "C",
+    "comentario": "X segue binomial com n = 5 e p = 0,2. P(X = 2) = C(5,2) × 0,2² × 0,8³ = 10 × 0,04 × 0,512 = 0,2048, ou seja, cerca de 20,48%.",
+    "distratores": {
+      "A": "Calculou só p², ignorando as combinações e os adimplentes.",
+      "B": "Esqueceu o coeficiente binomial C(5,2) = 10.",
+      "D": "Calculou a probabilidade de nenhum inadimplente.",
+      "E": "Calculou a probabilidade de exatamente um inadimplente."
+    },
+    "verificacao": "from math import comb\nassert round(comb(5,2)*0.2**2*0.8**3*100,2)==20.48\nassert round(0.2**2*0.8**3*100,2)==2.05\nassert round(0.8**5*100,2)==32.77\nassert round(comb(5,1)*0.2*0.8**4*100,2)==40.96",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "EST-0002",
+    "materia": "estatistica",
+    "topico": "probabilidade/poisson",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 2,
+    "enunciado": "O número de tentativas de fraude detectadas por hora em um sistema de pagamentos segue distribuição de Poisson com média 2. Considere e^(−2) ≈ 0,1353.\n\nA probabilidade de ocorrer pelo menos uma tentativa de fraude em uma hora é de, aproximadamente,",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "13,53%.",
+      "B": "27,06%.",
+      "C": "59,41%.",
+      "D": "86,47%.",
+      "E": "40,59%."
+    },
+    "gabarito": "D",
+    "comentario": "P(X ≥ 1) = 1 − P(X = 0) = 1 − e^(−2) ≈ 1 − 0,1353 = 0,8647, ou seja, cerca de 86,47%.",
+    "distratores": {
+      "A": "Calculou a probabilidade de nenhuma tentativa.",
+      "B": "Calculou a probabilidade de exatamente uma tentativa.",
+      "C": "Calculou a probabilidade de duas ou mais tentativas.",
+      "E": "Calculou a probabilidade de no máximo uma tentativa."
+    },
+    "verificacao": "e=0.1353\nassert round((1-e)*100,2)==86.47\nassert round(2*e*100,2)==27.06\nassert round((1-3*e)*100,2)==59.41\nassert round(3*e*100,2)==40.59",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "EST-0003",
+    "materia": "estatistica",
+    "topico": "probabilidade/bayes",
+    "prioridade": "A",
+    "formato": "caso",
+    "dificuldade": 3,
+    "enunciado": "O Banco Alfa usa um modelo de alerta de inadimplência. Na carteira, 5% dos clientes se tornam inadimplentes. O modelo emite alerta para 90% dos clientes que se tornam inadimplentes e para 10% dos que permanecem adimplentes.\n\nDado que um cliente recebeu alerta, a probabilidade de que ele se torne inadimplente é de, aproximadamente,",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "32,14%.",
+      "B": "90,00%.",
+      "C": "4,50%.",
+      "D": "14,00%.",
+      "E": "47,37%."
+    },
+    "gabarito": "A",
+    "comentario": "Pelo teorema de Bayes: P(I | alerta) = 0,9 × 0,05 ÷ (0,9 × 0,05 + 0,1 × 0,95) = 0,045 ÷ 0,140 ≈ 32,14%. A baixa prevalência faz a maioria dos alertas ser falso positivo.",
+    "distratores": {
+      "B": "Confundiu P(alerta | inadimplente) com P(inadimplente | alerta).",
+      "C": "Calculou a probabilidade conjunta de alerta e inadimplência.",
+      "D": "Calculou a probabilidade total de alerta.",
+      "E": "Ignorou a prevalência de 5%, usando 0,9 ÷ (0,9 + 0,1 × 10)."
+    },
+    "verificacao": "p=0.9*0.05/(0.9*0.05+0.1*0.95)\nassert round(p*100,2)==32.14\nassert round((0.9*0.05+0.1*0.95)*100,2)==14.0\nassert round(0.9/1.9*100,2)==47.37",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "EST-0004",
+    "materia": "estatistica",
+    "topico": "probabilidade/normal",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 1,
+    "enunciado": "O tempo de processamento de uma transação segue distribuição normal com média de 100 milissegundos e desvio-padrão de 15 milissegundos. Considere Φ(1) = 0,8413 e Φ(2) = 0,9772, em que Φ é a função de distribuição acumulada da normal padrão.\n\nA probabilidade de uma transação levar mais de 130 milissegundos é de",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "97,72%.",
+      "B": "2,28%.",
+      "C": "47,72%.",
+      "D": "4,56%.",
+      "E": "15,87%."
+    },
+    "gabarito": "B",
+    "comentario": "z = (130 − 100) ÷ 15 = 2. P(X > 130) = 1 − Φ(2) = 1 − 0,9772 = 0,0228, ou seja, 2,28%.",
+    "distratores": {
+      "A": "Calculou P(X < 130), e não P(X > 130).",
+      "C": "Calculou a probabilidade entre a média e 130.",
+      "D": "Somou as duas caudas, como em teste bilateral.",
+      "E": "Usou z = 1, dividindo a diferença por 30."
+    },
+    "verificacao": "z=(130-100)/15\nassert z==2\nassert round((1-0.9772)*100,2)==2.28\nassert round(2*(1-0.9772)*100,2)==4.56\nassert round((0.9772-0.5)*100,2)==47.72",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "EST-0005",
+    "materia": "estatistica",
+    "topico": "probabilidade/esperanca-variancia",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 2,
+    "enunciado": "As variáveis aleatórias X e Y têm variâncias Var(X) = 4 e Var(Y) = 1 e covariância Cov(X, Y) = 0,5.\n\nA variância de 2X − 3Y é igual a",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "25.",
+      "B": "31.",
+      "C": "19.",
+      "D": "22.",
+      "E": "5."
+    },
+    "gabarito": "C",
+    "comentario": "Var(aX + bY) = a² Var(X) + b² Var(Y) + 2ab Cov(X, Y). Com a = 2 e b = −3: 4 × 4 + 9 × 1 + 2 × 2 × (−3) × 0,5 = 16 + 9 − 6 = 19.",
+    "distratores": {
+      "A": "Ignorou a covariância.",
+      "B": "Somou o termo da covariância, ignorando o sinal negativo de b.",
+      "D": "Omitiu o fator 2 no termo da covariância.",
+      "E": "Não elevou os coeficientes ao quadrado."
+    },
+    "verificacao": "a,b=2,-3\nv=a*a*4+b*b*1+2*a*b*0.5\nassert v==19\nassert a*a*4+b*b*1==25\nassert a*a*4+b*b*1-a*abs(b)*0.5==22\nassert a*4+abs(b)*1-6==5",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "EST-0006",
+    "materia": "estatistica",
+    "topico": "probabilidade/independencia",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 1,
+    "enunciado": "Sejam A e B eventos com probabilidades positivas. Assinale a afirmativa correta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "Se A e B são mutuamente exclusivos, então são também independentes.",
+      "B": "Se A e B são independentes, então P(A ∩ B) = P(A) + P(B).",
+      "C": "Se A e B são independentes, então P(A | B) = P(A).",
+      "D": "Se A e B são mutuamente exclusivos, então P(A ∪ B) = P(A) × P(B).",
+      "E": "Se P(A | B) = P(B | A), então A e B são sempre independentes."
+    },
+    "gabarito": "C",
+    "comentario": "Independência significa que a ocorrência de B não altera a probabilidade de A: P(A | B) = P(A), o que equivale a P(A ∩ B) = P(A) × P(B).",
+    "distratores": {
+      "A": "Eventos exclusivos com probabilidade positiva são dependentes: se um ocorre, o outro não ocorre.",
+      "B": "Para eventos independentes, a interseção é o produto, e não a soma.",
+      "D": "Para eventos exclusivos, a união é a soma das probabilidades.",
+      "E": "A igualdade vale sempre que P(A) = P(B), sem implicar independência."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "EST-0007",
+    "materia": "estatistica",
+    "topico": "probabilidade/distribuicoes-amostrais",
+    "prioridade": "A",
+    "formato": "incorreta",
+    "dificuldade": 2,
+    "enunciado": "Sobre as distribuições t de Student, qui-quadrado e F, assinale a afirmativa incorreta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "A distribuição t é simétrica em torno de zero e tem caudas mais pesadas que a normal padrão.",
+      "B": "À medida que os graus de liberdade aumentam, a distribuição t se aproxima da normal padrão.",
+      "C": "A soma dos quadrados de k normais padrão independentes segue qui-quadrado com k graus de liberdade.",
+      "D": "A razão entre duas qui-quadrado independentes, divididas por seus graus de liberdade, segue distribuição F.",
+      "E": "A distribuição qui-quadrado é simétrica e pode assumir valores negativos, como a normal."
+    },
+    "gabarito": "E",
+    "comentario": "A qui-quadrado é soma de quadrados: só assume valores não negativos e é assimétrica à direita, sobretudo com poucos graus de liberdade.",
+    "distratores": {
+      "A": "Correta: as caudas da t são mais pesadas.",
+      "B": "Correta: a t converge para a normal padrão.",
+      "C": "Correta: é a definição da qui-quadrado.",
+      "D": "Correta: é a definição da distribuição F."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "EST-0008",
+    "materia": "estatistica",
+    "topico": "probabilidade/teorema-central-limite",
+    "prioridade": "A",
+    "formato": "afirmativas",
+    "dificuldade": 2,
+    "enunciado": "Analise as afirmativas a seguir, sobre o teorema central do limite.\n\nEstá correto o que se afirma em",
+    "afirmativas": [
+      "Para amostras grandes, a média amostral tem distribuição aproximadamente normal, mesmo que a população não seja normal.",
+      "O desvio-padrão da média amostral é o desvio-padrão populacional dividido pela raiz quadrada do tamanho da amostra.",
+      "O teorema exige que a população tenha distribuição normal."
+    ],
+    "alternativas": {
+      "A": "I, apenas.",
+      "B": "II, apenas.",
+      "C": "I e II, apenas.",
+      "D": "II e III, apenas.",
+      "E": "I, II e III."
+    },
+    "gabarito": "C",
+    "comentario": "I e II estão corretas. III é falsa: o teorema vale para populações com variância finita, qualquer que seja a distribuição; se a população já fosse normal, a média seria normal para qualquer n.",
+    "distratores": {
+      "A": "Rejeitou o erro-padrão da média.",
+      "B": "Rejeitou o resultado central do teorema.",
+      "D": "Aceitou a exigência de normalidade da população.",
+      "E": "Aceitou a exigência de normalidade da população."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "EST-0009",
+    "materia": "estatistica",
+    "topico": "probabilidade/modelos",
+    "prioridade": "A",
+    "formato": "colunas",
+    "dificuldade": 1,
+    "enunciado": "Relacione cada situação à distribuição de probabilidade mais adequada para modelá-la, utilizando cada distribuição uma única vez.\n\n1. Binomial\n2. Poisson\n3. Normal\n\nA relação correta, de cima para baixo, é",
+    "afirmativas": [
+      "( ) Número de reclamações recebidas por dia em uma ouvidoria.",
+      "( ) Retorno diário de uma carteira diversificada, como aproximação.",
+      "( ) Número de contratos inadimplentes em uma amostra de 50 contratos."
+    ],
+    "alternativas": {
+      "A": "2 – 3 – 1.",
+      "B": "1 – 2 – 3.",
+      "C": "3 – 1 – 2.",
+      "D": "2 – 1 – 3.",
+      "E": "1 – 3 – 2."
+    },
+    "gabarito": "A",
+    "comentario": "Contagem de eventos por intervalo de tempo é típica da Poisson; o retorno diário de carteira diversificada é usualmente aproximado pela normal; número de sucessos em n ensaios independentes é binomial.",
+    "distratores": {
+      "B": "Seguiu a ordem numérica.",
+      "C": "Associou a contagem por dia à normal.",
+      "D": "Associou o retorno da carteira à binomial.",
+      "E": "Associou a contagem por dia à binomial."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "EST-0010",
+    "materia": "estatistica",
+    "topico": "probabilidade/propriedades",
+    "prioridade": "A",
+    "formato": "vf",
+    "dificuldade": 1,
+    "enunciado": "Avalie se as afirmativas a seguir, sobre esperança e variância de variáveis aleatórias, são verdadeiras (V) ou falsas (F). Considere a e b constantes.\n\nAs afirmativas são, respectivamente,",
+    "afirmativas": [
+      "E(aX + b) = a × E(X) + b.",
+      "Var(aX + b) = a² × Var(X).",
+      "Var(X + Y) = Var(X) + Var(Y) para quaisquer X e Y."
+    ],
+    "alternativas": {
+      "A": "V – F – V.",
+      "B": "V – V – F.",
+      "C": "F – V – F.",
+      "D": "V – V – V.",
+      "E": "F – F – V."
+    },
+    "gabarito": "B",
+    "comentario": "As duas primeiras são propriedades gerais. A terceira só vale se X e Y forem não correlacionadas; em geral, Var(X + Y) = Var(X) + Var(Y) + 2 Cov(X, Y).",
+    "distratores": {
+      "A": "Esqueceu que a constante b não altera a variância e aceitou a soma sem covariância.",
+      "C": "Rejeitou a linearidade da esperança.",
+      "D": "Aceitou a soma de variâncias sem a covariância.",
+      "E": "Inverteu as avaliações."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "EST-0011",
+    "materia": "estatistica",
+    "topico": "probabilidade/condicional-tabela",
+    "prioridade": "A",
+    "formato": "grafico",
+    "dificuldade": 1,
+    "tabela": [
+      [
+        "Faixa de renda",
+        "Adimplente",
+        "Inadimplente",
+        "Total"
+      ],
+      [
+        "Baixa",
+        "360",
+        "40",
+        "400"
+      ],
+      [
+        "Alta",
+        "570",
+        "30",
+        "600"
+      ],
+      [
+        "Total",
+        "930",
+        "70",
+        "1.000"
+      ]
+    ],
+    "enunciado": "A tabela a seguir classifica 1.000 clientes de uma financeira por faixa de renda e situação de pagamento.\n\nSorteado ao acaso um cliente de baixa renda, a probabilidade de ele ser inadimplente é de",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "4,0%.",
+      "B": "57,1%.",
+      "C": "10,0%.",
+      "D": "7,0%.",
+      "E": "40,0%."
+    },
+    "gabarito": "C",
+    "comentario": "Condicionando à baixa renda, o espaço amostral passa a ter 400 clientes, dos quais 40 são inadimplentes: P = 40 ÷ 400 = 10%.",
+    "distratores": {
+      "A": "Calculou a probabilidade conjunta, 40 ÷ 1.000.",
+      "B": "Calculou a probabilidade de baixa renda dado inadimplente, 40 ÷ 70.",
+      "D": "Calculou a inadimplência total da carteira.",
+      "E": "Calculou a proporção de clientes de baixa renda."
+    },
+    "verificacao": "assert 40/400==0.10\nassert round(40/70*100,1)==57.1\nassert 70/1000==0.07",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "EST-0012",
+    "materia": "estatistica",
+    "topico": "inferencia/intervalo-confianca",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 1,
+    "enunciado": "Uma amostra aleatória de 100 contratos apresentou prazo médio de 50 meses e desvio-padrão de 10 meses. Use a aproximação normal, com z = 1,96 para 95% de confiança.\n\nO intervalo de 95% de confiança para o prazo médio populacional é",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "[30,40; 69,60] meses.",
+      "B": "[49,80; 50,20] meses.",
+      "C": "[48,36; 51,64] meses.",
+      "D": "[48,04; 51,96] meses.",
+      "E": "[47,42; 52,58] meses."
+    },
+    "gabarito": "D",
+    "comentario": "Erro-padrão = 10 ÷ √100 = 1. Margem = 1,96 × 1 = 1,96. Intervalo: 50 ± 1,96 = [48,04; 51,96] meses.",
+    "distratores": {
+      "A": "Usou o desvio-padrão, sem dividir por √n.",
+      "B": "Dividiu o desvio-padrão por n, e não por √n.",
+      "C": "Usou z = 1,64, que corresponde a 90%.",
+      "E": "Usou z = 2,58, que corresponde a 99%."
+    },
+    "verificacao": "ep=10/100**0.5\nassert round(50-1.96*ep,2)==48.04 and round(50+1.96*ep,2)==51.96\nassert round(50-1.96*10,2)==30.4\nassert round(50-1.96*0.1,3)==49.804\nassert round(50-1.64,2)==48.36 and round(50-2.58,2)==47.42",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "EST-0013",
+    "materia": "estatistica",
+    "topico": "inferencia/teste-z",
+    "prioridade": "A",
+    "formato": "caso",
+    "dificuldade": 2,
+    "enunciado": "Um auditor testa se o valor médio das transações de uma agência difere de R$ 100,00. Sabe-se que o desvio-padrão populacional é de R$ 12,00. Uma amostra de 36 transações apresentou média de R$ 103,00. O teste é bilateral, ao nível de 5% (valor crítico 1,96).\n\nAssinale a conclusão correta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "A estatística de teste é 0,25, e não se rejeita a hipótese nula ao nível de 5%.",
+      "B": "A estatística de teste é 1,50, e não se rejeita a hipótese nula ao nível de 5%.",
+      "C": "A estatística de teste é 1,50, e rejeita-se a hipótese nula, pois a média amostral supera R$ 100,00.",
+      "D": "A estatística de teste é 9,00, e rejeita-se a hipótese nula ao nível de 5%.",
+      "E": "A estatística de teste é 1,50, e aceita-se como provado que a média é R$ 100,00."
+    },
+    "gabarito": "B",
+    "comentario": "z = (103 − 100) ÷ (12 ÷ √36) = 3 ÷ 2 = 1,50. Como |1,50| < 1,96, não se rejeita H0 ao nível de 5%. Não rejeitar não equivale a provar que H0 é verdadeira.",
+    "distratores": {
+      "A": "Usou o desvio-padrão sem dividir por √n.",
+      "C": "Rejeitou H0 só porque a média amostral difere de 100, sem comparar com o valor crítico.",
+      "D": "Multiplicou a diferença por √n e esqueceu o desvio-padrão.",
+      "E": "Tratou a não rejeição como prova da hipótese nula."
+    },
+    "verificacao": "z=(103-100)/(12/36**0.5)\nassert z==1.5 and abs(z)<1.96\nassert (103-100)/12==0.25\nassert (103-100)*36**0.5/2==9.0",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "EST-0014",
+    "materia": "estatistica",
+    "topico": "inferencia/erros-tipo",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 1,
+    "enunciado": "Em um teste de hipóteses, assinale a afirmativa correta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "O erro tipo I consiste em não rejeitar a hipótese nula quando ela é falsa.",
+      "B": "O nível de significância é a probabilidade de cometer o erro tipo II.",
+      "C": "O erro tipo I consiste em rejeitar a hipótese nula quando ela é verdadeira.",
+      "D": "O poder do teste é a probabilidade de rejeitar a hipótese nula quando ela é verdadeira.",
+      "E": "Os erros tipo I e tipo II podem ser reduzidos a zero ao mesmo tempo, mantido o tamanho da amostra."
+    },
+    "gabarito": "C",
+    "comentario": "Erro tipo I é rejeitar H0 verdadeira, com probabilidade α (nível de significância). Erro tipo II é não rejeitar H0 falsa, com probabilidade β; o poder é 1 − β.",
+    "distratores": {
+      "A": "Descreve o erro tipo II.",
+      "B": "O nível de significância é a probabilidade do erro tipo I.",
+      "D": "O poder é a probabilidade de rejeitar H0 quando ela é falsa.",
+      "E": "Com n fixo, reduzir um erro tende a aumentar o outro."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "EST-0015",
+    "materia": "estatistica",
+    "topico": "inferencia/p-valor",
+    "prioridade": "A",
+    "formato": "incorreta",
+    "dificuldade": 2,
+    "enunciado": "Sobre o p-valor de um teste de hipóteses, assinale a afirmativa incorreta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "O p-valor é a probabilidade de obter estatística tão ou mais extrema que a observada, se H0 for verdadeira.",
+      "B": "Rejeita-se H0 quando o p-valor é menor que o nível de significância escolhido.",
+      "C": "Um p-valor de 0,03 leva à rejeição de H0 ao nível de 5%, mas não ao nível de 1%.",
+      "D": "O p-valor é a probabilidade de a hipótese nula ser verdadeira, dados os dados observados.",
+      "E": "Quanto menor o p-valor, maior a evidência amostral contra a hipótese nula."
+    },
+    "gabarito": "D",
+    "comentario": "O p-valor é calculado supondo H0 verdadeira; não é a probabilidade de H0 ser verdadeira. Essa interpretação confunde P(dados | H0) com P(H0 | dados).",
+    "distratores": {
+      "A": "Correta: é a definição de p-valor.",
+      "B": "Correta: é a regra de decisão.",
+      "C": "Correta: 0,03 < 0,05, mas 0,03 > 0,01.",
+      "E": "Correta: p-valor pequeno indica dados improváveis sob H0."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "EST-0016",
+    "materia": "estatistica",
+    "topico": "inferencia/poder",
+    "prioridade": "A",
+    "formato": "afirmativas",
+    "dificuldade": 3,
+    "enunciado": "Considere um teste de hipóteses bilateral sobre a média populacional, com desvio-padrão conhecido. Analise as afirmativas a seguir.\n\nEstá correto o que se afirma em",
+    "afirmativas": [
+      "Mantido o nível de significância, aumentar o tamanho da amostra eleva o poder do teste.",
+      "Mantido o tamanho da amostra, elevar o nível de significância de 1% para 5% eleva o poder do teste.",
+      "Quanto mais distante o verdadeiro valor da média estiver do valor da hipótese nula, menor o poder do teste."
+    ],
+    "alternativas": {
+      "A": "I, apenas.",
+      "B": "I e II, apenas.",
+      "C": "I e III, apenas.",
+      "D": "II e III, apenas.",
+      "E": "I, II e III."
+    },
+    "gabarito": "B",
+    "comentario": "I e II estão corretas: amostra maior reduz o erro-padrão, e α maior amplia a região de rejeição. III é falsa: quanto maior a distância entre a média verdadeira e a da hipótese nula, maior o poder.",
+    "distratores": {
+      "A": "Rejeitou o efeito do nível de significância sobre o poder.",
+      "C": "Aceitou III e rejeitou o efeito do nível de significância.",
+      "D": "Rejeitou o efeito do tamanho da amostra e aceitou III.",
+      "E": "Aceitou III, que inverte o efeito do tamanho do efeito."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "EST-0017",
+    "materia": "estatistica",
+    "topico": "inferencia/propriedades-estimadores",
+    "prioridade": "A",
+    "formato": "colunas",
+    "dificuldade": 2,
+    "enunciado": "Relacione cada propriedade de um estimador à sua definição.\n\n1. Não viesado\n2. Consistente\n3. Eficiente\n\nA relação correta, de cima para baixo, é",
+    "afirmativas": [
+      "( ) Converge em probabilidade para o parâmetro à medida que a amostra cresce.",
+      "( ) Tem a menor variância entre os estimadores não viesados.",
+      "( ) Tem esperança igual ao parâmetro, para qualquer tamanho de amostra."
+    ],
+    "alternativas": {
+      "A": "1 – 2 – 3.",
+      "B": "2 – 3 – 1.",
+      "C": "3 – 1 – 2.",
+      "D": "2 – 1 – 3.",
+      "E": "3 – 2 – 1."
+    },
+    "gabarito": "B",
+    "comentario": "Consistência é convergência em probabilidade; eficiência é variância mínima entre os não viesados; ausência de viés é esperança igual ao parâmetro.",
+    "distratores": {
+      "A": "Seguiu a ordem numérica.",
+      "C": "Associou convergência à eficiência.",
+      "D": "Associou variância mínima à ausência de viés.",
+      "E": "Associou convergência à eficiência e esperança à consistência."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "EST-0018",
+    "materia": "estatistica",
+    "topico": "inferencia/tamanho-amostra",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 2,
+    "enunciado": "Um analista quer estimar o saldo médio de uma carteira com margem de erro de R$ 2,00, a 95% de confiança (z = 1,96). O desvio-padrão populacional é estimado em R$ 10,00.\n\nO tamanho mínimo da amostra é de",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "96 observações.",
+      "B": "25 observações.",
+      "C": "97 observações.",
+      "D": "10 observações.",
+      "E": "68 observações."
+    },
+    "gabarito": "C",
+    "comentario": "n = (z × σ ÷ E)² = (1,96 × 10 ÷ 2)² = 9,8² = 96,04. Como n precisa ser inteiro e garantir a margem, arredonda-se para cima: 97 observações.",
+    "distratores": {
+      "A": "Arredondou para baixo, o que não garante a margem de erro.",
+      "B": "Omitiu o valor de z, calculando (σ ÷ E)².",
+      "D": "Calculou z × σ ÷ E sem elevar ao quadrado.",
+      "E": "Usou z = 1,645, que corresponde a 90% de confiança."
+    },
+    "verificacao": "import math\nn=(1.96*10/2)**2\nassert round(n,2)==96.04 and math.ceil(n)==97\nassert (10/2)**2==25\nassert math.ceil((1.645*10/2)**2)==68",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "EST-0019",
+    "materia": "estatistica",
+    "topico": "inferencia/variancia-amostral",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 1,
+    "enunciado": "Uma amostra de cinco observações apresentou os valores 2, 4, 6, 8 e 10.\n\nA variância amostral (estimador não viesado) é igual a",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "8.",
+      "B": "40.",
+      "C": "3,16.",
+      "D": "2,83.",
+      "E": "10."
+    },
+    "gabarito": "E",
+    "comentario": "Média = 6. Soma dos quadrados dos desvios = 16 + 4 + 0 + 4 + 16 = 40. Variância amostral = 40 ÷ (n − 1) = 40 ÷ 4 = 10.",
+    "distratores": {
+      "A": "Dividiu por n, calculando a variância populacional.",
+      "B": "Não dividiu a soma dos quadrados dos desvios.",
+      "C": "Informou o desvio-padrão amostral.",
+      "D": "Informou o desvio-padrão populacional."
+    },
+    "verificacao": "x=[2,4,6,8,10]\nm=sum(x)/5\nss=sum((v-m)**2 for v in x)\nassert ss==40 and ss/4==10 and ss/5==8\nassert round(10**0.5,2)==3.16 and round(8**0.5,2)==2.83",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "EST-0020",
+    "materia": "estatistica",
+    "topico": "inferencia/significancia",
+    "prioridade": "A",
+    "formato": "lacunas",
+    "dificuldade": 1,
+    "enunciado": "Mantido o tamanho da amostra, ao reduzir o nível de significância de um teste, a probabilidade do erro tipo I ______ e a probabilidade do erro tipo II ______.\n\nAs lacunas do texto acima são, correta e respectivamente, preenchidas por",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "aumenta – diminui.",
+      "B": "diminui – aumenta.",
+      "C": "diminui – diminui.",
+      "D": "aumenta – aumenta.",
+      "E": "diminui – não se altera."
+    },
+    "gabarito": "B",
+    "comentario": "O nível de significância é a probabilidade do erro tipo I. Reduzi-lo estreita a região de rejeição, o que torna mais difícil rejeitar H0 falsa: o erro tipo II aumenta.",
+    "distratores": {
+      "A": "Inverteu os dois efeitos.",
+      "C": "Com n fixo, não é possível reduzir os dois erros ao mesmo tempo.",
+      "D": "O erro tipo I é o próprio nível de significância e diminui.",
+      "E": "A região de rejeição menor afeta o erro tipo II."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "EST-0021",
+    "materia": "estatistica",
+    "topico": "inferencia/leitura-p-valores",
+    "prioridade": "A",
+    "formato": "grafico",
+    "dificuldade": 3,
+    "tabela": [
+      [
+        "Carteira",
+        "Retorno médio",
+        "Estatística t",
+        "p-valor"
+      ],
+      [
+        "X",
+        "0,8%",
+        "3,20",
+        "0,002"
+      ],
+      [
+        "Y",
+        "0,5%",
+        "2,01",
+        "0,048"
+      ],
+      [
+        "Z",
+        "0,9%",
+        "1,58",
+        "0,120"
+      ]
+    ],
+    "enunciado": "Um analista testou, para três carteiras, a hipótese nula de que o retorno médio mensal é igual a zero, contra a alternativa bilateral. Os resultados estão na tabela a seguir.\n\nCom base nesses resultados, assinale a afirmativa correta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "Ao nível de 5%, rejeita-se H0 para as três carteiras, pois todas têm retorno médio positivo.",
+      "B": "Ao nível de 1%, rejeita-se H0 para X e Y, mas não para Z.",
+      "C": "Ao nível de 5%, rejeita-se H0 para X e Y; ao nível de 1%, só para X.",
+      "D": "Ao nível de 10%, rejeita-se H0 para as três carteiras, inclusive Z.",
+      "E": "Como Z tem o maior retorno médio, sua evidência contra H0 é a mais forte."
+    },
+    "gabarito": "C",
+    "comentario": "Compara-se o p-valor com α. A 5%: X (0,002) e Y (0,048) rejeitam; Z (0,120) não. A 1%: só X. O maior retorno médio de Z não basta, pois a evidência depende também da variabilidade.",
+    "distratores": {
+      "A": "Decidiu pelo sinal do retorno, sem olhar o p-valor.",
+      "B": "Y tem p-valor 0,048, maior que 1%.",
+      "D": "O p-valor de Z, 0,120, supera 10%.",
+      "E": "A evidência é medida pelo p-valor, e o de Z é o maior."
+    },
+    "verificacao": "p={'X':0.002,'Y':0.048,'Z':0.120}\nassert [k for k in p if p[k]<0.05]==['X','Y']\nassert [k for k in p if p[k]<0.01]==['X']\nassert p['Z']>0.10",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "EST-0022",
+    "materia": "estatistica",
+    "topico": "regressao/saida-mqo",
+    "prioridade": "A",
+    "formato": "grafico",
+    "dificuldade": 2,
+    "tabela": [
+      [
+        "Variável",
+        "Coeficiente",
+        "Erro-padrão"
+      ],
+      [
+        "Constante",
+        "0,150",
+        "0,040"
+      ],
+      [
+        "Renda média (R$ mil)",
+        "−0,020",
+        "0,005"
+      ],
+      [
+        "Idade média (anos)",
+        "−0,001",
+        "0,002"
+      ],
+      [
+        "Taxa de juros média (p.p.)",
+        "0,050",
+        "0,020"
+      ]
+    ],
+    "enunciado": "Um analista estimou por mínimos quadrados ordinários (MQO) um modelo para a taxa de inadimplência de 200 municípios. A tabela a seguir resume a saída.\n\nAo nível de 5% (valor crítico aproximado de 1,96), assinale a afirmativa correta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "A renda média e a taxa de juros são significantes; a idade média não é significante.",
+      "B": "Só a renda média é estatisticamente significante, pois tem o coeficiente com maior valor absoluto.",
+      "C": "Todas as variáveis são significantes, pois todos os coeficientes são diferentes de zero.",
+      "D": "A idade média é a mais significante, porque tem o menor erro-padrão entre as variáveis.",
+      "E": "Só a taxa de juros é significante, pois é a única variável com coeficiente positivo."
+    },
+    "gabarito": "A",
+    "comentario": "Estatística t = coeficiente ÷ erro-padrão: renda, −4,0; idade, −0,5; juros, 2,5. Em módulo, renda e juros superam 1,96 e são significantes; a idade não é.",
+    "distratores": {
+      "B": "A significância depende da razão t, e não do tamanho do coeficiente.",
+      "C": "Coeficiente estimado diferente de zero não implica significância.",
+      "D": "O erro-padrão pequeno não compensa o coeficiente pequeno da idade.",
+      "E": "O sinal do coeficiente não define a significância."
+    },
+    "verificacao": "t={'renda':-0.020/0.005,'idade':-0.001/0.002,'juros':0.050/0.020}\nassert round(t['renda'],2)==-4 and round(t['idade'],2)==-0.5 and round(t['juros'],2)==2.5\nassert [k for k in t if abs(t[k])>1.96]==['renda','juros']",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "EST-0023",
+    "materia": "estatistica",
+    "topico": "regressao/intercepto",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 2,
+    "enunciado": "Em uma amostra, a covariância entre X e Y é 12, a variância de X é 4, a média de X é 5 e a média de Y é 20. Estima-se por MQO o modelo Y = a + bX + u.\n\nO intercepto estimado é igual a",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "3.",
+      "B": "35.",
+      "C": "0,33.",
+      "D": "5.",
+      "E": "20."
+    },
+    "gabarito": "D",
+    "comentario": "b = Cov(X, Y) ÷ Var(X) = 12 ÷ 4 = 3. Como a reta de MQO passa pelas médias, a = Ȳ − b × X̄ = 20 − 3 × 5 = 5.",
+    "distratores": {
+      "A": "Informou a inclinação, e não o intercepto.",
+      "B": "Somou b × X̄ à média de Y, em vez de subtrair.",
+      "C": "Inverteu a razão, calculando Var(X) ÷ Cov(X, Y).",
+      "E": "Informou a média de Y."
+    },
+    "verificacao": "b=12/4\na=20-b*5\nassert b==3 and a==5\nassert 20+b*5==35\nassert round(4/12,2)==0.33",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "EST-0024",
+    "materia": "estatistica",
+    "topico": "regressao/r2-ajustado",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 3,
+    "enunciado": "Uma regressão com intercepto e dois regressores foi estimada com 25 observações. A soma dos quadrados total é 200, e a soma dos quadrados dos resíduos é 50.\n\nO R² ajustado é de, aproximadamente,",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "0,75.",
+      "B": "0,25.",
+      "C": "0,74.",
+      "D": "0,73.",
+      "E": "0,27."
+    },
+    "gabarito": "D",
+    "comentario": "R² ajustado = 1 − [SQR ÷ (n − k − 1)] ÷ [SQT ÷ (n − 1)] = 1 − (50 ÷ 22) ÷ (200 ÷ 24) ≈ 1 − 0,2727 = 0,7273 ≈ 0,73. O R² simples é 0,75.",
+    "distratores": {
+      "A": "Calculou o R² simples, sem ajuste por graus de liberdade.",
+      "B": "Calculou SQR ÷ SQT, a fração não explicada.",
+      "C": "Usou n − k = 23 graus de liberdade, esquecendo o intercepto.",
+      "E": "Informou o complemento do R² ajustado."
+    },
+    "verificacao": "r2a=1-(50/22)/(200/24)\nassert round(r2a,2)==0.73\nassert 1-50/200==0.75\nassert round(1-(50/23)/(200/24),2)==0.74\nassert round(1-r2a,2)==0.27",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "EST-0025",
+    "materia": "estatistica",
+    "topico": "regressao/gauss-markov",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 1,
+    "enunciado": "Sobre o teorema de Gauss-Markov no modelo de regressão linear, assinale a afirmativa correta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "O teorema exige que os erros tenham distribuição normal para que o MQO seja o melhor estimador.",
+      "B": "Sob as hipóteses do teorema, o MQO é o estimador linear não viesado de menor variância.",
+      "C": "O teorema garante que o MQO tem a menor variância entre todos os estimadores, lineares ou não.",
+      "D": "O teorema continua válido mesmo com erros heterocedásticos ou autocorrelacionados.",
+      "E": "O teorema garante que o R² da regressão estimada por MQO seja próximo de um."
+    },
+    "gabarito": "B",
+    "comentario": "Com linearidade, exogeneidade, ausência de multicolinearidade perfeita, homocedasticidade e ausência de autocorrelação, o MQO é BLUE: melhor estimador linear não viesado. A normalidade não é exigida.",
+    "distratores": {
+      "A": "A normalidade serve à inferência exata, não ao teorema.",
+      "C": "A otimalidade vale só dentro da classe dos lineares não viesados.",
+      "D": "Heterocedasticidade e autocorrelação violam as hipóteses do teorema.",
+      "E": "O teorema não diz nada sobre o valor do R²."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "EST-0026",
+    "materia": "estatistica",
+    "topico": "regressao/dummy-log",
+    "prioridade": "A",
+    "formato": "caso",
+    "dificuldade": 3,
+    "enunciado": "Estimou-se o modelo ln(salário) = 1,2 + 0,08 × anos de estudo + 0,10 × D, em que D vale 1 para empregados com certificação profissional e 0 caso contrário. Considere e^0,10 ≈ 1,1052.\n\nMantidos os anos de estudo, o efeito exato da certificação sobre o salário é",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "um salário 0,10% maior.",
+      "B": "um salário 10,00% maior.",
+      "C": "um salário R$ 0,10 maior.",
+      "D": "um salário 10,52% maior.",
+      "E": "um salário 110,52% maior."
+    },
+    "gabarito": "D",
+    "comentario": "No modelo log-linear, o efeito exato de uma dummy é e^β − 1 = 1,1052 − 1 ≈ 10,52%. O valor de 10% é só a aproximação válida para coeficientes pequenos.",
+    "distratores": {
+      "A": "Não multiplicou o coeficiente por 100.",
+      "B": "Usou a aproximação 100 × β, e não o efeito exato.",
+      "C": "Interpretou o coeficiente em unidades monetárias, ignorando o log.",
+      "E": "Usou e^β sem subtrair 1."
+    },
+    "verificacao": "import math\nassert round((math.exp(0.10)-1)*100,2)==10.52\nassert round(math.exp(0.10)*100,2)==110.52",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "EST-0027",
+    "materia": "estatistica",
+    "topico": "regressao/formas-funcionais",
+    "prioridade": "A",
+    "formato": "colunas",
+    "dificuldade": 2,
+    "enunciado": "Relacione cada forma funcional à interpretação do coeficiente β.\n\n1. ln(Y) = α + β ln(X)\n2. ln(Y) = α + β X\n3. Y = α + β ln(X)\n\nA relação correta, de cima para baixo, é",
+    "afirmativas": [
+      "( ) Aumento de uma unidade em X altera Y em cerca de 100 × β por cento.",
+      "( ) Aumento de 1% em X altera Y em cerca de β ÷ 100 unidades.",
+      "( ) Aumento de 1% em X altera Y em cerca de β por cento."
+    ],
+    "alternativas": {
+      "A": "2 – 3 – 1.",
+      "B": "1 – 2 – 3.",
+      "C": "3 – 1 – 2.",
+      "D": "2 – 1 – 3.",
+      "E": "1 – 3 – 2."
+    },
+    "gabarito": "A",
+    "comentario": "No log-linear (2), β é semielasticidade: 100 × β por cento por unidade de X. No linear-log (3), 1% em X altera Y em β ÷ 100 unidades. No log-log (1), β é a elasticidade.",
+    "distratores": {
+      "B": "Seguiu a ordem numérica.",
+      "C": "Trocou o log-linear pelo linear-log e a elasticidade pela variação absoluta.",
+      "D": "Associou o log-log à variação absoluta de Y.",
+      "E": "Associou o log-log à semielasticidade."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "EST-0028",
+    "materia": "estatistica",
+    "topico": "regressao/teste-f",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 2,
+    "enunciado": "Uma regressão com intercepto e três regressores, estimada com 34 observações, apresentou R² de 0,40.\n\nA estatística F do teste de significância conjunta dos regressores é de, aproximadamente,",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "6,67.",
+      "B": "6,89.",
+      "C": "0,67.",
+      "D": "20,00.",
+      "E": "0,15."
+    },
+    "gabarito": "A",
+    "comentario": "F = (R² ÷ k) ÷ [(1 − R²) ÷ (n − k − 1)] = (0,40 ÷ 3) ÷ (0,60 ÷ 30) = 0,1333 ÷ 0,02 ≈ 6,67.",
+    "distratores": {
+      "B": "Usou n − k = 31 graus de liberdade, esquecendo o intercepto.",
+      "C": "Calculou só R² ÷ (1 − R²).",
+      "D": "Não dividiu o R² pelo número de regressores.",
+      "E": "Inverteu numerador e denominador."
+    },
+    "verificacao": "F=(0.4/3)/(0.6/30)\nassert round(F,2)==6.67\nassert round((0.4/3)/(0.6/31),2)==6.89\nassert round(0.4/0.6,2)==0.67\nassert round(0.4/(0.6/30),2)==20.0\nassert round(1/F,2)==0.15",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "EST-0029",
+    "materia": "estatistica",
+    "topico": "regressao/propriedades-mqo",
+    "prioridade": "A",
+    "formato": "incorreta",
+    "dificuldade": 1,
+    "enunciado": "Sobre as propriedades algébricas e a interpretação da regressão estimada por MQO com intercepto, assinale a afirmativa incorreta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "A soma dos resíduos é igual a zero.",
+      "B": "A reta estimada passa pelo ponto das médias amostrais de X e Y.",
+      "C": "O R² não diminui quando se acrescenta um regressor ao modelo.",
+      "D": "O R² ajustado pode diminuir quando se acrescenta um regressor irrelevante.",
+      "E": "Um R² elevado comprova que X causa Y no modelo estimado."
+    },
+    "gabarito": "E",
+    "comentario": "O R² mede o ajuste aos dados, e não causalidade. Variáveis com tendência comum ou relação espúria podem gerar R² elevado sem relação causal.",
+    "distratores": {
+      "A": "Correta: decorre das condições de primeira ordem com intercepto.",
+      "B": "Correta: a = Ȳ − b × X̄.",
+      "C": "Correta: a soma dos resíduos ao quadrado não aumenta.",
+      "D": "Correta: o ajuste penaliza graus de liberdade."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "EST-0030",
+    "materia": "estatistica",
+    "topico": "regressao/dummies",
+    "prioridade": "A",
+    "formato": "vf",
+    "dificuldade": 2,
+    "enunciado": "Avalie se as afirmativas a seguir, sobre variáveis dummy em regressão com intercepto, são verdadeiras (V) ou falsas (F).\n\nAs afirmativas são, respectivamente,",
+    "afirmativas": [
+      "Incluir uma dummy para cada categoria, além do intercepto, gera multicolinearidade perfeita.",
+      "O coeficiente de uma dummy aditiva mede a diferença de intercepto em relação à categoria de referência.",
+      "Uma dummy de interação com X altera apenas o intercepto da categoria, e não a inclinação."
+    ],
+    "alternativas": {
+      "A": "V – V – V.",
+      "B": "V – F – F.",
+      "C": "F – V – F.",
+      "D": "V – V – F.",
+      "E": "F – F – V."
+    },
+    "gabarito": "D",
+    "comentario": "I descreve a armadilha das dummies. II está correta: a dummy aditiva desloca o intercepto. III é falsa: a interação D × X altera a inclinação da categoria.",
+    "distratores": {
+      "A": "Aceitou III, que confunde interação com dummy aditiva.",
+      "B": "Rejeitou a interpretação da dummy aditiva.",
+      "C": "Rejeitou a armadilha das dummies.",
+      "E": "Inverteu as avaliações."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "EST-0031",
+    "materia": "estatistica",
+    "topico": "regressao/intervalo-coeficiente",
+    "prioridade": "A",
+    "formato": "caso",
+    "dificuldade": 2,
+    "enunciado": "Em uma regressão da variação do consumo sobre a variação da renda, o coeficiente estimado da renda foi 0,8, com erro-padrão de 0,2. Use valor crítico de 2,0 para 95% de confiança.\n\nAssinale a afirmativa correta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "O intervalo de 95% é [0,6; 1,0], e rejeita-se a hipótese de coeficiente igual a 1.",
+      "B": "O intervalo de 95% é [0,4; 1,2], e rejeita-se a hipótese de coeficiente igual a 1.",
+      "C": "O intervalo de 95% é [0,4; 1,2], e não se rejeita a hipótese de coeficiente igual a 1.",
+      "D": "O intervalo de 95% é [0,4; 1,2], e não se rejeita a hipótese de coeficiente nulo.",
+      "E": "O intervalo de 95% é [0,0; 1,6], e não se rejeita a hipótese de coeficiente nulo."
+    },
+    "gabarito": "C",
+    "comentario": "Intervalo = 0,8 ± 2,0 × 0,2 = [0,4; 1,2]. O valor 1 está dentro do intervalo, logo não se rejeita β = 1 a 5%. O zero está fora: rejeita-se β = 0.",
+    "distratores": {
+      "A": "Usou só um erro-padrão como margem.",
+      "B": "O valor 1 pertence ao intervalo; não há rejeição.",
+      "D": "O zero está fora do intervalo: rejeita-se β = 0.",
+      "E": "Usou margem de quatro erros-padrão."
+    },
+    "verificacao": "lo,hi=0.8-2*0.2,0.8+2*0.2\nassert round(lo,2)==0.4 and round(hi,2)==1.2\nassert lo<=1<=hi and not lo<=0<=hi",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "EST-0032",
+    "materia": "estatistica",
+    "topico": "regressao/previsao",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 1,
+    "enunciado": "Um modelo estimado por MQO resultou em Ŷ = 2 + 0,5 X1 − 0,3 X2.\n\nPara X1 = 10 e X2 = 5, o valor previsto de Y é",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "8,5.",
+      "B": "5,5.",
+      "C": "7,0.",
+      "D": "3,5.",
+      "E": "4,0."
+    },
+    "gabarito": "B",
+    "comentario": "Ŷ = 2 + 0,5 × 10 − 0,3 × 5 = 2 + 5 − 1,5 = 5,5.",
+    "distratores": {
+      "A": "Somou o termo de X2, ignorando o sinal negativo.",
+      "C": "Omitiu o termo de X2.",
+      "D": "Omitiu o intercepto.",
+      "E": "Multiplicou o coeficiente de X2 por 10, e não por 5."
+    },
+    "verificacao": "assert 2+0.5*10-0.3*5==5.5\nassert 2+0.5*10+0.3*5==8.5\nassert 0.5*10-0.3*5==3.5\nassert 2+0.5*10-0.3*10==4.0",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "EST-0033",
+    "materia": "estatistica",
+    "topico": "problemas-regressao/heterocedasticidade",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 1,
+    "enunciado": "Em um modelo de regressão estimado por MQO, constatou-se heterocedasticidade dos erros, mantidas as demais hipóteses clássicas. Assinale a afirmativa correta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "Os estimadores continuam não viesados, mas os erros-padrão usuais ficam incorretos.",
+      "B": "A heterocedasticidade afeta apenas o R², sem consequência para os testes de hipóteses.",
+      "C": "Os estimadores de MQO tornam-se viesados e inconsistentes, e o modelo deve ser descartado.",
+      "D": "A solução adequada é incluir a variável dependente defasada entre os regressores.",
+      "E": "A heterocedasticidade é detectada pelo teste de Durbin-Watson, que mede a correlação serial."
+    },
+    "gabarito": "A",
+    "comentario": "Com heterocedasticidade, o MQO segue não viesado e consistente, mas deixa de ser eficiente, e os erros-padrão usuais são inválidos. Usam-se erros-padrão robustos de White ou mínimos quadrados ponderados.",
+    "distratores": {
+      "B": "Os testes t e F usuais ficam inválidos.",
+      "C": "O viés não decorre da heterocedasticidade.",
+      "D": "Defasagem da dependente não corrige heterocedasticidade.",
+      "E": "Durbin-Watson testa autocorrelação, e não heterocedasticidade."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "EST-0034",
+    "materia": "estatistica",
+    "topico": "problemas-regressao/durbin-watson",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 1,
+    "enunciado": "Nos resíduos de uma regressão com séries temporais, o coeficiente de autocorrelação de primeira ordem estimado é de 0,6.\n\nUsando a aproximação usual, a estatística de Durbin-Watson é de, aproximadamente,",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "1,2.",
+      "B": "2,6.",
+      "C": "0,8.",
+      "D": "1,4.",
+      "E": "0,4."
+    },
+    "gabarito": "C",
+    "comentario": "DW ≈ 2 × (1 − ρ̂) = 2 × (1 − 0,6) = 0,8. Valores bem abaixo de 2 indicam autocorrelação positiva.",
+    "distratores": {
+      "A": "Calculou 2 × ρ̂.",
+      "B": "Somou ρ̂ a 2.",
+      "D": "Subtraiu ρ̂ de 2, sem multiplicar.",
+      "E": "Calculou 1 − ρ̂, sem multiplicar por 2."
+    },
+    "verificacao": "assert round(2*(1-0.6),2)==0.8\nassert round(2*0.6,2)==1.2 and round(2-0.6,2)==1.4 and round(1-0.6,2)==0.4",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "EST-0035",
+    "materia": "estatistica",
+    "topico": "problemas-regressao/vif",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 1,
+    "enunciado": "Na regressão auxiliar de um regressor X1 sobre os demais regressores do modelo, obteve-se R² de 0,90.\n\nO fator de inflação da variância (VIF) de X1 é igual a",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "0,10.",
+      "B": "1,11.",
+      "C": "9,00.",
+      "D": "10,00.",
+      "E": "0,90."
+    },
+    "gabarito": "D",
+    "comentario": "VIF = 1 ÷ (1 − R²auxiliar) = 1 ÷ 0,10 = 10. Valores dessa ordem sinalizam multicolinearidade elevada.",
+    "distratores": {
+      "A": "Calculou 1 − R², a tolerância.",
+      "B": "Calculou 1 ÷ R².",
+      "C": "Calculou R² ÷ (1 − R²).",
+      "E": "Informou o R² da regressão auxiliar."
+    },
+    "verificacao": "assert round(1/(1-0.9),2)==10\nassert round(1/0.9,2)==1.11 and round(0.9/0.1,2)==9",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "EST-0036",
+    "materia": "estatistica",
+    "topico": "problemas-regressao/variaveis-instrumentais",
+    "prioridade": "A",
+    "formato": "afirmativas",
+    "dificuldade": 3,
+    "enunciado": "Um pesquisador suspeita que um regressor é endógeno e pretende usar variáveis instrumentais. Analise as afirmativas a seguir.\n\nEstá correto o que se afirma em",
+    "afirmativas": [
+      "Um instrumento válido deve ser correlacionado com o regressor endógeno.",
+      "Um instrumento válido não deve ser correlacionado com o termo de erro da equação estrutural.",
+      "O estimador de variáveis instrumentais é sempre mais eficiente que o MQO, mesmo sem endogeneidade."
+    ],
+    "alternativas": {
+      "A": "I, apenas.",
+      "B": "II, apenas.",
+      "C": "I e II, apenas.",
+      "D": "II e III, apenas.",
+      "E": "I, II e III."
+    },
+    "gabarito": "C",
+    "comentario": "I (relevância) e II (exogeneidade) são as condições de validade do instrumento. III é falsa: sem endogeneidade, o MQO é mais eficiente; o estimador de VI tem variância maior.",
+    "distratores": {
+      "A": "Rejeitou a condição de exogeneidade.",
+      "B": "Rejeitou a condição de relevância.",
+      "D": "Rejeitou a relevância e aceitou III.",
+      "E": "Aceitou III, que inverte a eficiência relativa."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "EST-0037",
+    "materia": "estatistica",
+    "topico": "problemas-regressao/testes-diagnostico",
+    "prioridade": "A",
+    "formato": "colunas",
+    "dificuldade": 1,
+    "enunciado": "Relacione cada teste ao problema que ele investiga.\n\n1. Breusch-Pagan\n2. Durbin-Watson\n3. Hausman\n\nA relação correta, de cima para baixo, é",
+    "afirmativas": [
+      "( ) Endogeneidade, pela comparação entre estimadores.",
+      "( ) Heterocedasticidade dos erros.",
+      "( ) Autocorrelação de primeira ordem dos erros."
+    ],
+    "alternativas": {
+      "A": "1 – 2 – 3.",
+      "B": "3 – 1 – 2.",
+      "C": "2 – 3 – 1.",
+      "D": "3 – 2 – 1.",
+      "E": "1 – 3 – 2."
+    },
+    "gabarito": "B",
+    "comentario": "Hausman compara um estimador consistente sob as duas hipóteses com outro eficiente sob a nula, como VI contra MQO. Breusch-Pagan testa heterocedasticidade. Durbin-Watson testa autocorrelação de primeira ordem.",
+    "distratores": {
+      "A": "Seguiu a ordem numérica.",
+      "C": "Associou Durbin-Watson à endogeneidade.",
+      "D": "Trocou Breusch-Pagan e Durbin-Watson.",
+      "E": "Associou Breusch-Pagan à endogeneidade."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "EST-0038",
+    "materia": "estatistica",
+    "topico": "problemas-regressao/vies-omissao",
+    "prioridade": "A",
+    "formato": "caso",
+    "dificuldade": 3,
+    "enunciado": "O verdadeiro modelo é salário = β0 + 1,0 × educação + 0,5 × habilidade + u. Um pesquisador omite a habilidade, que não é observada. Na população, a regressão de habilidade sobre educação tem coeficiente angular de 0,4.\n\nEm grandes amostras, o coeficiente estimado da educação tende a",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "1,0, pois a omissão afeta só o intercepto.",
+      "B": "1,2, com viés para cima.",
+      "C": "0,8, com viés para baixo.",
+      "D": "1,5, somando os dois coeficientes.",
+      "E": "0,2, igual ao próprio viés."
+    },
+    "gabarito": "B",
+    "comentario": "Viés de variável omitida = β da omitida × coeficiente da regressão da omitida sobre o incluído = 0,5 × 0,4 = 0,2. O estimador converge para 1,0 + 0,2 = 1,2: viés positivo.",
+    "distratores": {
+      "A": "A omissão de variável correlacionada com o regressor causa viés na inclinação.",
+      "C": "Errou o sinal do viés: os dois efeitos são positivos.",
+      "D": "Somou os coeficientes, sem ponderar pela correlação.",
+      "E": "Informou só o viés, e não o valor do estimador."
+    },
+    "verificacao": "vies=0.5*0.4\nassert round(1.0+vies,2)==1.2 and round(1.0-vies,2)==0.8",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "EST-0039",
+    "materia": "estatistica",
+    "topico": "problemas-regressao/erro-medida",
+    "prioridade": "A",
+    "formato": "incorreta",
+    "dificuldade": 3,
+    "enunciado": "Sobre erros de medida clássicos em modelos de regressão linear simples, assinale a afirmativa incorreta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "Erro de medida clássico na variável dependente aumenta a variância dos estimadores, sem causar viés.",
+      "B": "Erro de medida clássico na variável explicativa causa viés de atenuação do coeficiente em direção a zero.",
+      "C": "O viés de atenuação é maior quanto maior a variância do erro de medida em relação à da variável verdadeira.",
+      "D": "Variáveis instrumentais podem corrigir a inconsistência causada por erro de medida no regressor.",
+      "E": "Erro de medida clássico na variável dependente torna o MQO viesado e inconsistente."
+    },
+    "gabarito": "E",
+    "comentario": "O erro de medida na dependente é absorvido pelo termo de erro: o MQO continua não viesado, só menos preciso. É o erro na explicativa que gera viés de atenuação.",
+    "distratores": {
+      "A": "Correta: aumenta a variância do erro e dos estimadores.",
+      "B": "Correta: é o viés de atenuação.",
+      "C": "Correta: o fator de atenuação é a razão de variâncias.",
+      "D": "Correta: um instrumento correlacionado com o regressor verdadeiro corrige o problema."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "EST-0040",
+    "materia": "estatistica",
+    "topico": "problemas-regressao/autocorrelacao",
+    "prioridade": "A",
+    "formato": "vf",
+    "dificuldade": 3,
+    "enunciado": "Avalie se as afirmativas a seguir, sobre autocorrelação dos erros em regressões com séries temporais, são verdadeiras (V) ou falsas (F).\n\nAs afirmativas são, respectivamente,",
+    "afirmativas": [
+      "Com regressores estritamente exógenos, o MQO continua não viesado, mas os erros-padrão usuais ficam incorretos.",
+      "Erros-padrão de Newey-West são robustos a heterocedasticidade e autocorrelação.",
+      "Com a variável dependente defasada entre os regressores e erros autocorrelacionados, o MQO continua consistente."
+    ],
+    "alternativas": {
+      "A": "V – V – F.",
+      "B": "V – F – V.",
+      "C": "F – V – F.",
+      "D": "V – V – V.",
+      "E": "F – F – V."
+    },
+    "gabarito": "A",
+    "comentario": "I e II são verdadeiras. III é falsa: se o erro é autocorrelacionado, a dependente defasada se correlaciona com o erro corrente, e o MQO fica inconsistente.",
+    "distratores": {
+      "B": "Rejeitou os erros de Newey-West e aceitou III.",
+      "C": "Rejeitou a ausência de viés com regressores exógenos.",
+      "D": "Aceitou III, que ignora a endogeneidade da defasada.",
+      "E": "Inverteu as avaliações."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "EST-0041",
+    "materia": "estatistica",
+    "topico": "problemas-regressao/multicolinearidade",
+    "prioridade": "A",
+    "formato": "lacunas",
+    "dificuldade": 1,
+    "enunciado": "A multicolinearidade perfeita ______ a estimação dos coeficientes por MQO, enquanto a multicolinearidade alta, mas imperfeita, ______ as variâncias dos estimadores.\n\nAs lacunas do texto acima são, correta e respectivamente, preenchidas por",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "impede – eleva.",
+      "B": "permite – reduz.",
+      "C": "impede – reduz.",
+      "D": "permite – não altera.",
+      "E": "enviesa – eleva."
+    },
+    "gabarito": "A",
+    "comentario": "Com multicolinearidade perfeita, a matriz X'X não é inversível e os coeficientes não podem ser estimados. Com multicolinearidade alta, a estimação é possível, mas as variâncias aumentam.",
+    "distratores": {
+      "B": "Com colinearidade perfeita, não há solução única.",
+      "C": "A multicolinearidade alta eleva as variâncias.",
+      "D": "Errou as duas lacunas.",
+      "E": "A multicolinearidade não causa viés; impede a estimação no caso perfeito."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "EST-0042",
+    "materia": "estatistica",
+    "topico": "problemas-regressao/diagnostico-saida",
+    "prioridade": "A",
+    "formato": "grafico",
+    "dificuldade": 2,
+    "tabela": [
+      [
+        "Diagnóstico",
+        "Resultado"
+      ],
+      [
+        "Teste de Breusch-Pagan",
+        "estatística 12,4; p-valor 0,002"
+      ],
+      [
+        "Maior VIF entre os regressores",
+        "2,1"
+      ],
+      [
+        "Teste RESET de especificação",
+        "p-valor 0,41"
+      ]
+    ],
+    "enunciado": "Após estimar por MQO um modelo de inadimplência com dados de 500 clientes em corte transversal, um analista obteve os diagnósticos da tabela a seguir.\n\nCom base nesses resultados, ao nível de 5%, assinale a conclusão correta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "Há multicolinearidade grave, e é preciso retirar o regressor com maior VIF.",
+      "B": "Há heterocedasticidade, e convém usar erros-padrão robustos para a inferência.",
+      "C": "A forma funcional está mal especificada, segundo o teste RESET ao nível de 5%.",
+      "D": "Os erros são homocedásticos, pois o p-valor do teste de Breusch-Pagan é baixo.",
+      "E": "Os coeficientes estimados por MQO são viesados por causa da heterocedasticidade."
+    },
+    "gabarito": "B",
+    "comentario": "O p-valor de 0,002 rejeita a homocedasticidade: usam-se erros robustos. O VIF de 2,1 não preocupa, e o RESET, com p-valor de 0,41, não rejeita a especificação.",
+    "distratores": {
+      "A": "VIF de 2,1 está muito abaixo dos limites usuais de alerta.",
+      "C": "O p-valor do RESET não permite rejeitar a especificação.",
+      "D": "P-valor baixo leva à rejeição da homocedasticidade.",
+      "E": "A heterocedasticidade não causa viés nos coeficientes."
+    },
+    "verificacao": "assert 0.002<0.05 and 0.41>0.05 and 2.1<5",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "EST-0043",
+    "materia": "estatistica",
+    "topico": "series-temporais/estacionariedade",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 1,
+    "enunciado": "Sobre estacionariedade fraca (de covariância) de uma série temporal, assinale a afirmativa correta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "A série é estacionária se tem média e variância constantes e autocovariâncias que dependem só da defasagem.",
+      "B": "A série é estacionária se sua média cresce a uma taxa constante ao longo do tempo.",
+      "C": "Um passeio aleatório é estacionário, pois seus incrementos são independentes e de média zero.",
+      "D": "Toda série com tendência determinística é estacionária em nível, sem necessidade de transformação.",
+      "E": "Uma série estacionária precisa ter todas as autocorrelações iguais a zero em qualquer defasagem."
+    },
+    "gabarito": "A",
+    "comentario": "Estacionariedade fraca exige média constante, variância finita e constante e autocovariância que dependa apenas da distância entre as observações, e não do instante.",
+    "distratores": {
+      "B": "Média crescente viola a estacionariedade.",
+      "C": "O passeio aleatório tem variância crescente no tempo; só sua diferença é estacionária.",
+      "D": "Série com tendência determinística é estacionária só após remover a tendência.",
+      "E": "Autocorrelações não nulas são compatíveis com estacionariedade."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "EST-0044",
+    "materia": "estatistica",
+    "topico": "series-temporais/ar1",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 2,
+    "enunciado": "Considere o processo AR(1) estacionário y(t) = 2 + 0,6 y(t−1) + e(t), em que e(t) é ruído branco com variância 16.\n\nA variância incondicional de y(t) é igual a",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "16.",
+      "B": "40.",
+      "C": "10,24.",
+      "D": "5.",
+      "E": "25."
+    },
+    "gabarito": "E",
+    "comentario": "Para um AR(1) estacionário, Var(y) = σ² ÷ (1 − φ²) = 16 ÷ (1 − 0,36) = 16 ÷ 0,64 = 25. A média, 2 ÷ (1 − 0,6) = 5, não entra no cálculo da variância.",
+    "distratores": {
+      "A": "Informou a variância do ruído, ignorando a persistência.",
+      "B": "Dividiu por 1 − φ, e não por 1 − φ².",
+      "C": "Multiplicou a variância do ruído por 1 − φ², em vez de dividir.",
+      "D": "Informou a média incondicional do processo."
+    },
+    "verificacao": "assert round(16/(1-0.6**2),6)==25\nassert round(16/(1-0.6),6)==40\nassert round(2/(1-0.6),6)==5\nassert round(16*(1-0.6**2),2)==10.24",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "EST-0045",
+    "materia": "estatistica",
+    "topico": "series-temporais/fac-facp",
+    "prioridade": "A",
+    "formato": "colunas",
+    "dificuldade": 2,
+    "enunciado": "Relacione cada processo estacionário ao padrão típico de suas funções de autocorrelação (FAC) e de autocorrelação parcial (FACP).\n\n1. AR(2)\n2. MA(1)\n3. ARMA(1,1)\n\nA relação correta, de cima para baixo, é",
+    "afirmativas": [
+      "( ) FAC e FACP decaem gradualmente, sem corte nítido.",
+      "( ) FAC com corte após a defasagem 1 e FACP com decaimento gradual.",
+      "( ) FACP com corte após a defasagem 2 e FAC com decaimento gradual."
+    ],
+    "alternativas": {
+      "A": "1 – 2 – 3.",
+      "B": "2 – 1 – 3.",
+      "C": "3 – 1 – 2.",
+      "D": "1 – 3 – 2.",
+      "E": "3 – 2 – 1."
+    },
+    "gabarito": "E",
+    "comentario": "No AR(p), a FACP corta após p e a FAC decai. No MA(q), a FAC corta após q e a FACP decai. No ARMA, ambas decaem gradualmente.",
+    "distratores": {
+      "A": "Seguiu a ordem numérica.",
+      "B": "Associou o MA(1) ao decaimento de ambas.",
+      "C": "Trocou o MA(1) e o AR(2).",
+      "D": "Associou o AR(2) ao decaimento de ambas."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "EST-0046",
+    "materia": "estatistica",
+    "topico": "series-temporais/adf",
+    "prioridade": "A",
+    "formato": "grafico",
+    "dificuldade": 2,
+    "tabela": [
+      [
+        "Série",
+        "Estatística ADF",
+        "Valor crítico a 5%"
+      ],
+      [
+        "Nível",
+        "−1,80",
+        "−2,89"
+      ],
+      [
+        "Primeira diferença",
+        "−5,40",
+        "−2,89"
+      ]
+    ],
+    "enunciado": "Um analista aplicou o teste de Dickey-Fuller aumentado (ADF), com constante, à série do índice de preços em nível e em primeira diferença. Os resultados estão na tabela a seguir.\n\nAo nível de 5%, assinale a conclusão correta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "A série em nível é estacionária, pois a estatística ADF é negativa.",
+      "B": "Rejeita-se a raiz unitária em nível, pois −1,80 é maior que −2,89.",
+      "C": "A série é integrada de ordem 2, pois a diferença também tem raiz unitária.",
+      "D": "A série em nível tem raiz unitária, e a primeira diferença é estacionária: a série é I(1).",
+      "E": "O teste é inconclusivo, pois as estatísticas têm sinais iguais aos dos valores críticos."
+    },
+    "gabarito": "D",
+    "comentario": "No ADF, H0 é raiz unitária, rejeitada se a estatística for menor (mais negativa) que o valor crítico. Em nível, −1,80 > −2,89: não se rejeita. Na diferença, −5,40 < −2,89: rejeita-se. Logo, a série é I(1).",
+    "distratores": {
+      "A": "O sinal negativo não basta; compara-se com o valor crítico.",
+      "B": "Inverteu a regra de decisão do teste.",
+      "C": "A diferença é estacionária; a série é I(1), e não I(2).",
+      "E": "Os resultados permitem conclusão clara nos dois casos."
+    },
+    "verificacao": "assert not (-1.80 < -2.89)\nassert -5.40 < -2.89",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "EST-0047",
+    "materia": "estatistica",
+    "topico": "series-temporais/passeio-aleatorio",
+    "prioridade": "A",
+    "formato": "vf",
+    "dificuldade": 1,
+    "enunciado": "Avalie se as afirmativas a seguir, sobre o passeio aleatório y(t) = y(t−1) + e(t), com e(t) ruído branco, são verdadeiras (V) ou falsas (F).\n\nAs afirmativas são, respectivamente,",
+    "afirmativas": [
+      "A variância de y(t), a partir de um valor inicial fixo, cresce com o tempo.",
+      "A primeira diferença de y(t) é estacionária.",
+      "Os choques sobre y(t) têm efeito apenas transitório."
+    ],
+    "alternativas": {
+      "A": "V – F – V.",
+      "B": "F – V – F.",
+      "C": "V – V – V.",
+      "D": "F – F – V.",
+      "E": "V – V – F."
+    },
+    "gabarito": "E",
+    "comentario": "I e II são verdadeiras: a variância é t × σ², e a diferença é o próprio ruído branco. III é falsa: no passeio aleatório, os choques são permanentes.",
+    "distratores": {
+      "A": "Rejeitou a estacionariedade da diferença e aceitou choques transitórios.",
+      "B": "Rejeitou a variância crescente.",
+      "C": "Aceitou choques transitórios, o que contraria a raiz unitária.",
+      "D": "Inverteu as avaliações."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "EST-0048",
+    "materia": "estatistica",
+    "topico": "series-temporais/cointegracao",
+    "prioridade": "A",
+    "formato": "afirmativas",
+    "dificuldade": 3,
+    "enunciado": "Considere duas séries integradas de ordem 1. Analise as afirmativas a seguir.\n\nEstá correto o que se afirma em",
+    "afirmativas": [
+      "As séries são cointegradas se existe combinação linear delas que é estacionária.",
+      "Sem cointegração, a regressão de uma série em nível sobre a outra pode ser espúria.",
+      "Se as séries são cointegradas, a representação adequada é um VAR em primeiras diferenças, sem termo de correção de erros."
+    ],
+    "alternativas": {
+      "A": "I e II, apenas.",
+      "B": "I, apenas.",
+      "C": "II, apenas.",
+      "D": "II e III, apenas.",
+      "E": "I, II e III."
+    },
+    "gabarito": "A",
+    "comentario": "I define cointegração; II descreve a regressão espúria. III é falsa: com cointegração, o VAR em diferenças omite a relação de longo prazo; usa-se o modelo vetorial de correção de erros (VEC).",
+    "distratores": {
+      "B": "Rejeitou o risco de regressão espúria.",
+      "C": "Rejeitou a definição de cointegração.",
+      "D": "Aceitou III, que omite o termo de correção de erros.",
+      "E": "Aceitou III, que omite o termo de correção de erros."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "EST-0049",
+    "materia": "estatistica",
+    "topico": "series-temporais/garch",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 3,
+    "enunciado": "Os retornos diários de uma carteira foram modelados por um GARCH(1,1): σ²(t) = 0,02 + 0,08 e²(t−1) + 0,90 σ²(t−1), com a variância medida em (%)².\n\nA variância incondicional de longo prazo dos retornos é de",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "0,20 (%)².",
+      "B": "0,02 (%)².",
+      "C": "0,25 (%)².",
+      "D": "0,0217 (%)².",
+      "E": "1,00 (%)²."
+    },
+    "gabarito": "E",
+    "comentario": "Com α + β < 1, a variância incondicional é ω ÷ (1 − α − β) = 0,02 ÷ (1 − 0,98) = 1,00. A persistência alta (0,98) faz a volatilidade voltar devagar a esse nível.",
+    "distratores": {
+      "A": "Usou só o coeficiente β no denominador.",
+      "B": "Informou o intercepto, sem considerar a persistência.",
+      "C": "Dividiu o intercepto pelo coeficiente α.",
+      "D": "Usou só o coeficiente α no denominador."
+    },
+    "verificacao": "assert round(0.02/(1-0.08-0.90),6)==1.0\nassert round(0.02/(1-0.90),6)==0.2\nassert round(0.02/0.08,6)==0.25\nassert round(0.02/(1-0.08),4)==0.0217",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "EST-0050",
+    "materia": "estatistica",
+    "topico": "series-temporais/regressao-espuria",
+    "prioridade": "A",
+    "formato": "caso",
+    "dificuldade": 2,
+    "enunciado": "Um analista regrediu, em nível, o PIB de um país sobre o número de contas de pagamento abertas, ambas as séries com tendência estocástica e sem cointegração. Obteve R² de 0,95 e estatística t de 15 para a inclinação, com estatística de Durbin-Watson de 0,3.\n\nAssinale a afirmativa correta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "O R² elevado comprova forte relação causal entre as duas séries.",
+      "B": "O valor da estatística t garante a significância estatística da inclinação.",
+      "C": "O Durbin-Watson baixo indica ausência de autocorrelação nos resíduos.",
+      "D": "O resultado sugere regressão espúria, e os testes t usuais não são confiáveis.",
+      "E": "A solução é incluir mais regressores em nível, até que o R² se aproxime de um."
+    },
+    "gabarito": "D",
+    "comentario": "Séries I(1) não cointegradas produzem regressões espúrias: R² alto, t elevado e Durbin-Watson baixo, sinal de resíduos não estacionários. As estatísticas usuais não têm a distribuição padrão. Estima-se em diferenças.",
+    "distratores": {
+      "A": "R² alto em regressão espúria não indica causalidade.",
+      "B": "Na regressão espúria, a estatística t não segue a distribuição usual.",
+      "C": "Durbin-Watson muito abaixo de 2 indica forte autocorrelação positiva.",
+      "E": "Mais regressores em nível não resolvem a não estacionariedade."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "EST-0051",
+    "materia": "estatistica",
+    "topico": "series-temporais/var",
+    "prioridade": "A",
+    "formato": "incorreta",
+    "dificuldade": 2,
+    "enunciado": "Sobre modelos vetoriais autorregressivos (VAR), assinale a afirmativa incorreta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "Cada equação de um VAR reduzido pode ser estimada por MQO, equação por equação.",
+      "B": "As funções de resposta a impulso mostram o efeito de um choque ao longo do tempo sobre as variáveis.",
+      "C": "A identificação dos choques estruturais exige restrições, como a ordenação de Cholesky.",
+      "D": "A causalidade de Granger indica se defasagens de uma variável ajudam a prever outra.",
+      "E": "A causalidade de Granger comprova que uma variável é causa econômica da outra."
+    },
+    "gabarito": "E",
+    "comentario": "Causalidade de Granger é um conceito de precedência preditiva: defasagens de X melhoram a previsão de Y. Não prova causalidade econômica, que pode decorrer de expectativas ou de uma terceira variável.",
+    "distratores": {
+      "A": "Correta: com os mesmos regressores, MQO equação por equação é eficiente.",
+      "B": "Correta: é a definição da função de resposta a impulso.",
+      "C": "Correta: a forma reduzida não identifica choques sem restrições.",
+      "D": "Correta: é a definição de causalidade de Granger."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "EST-0052",
+    "materia": "estatistica",
+    "topico": "series-temporais/ordem-integracao",
+    "prioridade": "A",
+    "formato": "lacunas",
+    "dificuldade": 1,
+    "enunciado": "Uma série que precisa ser diferenciada duas vezes para se tornar estacionária é integrada de ordem ______; um passeio aleatório é integrado de ordem ______.\n\nAs lacunas do texto acima são, correta e respectivamente, preenchidas por",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "um – zero.",
+      "B": "dois – dois.",
+      "C": "um – um.",
+      "D": "zero – um.",
+      "E": "dois – um."
+    },
+    "gabarito": "E",
+    "comentario": "A ordem de integração é o número de diferenças necessárias para obter estacionariedade. Duas diferenças: I(2). O passeio aleatório se torna estacionário com uma diferença: I(1).",
+    "distratores": {
+      "A": "Errou as duas ordens de integração.",
+      "B": "O passeio aleatório precisa de uma só diferença.",
+      "C": "Duas diferenças correspondem a I(2).",
+      "D": "Uma série estacionária em nível é que seria I(0)."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  }
+]
