@@ -1,0 +1,33 @@
+[
+  {
+    "id": "FIN-0001",
+    "materia": "financas",
+    "topico": "renda-fixa/duration",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 1,
+    "enunciado": "Um título prefixado sem cupom paga R$ 1.000,00 daqui a 2 anos e é negociado à taxa de 10% ao ano, capitalizada anualmente. A duration de Macaulay e a duration modificada desse título são, respectivamente,",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "2,00 anos e 1,82.",
+      "B": "2,00 anos e 2,20.",
+      "C": "1,82 ano e 2,00.",
+      "D": "1,00 ano e 0,91.",
+      "E": "2,00 anos e 2,00."
+    },
+    "gabarito": "A",
+    "comentario": "Sem cupom, a duration de Macaulay é o próprio prazo (2 anos). A modificada é a de Macaulay dividida por (1 + taxa): 2 ÷ 1,10 ≈ 1,82.",
+    "distratores": {
+      "B": "Multiplicou por (1 + taxa) em vez de dividir.",
+      "C": "Inverteu Macaulay e modificada.",
+      "D": "Dividiu o prazo por 2, como se houvesse cupom semestral.",
+      "E": "Esqueceu o ajuste da duration modificada."
+    },
+    "verificacao": "mac = 2.0\nmod = mac / 1.10\nassert round(mod, 2) == 1.82\nassert round(mac * 1.10, 2) == 2.20\nassert round(mod / 2, 2) == 0.91",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 0,
+    "conferido": true
+  }
+]

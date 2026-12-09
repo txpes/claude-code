@@ -1,0 +1,68 @@
+{
+  "versao": 1,
+  "data_prova": "2027-04-25",
+  "edital_publicado": false,
+  "tempo_por_questao_seg": 180,
+  "simulado": {
+    "total": 100,
+    "blocos": {
+      "basicos": {
+        "portugues": 15,
+        "rlm": 10
+      },
+      "especificos": {
+        "pesos": {
+          "macro": 16,
+          "micro": 10,
+          "setor-publico": 7,
+          "financas": 18,
+          "estatistica": 14,
+          "cosif": 12,
+          "direito": 13
+        }
+      }
+    },
+    "tempo_total_min": 300,
+    "minimo_bloco": 0.5,
+    "minimo_materia": 0.0
+  },
+  "discursiva": {
+    "pontos": 20,
+    "linhas_max": 30,
+    "tempo_min": 30,
+    "desconto_por_erro": 0.25,
+    "desconto_max": 2.0
+  },
+  "fases": [
+    {
+      "nome": "Diagnóstico FGV",
+      "inicio": "2026-12-14",
+      "fim": "2027-01-10",
+      "objetivas_semana": 90,
+      "discursivas_semana": 1
+    },
+    {
+      "nome": "Volume",
+      "inicio": "2027-01-11",
+      "fim": "2027-02-28",
+      "objetivas_semana": 135,
+      "discursivas_semana": 2
+    },
+    {
+      "nome": "Simulados",
+      "inicio": "2027-03-01",
+      "fim": "2027-04-11",
+      "objetivas_semana": 150,
+      "discursivas_semana": 3
+    },
+    {
+      "nome": "Reta final",
+      "inicio": "2027-04-12",
+      "fim": "2027-04-24",
+      "objetivas_semana": 100,
+      "discursivas_semana": 2
+    }
+  ],
+  "topicos_inativos": [],
+  "provas_reais": []
+}

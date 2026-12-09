@@ -1,0 +1,1219 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Banco de Questões — Economia e Finanças</title>
+<style>
+:root{
+  --fundo:#e7e4df;--cartao:#faf9f7;--cartao2:#f1eee9;--borda:#d6d1c9;--texto:#1f1c19;--suave:#6b645c;
+  --acento:#c8371e;--acento-suave:#f5ddd7;--ok:#2f7a3e;--ok-suave:#dcefdf;--erro:#b3261e;--erro-suave:#f6dbd8;
+  --sel:#ebe3d6;--aviso:#8a5a00;--aviso-suave:#f7ecd2;
+  color-scheme:light;
+}
+[data-tema=escuro]{
+  --fundo:#171513;--cartao:#221f1c;--cartao2:#2a2622;--borda:#3a3530;--texto:#ece7e1;--suave:#a39a90;
+  --acento:#e0553b;--acento-suave:#3d2320;--ok:#6cc17d;--ok-suave:#1f3324;--erro:#ef7b6f;--erro-suave:#3d2220;
+  --sel:#3a332b;--aviso:#e6b85c;--aviso-suave:#3a3020;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{background:var(--fundo);color:var(--texto);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Ubuntu,"Helvetica Neue",Arial,sans-serif;-webkit-text-size-adjust:100%}
+button,input,select,textarea{font:inherit;color:inherit}
+a{color:var(--acento)}
+header.topo{display:flex;align-items:center;gap:12px;justify-content:space-between;padding:14px 20px 8px;max-width:1180px;margin:0 auto}
+header.topo h1{font-size:1.15rem;margin:0;font-weight:700;letter-spacing:.01em}
+header.topo h1 span{color:var(--acento)}
+header.topo .sub{font-size:.8rem;color:var(--suave)}
+nav.abas{display:flex;gap:4px;overflow-x:auto;padding:0 20px;max-width:1180px;margin:0 auto;scrollbar-width:thin}
+nav.abas button{background:none;border:0;border-bottom:3px solid transparent;padding:10px 12px;cursor:pointer;white-space:nowrap;color:var(--suave);font-weight:600;min-height:44px}
+nav.abas button[aria-selected=true]{color:var(--texto);border-bottom-color:var(--acento)}
+main{max-width:1180px;margin:0 auto;padding:16px 20px 40px}
+footer.rodape{max-width:1180px;margin:0 auto;padding:12px 20px 30px;color:var(--suave);font-size:.8rem;text-align:center}
+.cartao{background:var(--cartao);border:1px solid var(--borda);border-radius:12px;padding:18px 20px;margin-bottom:14px}
+.cartao h2{margin:0 0 10px;font-size:1.15rem}
+.cartao h3{margin:14px 0 8px;font-size:1rem}
+.suave{color:var(--suave)}
+.pequeno{font-size:.85rem}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;border:1px solid var(--borda);background:var(--cartao);border-radius:9px;padding:8px 14px;cursor:pointer;min-height:40px;font-weight:600}
+.btn:hover{border-color:var(--suave)}
+.btn.primario{background:var(--acento);border-color:var(--acento);color:#fff}
+.btn.primario:disabled{opacity:.5;cursor:not-allowed}
+.btn.fino{font-weight:500;padding:6px 10px;min-height:34px}
+.btn.ativo{background:var(--sel);border-color:var(--suave)}
+.linha{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.filtros{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:10px}
+label{display:flex;flex-direction:column;gap:4px;font-size:.85rem;color:var(--suave);font-weight:600}
+label.check{flex-direction:row;align-items:center;gap:8px;font-weight:500;color:var(--texto);font-size:.92rem;min-height:36px}
+select,input[type=number],input[type=text]{background:var(--cartao2);border:1px solid var(--borda);border-radius:8px;padding:8px 10px;min-height:40px;color:var(--texto)}
+.checks{display:flex;flex-wrap:wrap;gap:4px 18px;margin-top:10px}
+.aviso-faixa{background:var(--aviso-suave);color:var(--aviso);border:1px solid var(--aviso);border-radius:10px;padding:10px 14px;margin-bottom:14px;font-size:.92rem}
+.selo{display:inline-block;font-size:.75rem;font-weight:700;padding:2px 8px;border-radius:99px;background:var(--aviso-suave);color:var(--aviso);border:1px solid var(--aviso);vertical-align:middle}
+.selo.atual{background:var(--acento-suave);color:var(--acento);border-color:var(--acento)}
+.selo.ok{background:var(--ok-suave);color:var(--ok);border-color:var(--ok)}
+.selo.erro{background:var(--erro-suave);color:var(--erro);border-color:var(--erro)}
+/* Sessão */
+.barra-sessao{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:10px}
+.crono{font-variant-numeric:tabular-nums;font-weight:600;color:var(--suave);padding:4px 10px;border:1px solid var(--borda);border-radius:8px;background:var(--cartao)}
+.crono.alerta{color:#fff;background:var(--acento);border-color:var(--acento)}
+.grade-nav{display:flex;flex-wrap:wrap;gap:5px;margin-bottom:12px}
+.grade-nav button{width:38px;height:38px;border-radius:8px;border:1px solid var(--borda);background:var(--cartao);cursor:pointer;font-size:.85rem;position:relative}
+.grade-nav button.resp{background:var(--sel)}
+.grade-nav button.atual{outline:2px solid var(--acento);outline-offset:1px}
+.grade-nav button.marc::after{content:"";position:absolute;top:3px;right:3px;width:7px;height:7px;border-radius:50%;background:var(--acento)}
+.questao{display:grid;grid-template-columns:1fr;gap:14px}
+.questao.com-texto{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr)}
+.texto-base{background:var(--cartao);border:1px solid var(--borda);border-radius:12px;padding:16px 18px;max-height:75vh;overflow:auto;white-space:pre-wrap}
+.texto-base h3{margin:0 0 8px;font-size:1rem;white-space:normal}
+.meta{font-size:.82rem;color:var(--suave);margin-bottom:8px;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.enunciado{white-space:pre-wrap;margin:6px 0 10px}
+ol.afirm{list-style:none;padding:0;margin:8px 0 12px}
+ol.afirm li,ul.afirm li{margin:6px 0;white-space:pre-wrap}
+ul.afirm{padding-left:18px;margin:8px 0 12px}
+table.dados{border-collapse:collapse;margin:8px 0 12px;font-size:.92rem;display:block;overflow-x:auto;max-width:100%}
+table.dados th,table.dados td{border:1px solid var(--borda);padding:6px 10px;text-align:left;vertical-align:top}
+table.dados th{background:var(--cartao2)}
+.alts{display:flex;flex-direction:column;gap:8px}
+.alt{display:flex;gap:12px;align-items:flex-start;text-align:left;width:100%;background:var(--cartao);border:1px solid var(--borda);border-radius:10px;padding:10px 12px;cursor:pointer;min-height:48px}
+.alt .letra{flex:0 0 30px;height:30px;border-radius:50%;border:1.5px solid var(--suave);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.9rem}
+.alt.sel{background:var(--sel);border-color:var(--texto)}
+.alt.sel .letra{background:var(--texto);color:var(--cartao);border-color:var(--texto)}
+.alt.gab{background:var(--ok-suave);border-color:var(--ok)}
+.alt.gab .letra{background:var(--ok);border-color:var(--ok);color:#fff}
+.alt.errada{background:var(--erro-suave);border-color:var(--erro)}
+.alt.errada .letra{background:var(--erro);border-color:var(--erro);color:#fff}
+.alt .tag{margin-left:auto;font-size:.75rem;font-weight:700;white-space:nowrap;padding-left:8px}
+div.alt{cursor:default}
+.acoes{display:flex;flex-wrap:wrap;gap:8px;justify-content:space-between;margin-top:14px}
+.acoes .grupo{display:flex;gap:8px;flex-wrap:wrap}
+.confirmar{margin-top:10px;padding:12px;border:1px solid var(--acento);border-radius:10px;background:var(--acento-suave)}
+/* Resultado */
+.numeros{display:flex;flex-wrap:wrap;gap:12px;margin:6px 0 4px}
+.numero{background:var(--cartao2);border-radius:10px;padding:10px 14px;min-width:120px}
+.numero b{display:block;font-size:1.4rem}
+.numero span{font-size:.8rem;color:var(--suave)}
+table.tab{border-collapse:collapse;width:100%;font-size:.92rem}
+table.tab th,table.tab td{padding:7px 8px;border-bottom:1px solid var(--borda);text-align:left}
+table.tab th{color:var(--suave);font-weight:600;font-size:.82rem}
+table.tab td.num,table.tab th.num{text-align:right;font-variant-numeric:tabular-nums}
+.barra{height:8px;background:var(--cartao2);border-radius:99px;overflow:hidden;min-width:80px}
+.barra span{display:block;height:100%;background:var(--suave)}
+.barra.ok span{background:var(--ok)}.barra.medio span{background:var(--acento)}.barra.ruim span{background:var(--erro)}
+.correcao .comentario{background:var(--cartao2);border-radius:10px;padding:10px 12px;margin-top:10px}
+.causas{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px;align-items:center}
+.destaque{border:2px solid var(--acento)}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}
+/* Discursiva */
+.lista-d{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px}
+.lista-d .cartao{margin:0;display:flex;flex-direction:column;gap:8px}
+textarea.resposta{width:100%;min-height:420px;background:var(--cartao2);border:1px solid var(--borda);border-radius:10px;padding:12px;line-height:1.6;resize:vertical}
+.contador{display:flex;align-items:center;gap:10px;font-size:.88rem;color:var(--suave);margin:6px 0}
+.contador .barra{flex:1}
+.contador.excedeu{color:var(--erro);font-weight:700}
+.item-espelho{border:1px solid var(--borda);border-radius:10px;padding:10px 12px;margin:8px 0}
+.item-espelho .kw{font-size:.82rem;color:var(--suave)}
+.opcoes{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px;align-items:center}
+.nota-final{font-size:1.6rem;font-weight:800}
+.texto-usuario{white-space:pre-wrap;background:var(--cartao2);border-radius:10px;padding:12px;max-height:320px;overflow:auto}
+.folha{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:6px 18px}
+.folha .lin{display:flex;align-items:center;gap:6px}
+.folha .lin b{width:34px;text-align:right}
+.folha .lin button{width:36px;height:36px;border-radius:50%;border:1px solid var(--borda);background:var(--cartao);cursor:pointer;font-weight:700}
+.folha .lin button.sel{background:var(--texto);color:var(--cartao)}
+/* Impressão */
+#caderno{display:none;background:#fff;color:#000;max-width:860px;margin:0 auto;padding:24px}
+body.imprimindo #topo,body.imprimindo nav.abas,body.imprimindo main,body.imprimindo footer.rodape{display:none}
+body.imprimindo{background:#fff}
+body.imprimindo #caderno{display:block}
+#caderno h1{font-size:1.25rem;margin:0 0 4px}
+#caderno .q-imp{margin:18px 0;break-inside:avoid}
+#caderno .q-imp .alt-imp{margin:3px 0 3px 8px}
+#caderno .texto-imp{border:1px solid #999;padding:10px 12px;margin:16px 0;white-space:pre-wrap}
+#caderno .gabarito{break-before:page;page-break-before:always}
+#caderno table.dados th,#caderno table.dados td{border-color:#999}
+#caderno table.dados th{background:#eee}
+#caderno .barra-impressao{display:flex;gap:8px;margin-bottom:16px}
+#caderno .rodape-imp{margin-top:30px;font-size:.8rem;color:#555;text-align:center;border-top:1px solid #ccc;padding-top:8px}
+@media print{
+  #caderno .barra-impressao{display:none}
+  #caderno{padding:0;max-width:none}
+  @page{margin:16mm 14mm}
+}
+@media (max-width:900px){
+  .questao.com-texto{grid-template-columns:1fr}
+  .texto-base{max-height:none}
+}
+@media (max-width:600px){
+  header.topo{padding:12px 14px 6px}
+  nav.abas{padding:0 10px}
+  main{padding:12px 12px 30px}
+  .cartao{padding:14px}
+  .btn{min-height:46px}
+  .acoes .btn{flex:1 1 auto}
+  .grade-nav button{width:42px;height:42px}
+  textarea.resposta{min-height:320px}
+}
+</style>
+</head>
+<body>
+<header class="topo" id="topo">
+  <div>
+    <h1>Banco de Questões <span>—</span> Economia e Finanças</h1>
+    <div class="sub" id="sub"></div>
+  </div>
+  <button class="btn fino" id="btn-tema" type="button">Tema</button>
+</header>
+<nav class="abas" id="nav" role="tablist"></nav>
+<main id="app"><div id="avisos"></div><div id="conteudo"></div></main>
+<footer class="rodape">Banco de Questões — Economia e Finanças · uso pessoal</footer>
+<div id="caderno"></div>
+<script src="dados.js"></script>
+<script>
+'use strict';
+(function () {
+  const B = window.BANCO;
+  const $ = (s, el) => (el || document).querySelector(s);
+  const $$ = (s, el) => Array.from((el || document).querySelectorAll(s));
+  function esc(s) {
+    return String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  }
+
+  // ---------- Armazenamento ----------
+  const Store = {
+    ok: true, mem: {},
+    get(k, padrao) {
+      if (Object.prototype.hasOwnProperty.call(this.mem, k)) return this.mem[k];
+      let v = padrao;
+      try { const r = localStorage.getItem(k); if (r != null) v = JSON.parse(r); } catch (e) { this.falhou(); }
+      this.mem[k] = v;
+      return v;
+    },
+    set(k, v) {
+      this.mem[k] = v;
+      try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) { this.falhou(); }
+    },
+    falhou() { if (this.ok) { this.ok = false; mostrarAvisos(); } }
+  };
+  try { localStorage.setItem('bt.teste', '1'); localStorage.removeItem('bt.teste'); } catch (e) { Store.ok = false; }
+  const CHAVES = ['bt.q.respostas', 'bt.q.srs', 'bt.q.erros', 'bt.q.marcadas', 'bt.d.tentativas', 'bt.reais', 'bt.cfg'];
+  const cfgUsuario = () => Store.get('bt.cfg', {});
+  function setCfgUsuario(k, v) { const c = cfgUsuario(); c[k] = v; Store.set('bt.cfg', c); }
+
+  // ---------- Tema ----------
+  function aplicarTema() {
+    let t = cfgUsuario().tema || 'auto';
+    if (t === 'auto') t = window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches ? 'escuro' : 'claro';
+    document.documentElement.setAttribute('data-tema', t);
+    $('#btn-tema').textContent = t === 'escuro' ? 'Tema claro' : 'Tema escuro';
+  }
+  $('#btn-tema').addEventListener('click', () => {
+    const atual = document.documentElement.getAttribute('data-tema');
+    setCfgUsuario('tema', atual === 'escuro' ? 'claro' : 'escuro');
+    aplicarTema();
+  });
+  aplicarTema();
+
+  if (!B) {
+    $('#conteudo').innerHTML = '<div class="cartao"><h2>Dados não encontrados</h2><p>O arquivo <code>dados.js</code> não foi carregado. Rode <code>python3 ferramentas/build.py</code> na pasta do projeto e abra este arquivo de novo.</p></div>';
+    return;
+  }
+
+  // ---------- Constantes ----------
+  const CFG = B.config || {};
+  const MATERIAS = {
+    macro: 'Macroeconomia', micro: 'Microeconomia', 'setor-publico': 'Setor Público e Economia Brasileira',
+    financas: 'Finanças', estatistica: 'Estatística e Econometria', cosif: 'COSIF e Contabilidade',
+    direito: 'Direito', portugues: 'Português', rlm: 'Raciocínio Lógico-Matemático'
+  };
+  const ORDEM_MAT = ['portugues', 'rlm', 'macro', 'micro', 'setor-publico', 'financas', 'estatistica', 'cosif', 'direito'];
+  const BASICAS = ['portugues', 'rlm'];
+  const FORMATOS = { correta: 'Correta', incorreta: 'Incorreta', afirmativas: 'Afirmativas', vf: 'V ou F', colunas: 'Colunas', caso: 'Caso', calculo: 'Cálculo', grafico: 'Tabela', lacunas: 'Lacunas' };
+  const FORMATOS_D = { subitens: 'Subitens', caso: 'Caso', grafico: 'Tabela', calculo: 'Cálculo', redacao: 'Redação' };
+  const DIFIC = { 1: 'Fácil', 2: 'Média', 3: 'Difícil' };
+  const CAUSAS = { conteudo: 'Conteúdo', leitura: 'Leitura', conta: 'Conta', pegadinha: 'Pegadinha', tempo: 'Tempo' };
+  const LETRAS = ['A', 'B', 'C', 'D', 'E'];
+  const ROMANOS = ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X'];
+  const INTERVALOS = [1, 3, 7, 15, 30];
+  const nomeMat = m => MATERIAS[m] || m;
+  const ordemMat = m => { const i = ORDEM_MAT.indexOf(m); return i < 0 ? 99 : i; };
+
+  const inativos = new Set((CFG.topicos_inativos || []).map(t => typeof t === 'string' ? t : (t && t.ativo === false ? t.slug : null)).filter(Boolean));
+  const slugDe = q => String(q.topico || '').split('/')[0];
+  const ativa = q => !inativos.has(slugDe(q)) && !inativos.has(q.topico) && !inativos.has(q.materia + '/' + slugDe(q));
+  const OBJ = {}; (B.objetivas || []).forEach(q => { OBJ[q.id] = q; });
+  const TXT = {}; (B.textos || []).forEach(t => { TXT[t.id] = t; });
+  const ATIVAS = (B.objetivas || []).filter(ativa);
+  const DISC = B.discursivas || [];
+  const REAIS = B.reais || [];
+
+  // ---------- Datas ----------
+  const p2 = n => String(n).padStart(2, '0');
+  const dataISO = d => d.getFullYear() + '-' + p2(d.getMonth() + 1) + '-' + p2(d.getDate());
+  const hoje = () => dataISO(new Date());
+  function somaDias(iso, n) { const [y, m, d] = iso.split('-').map(Number); return dataISO(new Date(y, m - 1, d + n)); }
+  function dataBR(iso) { if (!iso) return ''; const d = new Date(iso); return isNaN(d) ? iso : p2(d.getDate()) + '/' + p2(d.getMonth() + 1) + '/' + d.getFullYear(); }
+  function fmtTempo(seg) {
+    seg = Math.max(0, Math.round(seg));
+    const h = Math.floor(seg / 3600), m = Math.floor((seg % 3600) / 60), s = seg % 60;
+    return (h ? h + ':' + p2(m) : p2(m)) + ':' + p2(s);
+  }
+  const pct = (a, n) => n ? Math.round(100 * a / n) : 0;
+  const fmtNum = (x, c) => Number(x).toLocaleString('pt-BR', { minimumFractionDigits: c == null ? 2 : c, maximumFractionDigits: c == null ? 2 : c });
+
+  function embaralhar(lista) {
+    const a = lista.slice();
+    for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; }
+    return a;
+  }
+  // Mantém juntas as questões que compartilham o mesmo texto-base.
+  function agruparTextos(ids) {
+    const grupos = [], porTexto = {};
+    ids.forEach(id => {
+      const t = OBJ[id] && OBJ[id].texto_base_id;
+      if (t) { if (!porTexto[t]) { porTexto[t] = []; grupos.push(porTexto[t]); } porTexto[t].push(id); }
+      else grupos.push([id]);
+    });
+    return [].concat(...grupos);
+  }
+
+  // ---------- Histórico ----------
+  function ultimas() {
+    const u = {};
+    Store.get('bt.q.respostas', []).forEach(r => { u[r.id] = r; });
+    return u;
+  }
+  function srsAplicar(modo, id, certo) {
+    const s = Store.get('bt.q.srs', {});
+    const e = s[id];
+    if (modo === 'revisao') {
+      if (certo) {
+        const c = (e && e.caixa) || 1;
+        s[id] = c >= 5 ? { caixa: 5, arquivada: true, data: hoje() } : { caixa: c + 1, vence: somaDias(hoje(), INTERVALOS[c]) };
+      } else s[id] = { caixa: 1, vence: somaDias(hoje(), INTERVALOS[0]) };
+    } else if (!certo) {
+      s[id] = { caixa: 1, vence: somaDias(hoje(), INTERVALOS[0]) };
+    }
+    Store.set('bt.q.srs', s);
+  }
+  function vencidasHoje() {
+    const s = Store.get('bt.q.srs', {}), h = hoje();
+    return Object.keys(s).filter(id => OBJ[id] && ativa(OBJ[id]) && !s[id].arquivada && s[id].vence <= h);
+  }
+
+  // ---------- Avisos ----------
+  function mostrarAvisos() {
+    const el = $('#avisos'); if (!el) return;
+    let h = '';
+    if (!Store.ok) h += '<div class="aviso-faixa">O navegador não permitiu salvar dados neste aparelho. O aplicativo funciona nesta sessão, mas o progresso não será salvo ao fechar a aba. Use “Exportar progresso” no Painel para guardar o que fizer.</div>';
+    el.innerHTML = h;
+  }
+
+  // ---------- Navegação ----------
+  const ABAS = [['bateria', 'Bateria'], ['simulado', 'Simulado'], ['revisao', 'Revisão'], ['discursiva', 'Discursiva'], ['reais', 'Provas reais'], ['painel', 'Painel'], ['imprimir', 'Imprimir caderno']];
+  let aba = 'bateria';
+  function montarNav() {
+    $('#nav').innerHTML = ABAS.map(([k, n]) => `<button type="button" role="tab" data-aba="${k}" aria-selected="${k === aba}">${n}</button>`).join('');
+    $$('#nav button').forEach(b => b.addEventListener('click', () => irPara(b.dataset.aba)));
+  }
+  function irPara(k) { aba = k; montarNav(); render(); window.scrollTo(0, 0); }
+  function render() {
+    const el = $('#conteudo');
+    ({ bateria: renderBateria, simulado: renderSimulado, revisao: renderRevisao, discursiva: renderDiscursiva, reais: renderReais, painel: renderPainel, imprimir: renderImprimir })[aba](el);
+  }
+  $('#sub').textContent = `${ATIVAS.length} objetivas · ${DISC.length} discursivas · ${REAIS.length} fichas de provas reais · dados de ${dataBR(B.gerado_em)}`;
+
+  // ---------- Filtros ----------
+  function filtrosHTML(p) {
+    const mats = ORDEM_MAT.filter(m => ATIVAS.some(q => q.materia === m));
+    return `<div class="filtros">
+      <label>Matéria<select id="${p}-mat"><option value="">Todas</option>${mats.map(m => `<option value="${m}">${esc(nomeMat(m))}</option>`).join('')}</select></label>
+      <label>Tópico<select id="${p}-top"><option value="">Todos</option></select></label>
+      <label>Prioridade<select id="${p}-pri"><option value="">Todas</option><option value="A">A</option><option value="B">B</option><option value="C">C</option></select></label>
+      <label>Formato<select id="${p}-fmt"><option value="">Todos</option>${Object.entries(FORMATOS).map(([k, v]) => `<option value="${k}">${v}</option>`).join('')}</select></label>
+      <label>Dificuldade<select id="${p}-dif"><option value="">Todas</option>${Object.entries(DIFIC).map(([k, v]) => `<option value="${k}">${v}</option>`).join('')}</select></label>
+    </div>
+    <div class="checks">
+      <label class="check"><input type="checkbox" id="${p}-atual"> Só temas atuais</label>
+      <label class="check"><input type="checkbox" id="${p}-ineditas"> Só inéditas para mim</label>
+      <label class="check"><input type="checkbox" id="${p}-errei"> Só as que errei</label>
+      <label class="check"><input type="checkbox" id="${p}-marcadas"> Só marcadas para revisar</label>
+    </div>`;
+  }
+  const CAMPOS_F = ['mat', 'top', 'pri', 'fmt', 'dif', 'atual', 'ineditas', 'errei', 'marcadas'];
+  function lerFiltros(p) {
+    const f = {};
+    CAMPOS_F.forEach(k => { const el = $('#' + p + '-' + k); f[k] = el.type === 'checkbox' ? el.checked : el.value; });
+    return f;
+  }
+  function ligarFiltros(p, aoMudar) {
+    const salvos = (cfgUsuario().filtros || {})[p] || {};
+    const mat = $('#' + p + '-mat'), top = $('#' + p + '-top');
+    const atualizarTop = () => {
+      const v = top.value;
+      const vistos = {};
+      ATIVAS.filter(q => !mat.value || q.materia === mat.value).forEach(q => { vistos[q.materia + '|' + slugDe(q)] = q.materia; });
+      const chaves = Object.keys(vistos).sort((a, b) => ordemMat(vistos[a]) - ordemMat(vistos[b]) || a.localeCompare(b));
+      top.innerHTML = '<option value="">Todos</option>' + chaves.map(k => {
+        const [m, s] = k.split('|');
+        return `<option value="${esc(k)}">${esc(mat.value ? s : nomeMat(m) + ' — ' + s)}</option>`;
+      }).join('');
+      if ([...top.options].some(o => o.value === v)) top.value = v;
+    };
+    CAMPOS_F.forEach(k => {
+      const el = $('#' + p + '-' + k);
+      if (salvos[k] == null) return;
+      if (el.type === 'checkbox') el.checked = !!salvos[k];
+      else if (k !== 'top' && [...el.options].some(o => o.value === salvos[k])) el.value = salvos[k];
+    });
+    atualizarTop();
+    if (salvos.top && [...top.options].some(o => o.value === salvos.top)) top.value = salvos.top;
+    const mudou = () => {
+      const c = cfgUsuario(); c.filtros = c.filtros || {}; c.filtros[p] = lerFiltros(p); Store.set('bt.cfg', c);
+      aoMudar();
+    };
+    mat.addEventListener('change', () => { atualizarTop(); mudou(); });
+    CAMPOS_F.filter(k => k !== 'mat').forEach(k => $('#' + p + '-' + k).addEventListener('change', mudou));
+  }
+  function filtrar(f) {
+    const ult = ultimas(), marc = Store.get('bt.q.marcadas', {});
+    return ATIVAS.filter(q =>
+      (!f.mat || q.materia === f.mat) &&
+      (!f.top || q.materia + '|' + slugDe(q) === f.top) &&
+      (!f.pri || q.prioridade === f.pri) &&
+      (!f.fmt || q.formato === f.fmt) &&
+      (!f.dif || String(q.dificuldade) === f.dif) &&
+      (!f.atual || q.tema_atual) &&
+      (!f.ineditas || !ult[q.id]) &&
+      (!f.errei || (ult[q.id] && !ult[q.id].certo)) &&
+      (!f.marcadas || marc[q.id]));
+  }
+
+  // ---------- Peças de questão ----------
+  function tabelaHTML(t) {
+    if (!t || !t.length) return '';
+    const [cab, ...linhas] = t;
+    return `<table class="dados"><thead><tr>${cab.map(c => `<th>${esc(c)}</th>`).join('')}</tr></thead><tbody>${linhas.map(l => `<tr>${l.map(c => `<td>${esc(c)}</td>`).join('')}</tr>`).join('')}</tbody></table>`;
+  }
+  // Convenção: se o enunciado tiver parágrafos (separados por linha em branco), a tabela e as
+  // afirmativas entram antes do último parágrafo (o comando). Sem isso, tabela antes e afirmativas depois.
+  function corpoQuestao(q) {
+    const partes = String(q.enunciado || '').split(/\n\s*\n/);
+    const temSplit = partes.length > 1;
+    const intro = temSplit ? partes.slice(0, -1).join('\n\n') : '';
+    const comando = temSplit ? partes[partes.length - 1] : q.enunciado;
+    let afirm = '';
+    if (q.afirmativas && q.afirmativas.length) {
+      afirm = q.formato === 'colunas'
+        ? `<ul class="afirm">${q.afirmativas.map(a => `<li>${esc(a)}</li>`).join('')}</ul>`
+        : `<ol class="afirm">${q.afirmativas.map((a, i) => `<li><b>${ROMANOS[i] || i + 1}.</b> ${esc(a)}</li>`).join('')}</ol>`;
+    }
+    let h = '';
+    if (temSplit) h += `<div class="enunciado">${esc(intro)}</div>`;
+    h += tabelaHTML(q.tabela);
+    if (temSplit) h += afirm + `<div class="enunciado">${esc(comando)}</div>`;
+    else h += `<div class="enunciado">${esc(comando)}</div>` + afirm;
+    return h;
+  }
+  function metaHTML(q, extra) {
+    return `<div class="meta"><span>${esc(nomeMat(q.materia))} · ${esc(q.topico)} · ${esc(q.id)}</span>${q.tema_atual ? '<span class="selo atual">tema atual</span>' : ''}${q.conferido ? '' : '<span class="selo">a conferir</span>'}${extra || ''}</div>`;
+  }
+  function textoBaseHTML(q) {
+    const t = q.texto_base_id && TXT[q.texto_base_id];
+    if (!t) return '';
+    return `<aside class="texto-base"><h3>${esc(t.titulo || 'Texto')}</h3>${esc(t.texto)}${t.fonte && t.fonte !== 'autoral' ? `\n\n<span class="suave pequeno">${esc(t.fonte)}</span>` : ''}</aside>`;
+  }
+
+  // ---------- Sessão (bateria, simulado, revisão) ----------
+  let S = null;
+  let timer = null, ultimoTick = 0, ticks = 0;
+  function salvarSessao() {
+    if (S && !S.resultado) setCfgUsuario('emAndamento', S);
+  }
+  function limparSessaoSalva() { const c = cfgUsuario(); delete c.emAndamento; Store.set('bt.cfg', c); }
+  function novaSessao(dados) {
+    S = Object.assign({ resp: {}, marc: {}, idx: 0, tempos: {}, decorrido: 0, inicio: new Date().toISOString(), resultado: null, confirmar: false, bloco: {} }, dados);
+    salvarSessao();
+    iniciarTimer();
+    render();
+  }
+  function iniciarTimer() { pararTimer(); ultimoTick = Date.now(); timer = setInterval(tick, 1000); }
+  function pararTimer() { if (timer) clearInterval(timer); timer = null; }
+  function tick() {
+    if (!S || S.resultado) { pararTimer(); return; }
+    const agora = Date.now(), d = (agora - ultimoTick) / 1000; ultimoTick = agora;
+    S.decorrido += d;
+    const id = S.ids[S.idx]; S.tempos[id] = (S.tempos[id] || 0) + d;
+    atualizarCrono();
+    if (S.modo === 'simulado' && S.decorrido >= S.limite) { finalizar(); return; }
+    if (++ticks % 5 === 0) salvarSessao();
+  }
+  function atualizarCrono() {
+    const el = $('#crono'); if (!el || !S) return;
+    const rest = S.limite - S.decorrido;
+    el.textContent = rest >= 0 ? fmtTempo(rest) : '+' + fmtTempo(-rest);
+    el.title = rest >= 0 ? 'Tempo restante' : 'Tempo além do previsto';
+    el.classList.toggle('alerta', rest <= 60);
+  }
+  window.addEventListener('pagehide', salvarSessao);
+  document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden') salvarSessao(); });
+
+  function avisoOutraSessao(el, nomeAba) {
+    const nome = { bateria: 'uma bateria', simulado: 'um simulado', revisao: 'uma revisão' }[S.aba];
+    el.innerHTML = `<div class="cartao"><h2>${nomeAba}</h2><p>Há ${nome} em andamento. Termine ou descarte antes de começar outra sessão.</p>
+      <div class="linha"><button class="btn primario" id="ir-sessao">Ir para a sessão</button><button class="btn" id="descartar">Descartar a sessão</button></div></div>`;
+    $('#ir-sessao').addEventListener('click', () => irPara(S.aba));
+    $('#descartar').addEventListener('click', () => { pararTimer(); S = null; limparSessaoSalva(); render(); });
+  }
+
+  function marcarResposta(letra) {
+    const id = S.ids[S.idx];
+    S.resp[id] = S.resp[id] === letra ? undefined : letra;
+    if (!S.resp[id]) delete S.resp[id];
+    S.confirmar = false; salvarSessao(); render();
+  }
+  function alternarRevisar() {
+    const id = S.ids[S.idx];
+    const m = Store.get('bt.q.marcadas', {});
+    if (S.marc[id]) { delete S.marc[id]; delete m[id]; } else { S.marc[id] = true; m[id] = true; }
+    Store.set('bt.q.marcadas', m); salvarSessao(); render();
+  }
+  function navegar(i) { if (i < 0 || i >= S.ids.length) return; S.idx = i; S.confirmar = false; salvarSessao(); render(); }
+
+  function renderSessao(el) {
+    if (S.resultado) { renderResultado(el); return; }
+    const id = S.ids[S.idx], q = OBJ[id], n = S.ids.length;
+    const tb = textoBaseHTML(q);
+    const resp = S.resp[id];
+    const sem = S.ids.filter(x => !S.resp[x]).length;
+    const blocoInfo = S.modo === 'simulado' ? ` · bloco ${S.bloco[id] === 'basicos' ? 'de básicos' : 'de específicos'}` : '';
+    el.innerHTML = `
+      <div class="barra-sessao">
+        <div><b>${esc(S.titulo)}</b> <span class="suave">· questão ${S.idx + 1} de ${n}${blocoInfo}</span></div>
+        <div class="linha"><span class="crono" id="crono"></span></div>
+      </div>
+      <div class="grade-nav" aria-label="Navegação entre questões">${S.ids.map((x, i) => `<button type="button" data-i="${i}" class="${S.resp[x] ? 'resp' : ''} ${i === S.idx ? 'atual' : ''} ${S.marc[x] ? 'marc' : ''}" aria-label="Questão ${i + 1}">${i + 1}</button>`).join('')}</div>
+      <div class="questao ${tb ? 'com-texto' : ''}">
+        ${tb}
+        <article class="cartao" style="margin:0">
+          ${metaHTML(q, S.marc[id] ? '<span class="selo atual">marcada para revisar</span>' : '')}
+          ${corpoQuestao(q)}
+          <div class="alts" role="radiogroup">${LETRAS.map(l => `<button type="button" class="alt ${resp === l ? 'sel' : ''}" data-l="${l}" role="radio" aria-checked="${resp === l}"><span class="letra">${l}</span><span>${esc(q.alternativas[l])}</span></button>`).join('')}</div>
+        </article>
+      </div>
+      <div class="acoes">
+        <div class="grupo"><button type="button" class="btn" id="ant" ${S.idx === 0 ? 'disabled' : ''}>← Anterior</button><button type="button" class="btn" id="prox" ${S.idx === n - 1 ? 'disabled' : ''}>Próxima →</button></div>
+        <div class="grupo"><button type="button" class="btn ${S.marc[id] ? 'ativo' : ''}" id="revisar">${S.marc[id] ? 'Desmarcar revisão' : 'Marcar para revisar'}</button><button type="button" class="btn primario" id="finalizar">Finalizar</button></div>
+      </div>
+      ${S.confirmar ? `<div class="confirmar">Há ${sem} questão(ões) sem resposta. Questões em branco contam como erro. <div class="linha" style="margin-top:8px"><button type="button" class="btn primario" id="finalizar-mesmo">Finalizar mesmo assim</button><button type="button" class="btn" id="continuar">Continuar respondendo</button></div></div>` : ''}
+      <p class="suave pequeno">Atalhos no teclado: A a E marcam, setas navegam, R marca para revisar. O gabarito aparece só no fim.</p>`;
+    atualizarCrono();
+    $$('.grade-nav button', el).forEach(b => b.addEventListener('click', () => navegar(+b.dataset.i)));
+    $$('.alt', el).forEach(b => b.addEventListener('click', () => marcarResposta(b.dataset.l)));
+    $('#ant').addEventListener('click', () => navegar(S.idx - 1));
+    $('#prox').addEventListener('click', () => navegar(S.idx + 1));
+    $('#revisar').addEventListener('click', alternarRevisar);
+    $('#finalizar').addEventListener('click', () => {
+      if (S.ids.some(x => !S.resp[x])) { S.confirmar = true; render(); } else finalizar();
+    });
+    if (S.confirmar) {
+      $('#finalizar-mesmo').addEventListener('click', finalizar);
+      $('#continuar').addEventListener('click', () => { S.confirmar = false; render(); });
+    }
+  }
+
+  document.addEventListener('keydown', ev => {
+    if (!S || S.resultado || aba !== S.aba || document.body.classList.contains('imprimindo')) return;
+    const alvo = ev.target;
+    if (alvo && /^(INPUT|TEXTAREA|SELECT)$/.test(alvo.tagName)) return;
+    if (ev.ctrlKey || ev.metaKey || ev.altKey) return;
+    const k = ev.key.toUpperCase();
+    if (LETRAS.includes(k)) { ev.preventDefault(); marcarResposta(k); }
+    else if (ev.key === 'ArrowRight') { ev.preventDefault(); navegar(S.idx + 1); }
+    else if (ev.key === 'ArrowLeft') { ev.preventDefault(); navegar(S.idx - 1); }
+    else if (k === 'R') { ev.preventDefault(); alternarRevisar(); }
+  });
+
+  function finalizar() {
+    if (!S || S.resultado) return;
+    pararTimer();
+    const agora = new Date().toISOString();
+    const hist = Store.get('bt.q.respostas', []);
+    const itens = S.ids.map(id => {
+      const q = OBJ[id], r = S.resp[id] || null;
+      return { id, r, certo: r === q.gabarito, seg: Math.round(S.tempos[id] || 0) };
+    });
+    itens.forEach(it => {
+      const q = OBJ[it.id];
+      hist.push({ id: it.id, materia: q.materia, topico: q.topico, resp: it.r, certo: it.certo, seg: it.seg, data: agora, modo: S.modo });
+      srsAplicar(S.modo, it.id, it.certo);
+    });
+    Store.set('bt.q.respostas', hist);
+    S.resultado = { itens, fim: agora };
+    limparSessaoSalva();
+    if (aba === S.aba) { render(); window.scrollTo(0, 0); }
+  }
+
+  function barraHTML(p, meta) {
+    const cls = meta == null ? '' : p >= meta ? 'ok' : p >= 60 ? 'medio' : 'ruim';
+    return `<div class="barra ${cls}"><span style="width:${Math.min(100, p)}%"></span></div>`;
+  }
+
+  function renderResultado(el) {
+    const R = S.resultado, n = R.itens.length;
+    const acertos = R.itens.filter(i => i.certo).length;
+    const porMat = {};
+    R.itens.forEach(i => { const m = OBJ[i.id].materia; porMat[m] = porMat[m] || { n: 0, a: 0 }; porMat[m].n++; if (i.certo) porMat[m].a++; });
+    const mats = Object.keys(porMat).sort((a, b) => ordemMat(a) - ordemMat(b));
+    let blocos = '';
+    if (S.modo === 'simulado') {
+      const sc = CFG.simulado || {};
+      const mb = sc.minimo_bloco || 0, mm = sc.minimo_materia || 0;
+      const pb = { basicos: { n: 0, a: 0 }, especificos: { n: 0, a: 0 } };
+      R.itens.forEach(i => { const b = S.bloco[i.id] || 'especificos'; pb[b].n++; if (i.certo) pb[b].a++; });
+      const alertas = [];
+      Object.entries(pb).forEach(([b, v]) => { if (v.n && v.a / v.n < mb) alertas.push(`Bloco de ${b === 'basicos' ? 'básicos' : 'específicos'} abaixo do mínimo de ${pct(mb, 1)}%.`); });
+      if (mm > 0) mats.forEach(m => { if (porMat[m].a / porMat[m].n < mm) alertas.push(`${nomeMat(m)} abaixo do mínimo de ${pct(mm, 1)}%.`); });
+      blocos = `<h3>Por bloco</h3><table class="tab"><thead><tr><th>Bloco</th><th class="num">Acertos</th><th class="num">%</th><th></th></tr></thead><tbody>
+        ${Object.entries(pb).filter(([, v]) => v.n).map(([b, v]) => `<tr><td>${b === 'basicos' ? 'Básicos' : 'Específicos'}</td><td class="num">${v.a}/${v.n}</td><td class="num">${pct(v.a, v.n)}%</td><td>${barraHTML(pct(v.a, v.n), b === 'basicos' ? 75 : 80)}</td></tr>`).join('')}
+        </tbody></table>
+        ${alertas.length ? `<div class="aviso-faixa" style="margin-top:10px"><b>Atenção:</b> ${alertas.map(esc).join(' ')}</div>` : `<p class="suave pequeno">Nenhum mínimo de bloco${mm > 0 ? ' ou de matéria' : ''} foi violado.</p>`}`;
+    }
+    const causas = Store.get('bt.q.erros', []);
+    const causaDe = id => { const c = causas.find(x => x.id === id && x.sessao === S.inicio); return c ? c.causa : null; };
+    const tempoTotal = R.itens.reduce((s, i) => s + i.seg, 0);
+    el.innerHTML = `
+      <div class="cartao">
+        <h2>Resultado — ${esc(S.titulo)}</h2>
+        <div class="numeros">
+          <div class="numero"><b>${acertos}/${n}</b><span>acertos (${pct(acertos, n)}%)</span></div>
+          <div class="numero"><b>${fmtTempo(S.decorrido)}</b><span>tempo total</span></div>
+          <div class="numero"><b>${fmtTempo(n ? tempoTotal / n : 0)}</b><span>tempo médio por questão</span></div>
+        </div>
+        <h3>Por matéria</h3>
+        <table class="tab"><thead><tr><th>Matéria</th><th class="num">Acertos</th><th class="num">%</th><th></th></tr></thead><tbody>
+        ${mats.map(m => `<tr><td>${esc(nomeMat(m))}</td><td class="num">${porMat[m].a}/${porMat[m].n}</td><td class="num">${pct(porMat[m].a, porMat[m].n)}%</td><td>${barraHTML(pct(porMat[m].a, porMat[m].n), BASICAS.includes(m) ? 75 : 80)}</td></tr>`).join('')}
+        </tbody></table>
+        ${blocos}
+        <div class="linha" style="margin-top:14px"><button type="button" class="btn primario" id="nova">Nova sessão</button></div>
+      </div>
+      <h2 style="font-size:1.1rem;margin:20px 0 10px">Correção questão por questão</h2>
+      ${R.itens.map((it, k) => {
+        const q = OBJ[it.id];
+        const st = it.certo ? '<span class="selo ok">certa</span>' : it.r ? '<span class="selo erro">errada</span>' : '<span class="selo erro">em branco</span>';
+        const tb = textoBaseHTML(q);
+        const causa = causaDe(it.id);
+        return `<div class="cartao correcao" id="c-${k}">
+          ${metaHTML(q, st + ` <span>· questão ${k + 1} · ${fmtTempo(it.seg)}</span>`)}
+          ${tb ? `<details><summary class="suave pequeno">Ver o texto-base</summary>${tb}</details>` : ''}
+          ${corpoQuestao(q)}
+          <div class="alts">${LETRAS.map(l => {
+            const cls = l === q.gabarito ? 'gab' : l === it.r ? 'errada' : '';
+            const tag = l === q.gabarito && l === it.r ? 'sua resposta · gabarito' : l === q.gabarito ? 'gabarito' : l === it.r ? 'sua resposta' : '';
+            return `<div class="alt ${cls}"><span class="letra">${l}</span><span>${esc(q.alternativas[l])}</span>${tag ? `<span class="tag">${tag}</span>` : ''}</div>`;
+          }).join('')}</div>
+          <div class="comentario"><b>Comentário.</b> ${esc(q.comentario)}
+            ${it.r && !it.certo ? `<br><b>Sua alternativa (${it.r}).</b> ${esc(q.distratores[it.r] || '')}` : ''}
+            ${q.base_legal && q.base_legal.length ? `<br><span class="suave pequeno">Base legal: ${q.base_legal.map(esc).join('; ')}</span>` : ''}
+          </div>
+          ${!it.certo ? `<div class="causas" data-id="${esc(it.id)}"><span class="suave pequeno">Causa do erro:</span>${Object.entries(CAUSAS).map(([c, nome]) => `<button type="button" class="btn fino ${causa === c ? 'ativo' : ''}" data-c="${c}">${nome}</button>`).join('')}</div>` : ''}
+        </div>`;
+      }).join('')}`;
+    $('#nova').addEventListener('click', () => { S = null; render(); window.scrollTo(0, 0); });
+    $$('.causas', el).forEach(box => {
+      $$('button', box).forEach(b => b.addEventListener('click', () => {
+        const lista = Store.get('bt.q.erros', []);
+        const id = box.dataset.id;
+        const ex = lista.find(x => x.id === id && x.sessao === S.inicio);
+        if (ex) { ex.causa = b.dataset.c; ex.data = new Date().toISOString(); }
+        else lista.push({ id, causa: b.dataset.c, data: new Date().toISOString(), sessao: S.inicio, materia: OBJ[id].materia });
+        Store.set('bt.q.erros', lista);
+        $$('button', box).forEach(x => x.classList.toggle('ativo', x === b));
+      }));
+    });
+  }
+
+  // ---------- Aba Bateria ----------
+  function renderBateria(el) {
+    if (S && S.aba === 'bateria') { renderSessao(el); return; }
+    if (S && !S.resultado) { avisoOutraSessao(el, 'Bateria'); return; }
+    const c = cfgUsuario();
+    const minPadrao = c.minPorQuestao || ((CFG.tempo_por_questao_seg || 180) / 60);
+    el.innerHTML = `<div class="cartao">
+      <h2>Bateria</h2>
+      ${filtrosHTML('bt')}
+      <div class="linha" style="margin-top:12px">
+        <label>Quantidade<select id="bt-qtd"><option value="10">10</option><option value="20">20</option><option value="30">30</option><option value="livre">Livre</option></select></label>
+        <label id="bt-livre-wrap" hidden>Quantas<input type="number" id="bt-livre" min="1" value="${c.qtdLivre || 5}" style="width:110px"></label>
+        <label>Minutos por questão<input type="number" id="bt-min" min="0.5" step="0.5" value="${minPadrao}" style="width:130px"></label>
+      </div>
+      <p id="bt-disp" class="suave pequeno"></p>
+      <button type="button" class="btn primario" id="bt-iniciar">Começar bateria</button>
+      <p class="suave pequeno">Uma questão por tela, sem indicação de certo ou errado. O gabarito aparece só no fim.</p>
+    </div>`;
+    const qtd = $('#bt-qtd');
+    if (c.qtd && [...qtd.options].some(o => o.value === c.qtd)) qtd.value = c.qtd;
+    const atualizar = () => {
+      $('#bt-livre-wrap').hidden = qtd.value !== 'livre';
+      const disp = filtrar(lerFiltros('bt')).length;
+      const pedido = qtd.value === 'livre' ? (+$('#bt-livre').value || disp) : +qtd.value;
+      const vai = Math.min(pedido, disp);
+      $('#bt-disp').textContent = `${disp} questão(ões) disponível(is) com esses filtros. A bateria terá ${vai}.`;
+      $('#bt-iniciar').disabled = vai === 0;
+    };
+    ligarFiltros('bt', atualizar);
+    qtd.addEventListener('change', () => { setCfgUsuario('qtd', qtd.value); atualizar(); });
+    $('#bt-livre').addEventListener('input', () => { setCfgUsuario('qtdLivre', +$('#bt-livre').value || 5); atualizar(); });
+    $('#bt-min').addEventListener('change', () => setCfgUsuario('minPorQuestao', Math.max(0.5, +$('#bt-min').value || 3)));
+    atualizar();
+    $('#bt-iniciar').addEventListener('click', () => {
+      const lista = filtrar(lerFiltros('bt'));
+      const pedido = qtd.value === 'livre' ? (+$('#bt-livre').value || lista.length) : +qtd.value;
+      const ids = agruparTextos(embaralhar(lista).slice(0, pedido).map(q => q.id));
+      if (!ids.length) return;
+      const min = Math.max(0.5, +$('#bt-min').value || 3);
+      novaSessao({ modo: 'bateria', aba: 'bateria', titulo: 'Bateria', ids, limite: Math.round(ids.length * min * 60) });
+      window.scrollTo(0, 0);
+    });
+  }
+
+  // ---------- Aba Simulado ----------
+  function planoSimulado(fracao) {
+    const sc = CFG.simulado || {};
+    const total = Math.round((sc.total || 100) * fracao);
+    const bas = (sc.blocos && sc.blocos.basicos) || {};
+    const pesos = (sc.blocos && sc.blocos.especificos && sc.blocos.especificos.pesos) || {};
+    const plano = [];
+    let usados = 0;
+    Object.entries(bas).forEach(([m, k]) => { const v = Math.round(k * fracao); plano.push({ m, k: v, bloco: 'basicos' }); usados += v; });
+    const resto = Math.max(0, total - usados);
+    const somaP = Object.values(pesos).reduce((a, b) => a + b, 0) || 1;
+    const brutos = Object.entries(pesos).map(([m, w]) => ({ m, x: resto * w / somaP }));
+    brutos.forEach(b => { b.k = Math.floor(b.x); });
+    let falta = resto - brutos.reduce((s, b) => s + b.k, 0);
+    brutos.slice().sort((a, b) => (b.x - b.k) - (a.x - a.k)).forEach(b => { if (falta > 0) { b.k++; falta--; } });
+    brutos.forEach(b => plano.push({ m: b.m, k: b.k, bloco: 'especificos' }));
+    const ult = ultimas();
+    plano.forEach(p => {
+      const pool = ATIVAS.filter(q => q.materia === p.m && q.conferido);
+      p.disp = pool.length;
+      const novas = embaralhar(pool.filter(q => !ult[q.id])), velhas = embaralhar(pool.filter(q => ult[q.id]));
+      p.ids = agruparTextos(novas.concat(velhas).slice(0, p.k).map(q => q.id));
+    });
+    return { plano, total, tempo: (sc.tempo_total_min || 300) * 60 * fracao };
+  }
+  function renderSimulado(el) {
+    if (S && S.aba === 'simulado') { renderSessao(el); return; }
+    if (S && !S.resultado) { avisoOutraSessao(el, 'Simulado'); return; }
+    const fr = cfgUsuario().simFracao || 1;
+    const P = planoSimulado(fr);
+    const n = P.plano.reduce((s, p) => s + p.ids.length, 0);
+    const tempo = P.total ? P.tempo * n / P.total : 0;
+    const sc = CFG.simulado || {};
+    el.innerHTML = `<div class="cartao">
+      <h2>Simulado</h2>
+      <p class="suave pequeno">Montado pela proporção do arquivo de configuração${CFG.edital_publicado ? ' (edital)' : ' (padrão até o edital)'}: bloco de básicos e bloco de específicos, com tempo total. Só entram questões conferidas, primeiro as que você nunca respondeu. Correção só no fim.</p>
+      <div class="linha"><label>Tamanho<select id="sim-fr">
+        <option value="1">Completo (${sc.total || 100} questões)</option><option value="0.5">Meio simulado</option><option value="0.25">Um quarto</option></select></label></div>
+      <table class="tab" style="margin-top:12px"><thead><tr><th>Bloco</th><th>Matéria</th><th class="num">Previstas</th><th class="num">Disponíveis</th><th class="num">No simulado</th></tr></thead><tbody>
+      ${P.plano.map(p => `<tr><td>${p.bloco === 'basicos' ? 'Básicos' : 'Específicos'}</td><td>${esc(nomeMat(p.m))}</td><td class="num">${p.k}</td><td class="num">${p.disp}</td><td class="num">${p.ids.length}${p.ids.length < p.k ? ' <span class="selo">faltam</span>' : ''}</td></tr>`).join('')}
+      </tbody></table>
+      <p class="pequeno">Total: <b>${n}</b> questões · tempo: <b>${fmtTempo(tempo)}</b>${n < P.total ? ' · <span class="suave">o banco ainda não tem questões suficientes; o simulado sai menor e o tempo é proporcional.</span>' : ''}</p>
+      <button type="button" class="btn primario" id="sim-iniciar" ${n ? '' : 'disabled'}>Começar simulado</button>
+    </div>`;
+    $('#sim-fr').value = String(fr);
+    $('#sim-fr').addEventListener('change', () => { setCfgUsuario('simFracao', +$('#sim-fr').value); render(); });
+    $('#sim-iniciar').addEventListener('click', () => {
+      const bloco = {}, ids = [];
+      ['basicos', 'especificos'].forEach(b => P.plano.filter(p => p.bloco === b).forEach(p => p.ids.forEach(id => { bloco[id] = b; ids.push(id); })));
+      novaSessao({ modo: 'simulado', aba: 'simulado', titulo: 'Simulado', ids, bloco, limite: Math.round(tempo) });
+      window.scrollTo(0, 0);
+    });
+  }
+
+  // ---------- Aba Revisão ----------
+  function renderRevisao(el) {
+    if (S && S.aba === 'revisao') { renderSessao(el); return; }
+    if (S && !S.resultado) { avisoOutraSessao(el, 'Revisão'); return; }
+    const s = Store.get('bt.q.srs', {}), h = hoje();
+    const caixas = [1, 2, 3, 4, 5].map(c => ({ c, total: 0, vence: 0 }));
+    let arquivadas = 0;
+    Object.entries(s).forEach(([id, e]) => {
+      if (!OBJ[id] || !ativa(OBJ[id])) return;
+      if (e.arquivada) { arquivadas++; return; }
+      const cx = caixas[(e.caixa || 1) - 1]; cx.total++; if (e.vence <= h) cx.vence++;
+    });
+    const venc = vencidasHoje();
+    const proximas = Object.values(s).filter(e => !e.arquivada && e.vence > h).map(e => e.vence).sort()[0];
+    const min = cfgUsuario().minPorQuestao || ((CFG.tempo_por_questao_seg || 180) / 60);
+    el.innerHTML = `<div class="cartao">
+      <h2>Revisão espaçada</h2>
+      <p class="suave pequeno">Cinco caixas: 1, 3, 7, 15 e 30 dias. Erro em bateria ou simulado manda a questão para a caixa 1. Acerto na revisão sobe uma caixa; erro volta para a 1. Acerto na caixa 5 arquiva.</p>
+      <div class="numeros"><div class="numero"><b>${venc.length}</b><span>vencem hoje</span></div><div class="numero"><b>${arquivadas}</b><span>arquivadas</span></div>${proximas ? `<div class="numero"><b>${dataBR(proximas + 'T12:00:00')}</b><span>próximo vencimento</span></div>` : ''}</div>
+      <table class="tab"><thead><tr><th>Caixa</th><th>Intervalo</th><th class="num">Questões</th><th class="num">Vencidas</th></tr></thead><tbody>
+      ${caixas.map(c => `<tr><td>${c.c}</td><td>${INTERVALOS[c.c - 1]} dia(s)</td><td class="num">${c.total}</td><td class="num">${c.vence}</td></tr>`).join('')}
+      </tbody></table>
+      <div style="margin-top:12px"><button type="button" class="btn primario" id="rev-iniciar" ${venc.length ? '' : 'disabled'}>Revisar ${venc.length} questão(ões)</button></div>
+      ${venc.length ? '' : '<p class="suave pequeno">Nada vence hoje. Os erros das baterias e simulados entram aqui a partir de amanhã.</p>'}
+    </div>`;
+    $('#rev-iniciar').addEventListener('click', () => {
+      const ids = agruparTextos(embaralhar(venc));
+      novaSessao({ modo: 'revisao', aba: 'revisao', titulo: 'Revisão', ids, limite: Math.round(ids.length * min * 60) });
+      window.scrollTo(0, 0);
+    });
+  }
+
+  // ---------- Aba Discursiva ----------
+  let DS = null, dTimer = null, dTick = 0;
+  const DCFG = Object.assign({ pontos: 20, linhas_max: 30, tempo_min: 30, desconto_por_erro: 0.25, desconto_max: 2.0 }, CFG.discursiva || {});
+  function contarLinhas(texto) {
+    if (!texto) return 0;
+    return texto.split('\n').reduce((s, p) => s + Math.max(1, Math.ceil(p.length / 70)), 0);
+  }
+  function valorElemento(item) {
+    if (item.valor_elemento) return +item.valor_elemento;
+    const m = String(item.descricao || '').match(/(\d+(?:,\d+)?)\s*(?:cada|por elemento)/i);
+    if (m) return parseFloat(m[1].replace(',', '.'));
+    const n = (item.palavras_chave || []).length || 1;
+    return item.pontos / n;
+  }
+  function tentativas() { return Store.get('bt.d.tentativas', {}); }
+  function pararDTimer() { if (dTimer) clearInterval(dTimer); dTimer = null; }
+  function renderDiscursiva(el) {
+    if (DS && DS.fase === 'prova') { renderDProva(el); return; }
+    if (DS && DS.fase === 'correcao') { renderDCorrecao(el); return; }
+    const t = tentativas();
+    el.innerHTML = `<div class="cartao"><h2>Discursivas</h2>
+      <p class="suave pequeno">${DISC.length} de 32 discursivas disponíveis (D01 a D32); as demais chegam lote a lote. Cada uma vale ${fmtNum(DCFG.pontos, 0)} pontos, até ${DCFG.linhas_max} linhas, com ${DCFG.tempo_min} minutos de prova.</p></div>
+      <div class="lista-d">${DISC.map(d => {
+        const tt = t[d.id] || [];
+        const ult = tt[tt.length - 1];
+        const melhor = tt.length ? Math.max(...tt.map(x => x.nota)) : null;
+        const status = !tt.length ? '<span class="selo">não feita</span>' : `<span class="selo ok">feita</span> <span class="pequeno">última nota ${fmtNum(ult.nota)} · melhor ${fmtNum(melhor)} · ${tt.length} tentativa(s)</span>`;
+        const resumo = String(d.enunciado).replace(/\s+/g, ' ').slice(0, 170);
+        return `<div class="cartao"><div class="meta"><b>${esc(d.id)}</b> · ${esc(nomeMat(d.materia))} · ${esc(FORMATOS_D[d.formato] || d.formato)}${d.tema_atual ? ' <span class="selo atual">tema atual</span>' : ''}${d.conferido ? '' : ' <span class="selo">a conferir</span>'}</div>
+          <div class="pequeno">${esc(resumo)}${d.enunciado.length > 170 ? '…' : ''}</div>
+          <div>${status}</div>
+          <div class="linha"><button type="button" class="btn primario" data-fazer="${esc(d.id)}">Fazer</button></div></div>`;
+      }).join('')}</div>`;
+    $$('[data-fazer]', el).forEach(b => b.addEventListener('click', () => {
+      const id = b.dataset.fazer;
+      const rasc = (cfgUsuario().rascunhos || {})[id] || {};
+      DS = { id, fase: 'prova', decorrido: rasc.decorrido || 0, texto: rasc.texto || '', mao: !!rasc.mao, itens: {}, erros: 0 };
+      render(); window.scrollTo(0, 0);
+    }));
+  }
+  function discPorId(id) { return DISC.find(d => d.id === id); }
+  function enunciadoDiscHTML(d) {
+    const partes = String(d.enunciado).split(/\n\s*\n/);
+    if (d.tabela && d.tabela.length) return `<div class="enunciado">${esc(partes[0])}</div>${tabelaHTML(d.tabela)}${partes.length > 1 ? `<div class="enunciado">${esc(partes.slice(1).join('\n\n'))}</div>` : ''}`;
+    return `<div class="enunciado">${esc(d.enunciado)}</div>`;
+  }
+  function salvarRascunho() {
+    const c = cfgUsuario(); c.rascunhos = c.rascunhos || {};
+    c.rascunhos[DS.id] = { texto: DS.texto, mao: DS.mao, decorrido: DS.decorrido };
+    Store.set('bt.cfg', c);
+  }
+  function renderDProva(el) {
+    const d = discPorId(DS.id);
+    const lmax = d.linhas_max || DCFG.linhas_max;
+    el.innerHTML = `<div class="barra-sessao"><div><b>Discursiva ${esc(d.id)}</b> <span class="suave">· ${esc(nomeMat(d.materia))} · ${fmtNum(d.pontos, 0)} pontos · até ${lmax} linhas</span></div><span class="crono" id="dcrono"></span></div>
+      <div class="cartao">${enunciadoDiscHTML(d)}</div>
+      <div class="cartao">
+        <label class="check"><input type="checkbox" id="d-mao" ${DS.mao ? 'checked' : ''}> Escrevi à mão (pular a digitação)</label>
+        <div id="d-area" ${DS.mao ? 'hidden' : ''}>
+          <textarea class="resposta" id="d-texto" spellcheck="true" placeholder="Escreva aqui a resposta. Cada parágrafo conta pelo menos uma linha; cerca de 70 caracteres por linha.">${esc(DS.texto)}</textarea>
+          <div class="contador" id="d-cont"><span id="d-linhas"></span><div class="barra"><span id="d-barra"></span></div></div>
+        </div>
+        <div class="acoes"><button type="button" class="btn" id="d-voltar">← Voltar à lista</button><button type="button" class="btn primario" id="d-enviar">Enviar para correção</button></div>
+        <p class="suave pequeno">O espelho e a resposta-modelo só aparecem depois do envio. O rascunho fica salvo se você sair.</p>
+      </div>`;
+    const atualizarCont = () => {
+      const n = contarLinhas(DS.texto);
+      const lin = $('#d-linhas'); if (!lin) return;
+      lin.textContent = `${n} / ${lmax} linhas`;
+      $('#d-barra').style.width = Math.min(100, 100 * n / lmax) + '%';
+      $('#d-cont').classList.toggle('excedeu', n > lmax);
+      $('#d-barra').style.background = n > lmax ? 'var(--erro)' : 'var(--suave)';
+    };
+    const atualizarCrono = () => {
+      const c = $('#dcrono'); if (!c) return;
+      const rest = DCFG.tempo_min * 60 - DS.decorrido;
+      c.textContent = rest >= 0 ? fmtTempo(rest) : '+' + fmtTempo(-rest);
+      c.classList.toggle('alerta', rest <= 60);
+    };
+    atualizarCont(); atualizarCrono();
+    $('#d-texto').addEventListener('input', e => { DS.texto = e.target.value; atualizarCont(); salvarRascunho(); });
+    $('#d-mao').addEventListener('change', e => { DS.mao = e.target.checked; $('#d-area').hidden = DS.mao; salvarRascunho(); });
+    $('#d-voltar').addEventListener('click', () => { salvarRascunho(); pararDTimer(); DS = null; render(); });
+    $('#d-enviar').addEventListener('click', () => {
+      pararDTimer();
+      DS.fase = 'correcao';
+      d.espelho.forEach(it => { DS.itens[it.item] = it.parcial === 'por_elemento' ? { elementos: 0 } : { fator: null }; });
+      render(); window.scrollTo(0, 0);
+    });
+    pararDTimer();
+    let ult = Date.now();
+    dTimer = setInterval(() => {
+      const agora = Date.now(); DS.decorrido += (agora - ult) / 1000; ult = agora; atualizarCrono();
+      if (++dTick % 10 === 0) salvarRascunho();
+    }, 1000);
+  }
+  function notaItem(it, st) {
+    if (it.parcial === 'por_elemento') return Math.min(it.pontos, (st.elementos || 0) * valorElemento(it));
+    return st.fator == null ? 0 : it.pontos * st.fator;
+  }
+  function calcNota(d) {
+    const bruta = d.espelho.reduce((s, it) => s + notaItem(it, DS.itens[it.item]), 0);
+    const desc = Math.min(DCFG.desconto_max, (DS.erros || 0) * DCFG.desconto_por_erro);
+    return { bruta, desc, nota: Math.max(0, bruta - desc) };
+  }
+  function renderDCorrecao(el) {
+    const d = discPorId(DS.id);
+    const n = contarLinhas(DS.texto);
+    el.innerHTML = `<div class="barra-sessao"><div><b>Correção — ${esc(d.id)}</b> <span class="suave">· tempo de prova ${fmtTempo(DS.decorrido)}${DS.mao ? '' : ` · ${n} linha(s)`}</span></div></div>
+      <div class="grid2">
+        <div class="cartao"><h3 style="margin-top:0">Sua resposta</h3>${DS.mao ? '<p class="suave">Resposta escrita à mão. Corrija com a folha ao lado.</p>' : `<div class="texto-usuario">${esc(DS.texto) || '<span class="suave">(em branco)</span>'}</div>`}
+          <details style="margin-top:10px"><summary class="suave pequeno">Ver o enunciado</summary>${enunciadoDiscHTML(d)}</details></div>
+        <div class="cartao"><h3 style="margin-top:0">Nota</h3>
+          <div class="nota-final" id="d-nota"></div><div class="suave pequeno" id="d-detalhe"></div>
+          <label style="margin-top:10px">Erros de língua que prejudicam o sentido (${fmtNum(DCFG.desconto_por_erro)} cada, máximo ${fmtNum(DCFG.desconto_max)})<input type="number" id="d-erros" min="0" step="1" value="${DS.erros || 0}" style="width:120px"></label>
+          <div class="linha" style="margin-top:12px"><button type="button" class="btn primario" id="d-salvar">Salvar nota</button><button type="button" class="btn" id="d-lista">Voltar à lista</button></div>
+          <p class="pequeno" id="d-salvo"></p>
+        </div>
+      </div>
+      <div class="cartao"><h2>Espelho</h2>
+        ${d.espelho.map(it => {
+          const st = DS.itens[it.item];
+          const ctrl = it.parcial === 'por_elemento'
+            ? `<div class="opcoes"><button type="button" class="btn fino" data-menos="${esc(it.item)}" aria-label="Menos um elemento">−</button><button type="button" class="btn fino" data-mais="${esc(it.item)}" aria-label="Mais um elemento">+</button><span><b data-el="${esc(it.item)}">${st.elementos}</b> elemento(s) × ${fmtNum(valorElemento(it))} (máximo ${fmtNum(it.pontos)})</span></div>`
+            : `<div class="opcoes">${[[1, 'Integral'], [0.5, 'Metade'], [0, 'Zero']].map(([f, nome]) => `<button type="button" class="btn fino ${st.fator === f ? 'ativo' : ''}" data-item="${esc(it.item)}" data-f="${f}">${nome}</button>`).join('')}</div>`;
+          return `<div class="item-espelho"><div><b>${esc(it.item)}</b> · ${fmtNum(it.pontos)} ponto(s) — ${esc(it.descricao)}</div>
+            <div class="kw">Palavras-chave: ${(it.palavras_chave || []).map(esc).join(', ')}</div>${ctrl}</div>`;
+        }).join('')}
+      </div>
+      <div class="cartao"><h2>Resposta-modelo</h2><div class="enunciado">${esc(d.resposta_modelo)}</div>
+        <h3>Erros comuns</h3><ul>${(d.erros_comuns || []).map(e => `<li>${esc(e)}</li>`).join('')}</ul></div>
+      ${historicoDHTML(d.id)}`;
+    const atualizar = () => {
+      const r = calcNota(d);
+      $('#d-nota').textContent = `${fmtNum(r.nota)} / ${fmtNum(d.pontos, 0)}`;
+      $('#d-detalhe').textContent = `Espelho ${fmtNum(r.bruta)} − expressão ${fmtNum(r.desc)}`;
+    };
+    atualizar();
+    $$('[data-f]', el).forEach(b => b.addEventListener('click', () => {
+      DS.itens[b.dataset.item].fator = +b.dataset.f;
+      $$(`[data-item="${b.dataset.item}"]`, el).forEach(x => x.classList.toggle('ativo', x === b));
+      atualizar();
+    }));
+    const mudarEl = (id, delta) => {
+      const it = d.espelho.find(x => x.item === id);
+      const max = Math.ceil(it.pontos / valorElemento(it) - 1e-9);
+      const st = DS.itens[id]; st.elementos = Math.max(0, Math.min(max, st.elementos + delta));
+      $(`[data-el="${id}"]`, el).textContent = st.elementos; atualizar();
+    };
+    $$('[data-mais]', el).forEach(b => b.addEventListener('click', () => mudarEl(b.dataset.mais, 1)));
+    $$('[data-menos]', el).forEach(b => b.addEventListener('click', () => mudarEl(b.dataset.menos, -1)));
+    $('#d-erros').addEventListener('input', e => { DS.erros = Math.max(0, parseInt(e.target.value, 10) || 0); atualizar(); });
+    $('#d-salvar').addEventListener('click', () => {
+      const r = calcNota(d);
+      const t = tentativas();
+      const reg = { data: new Date().toISOString(), texto: DS.mao ? '' : DS.texto, mao: DS.mao, linhas: DS.mao ? null : contarLinhas(DS.texto), seg: Math.round(DS.decorrido), itens: DS.itens, erros_lingua: DS.erros || 0, desconto: r.desc, nota: Math.round(r.nota * 100) / 100 };
+      if (DS.salvoEm != null) t[d.id][DS.salvoEm] = reg;
+      else { t[d.id] = t[d.id] || []; t[d.id].push(reg); DS.salvoEm = t[d.id].length - 1; }
+      Store.set('bt.d.tentativas', t);
+      const c = cfgUsuario(); if (c.rascunhos) { delete c.rascunhos[d.id]; Store.set('bt.cfg', c); }
+      $('#d-salvo').textContent = `Nota ${fmtNum(reg.nota)} salva em ${dataBR(reg.data)}.`;
+      $('#d-salvar').textContent = 'Atualizar nota salva';
+    });
+    $('#d-lista').addEventListener('click', () => { DS = null; render(); window.scrollTo(0, 0); });
+  }
+  function historicoDHTML(id) {
+    const tt = tentativas()[id] || [];
+    if (!tt.length) return '';
+    return `<div class="cartao"><h2>Tentativas anteriores</h2><table class="tab"><thead><tr><th>Data</th><th class="num">Nota</th><th class="num">Linhas</th><th class="num">Tempo</th></tr></thead><tbody>
+      ${tt.map(x => `<tr><td>${dataBR(x.data)}</td><td class="num">${fmtNum(x.nota)}</td><td class="num">${x.mao ? 'à mão' : x.linhas}</td><td class="num">${fmtTempo(x.seg || 0)}</td></tr>`).join('')}</tbody></table></div>`;
+  }
+
+  // ---------- Aba Provas reais ----------
+  let provaAberta = null;
+  function chaveProva(f) { return [f.prova, f.cargo, f.turno, f.tipo].join(' | '); }
+  function provas() {
+    const g = {};
+    REAIS.forEach(f => { const k = chaveProva(f); (g[k] = g[k] || []).push(f); });
+    Object.values(g).forEach(l => l.sort((a, b) => a.questao - b.questao));
+    return g;
+  }
+  function renderReais(el) {
+    const g = provas();
+    const folhas = Store.get('bt.reais', {});
+    if (provaAberta && g[provaAberta]) { renderFolha(el, provaAberta, g[provaAberta]); return; }
+    const chaves = Object.keys(g);
+    const linksGab = CFG.provas_reais || [];
+    el.innerHTML = `<div class="cartao"><h2>Provas reais da FGV</h2>
+      <p class="suave pequeno">Os enunciados ficam no PDF oficial. Abra o caderno pelo link, marque as respostas na folha digital e só então veja o gabarito e a nota por matéria.</p>
+      ${!chaves.length ? '<p>Nenhuma ficha catalogada ainda. As fichas chegam na etapa de provas reais (a primeira será a CVM 2024, Analista, Mercado de Capitais).</p>' : `
+      <table class="tab"><thead><tr><th>Prova</th><th class="num">Questões</th><th>Caderno</th><th>Situação</th><th></th></tr></thead><tbody>
+      ${chaves.map(k => {
+        const l = g[k], f0 = l[0];
+        const links = [...new Set(l.map(f => f.link))];
+        const fo = folhas[k];
+        const sit = fo && fo.corrigida ? `<span class="selo ok">feita</span> ${fo.nota != null ? fo.nota + '%' : ''}` : fo && Object.keys(fo.resp || {}).length ? '<span class="selo">em andamento</span>' : '<span class="suave pequeno">não feita</span>';
+        return `<tr><td><b>${esc(f0.prova)}</b><br><span class="pequeno suave">${esc(f0.cargo)} · ${esc(f0.turno)} · tipo ${esc(f0.tipo)}</span></td><td class="num">${l.length}</td>
+          <td>${links.map((u, i) => `<a href="${esc(u)}" target="_blank" rel="noopener">PDF${links.length > 1 ? ' ' + (i + 1) : ''}</a>`).join(' ')}</td><td>${sit}</td>
+          <td><button type="button" class="btn fino" data-prova="${esc(k)}">Folha de respostas</button></td></tr>`;
+      }).join('')}</tbody></table>`}
+      ${linksGab.length ? `<h3>Gabaritos definitivos</h3><ul>${linksGab.map(p => `<li>${esc(p.prova || p.nome || '')} ${p.link ? `<a href="${esc(p.link)}" target="_blank" rel="noopener">link</a>` : ''}</li>`).join('')}</ul>` : ''}
+    </div>`;
+    $$('[data-prova]', el).forEach(b => b.addEventListener('click', () => { provaAberta = b.dataset.prova; render(); window.scrollTo(0, 0); }));
+  }
+  function renderFolha(el, k, lista) {
+    const folhas = Store.get('bt.reais', {});
+    const fo = folhas[k] = folhas[k] || { resp: {}, corrigida: false };
+    const f0 = lista[0];
+    const links = [...new Set(lista.map(f => f.link))];
+    const salvar = () => Store.set('bt.reais', folhas);
+    if (!fo.corrigida) {
+      const sem = lista.filter(f => !fo.resp[f.questao]).length;
+      el.innerHTML = `<div class="cartao"><h2>${esc(f0.prova)} — folha de respostas</h2>
+        <p class="suave pequeno">${esc(f0.cargo)} · ${esc(f0.turno)} · tipo ${esc(f0.tipo)} · ${links.map((u, i) => `<a href="${esc(u)}" target="_blank" rel="noopener">abrir o caderno${links.length > 1 ? ' ' + (i + 1) : ''}</a>`).join(' · ')}</p>
+        <div class="folha">${lista.map(f => `<div class="lin"><b>${f.questao}</b>${LETRAS.map(l => `<button type="button" data-q="${f.questao}" data-l="${l}" class="${fo.resp[f.questao] === l ? 'sel' : ''}">${l}</button>`).join('')}</div>`).join('')}</div>
+        <div class="acoes"><button type="button" class="btn" id="f-voltar">← Voltar</button><button type="button" class="btn primario" id="f-corrigir">Corrigir a prova</button></div>
+        <div id="f-conf"></div></div>`;
+      $$('.folha button', el).forEach(b => b.addEventListener('click', () => {
+        const q = b.dataset.q; fo.resp[q] = fo.resp[q] === b.dataset.l ? undefined : b.dataset.l;
+        if (!fo.resp[q]) delete fo.resp[q];
+        salvar();
+        $$(`.folha button[data-q="${q}"]`, el).forEach(x => x.classList.toggle('sel', x.dataset.l === fo.resp[q]));
+      }));
+      $('#f-voltar').addEventListener('click', () => { provaAberta = null; render(); });
+      const corrigir = () => {
+        let a = 0; lista.forEach(f => { if (f.gabarito === 'anulada' || fo.resp[f.questao] === f.gabarito) a++; });
+        fo.corrigida = true; fo.data = new Date().toISOString(); fo.nota = pct(a, lista.length); salvar(); render(); window.scrollTo(0, 0);
+      };
+      $('#f-corrigir').addEventListener('click', () => {
+        const s2 = lista.filter(f => !fo.resp[f.questao]).length;
+        if (!s2) { corrigir(); return; }
+        $('#f-conf').innerHTML = `<div class="confirmar">Há ${s2} questão(ões) sem resposta. <div class="linha" style="margin-top:8px"><button type="button" class="btn primario" id="f-mesmo">Corrigir mesmo assim</button></div></div>`;
+        $('#f-mesmo').addEventListener('click', corrigir);
+      });
+      void sem;
+      return;
+    }
+    const porMat = {};
+    let a = 0;
+    lista.forEach(f => {
+      const ok = f.gabarito === 'anulada' || fo.resp[f.questao] === f.gabarito;
+      const m = f.materia || 'outras';
+      porMat[m] = porMat[m] || { n: 0, a: 0 }; porMat[m].n++; if (ok) { porMat[m].a++; a++; }
+    });
+    el.innerHTML = `<div class="cartao"><h2>${esc(f0.prova)} — resultado</h2>
+      <p class="suave pequeno">${esc(f0.cargo)} · ${esc(f0.turno)} · tipo ${esc(f0.tipo)} · corrigida em ${dataBR(fo.data)}. Questões anuladas contam como acerto.</p>
+      <div class="numeros"><div class="numero"><b>${a}/${lista.length}</b><span>acertos (${pct(a, lista.length)}%)</span></div></div>
+      <table class="tab"><thead><tr><th>Matéria</th><th class="num">Acertos</th><th class="num">%</th></tr></thead><tbody>
+      ${Object.entries(porMat).sort((x, y) => ordemMat(x[0]) - ordemMat(y[0])).map(([m, v]) => `<tr><td>${esc(nomeMat(m))}</td><td class="num">${v.a}/${v.n}</td><td class="num">${pct(v.a, v.n)}%</td></tr>`).join('')}</tbody></table>
+      <h3>Questão por questão</h3>
+      <table class="tab"><thead><tr><th class="num">Nº</th><th>Sua</th><th>Gabarito</th><th>Tópico</th><th></th></tr></thead><tbody>
+      ${lista.map(f => { const ok = f.gabarito === 'anulada' || fo.resp[f.questao] === f.gabarito; return `<tr><td class="num">${f.questao}</td><td>${esc(fo.resp[f.questao] || '—')}</td><td>${esc(f.gabarito)}</td><td class="pequeno">${esc(f.topico || '')}</td><td>${ok ? '<span class="selo ok">certa</span>' : '<span class="selo erro">errada</span>'}</td></tr>`; }).join('')}</tbody></table>
+      <div class="acoes"><button type="button" class="btn" id="f-voltar">← Voltar</button><button type="button" class="btn" id="f-refazer">Refazer esta prova</button></div></div>`;
+    $('#f-voltar').addEventListener('click', () => { provaAberta = null; render(); });
+    $('#f-refazer').addEventListener('click', () => { folhas[k] = { resp: {}, corrigida: false }; salvar(); render(); });
+  }
+
+  // ---------- Aba Painel ----------
+  function faseAtual() {
+    const fases = CFG.fases || [], h = hoje();
+    if (!fases.length) return null;
+    const f = fases.find(x => x.inicio <= h && h <= x.fim);
+    if (f) return { fase: f, situacao: 'em curso' };
+    if (h < fases[0].inicio) return { fase: fases[0], situacao: 'começa em ' + dataBR(fases[0].inicio + 'T12:00:00') };
+    return { fase: fases[fases.length - 1], situacao: 'encerrada' };
+  }
+  function inicioSemana() { const d = new Date(); const dia = (d.getDay() + 6) % 7; return new Date(d.getFullYear(), d.getMonth(), d.getDate() - dia); }
+  function renderPainel(el) {
+    const hist = Store.get('bt.q.respostas', []);
+    const lim7 = Date.now() - 7 * 864e5;
+    const porMat = {}, porTop = {};
+    let segs = 0;
+    hist.forEach(r => {
+      const m = r.materia || (OBJ[r.id] && OBJ[r.id].materia) || '?';
+      const t = m + '|' + String(r.topico || (OBJ[r.id] && OBJ[r.id].topico) || '?').split('/')[0];
+      const rec7 = new Date(r.data).getTime() >= lim7;
+      [[porMat, m], [porTop, t]].forEach(([obj, k]) => {
+        const o = obj[k] = obj[k] || { n: 0, a: 0, n7: 0, a7: 0 };
+        o.n++; if (r.certo) o.a++; if (rec7) { o.n7++; if (r.certo) o.a7++; }
+      });
+      segs += r.seg || 0;
+    });
+    const sem = inicioSemana().getTime();
+    const feitasSemana = hist.filter(r => new Date(r.data).getTime() >= sem).length;
+    const tt = tentativas();
+    const todasT = [].concat(...Object.values(tt));
+    const discSemana = todasT.filter(x => new Date(x.data).getTime() >= sem).length;
+    const mediaD = todasT.length ? todasT.reduce((s, x) => s + x.nota, 0) / todasT.length : null;
+    const F = faseAtual();
+    const causas = {}; Store.get('bt.q.erros', []).forEach(c => { causas[c.causa] = (causas[c.causa] || 0) + 1; });
+    const totCausas = Object.values(causas).reduce((a, b) => a + b, 0);
+    const srs = Store.get('bt.q.srs', {});
+    const naCaixa = Object.values(srs).filter(e => !e.arquivada).length;
+    const venc = vencidasHoje().length;
+    const diasProva = CFG.data_prova ? Math.ceil((new Date(CFG.data_prova + 'T00:00:00') - new Date(hoje() + 'T00:00:00')) / 864e5) : null;
+    const tempoMedio = hist.length ? segs / hist.length : 0;
+    const metaTempo = CFG.tempo_por_questao_seg || 180;
+    const metaD = F && /reta/i.test(F.fase.nome) ? 16 : 15;
+    const cartaoRisco = m => {
+      const o = porMat[m] || { n: 0, a: 0, n7: 0, a7: 0 };
+      const p = pct(o.a, o.n), p7 = pct(o.a7, o.n7);
+      const cls = !o.n ? '' : p >= 75 ? 'ok' : p >= 60 ? 'atual' : 'erro';
+      return `<div class="cartao destaque" style="margin:0"><div class="meta"><b>${esc(nomeMat(m))}</b> <span class="selo ${cls}">${!o.n ? 'sem dados' : p >= 75 ? 'na meta' : p >= 60 ? 'abaixo da meta' : 'risco de eliminação'}</span></div>
+        <div class="numeros"><div class="numero"><b>${o.n ? p + '%' : '—'}</b><span>total (${o.a}/${o.n})</span></div><div class="numero"><b>${o.n7 ? p7 + '%' : '—'}</b><span>últimos 7 dias (${o.a7}/${o.n7})</span></div></div>
+        ${barraHTML(p, 75)}<p class="suave pequeno">Meta: 75% ou mais; nunca abaixo de 60%.</p></div>`;
+    };
+    const matsComDados = ORDEM_MAT.filter(m => porMat[m]).concat(Object.keys(porMat).filter(m => !ORDEM_MAT.includes(m)));
+    const tops = Object.entries(porTop).sort((a, b) => a[1].a / a[1].n - b[1].a / b[1].n || b[1].n - a[1].n);
+    el.innerHTML = `
+      <div class="cartao"><h2>Painel</h2>
+        <div class="numeros">
+          ${diasProva != null ? `<div class="numero"><b>${diasProva}</b><span>dias até a prova (${dataBR(CFG.data_prova + 'T12:00:00')}${CFG.edital_publicado ? '' : ', cenário-base'})</span></div>` : ''}
+          <div class="numero"><b>${hist.length}</b><span>objetivas respondidas</span></div>
+          <div class="numero"><b>${fmtTempo(tempoMedio)}</b><span>tempo médio por questão (meta até ${fmtTempo(metaTempo)})</span></div>
+          <div class="numero"><b>${mediaD == null ? '—' : fmtNum(mediaD)}</b><span>média das discursivas (meta ${metaD}/20)</span></div>
+          <div class="numero"><b>${venc}</b><span>revisões vencidas hoje (${naCaixa} nas caixas)</span></div>
+        </div>
+      </div>
+      ${F ? `<div class="cartao"><h2>Fase: ${esc(F.fase.nome)}</h2><p class="suave pequeno">${dataBR(F.fase.inicio + 'T12:00:00')} a ${dataBR(F.fase.fim + 'T12:00:00')} · ${esc(F.situacao)}</p>
+        <table class="tab"><thead><tr><th>Nesta semana</th><th class="num">Feitas</th><th class="num">Meta</th><th></th></tr></thead><tbody>
+        <tr><td>Objetivas</td><td class="num">${feitasSemana}</td><td class="num">${F.fase.objetivas_semana}</td><td>${barraHTML(pct(feitasSemana, F.fase.objetivas_semana), 100)}</td></tr>
+        <tr><td>Discursivas</td><td class="num">${discSemana}</td><td class="num">${F.fase.discursivas_semana}</td><td>${barraHTML(pct(discSemana, F.fase.discursivas_semana), 100)}</td></tr>
+        </tbody></table></div>` : ''}
+      <h2 style="font-size:1.05rem;margin:18px 0 10px">Matérias de maior risco</h2>
+      <div class="grid2" style="margin-bottom:14px">${cartaoRisco('portugues')}${cartaoRisco('rlm')}</div>
+      <div class="cartao"><h2>Acerto por matéria</h2>
+        ${matsComDados.length ? `<table class="tab"><thead><tr><th>Matéria</th><th class="num">Total</th><th class="num">%</th><th class="num">7 dias</th><th class="num">%</th><th></th></tr></thead><tbody>
+        ${matsComDados.map(m => { const o = porMat[m]; const meta = BASICAS.includes(m) ? 75 : 80; return `<tr><td>${esc(nomeMat(m))}</td><td class="num">${o.a}/${o.n}</td><td class="num">${pct(o.a, o.n)}%</td><td class="num">${o.a7}/${o.n7}</td><td class="num">${o.n7 ? pct(o.a7, o.n7) + '%' : '—'}</td><td>${barraHTML(pct(o.a, o.n), meta)}</td></tr>`; }).join('')}
+        </tbody></table><p class="suave pequeno">Metas: 80% ou mais nos específicos; 75% ou mais em Português e RLM.</p>` : '<p class="suave">Ainda não há respostas. Faça uma bateria para começar.</p>'}
+      </div>
+      <div class="cartao"><h2>Acerto por tópico</h2>
+        ${tops.length ? `<table class="tab"><thead><tr><th>Tópico</th><th class="num">Total</th><th class="num">%</th><th class="num">7 dias</th></tr></thead><tbody>
+        ${tops.map(([k, o]) => { const [m, s] = k.split('|'); return `<tr><td>${esc(nomeMat(m))} — ${esc(s)}</td><td class="num">${o.a}/${o.n}</td><td class="num">${pct(o.a, o.n)}%</td><td class="num">${o.n7 ? pct(o.a7, o.n7) + '%' : '—'}</td></tr>`; }).join('')}
+        </tbody></table><p class="suave pequeno">Ordenado do pior para o melhor.</p>` : '<p class="suave">Sem dados.</p>'}
+      </div>
+      <div class="cartao"><h2>Causas de erro</h2>
+        ${totCausas ? `<table class="tab"><tbody>${Object.entries(CAUSAS).map(([c, n]) => `<tr><td>${n}</td><td class="num">${causas[c] || 0}</td><td class="num">${pct(causas[c] || 0, totCausas)}%</td><td>${barraHTML(pct(causas[c] || 0, totCausas))}</td></tr>`).join('')}</tbody></table>` : '<p class="suave">Marque a causa de cada erro na correção da bateria para vê-las aqui.</p>'}
+      </div>
+      <div class="cartao"><h2>Progresso</h2>
+        <p class="suave pequeno">O progresso fica guardado só neste navegador e neste aparelho. Exporte para levar a outro aparelho ou guardar uma cópia.</p>
+        <div class="linha"><button type="button" class="btn primario" id="exportar">Exportar progresso</button>
+          <label class="btn" style="flex-direction:row;color:var(--texto);font-size:1rem">Importar progresso<input type="file" id="importar" accept=".json,application/json" hidden></label></div>
+        <p class="pequeno" id="imp-msg"></p>
+      </div>`;
+    $('#exportar').addEventListener('click', exportar);
+    $('#importar').addEventListener('change', importar);
+  }
+  function exportar() {
+    const dados = {};
+    CHAVES.forEach(k => { dados[k] = Store.get(k, null); });
+    const pacote = { app: 'banco-questoes', versao: B.versao || 1, exportado_em: new Date().toISOString(), dados };
+    const blob = new Blob([JSON.stringify(pacote, null, 2)], { type: 'application/json' });
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = `progresso-${hoje()}.json`;
+    document.body.appendChild(a); a.click();
+    setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 2000);
+  }
+  function importar(ev) {
+    const arq = ev.target.files && ev.target.files[0];
+    const msg = $('#imp-msg');
+    if (!arq) return;
+    const leitor = new FileReader();
+    leitor.onload = () => {
+      try {
+        const p = JSON.parse(leitor.result);
+        if (!p || p.app !== 'banco-questoes' || !p.dados) throw new Error('arquivo não reconhecido');
+        CHAVES.forEach(k => { if (p.dados[k] != null) Store.set(k, p.dados[k]); });
+        aplicarTema();
+        render();
+        $('#imp-msg').textContent = `Progresso importado (exportado em ${dataBR(p.exportado_em)}).`;
+      } catch (e) {
+        msg.textContent = 'Não foi possível importar: ' + e.message + '.';
+      }
+    };
+    leitor.readAsText(arq);
+  }
+
+  // ---------- Aba Imprimir ----------
+  function renderImprimir(el) {
+    el.innerHTML = `<div class="cartao"><h2>Imprimir caderno</h2>
+      <p class="suave pequeno">Gera uma página com todas as questões primeiro e o gabarito comentado no fim, em página separada. Cabeçalho e rodapé neutros.</p>
+      ${filtrosHTML('im')}
+      <div class="linha" style="margin-top:12px">
+        <label>Quantidade<input type="number" id="im-qtd" min="1" value="${cfgUsuario().imQtd || 20}" style="width:110px"></label>
+        <label class="check"><input type="checkbox" id="im-aleat" checked> Ordem aleatória</label>
+      </div>
+      <p id="im-disp" class="suave pequeno"></p>
+      <button type="button" class="btn primario" id="im-gerar">Gerar caderno</button></div>`;
+    const atualizar = () => {
+      const d = filtrar(lerFiltros('im')).length;
+      $('#im-disp').textContent = `${d} questão(ões) disponível(is) com esses filtros.`;
+      $('#im-gerar').disabled = !d;
+    };
+    ligarFiltros('im', atualizar); atualizar();
+    $('#im-gerar').addEventListener('click', () => {
+      const n = Math.max(1, +$('#im-qtd').value || 20);
+      setCfgUsuario('imQtd', n);
+      let lista = filtrar(lerFiltros('im'));
+      lista = $('#im-aleat').checked ? embaralhar(lista) : lista.slice().sort((a, b) => ordemMat(a.materia) - ordemMat(b.materia) || a.id.localeCompare(b.id));
+      gerarCaderno(agruparTextos(lista.slice(0, n).map(q => q.id)));
+    });
+  }
+  function gerarCaderno(ids) {
+    const cad = $('#caderno');
+    const textosImpressos = {};
+    let corpo = '';
+    ids.forEach((id, i) => {
+      const q = OBJ[id];
+      const t = q.texto_base_id && TXT[q.texto_base_id];
+      if (t && !textosImpressos[t.id]) {
+        const nums = ids.map((x, j) => OBJ[x].texto_base_id === t.id ? j + 1 : null).filter(Boolean);
+        textosImpressos[t.id] = true;
+        corpo += `<div class="texto-imp"><b>Texto para ${nums.length > 1 ? 'as questões ' + nums[0] + ' a ' + nums[nums.length - 1] : 'a questão ' + nums[0]}${t.titulo ? ' — ' + esc(t.titulo) : ''}</b>\n\n${esc(t.texto)}</div>`;
+      }
+      corpo += `<div class="q-imp"><b>Questão ${i + 1}</b> <span style="color:#555;font-size:.85rem">(${esc(nomeMat(q.materia))} · ${esc(q.id)}${q.conferido ? '' : ' · a conferir'})</span>
+        ${corpoQuestao(q)}${LETRAS.map(l => `<div class="alt-imp">(${l}) ${esc(q.alternativas[l])}</div>`).join('')}</div>`;
+    });
+    const gab = ids.map((id, i) => {
+      const q = OBJ[id];
+      return `<div class="q-imp"><b>${i + 1}. ${q.gabarito}</b> <span style="color:#555;font-size:.85rem">(${esc(q.id)})</span><br>${esc(q.comentario)}
+        <div style="font-size:.88rem;margin-top:4px">${LETRAS.filter(l => l !== q.gabarito).map(l => `(${l}) ${esc(q.distratores[l])}`).join('<br>')}</div></div>`;
+    }).join('');
+    const quadro = ids.map((id, i) => `${i + 1}-${OBJ[id].gabarito}`).join(' · ');
+    cad.innerHTML = `<div class="barra-impressao"><button type="button" class="btn primario" id="cad-imprimir">Imprimir</button><button type="button" class="btn" id="cad-voltar">Voltar</button></div>
+      <h1>Caderno de questões — Economia e Finanças</h1>
+      <div style="color:#555;font-size:.9rem">${ids.length} questões · ${dataBR(new Date().toISOString())}</div>
+      ${corpo}
+      <div class="gabarito"><h1>Gabarito comentado</h1><p style="font-size:.9rem">${quadro}</p>${gab}</div>
+      <div class="rodape-imp">Banco de Questões — Economia e Finanças · uso pessoal</div>`;
+    document.body.classList.add('imprimindo');
+    window.scrollTo(0, 0);
+    $('#cad-imprimir').addEventListener('click', () => window.print());
+    $('#cad-voltar').addEventListener('click', () => { document.body.classList.remove('imprimindo'); cad.innerHTML = ''; });
+  }
+
+  // ---------- Início ----------
+  mostrarAvisos();
+  const salva = cfgUsuario().emAndamento;
+  if (salva && Array.isArray(salva.ids)) {
+    salva.ids = salva.ids.filter(id => OBJ[id]);
+    if (salva.ids.length) {
+      S = salva; S.idx = Math.min(S.idx || 0, S.ids.length - 1); S.resultado = null; S.confirmar = false;
+      aba = S.aba || 'bateria';
+      iniciarTimer();
+    } else limparSessaoSalva();
+  }
+  montarNav();
+  render();
+  window.__app = { versao: B.versao, sessao: () => S };
+})();
+</script>
+</body>
+</html>

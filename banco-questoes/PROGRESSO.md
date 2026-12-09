@@ -1,0 +1,40 @@
+# Progresso do banco de questões
+
+Última sessão: 2026-12-09
+Próximo passo: Lote 1 — gerar as 72 objetivas de Finanças (só tópicos A), depois Macro, Estatística, COSIF, Direito, Micro, Setor Público, Português e RLM; em seguida D02 a D08.
+
+## Etapas
+- [x] Etapa 0 — preparação
+- [x] Etapa 1 — aplicativo
+- [ ] Lote 1 — 400 objetivas (A) + D01 a D08
+- [ ] Etapa 5 — fichas de provas reais
+- [ ] Lote 2 — 600 objetivas + D09 a D16
+- [ ] Lote 3 — 600 objetivas + D17 a D32
+- [ ] Etapa E — edital
+- [ ] Lote 4 — 400 objetivas pelos pesos do edital
+
+## Contagem atual
+| Matéria | Lote 0 (exemplos) | Lote 1 | Lote 2 | Lote 3 | Lote 4 | A conferir |
+|---|---|---|---|---|---|---|
+| financas | 1 | 0 | 0 | 0 | 0 | 0 |
+| demais matérias | 0 | 0 | 0 | 0 | 0 | 0 |
+| Discursivas | D01 | — | — | — | — | 0 |
+
+Validador (`validar.py --calc`): 0 erros. Testes do aplicativo (`ferramentas/testar_app.py`): 31 verificações em 1280×800 e 31 em 390×844, todas aprovadas.
+
+## Decisões tomadas
+- 2026-12-09: o projeto fica na pasta `banco-questoes/` do repositório `txpes/claude-code`, ao lado dos arquivos do artigo, que não foram tocados. O validador usa essa pasta como raiz.
+- 2026-12-09: `reais.json` criado como lista vazia, para o build e o aplicativo já funcionarem antes da Etapa 5.
+- 2026-12-09: convenção de exibição do enunciado. Se o enunciado tiver parágrafos separados por linha em branco, a tabela e as afirmativas aparecem antes do último parágrafo, que deve ser o comando ("Está correto o que se afirma em"). Sem linha em branco, a tabela aparece antes do enunciado e as afirmativas depois. Ao gerar questões de `afirmativas`, `vf`, `colunas` e `grafico`, separar o comando final com "\n\n".
+- 2026-12-09: afirmativas nos formatos `afirmativas` e `vf` recebem numeração romana automática (I, II, III); não escrever "I." no texto do item. No formato `colunas`, os itens aparecem como escritos (o gerador põe os rótulos das colunas no próprio texto).
+- 2026-12-09: discursivas com tabela mostram a tabela depois do primeiro parágrafo do enunciado.
+- 2026-12-09: itens de espelho `por_elemento` valem o número lido na descrição ("2,0 cada", "0,5 por elemento"). Campo opcional `valor_elemento` tem precedência. Sem nenhum dos dois, o valor é pontos ÷ número de palavras-chave.
+- 2026-12-09: questões em branco contam como erro e vão para a caixa 1 da revisão. Acerto em bateria ou simulado não mexe na caixa.
+- 2026-12-09: simulado acaba sozinho quando o tempo total esgota; bateria e revisão continuam e mostram o tempo excedente.
+- 2026-12-09: simulado com banco incompleto sai menor, com tempo proporcional ao número de questões; opções de simulado completo, meio e um quarto.
+- 2026-12-09: provas reais contam questão anulada como acerto, como na correção oficial.
+- 2026-12-09: a sessão em andamento, os rascunhos das discursivas, os filtros e o tema ficam em `bt.cfg`; o histórico de respostas guarda matéria e tópico, para que questões removidas continuem no painel.
+- 2026-12-09: Playwright do Python instalado por pip; o teste usa o Chromium do sistema (`/opt/pw-browsers/chromium`) se o próprio Playwright não tiver um navegador. O teste usa um `dados.js` temporário com cópias sintéticas quando o banco tem menos de 3 questões.
+
+## Pendências de conferência
+- Nenhuma.
