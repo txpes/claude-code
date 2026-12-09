@@ -15,3 +15,9 @@
 - `ferramentas/incluir.py` criado para gravar blocos com numeração e checagens de forma.
 - `ferramentas/testar_app.py` passou a usar fixture próprio (exemplo do lote 0 e cópias), sem depender do banco real.
 - `validar.py --calc --estrito`: zero erros. Formato dos JSON e `config.json` sem mudança (versão 1).
+
+## Etapa 5 — 2026-12-09
+- `reais.json` com 565 fichas (só metadados e link do caderno oficial): CVM 2024 Analista Perfil 4 (manhã 40, tarde 70; vale também para Inspetor Perfis 1 e 2, com caderno idêntico), CVM 2024 Perfil 7 tarde (Estatística, 15), Receita Federal 2022 Auditor-Fiscal (manhã 80, tarde 60), Senado 2022 Consultor Legislativo em três especialidades (100 cada).
+- Gabaritos definitivos registrados em `config.json` (`provas_reais`).
+- Questões fora do mapa usam `materia: "outras"`; o aplicativo ganhou o rótulo “Outras disciplinas”.
+- `ferramentas/testar_app.py` passou a usar fixture próprio (só o lote 0), para não depender do banco real.

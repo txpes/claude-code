@@ -1,13 +1,13 @@
 # Progresso do banco de questões
 
 Última sessão: 2026-12-09
-Próximo passo: Etapa 5 — fichas de provas reais (CVM 2024 primeiro); depois Lote 2 (600 objetivas + D09 a D16).
+Próximo passo: Lote 2 — 600 objetivas (70% A, 30% B) + D09 a D16, começando por Finanças.
 
 ## Etapas
 - [x] Etapa 0 — preparação
 - [x] Etapa 1 — aplicativo
 - [x] Lote 1 — 400 objetivas (A) + D01 a D08
-- [ ] Etapa 5 — fichas de provas reais
+- [x] Etapa 5 — fichas de provas reais (itens 1 a 4 da seção 8.2; 565 fichas)
 - [ ] Lote 2 — 600 objetivas + D09 a D16
 - [ ] Lote 3 — 600 objetivas + D17 a D32
 - [ ] Etapa E — edital
@@ -64,6 +64,13 @@ Validador (`validar.py --calc --estrito`): 0 erros, 400 objetivas do lote 1 e 8 
 - 2026-12-09: discursivas D02 a D08 escritas com os fatos da seção 7; D03 e D06 usam economias fictícias, para não depender de números não conferidos. Revisão independente de D06 e D08 sem erro técnico; ajustes: índice de tempo na equação da dívida e palavras-chave alternativas em D06; descrição da esterilização em D08 (redução do estoque de compromissadas) e subitem (b) mais preciso.
 - 2026-12-09: o teste do aplicativo passou a montar um banco de teste só com o exemplo do lote 0 e cópias, porque as checagens supunham um banco sem Português; com o banco real, ele falhava sem haver defeito no aplicativo.
 - 2026-12-09: fechamento do lote 1 com `validar.py --calc --estrito` sem erros; pacote em `saida/pacote-questoes.zip`.
+- 2026-12-09 (Etapa 5): fichas só com metadados e link do caderno oficial; nenhum enunciado copiado. Gabaritos tirados dos gabaritos definitivos da FGV (links em `config.json`, `provas_reais`); “*” virou `"anulada"`.
+- 2026-12-09 (Etapa 5): CVM 2024 Analista Perfil 4, tipo 1: manhã 40 + tarde 70 fichas (anuladas: tarde 23 e 67). Os cadernos de Inspetor Perfis 1 e 2 (tipo 1) são idênticos ao do Analista Perfil 4, com o mesmo gabarito; não foram duplicados, e o cargo da ficha vale para os três.
+- 2026-12-09 (Etapa 5): CVM 2024 Perfis 6 e 7: a manhã é a mesma prova de básicos do Perfil 4 (já catalogada). A tarde do Perfil 6 não tem Estatística; do Perfil 7 entraram só as questões 46 a 60 (Estatística; 57 anulada). Português e RLM desses perfis já estão nas fichas da manhã.
+- 2026-12-09 (Etapa 5): Receita Federal 2022, Auditor-Fiscal, tipo 1: manhã 80 + tarde 60 (anuladas: manhã 21 e 22; tarde 49 e 56).
+- 2026-12-09 (Etapa 5): Senado 2022, Consultor Legislativo, tipo 1, prova objetiva única (turno “único”), 100 questões por especialidade: Política Econômica e Finanças Públicas, Políticas Microeconômicas e Economia do Trabalho, Renda e Previdência. As questões 1 a 70 são comuns; o caderno de Economia do Trabalho troca a ordem de 7 a 9 e de 31 a 35, e o mapeamento de tópicos acompanha essa troca (as anulações batem entre os cadernos).
+- 2026-12-09 (Etapa 5): questões fora do mapa da seção 6 (inglês, mercado de capitais, contabilidade, tributário, aduaneiro, ciência política, previdência, economia do trabalho etc.) usam `materia: "outras"` e `topico: "outras/<tema>"`; o aplicativo agrupa essas questões como “Outras disciplinas” na nota da folha de respostas.
+- 2026-12-09 (Etapa 5): item 5 da seção 8.2 (outras provas FGV com Português e RLM) fica para depois do Lote 2, entre lotes; o banco já tem 3 provas de básicos FGV catalogadas para treino de Português e RLM.
 
 ## Pendências de conferência
 - DIR-0027 a DIR-0039 (Lei 14.133/2021): conferir artigos na redação vigente quando o Planalto ou outro texto compilado atualizado estiver acessível.

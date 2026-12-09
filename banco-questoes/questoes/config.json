@@ -64,5 +64,22 @@
     }
   ],
   "topicos_inativos": [],
-  "provas_reais": []
+  "provas_reais": [
+    {
+      "prova": "CVM 2024 — manhã (gabarito definitivo)",
+      "link": "https://conhecimento.fgv.br/sites/default/files/concursos/cvm2024_gabarito_definitivo_manha_asdas5c.pdf"
+    },
+    {
+      "prova": "CVM 2024 — tarde (gabarito definitivo)",
+      "link": "https://conhecimento.fgv.br/sites/default/files/concursos/cvm2024_gabarito_definitivo_tarde_asdas5c.pdf"
+    },
+    {
+      "prova": "Receita Federal 2022 — Auditor-Fiscal (gabarito definitivo)",
+      "link": "https://conhecimento.fgv.br/sites/default/files/concursos/serfb-gabarito-defintivo-auditor-_0.pdf"
+    },
+    {
+      "prova": "Senado 2022 — Consultor Legislativo (gabarito definitivo)",
+      "link": "https://conhecimento.fgv.br/sites/default/files/concursos/senado2022_gabarito_definitivo_edital04.pdf"
+    }
+  ]
 }
