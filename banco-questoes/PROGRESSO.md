@@ -1,7 +1,7 @@
 # Progresso do banco de questões
 
 Última sessão: 2026-12-09
-Próximo passo: Lote 1 — Setor Público (26), depois Português e RLM; em seguida D02 a D08 e fechamento do lote.
+Próximo passo: Lote 1 — Português (30), depois RLM (20); em seguida D02 a D08 e fechamento do lote.
 
 ## Etapas
 - [x] Etapa 0 — preparação
@@ -22,6 +22,7 @@ Próximo passo: Lote 1 — Setor Público (26), depois Português e RLM; em segu
 | cosif | 0 | 46 | 0 | 0 | 0 | 0 |
 | direito | 0 | 52 | 0 | 0 | 0 | 13 |
 | micro | 0 | 38 | 0 | 0 | 0 | 0 |
+| setor-publico | 0 | 26 | 0 | 0 | 0 | 0 |
 | demais matérias | 0 | 0 | 0 | 0 | 0 | 0 |
 | Discursivas | D01 | — | — | — | — | 0 |
 
@@ -53,6 +54,10 @@ Validador (`validar.py --calc`): 0 erros. Testes do aplicativo (`ferramentas/tes
 - 2026-12-09: leis federais são conferidas no texto compilado do Senado (LexML), já que o Planalto não abre: LC 179/2021, Leis 13.506/2017, 6.024/1974, 4.595/1964, LC 105/2001, Leis 9.784/1999, 8.112/1990, 8.429/1992 (com a Lei 14.230/2021) e a Constituição. Da Lei 14.133/2021 o Senado só oferece o texto original, sem as alterações posteriores; por isso DIR-0027 a DIR-0039 (licitações) saem com `conferido: false`.
 - 2026-12-09: revisão independente de Direito (sorteio de 5) apontou falhas que foram corrigidas: DIR-0010 passou a dizer "infração não enquadrada como grave nos termos do art. 4º" (base legal arts. 4º, 5º e 9º da Lei 13.506); DIR-0026 virou caso de inassiduidade habitual (70 faltas interpoladas em 12 meses, arts. 132, III, 139 e 142, I, § 1º da Lei 8.112); DIR-0042 trocou a alternativa B por "multa civil equivalente ao valor do dano" (art. 12, II, da Lei 8.429); o comentário de DIR-0004 passou a citar o art. 10 da Lei 4.595.
 - 2026-12-09: Micro do lote 1 cobre os seis tópicos A (consumidor 7, estruturas de mercado 7, jogos 6, falhas e regulação 6, informação assimétrica 6, incerteza 6); 18 das 38 têm `verificacao` (11 no formato `calculo`), um pouco acima dos 35% de cálculo previstos; Setor Público e Português compensam no lote. Temas atuais da seção 7 usados: caso Master/FGC (risco moral) e Pix (efeitos de rede, BC regulador e operador).
+
+- 2026-12-09: revisão independente de Micro (MIC-0005, 0007, 0027, 0028) sem erro de gabarito. Ajustes: MIC-0027 tirou palavras absolutas dos distratores, que denunciavam a correta; MIC-0028 teve a alternativa correta e o comentário reescritos (o depositante é atraído pela taxa alta sem olhar o risco); MIC-0007 restringiu a afirmativa II à demanda linear; MIC-0005 ganhou verificação por otimização numérica.
+- 2026-12-09: Setor Público do lote 1 tem 13 questões de tributação e reforma e 13 de orçamento, LRF e arcabouço; 4 com conta (15%). LRF conferida no texto compilado do Senado, já com a LC 224/2025. LC 200/2023 conferida no texto original e na LC 211/2024, que incluiu os arts. 5º-A, 6º-A e 6º-B. Na reforma tributária, os fatos vêm da seção 7 e a base legal cita EC 132/2023 e LC 214/2025 sem artigo.
+- 2026-12-09: revisão independente de Setor Público (SPU-0007, 0022, 0024) sem erro de gabarito. Ajustes: base legal de SPU-0007; afirmativa III de SPU-0007 sem "de uma vez", que era pista; o comentário de distrator de SPU-0024 cita a ADI 2.238; alternativa errada de SPU-0022 alongada. `base_legal` passou a ser sempre lista.
 
 ## Pendências de conferência
 - DIR-0027 a DIR-0039 (Lei 14.133/2021): conferir artigos na redação vigente quando o Planalto ou outro texto compilado atualizado estiver acessível.

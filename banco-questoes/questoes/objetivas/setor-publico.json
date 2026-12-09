@@ -1,0 +1,863 @@
+[
+  {
+    "id": "SPU-0001",
+    "materia": "setor-publico",
+    "topico": "tributacao-reforma/incidencia",
+    "prioridade": "A",
+    "formato": "caso",
+    "dificuldade": 2,
+    "enunciado": "Em um mercado competitivo, a elasticidade-preço da oferta é 1,5 e a elasticidade-preço da demanda é −0,5, ambas constantes na vizinhança do equilíbrio. O governo cria um tributo específico pequeno, recolhido pelos vendedores.\n\nA parcela do tributo suportada pelos consumidores é de, aproximadamente,",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "25%, pois o tributo é recolhido pelos vendedores.",
+      "B": "100%, pois a demanda é inelástica.",
+      "C": "50%, pois o ônus se divide igualmente entre as partes.",
+      "D": "75%, pois a demanda é menos elástica que a oferta.",
+      "E": "33%, pois a oferta é três vezes mais elástica."
+    },
+    "gabarito": "D",
+    "comentario": "A parcela do consumidor é Eo / (Eo + |Ed|) = 1,5 / (1,5 + 0,5) = 75%. Quem tem menor elasticidade suporta a maior parte do ônus, independentemente de quem recolhe o tributo.",
+    "distratores": {
+      "A": "Inverteu as parcelas e associou o ônus a quem recolhe.",
+      "B": "Demanda inelástica não é demanda perfeitamente inelástica.",
+      "C": "Ignorou as elasticidades.",
+      "E": "Dividiu a elasticidade da demanda pela da oferta."
+    },
+    "verificacao": "eo=1.5; ed=0.5\nassert abs(eo/(eo+ed)-0.75)<1e-12\nassert abs(ed/(eo+ed)-0.25)<1e-12",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "SPU-0002",
+    "materia": "setor-publico",
+    "topico": "tributacao-reforma/peso-morto",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 2,
+    "enunciado": "Em um mercado, a demanda é P = 120 − 2Q e a oferta é P = 20 + 2Q. O governo institui tributo específico de R$ 20,00 por unidade, recolhido pelos vendedores.\n\nA arrecadação e o peso morto do tributo são, respectivamente,",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "R$ 400,00 e R$ 50,00.",
+      "B": "R$ 500,00 e R$ 50,00.",
+      "C": "R$ 400,00 e R$ 100,00.",
+      "D": "R$ 450,00 e R$ 25,00.",
+      "E": "R$ 500,00 e R$ 0,00."
+    },
+    "gabarito": "A",
+    "comentario": "Sem tributo, 120 − 2Q = 20 + 2Q dá Q = 25. Com tributo, 120 − 2Q = 40 + 2Q dá Q = 20. Arrecadação = 20 × 20 = R$ 400,00. Peso morto = 0,5 × 20 × (25 − 20) = R$ 50,00.",
+    "distratores": {
+      "B": "Multiplicou o tributo pela quantidade sem tributo.",
+      "C": "Esqueceu o fator 1/2 no triângulo do peso morto.",
+      "D": "Usou a média das quantidades na arrecadação.",
+      "E": "Ignorou a redução da quantidade."
+    },
+    "verificacao": "q0=(120-20)/4\nq1=(120-40)/4\nassert q0==25 and q1==20\nassert 20*q1==400 and 0.5*20*(q0-q1)==50",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "SPU-0003",
+    "materia": "setor-publico",
+    "topico": "tributacao-reforma/peso-morto",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 2,
+    "enunciado": "Sobre o peso morto de um tributo específico em mercado competitivo com curvas lineares, assinale a afirmativa correta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "O peso morto cresce na mesma proporção da alíquota.",
+      "B": "O peso morto é nulo quando o tributo é recolhido pelos consumidores.",
+      "C": "O peso morto é maior quanto menos elásticas forem a oferta e a demanda.",
+      "D": "Dobrar a alíquota aproximadamente quadruplica o peso morto.",
+      "E": "O peso morto equivale à arrecadação obtida pelo governo."
+    },
+    "gabarito": "D",
+    "comentario": "O peso morto é um triângulo cuja base (redução da quantidade) e altura (cunha fiscal) crescem com a alíquota. Por isso ele cresce com o quadrado da alíquota: dobrá-la quadruplica a perda.",
+    "distratores": {
+      "A": "O crescimento é quadrático, e não proporcional.",
+      "B": "A incidência econômica não depende de quem recolhe.",
+      "C": "Curvas menos elásticas reduzem a variação da quantidade e o peso morto.",
+      "E": "A arrecadação é transferência, e não perda."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "SPU-0004",
+    "materia": "setor-publico",
+    "topico": "tributacao-reforma/principios",
+    "prioridade": "A",
+    "formato": "colunas",
+    "dificuldade": 1,
+    "enunciado": "Relacione cada princípio de tributação à sua descrição, utilizando cada princípio uma única vez.\n\n1. Equidade horizontal\n2. Equidade vertical\n3. Neutralidade\n\nA relação correta, de cima para baixo, é",
+    "afirmativas": [
+      "( ) Pessoas com maior capacidade de pagamento devem contribuir com mais.",
+      "( ) O tributo deve interferir o mínimo possível nas decisões de consumo e produção.",
+      "( ) Pessoas em situação econômica equivalente devem pagar o mesmo tributo."
+    ],
+    "alternativas": {
+      "A": "1 – 2 – 3.",
+      "B": "2 – 3 – 1.",
+      "C": "3 – 1 – 2.",
+      "D": "2 – 1 – 3.",
+      "E": "1 – 3 – 2."
+    },
+    "gabarito": "B",
+    "comentario": "Equidade vertical trata de capacidades diferentes; neutralidade, de não distorcer decisões; equidade horizontal, de tratar igualmente os iguais.",
+    "distratores": {
+      "A": "Seguiu a ordem numérica.",
+      "C": "Associou neutralidade à capacidade de pagamento.",
+      "D": "Trocou neutralidade e equidade horizontal.",
+      "E": "Trocou as duas equidades."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "SPU-0005",
+    "materia": "setor-publico",
+    "topico": "tributacao-reforma/ramsey",
+    "prioridade": "A",
+    "formato": "afirmativas",
+    "dificuldade": 3,
+    "enunciado": "A regra de Ramsey trata da tributação ótima de bens para arrecadar uma receita dada com o menor peso morto. Analise as afirmativas a seguir.\n\nEstá correto o que se afirma em",
+    "afirmativas": [
+      "Com demandas independentes, as alíquotas devem ser inversamente proporcionais às elasticidades-preço da demanda.",
+      "A regra pode conflitar com a equidade, pois bens de demanda inelástica costumam ser necessidades básicas.",
+      "A regra recomenda alíquota uniforme para todos os bens, qualquer que seja a elasticidade."
+    ],
+    "alternativas": {
+      "A": "I, apenas.",
+      "B": "I e II, apenas.",
+      "C": "II e III, apenas.",
+      "D": "I e III, apenas.",
+      "E": "I, II e III."
+    },
+    "gabarito": "B",
+    "comentario": "I e II estão corretas: tributar mais os bens inelásticos minimiza distorções, mas onera necessidades, que pesam mais no orçamento dos pobres. III está errada: a alíquota uniforme só é ótima em casos especiais.",
+    "distratores": {
+      "A": "Rejeitou o conflito com a equidade.",
+      "C": "Rejeitou a regra da elasticidade inversa e aceitou a uniformidade.",
+      "D": "Aceitou a alíquota uniforme.",
+      "E": "Aceitou a alíquota uniforme, que contradiz I."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "SPU-0006",
+    "materia": "setor-publico",
+    "topico": "tributacao-reforma/iva-dual",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 1,
+    "enunciado": "A reforma da tributação do consumo, com base na EC 132/2023 e na LC 214/2025, adota um IVA dual. Assinale a afirmativa correta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "A CBS, de competência dos Estados, substitui o ICMS e o ISS.",
+      "B": "O IBS, federal, substitui o IPI, e a CBS, municipal, substitui o ISS.",
+      "C": "A CBS, federal, substitui PIS e Cofins, e o IBS, de Estados e Municípios, substitui ICMS e ISS.",
+      "D": "O Imposto Seletivo substitui o ICMS nas operações com bens prejudiciais à saúde.",
+      "E": "O IVA dual mantém a cobrança cumulativa, com crédito restrito aos insumos físicos."
+    },
+    "gabarito": "C",
+    "comentario": "No IVA dual, a CBS é a contribuição federal que substitui PIS e Cofins, e o IBS é o imposto de competência compartilhada entre Estados, Distrito Federal e Municípios que substitui ICMS e ISS. O Imposto Seletivo é tributo federal à parte.",
+    "distratores": {
+      "A": "A CBS é federal.",
+      "B": "Inverteu as competências e os tributos substituídos.",
+      "D": "O Imposto Seletivo não substitui o ICMS.",
+      "E": "O IVA é não cumulativo, com crédito amplo."
+    },
+    "base_legal": [
+      "EC 132/2023",
+      "LC 214/2025"
+    ],
+    "tema_atual": true,
+    "data_corte": "2026-12",
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "SPU-0007",
+    "materia": "setor-publico",
+    "topico": "tributacao-reforma/transicao",
+    "prioridade": "A",
+    "formato": "vf",
+    "dificuldade": 2,
+    "enunciado": "Avalie se as afirmativas a seguir, sobre o cronograma de transição da reforma tributária do consumo, são verdadeiras (V) ou falsas (F).\n\nAs afirmativas são, respectivamente,",
+    "afirmativas": [
+      "Em 2026, ano de teste, a CBS foi cobrada à alíquota de 0,9% e o IBS à de 0,1%, valores compensáveis.",
+      "Em 1º/1/2027, a CBS substitui PIS e Cofins e começa a cobrança do Imposto Seletivo.",
+      "ICMS e ISS são extintos em 2027, junto com PIS e Cofins."
+    ],
+    "alternativas": {
+      "A": "V – F – V.",
+      "B": "V – V – F.",
+      "C": "F – V – F.",
+      "D": "V – V – V.",
+      "E": "F – F – V."
+    },
+    "gabarito": "B",
+    "comentario": "I e II são verdadeiras. III é falsa: ICMS e ISS começam a cair a partir de 2029 e são extintos em 2033; em 2027 o IPI é zerado, exceto para produtos da Zona Franca de Manaus.",
+    "distratores": {
+      "A": "Rejeitou a substituição de PIS e Cofins em 2027 e aceitou III.",
+      "C": "Rejeitou o ano de teste.",
+      "D": "Aceitou a extinção imediata de ICMS e ISS.",
+      "E": "Inverteu as avaliações."
+    },
+    "base_legal": [
+      "EC 132/2023",
+      "LC 214/2025"
+    ],
+    "tema_atual": true,
+    "data_corte": "2026-12",
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "SPU-0008",
+    "materia": "setor-publico",
+    "topico": "tributacao-reforma/nao-cumulatividade",
+    "prioridade": "A",
+    "formato": "caso",
+    "dificuldade": 2,
+    "enunciado": "Em uma cadeia com IVA não cumulativo, cobrado por fora, alíquota hipotética de 25% e crédito financeiro amplo, um fabricante vende um bem por R$ 100,00 a um varejista, que o revende ao consumidor por R$ 160,00, valores sem o tributo.\n\nAssinale a afirmativa correta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "O varejista recolhe R$ 15,00, e a carga total da cadeia é de R$ 40,00, igual à alíquota sobre o preço final.",
+      "B": "O varejista recolhe R$ 40,00, pois o crédito só vale para bens de uso e consumo.",
+      "C": "O varejista recolhe R$ 15,00, e a carga total da cadeia é de R$ 65,00, pois o tributo incide em cada etapa.",
+      "D": "O varejista nada recolhe, pois o fabricante já pagou o tributo sobre o bem.",
+      "E": "O varejista recolhe R$ 25,00, e a carga total da cadeia é de R$ 50,00."
+    },
+    "gabarito": "A",
+    "comentario": "O fabricante recolhe 25 (25% de 100). O varejista apura 40 sobre a venda e abate o crédito de 25, recolhendo 15. A carga total, 25 + 15 = 40, é a alíquota sobre o preço final: o IVA tributa o valor adicionado em cada etapa, sem efeito cascata.",
+    "distratores": {
+      "B": "Ignorou o crédito financeiro amplo.",
+      "C": "Somou a carga como se o tributo fosse cumulativo.",
+      "D": "O varejista recolhe sobre o valor que adiciona.",
+      "E": "Calculou o débito sobre uma base errada."
+    },
+    "verificacao": "f=0.25*100\nv=0.25*160-f\nassert f==25 and v==15 and f+v==0.25*160",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "SPU-0009",
+    "materia": "setor-publico",
+    "topico": "tributacao-reforma/destino",
+    "prioridade": "A",
+    "formato": "incorreta",
+    "dificuldade": 2,
+    "enunciado": "A reforma da tributação do consumo adota, como regra, a cobrança no destino. Assinale a afirmativa incorreta sobre o princípio do destino.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "A receita do tributo cabe ao ente onde ocorre o consumo do bem ou serviço.",
+      "B": "Reduz o espaço para a guerra fiscal baseada em benefícios à produção local.",
+      "C": "Facilita a desoneração das exportações, tributando as importações como os bens nacionais.",
+      "D": "Favorece os entes com mais consumo, o que exige regras de transição na partilha da receita.",
+      "E": "Concentra a receita nos entes produtores, que passam a ficar com a maior parte do imposto."
+    },
+    "gabarito": "E",
+    "comentario": "No destino, a receita vai para o ente onde está o consumidor, e não para o ente produtor. Isso reduz o incentivo à guerra fiscal e trata igualmente bens nacionais e importados. Como redistribui receita, exige transição.",
+    "distratores": {
+      "A": "Correta: é a definição do princípio.",
+      "B": "Correta: benefícios à produção perdem efeito arrecadatório.",
+      "C": "Correta: exporta-se sem tributo e importa-se com tributo.",
+      "D": "Correta: a mudança de partilha exige transição."
+    },
+    "base_legal": [
+      "EC 132/2023",
+      "LC 214/2025"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "SPU-0010",
+    "materia": "setor-publico",
+    "topico": "tributacao-reforma/inflacao",
+    "prioridade": "A",
+    "formato": "caso",
+    "dificuldade": 3,
+    "enunciado": "A partir de 2027, a CBS substitui PIS e Cofins, e o IPI é zerado na maior parte dos produtos. Suponha que a mudança altere de uma vez o preço relativo de alguns bens e serviços do IPCA, sem alterar as expectativas de inflação.\n\nDo ponto de vista da política monetária, assinale a afirmativa correta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "A mudança gera inflação persistente, que exige elevação permanente da taxa básica de juros.",
+      "B": "A queda do IPI reduz a inflação permanentemente, permitindo cortes sucessivos de juros.",
+      "C": "Mudanças tributárias não afetam o IPCA, pois o índice mede preços sem tributos.",
+      "D": "A mudança tem efeito de nível sobre os preços na transição, sem alterar a tendência da inflação.",
+      "E": "O efeito sobre o IPCA independe de os novos tributos serem repassados aos preços."
+    },
+    "gabarito": "D",
+    "comentario": "O IPCA mede preços ao consumidor com tributos. Uma mudança tributária única altera o nível de alguns preços no período da transição, e o banco central tende a olhar os efeitos secundários. Com expectativas ancoradas, a tendência da inflação não muda.",
+    "distratores": {
+      "A": "Um choque de nível não gera inflação persistente se as expectativas não mudam.",
+      "B": "O efeito da queda de um tributo é de nível, e não permanente.",
+      "C": "O IPCA inclui tributos nos preços.",
+      "E": "O efeito depende do grau de repasse aos preços."
+    },
+    "base_legal": [
+      "EC 132/2023",
+      "LC 214/2025"
+    ],
+    "tema_atual": true,
+    "data_corte": "2026-12",
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "SPU-0011",
+    "materia": "setor-publico",
+    "topico": "tributacao-reforma/seletivo",
+    "prioridade": "A",
+    "formato": "lacunas",
+    "dificuldade": 1,
+    "enunciado": "O Imposto Seletivo, criado pela EC 132/2023, incide sobre bens e serviços prejudiciais à saúde ou ao meio ambiente. Na teoria econômica, ele se aproxima de um tributo ______, cujo objetivo principal é ______.\n\nAs lacunas do texto acima são, correta e respectivamente, preenchidas por",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "de Ramsey – maximizar a arrecadação com menor peso morto.",
+      "B": "pigouviano – corrigir externalidades negativas e desestimular o consumo.",
+      "C": "sobre a renda – reduzir a desigualdade entre contribuintes.",
+      "D": "cumulativo – financiar a seguridade social com base ampla.",
+      "E": "de valor adicionado – tributar o consumo geral sem distorções."
+    },
+    "gabarito": "B",
+    "comentario": "O Imposto Seletivo tem natureza extrafiscal: encarece bens com efeitos nocivos, como tributo de Pigou, que internaliza externalidades negativas.",
+    "distratores": {
+      "A": "Ramsey trata da arrecadação eficiente, não da correção de externalidades.",
+      "C": "O Seletivo incide sobre bens e serviços, e não sobre a renda.",
+      "D": "O objetivo não é financiar a seguridade.",
+      "E": "O tributo geral sobre o valor adicionado é o IVA dual."
+    },
+    "base_legal": [
+      "EC 132/2023",
+      "LC 214/2025"
+    ],
+    "tema_atual": true,
+    "data_corte": "2026-12",
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "SPU-0012",
+    "materia": "setor-publico",
+    "topico": "tributacao-reforma/aliquota-referencia",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 2,
+    "enunciado": "O TCU calculou alíquota de referência da CBS de 11,3% para 2027. Sobre a lógica da alíquota de referência na transição da reforma tributária, assinale a afirmativa correta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "Ela é calibrada para que a arrecadação do novo tributo reproduza a dos tributos que ele substitui.",
+      "B": "Ela é fixada para elevar a carga tributária sobre o consumo durante a transição.",
+      "C": "Ela é igual para todos os bens, sem regimes diferenciados ou reduções de alíquota.",
+      "D": "Ela é fixada livremente por cada contribuinte, conforme o seu setor de atividade.",
+      "E": "Ela é definida para zerar a arrecadação federal no primeiro ano da transição."
+    },
+    "gabarito": "A",
+    "comentario": "A alíquota de referência busca neutralidade: manter a arrecadação equivalente à dos tributos substituídos. Quanto mais regimes favorecidos e reduções, maior precisa ser a alíquota padrão para manter a receita.",
+    "distratores": {
+      "B": "O objetivo é manter, e não elevar, a carga.",
+      "C": "Há regimes diferenciados, que afetam a alíquota padrão.",
+      "D": "A alíquota é fixada em norma, não pelo contribuinte.",
+      "E": "A transição não zera a arrecadação."
+    },
+    "base_legal": [
+      "EC 132/2023",
+      "LC 214/2025"
+    ],
+    "tema_atual": true,
+    "data_corte": "2026-12",
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "SPU-0013",
+    "materia": "setor-publico",
+    "topico": "tributacao-reforma/cumulatividade",
+    "prioridade": "A",
+    "formato": "afirmativas",
+    "dificuldade": 2,
+    "enunciado": "Compare um tributo cumulativo sobre o faturamento com um IVA não cumulativo de crédito amplo. Analise as afirmativas a seguir.\n\nEstá correto o que se afirma em",
+    "afirmativas": [
+      "O tributo cumulativo incentiva a verticalização das empresas, para reduzir o número de etapas tributadas.",
+      "No tributo cumulativo, a carga efetiva sobre o produto final depende do tamanho da cadeia produtiva.",
+      "O IVA de crédito amplo desonera investimentos e exportações com mais facilidade que o tributo cumulativo."
+    ],
+    "alternativas": {
+      "A": "I, apenas.",
+      "B": "I e II, apenas.",
+      "C": "II e III, apenas.",
+      "D": "I e III, apenas.",
+      "E": "I, II e III."
+    },
+    "gabarito": "E",
+    "comentario": "No tributo cumulativo, cada etapa é tributada sobre o valor total, sem crédito: cadeias longas pagam mais, o que incentiva a verticalização. O crédito amplo do IVA permite desonerar bens de capital e exportações.",
+    "distratores": {
+      "A": "Rejeitou a dependência do tamanho da cadeia e a desoneração pelo IVA.",
+      "B": "Rejeitou a desoneração de investimentos e exportações.",
+      "C": "Rejeitou o incentivo à verticalização.",
+      "D": "Rejeitou a dependência do tamanho da cadeia."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "SPU-0014",
+    "materia": "setor-publico",
+    "topico": "orcamento-lrf-arcabouco/resultados",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 1,
+    "enunciado": "Em um exercício, o governo central obteve receitas primárias de R$ 2.000 bilhões e realizou despesas primárias de R$ 2.100 bilhões. Os juros nominais apropriados sobre a dívida somaram R$ 700 bilhões.\n\nOs resultados primário e nominal do período foram, respectivamente,",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "déficit de R$ 100 bilhões e déficit de R$ 800 bilhões.",
+      "B": "superávit de R$ 100 bilhões e déficit de R$ 600 bilhões.",
+      "C": "déficit de R$ 100 bilhões e déficit de R$ 600 bilhões.",
+      "D": "déficit de R$ 800 bilhões e déficit de R$ 100 bilhões.",
+      "E": "déficit de R$ 700 bilhões e déficit de R$ 800 bilhões."
+    },
+    "gabarito": "A",
+    "comentario": "Resultado primário = 2.000 − 2.100 = −100 (déficit). O nominal soma os juros: −100 − 700 = −800. As NFSP no conceito nominal correspondem, portanto, a R$ 800 bilhões.",
+    "distratores": {
+      "B": "Inverteu o sinal do primário e somou os juros como receita.",
+      "C": "Subtraiu o déficit primário dos juros.",
+      "D": "Trocou os dois conceitos.",
+      "E": "Confundiu os juros com o resultado primário."
+    },
+    "verificacao": "prim=2000-2100\nnom=prim-700\nassert prim==-100 and nom==-800",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "SPU-0015",
+    "materia": "setor-publico",
+    "topico": "orcamento-lrf-arcabouco/limite-despesa",
+    "prioridade": "A",
+    "formato": "caso",
+    "dificuldade": 2,
+    "enunciado": "Pela LC 200/2023, o crescimento real dos limites de despesa primária é uma proporção do crescimento real da receita primária apurada, respeitados um piso e um teto. Suponha que a receita primária apurada tenha crescido 4,0% em termos reais e que a meta de resultado primário do exercício de referência tenha sido cumprida.\n\nO crescimento real dos limites de despesa primária será de",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "2,8%, equivalente a 70% do crescimento real da receita.",
+      "B": "2,0%, equivalente a 50% do crescimento real da receita.",
+      "C": "2,5%, teto previsto para o crescimento real da despesa.",
+      "D": "4,0%, igual ao crescimento real da receita apurada.",
+      "E": "0,6%, piso previsto para o crescimento real da despesa."
+    },
+    "gabarito": "C",
+    "comentario": "Com a meta cumprida, a proporção é de 70%: 0,7 × 4,0% = 2,8%. Mas o crescimento real fica entre 0,6% e 2,5% ao ano (art. 5º, § 1º). Logo, vale o teto de 2,5%.",
+    "distratores": {
+      "A": "Ignorou o teto de 2,5% ao ano.",
+      "B": "Aplicou a proporção de 50%, válida quando a meta é descumprida.",
+      "D": "Igualou o crescimento da despesa ao da receita.",
+      "E": "Aplicou o piso sem motivo."
+    },
+    "verificacao": "g=min(max(0.7*4.0,0.6),2.5)\nassert g==2.5\nassert abs(0.5*4.0-2.0)<1e-12",
+    "base_legal": [
+      "LC 200/2023, art. 5º, caput, I e II, e § 1º"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "SPU-0016",
+    "materia": "setor-publico",
+    "topico": "orcamento-lrf-arcabouco/tolerancia",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 1,
+    "enunciado": "Sobre a meta de resultado primário da União no regime fiscal da LC 200/2023, assinale a afirmativa correta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "A meta é fixada como valor exato, sem margem, e qualquer desvio caracteriza descumprimento.",
+      "B": "O intervalo de tolerância é de 0,25 ponto percentual do PIB, para menos e para mais, em torno da meta.",
+      "C": "O intervalo de tolerância é de 1 ponto percentual do PIB, aplicado só para menos.",
+      "D": "A apuração do resultado primário cabe exclusivamente ao Tribunal de Contas da União.",
+      "E": "A meta é fixada na lei orçamentária anual, sem previsão na lei de diretrizes orçamentárias."
+    },
+    "gabarito": "B",
+    "comentario": "O Anexo de Metas Fiscais da LDO traz intervalos de tolerância de menos 0,25 p.p. e de mais 0,25 p.p. do PIB previsto (LRF, art. 4º, § 5º, IV). A apuração do resultado primário e da relação DBGG/PIB cabe ao Banco Central (LC 200/2023, art. 2º, § 4º).",
+    "distratores": {
+      "A": "Há intervalo de tolerância.",
+      "C": "O intervalo é de 0,25 p.p., simétrico.",
+      "D": "A apuração cabe ao Banco Central.",
+      "E": "A meta consta da LDO."
+    },
+    "base_legal": [
+      "LC 101/2000, art. 4º, § 5º, IV",
+      "LC 200/2023, art. 2º, § 4º"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "SPU-0017",
+    "materia": "setor-publico",
+    "topico": "orcamento-lrf-arcabouco/descumprimento",
+    "prioridade": "A",
+    "formato": "afirmativas",
+    "dificuldade": 3,
+    "enunciado": "Suponha que o resultado primário do Governo Central fique abaixo do limite inferior do intervalo de tolerância da meta. Com base na LC 200/2023, analise as afirmativas a seguir.\n\nEstá correto o que se afirma em",
+    "afirmativas": [
+      "O crescimento real dos limites de despesa passa a ser limitado a 50% do crescimento real da receita.",
+      "Aplicam-se de imediato vedações previstas no art. 167-A da Constituição, ampliadas se o descumprimento se repetir no ano seguinte.",
+      "O agente responsável pode deixar de limitar empenho, pois o nível mínimo de despesas discricionárias é de 100% do autorizado."
+    ],
+    "alternativas": {
+      "A": "I, apenas.",
+      "B": "I e II, apenas.",
+      "C": "II e III, apenas.",
+      "D": "I e III, apenas.",
+      "E": "I, II e III."
+    },
+    "gabarito": "B",
+    "comentario": "I e II estão corretas: aplica-se a proporção de 50% (art. 5º, II) e as vedações do art. 167-A, que passam a abranger os incisos I a X no segundo ano consecutivo (art. 6º). III está errada: o nível mínimo de despesas discricionárias é de 75% do autorizado (art. 7º, § 2º), e a limitação de empenho é exigida.",
+    "distratores": {
+      "A": "Rejeitou as vedações do art. 167-A.",
+      "C": "Rejeitou a redução da proporção e aceitou III.",
+      "D": "Rejeitou as vedações e aceitou III.",
+      "E": "Aceitou III."
+    },
+    "base_legal": [
+      "LC 200/2023, arts. 5º, II, 6º, caput e § 1º, e 7º, § 2º"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "SPU-0018",
+    "materia": "setor-publico",
+    "topico": "orcamento-lrf-arcabouco/investimentos",
+    "prioridade": "A",
+    "formato": "caso",
+    "dificuldade": 2,
+    "enunciado": "O resultado primário do Governo Central superou o limite superior do intervalo de tolerância da meta em R$ 40 bilhões. O PIB do exercício anterior foi de R$ 12 trilhões.\n\nCom base na LC 200/2023, o Poder Executivo pode ampliar as dotações para investimentos, por crédito adicional, em até",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "R$ 40 bilhões, valor integral do excedente.",
+      "B": "R$ 30 bilhões, limite de 0,25 p.p. do PIB do exercício anterior.",
+      "C": "R$ 28 bilhões, equivalentes a 70% do excedente.",
+      "D": "R$ 20 bilhões, equivalentes a 50% do excedente.",
+      "E": "R$ 72 bilhões, equivalentes a 0,6% do PIB."
+    },
+    "gabarito": "C",
+    "comentario": "A ampliação pode chegar a 70% do excedente (art. 9º): 0,7 × 40 = 28. Esse valor não pode passar de 0,25 p.p. do PIB do exercício anterior (art. 9º, § 3º), ou seja, 30. Vale o menor: R$ 28 bilhões. O piso de 0,6% do PIB (art. 10) trata da programação mínima de investimentos, não dessa ampliação.",
+    "distratores": {
+      "A": "Ignorou o limite de 70% do excedente.",
+      "B": "Aplicou só o teto em proporção do PIB.",
+      "D": "Usou proporção que não consta do art. 9º.",
+      "E": "Confundiu a ampliação com o piso de investimentos do art. 10."
+    },
+    "verificacao": "amp=min(0.7*40,0.0025*12000)\nassert abs(amp-28)<1e-9\nassert abs(0.0025*12000-30)<1e-9 and abs(0.006*12000-72)<1e-9",
+    "base_legal": [
+      "LC 200/2023, arts. 9º, caput e § 3º, e 10"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "SPU-0019",
+    "materia": "setor-publico",
+    "topico": "orcamento-lrf-arcabouco/pessoal",
+    "prioridade": "A",
+    "formato": "vf",
+    "dificuldade": 2,
+    "enunciado": "Avalie se as afirmativas a seguir, sobre os limites de despesa com pessoal na LRF, são verdadeiras (V) ou falsas (F).\n\nAs afirmativas são, respectivamente,",
+    "afirmativas": [
+      "A despesa total com pessoal da União não pode exceder 50% da receita corrente líquida; para Estados e Municípios, o limite é de 60%.",
+      "A verificação do cumprimento dos limites é feita ao final de cada quadrimestre.",
+      "As vedações do limite prudencial aplicam-se quando a despesa ultrapassa 90% do limite."
+    ],
+    "alternativas": {
+      "A": "V – F – V.",
+      "B": "F – V – F.",
+      "C": "V – V – F.",
+      "D": "V – V – V.",
+      "E": "F – F – V."
+    },
+    "gabarito": "C",
+    "comentario": "I e II são verdadeiras (arts. 19 e 22). III é falsa: as vedações do parágrafo único do art. 22 aplicam-se quando a despesa excede 95% do limite.",
+    "distratores": {
+      "A": "Rejeitou a verificação quadrimestral e aceitou III.",
+      "B": "Rejeitou os limites do art. 19.",
+      "D": "Aceitou o percentual de 90%.",
+      "E": "Inverteu as avaliações."
+    },
+    "base_legal": [
+      "LC 101/2000, arts. 19, 20, I, e 22"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "SPU-0020",
+    "materia": "setor-publico",
+    "topico": "orcamento-lrf-arcabouco/fim-mandato",
+    "prioridade": "A",
+    "formato": "caso",
+    "dificuldade": 2,
+    "enunciado": "Em setembro do último ano de mandato, um governador pretende contratar uma obra cujas parcelas serão pagas no exercício seguinte. Não há disponibilidade de caixa suficiente para cobri-las, depois de considerados os encargos e as despesas compromissadas a pagar até o fim do exercício.\n\nCom base na LRF, assinale a afirmativa correta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "A contratação é permitida, pois a vedação alcança apenas o último mês do mandato do governador.",
+      "B": "A contratação é permitida se o sucessor assinar termo de compromisso com o pagamento.",
+      "C": "A contratação é permitida, desde que a obra conste do plano plurianual em vigor no exercício.",
+      "D": "A contratação é vedada em qualquer momento do mandato, independentemente do caixa.",
+      "E": "A contratação é vedada, pois ocorre no período final do mandato sem caixa para as parcelas."
+    },
+    "gabarito": "E",
+    "comentario": "O art. 42 da LRF veda ao titular de Poder, nos dois últimos quadrimestres do mandato, contrair obrigação que não possa ser cumprida integralmente dentro dele ou que tenha parcelas no exercício seguinte sem disponibilidade de caixa suficiente.",
+    "distratores": {
+      "A": "A vedação alcança os dois últimos quadrimestres.",
+      "B": "A lei não prevê essa exceção.",
+      "C": "A previsão no plano plurianual não afasta a regra.",
+      "D": "A vedação se limita aos dois últimos quadrimestres e à falta de caixa."
+    },
+    "base_legal": [
+      "LC 101/2000, art. 42"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "SPU-0021",
+    "materia": "setor-publico",
+    "topico": "orcamento-lrf-arcabouco/renuncia",
+    "prioridade": "A",
+    "formato": "incorreta",
+    "dificuldade": 2,
+    "enunciado": "Sobre a concessão de benefício tributário que gere renúncia de receita, nos termos do art. 14 da LRF, assinale a afirmativa incorreta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "Deve vir acompanhada de estimativa do impacto orçamentário-financeiro no exercício de início de vigência e nos dois seguintes.",
+      "B": "Deve atender ao disposto na lei de diretrizes orçamentárias.",
+      "C": "Pode ser compensada pela elevação de alíquotas ou pela ampliação da base de cálculo de tributo.",
+      "D": "A renúncia abrange anistia, remissão, subsídio e crédito presumido, entre outras formas.",
+      "E": "Pode ser compensada por corte temporário de despesas discricionárias no mesmo exercício."
+    },
+    "gabarito": "E",
+    "comentario": "O art. 14 exige estimativa de impacto, respeito à LDO e uma das condições: renúncia considerada na estimativa de receita sem afetar metas, ou compensação por aumento de receita (alíquotas, base de cálculo, criação de tributo). Corte de despesa não está entre as compensações previstas.",
+    "distratores": {
+      "A": "Correta: exigência do caput.",
+      "B": "Correta: exigência do caput.",
+      "C": "Correta: compensação do inciso II.",
+      "D": "Correta: formas listadas no § 1º."
+    },
+    "base_legal": [
+      "LC 101/2000, art. 14"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "SPU-0022",
+    "materia": "setor-publico",
+    "topico": "orcamento-lrf-arcabouco/despesa-continuada",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 1,
+    "enunciado": "Nos termos da LRF, assinale a afirmativa correta sobre a despesa obrigatória de caráter continuado.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "É a despesa de capital derivada de contrato administrativo com prazo de execução superior a um exercício.",
+      "B": "Pode ser criada sem indicar a origem dos recursos, desde que conste da lei orçamentária.",
+      "C": "É qualquer despesa com pessoal, ainda que temporária e com duração inferior a um exercício financeiro.",
+      "D": "É a despesa corrente derivada de lei ou ato normativo que obrigue o ente a executá-la por mais de dois exercícios.",
+      "E": "Seus efeitos financeiros podem ser compensados por aumento temporário de receita, como o de receitas extraordinárias."
+    },
+    "gabarito": "D",
+    "comentario": "O art. 17 define a despesa obrigatória de caráter continuado como despesa corrente derivada de lei, medida provisória ou ato normativo que fixe obrigação por mais de dois exercícios. Sua criação exige estimativa de impacto, origem dos recursos e compensação por aumento permanente de receita ou redução permanente de despesa.",
+    "distratores": {
+      "A": "Trata-se de despesa corrente, por mais de dois exercícios.",
+      "B": "É obrigatório demonstrar a origem dos recursos.",
+      "C": "A definição não alcança despesas temporárias.",
+      "E": "A compensação deve ser permanente."
+    },
+    "base_legal": [
+      "LC 101/2000, art. 17"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "SPU-0023",
+    "materia": "setor-publico",
+    "topico": "orcamento-lrf-arcabouco/instrumentos",
+    "prioridade": "A",
+    "formato": "colunas",
+    "dificuldade": 1,
+    "enunciado": "Relacione cada instrumento de planejamento e orçamento ao seu conteúdo principal, utilizando cada instrumento uma única vez.\n\n1. Plano plurianual\n2. Lei de diretrizes orçamentárias\n3. Lei orçamentária anual\n\nA relação correta, de cima para baixo, é",
+    "afirmativas": [
+      "( ) Estima a receita e fixa a despesa do exercício, com os orçamentos fiscal, de investimento e da seguridade social.",
+      "( ) Estabelece diretrizes, objetivos e metas da administração para as despesas de capital e programas de duração continuada.",
+      "( ) Orienta a elaboração do orçamento e traz as metas e prioridades da administração para o exercício seguinte."
+    ],
+    "alternativas": {
+      "A": "1 – 2 – 3.",
+      "B": "2 – 3 – 1.",
+      "C": "3 – 1 – 2.",
+      "D": "2 – 1 – 3.",
+      "E": "1 – 3 – 2."
+    },
+    "gabarito": "C",
+    "comentario": "A LOA estima receitas e fixa despesas. O PPA traz diretrizes, objetivos e metas de médio prazo. A LDO orienta a elaboração da LOA e fixa metas e prioridades.",
+    "distratores": {
+      "A": "Seguiu a ordem numérica.",
+      "B": "Associou o orçamento anual à LDO.",
+      "D": "Trocou o PPA e a LDO.",
+      "E": "Trocou a LOA e o PPA."
+    },
+    "base_legal": [
+      "Constituição Federal, art. 165"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "SPU-0024",
+    "materia": "setor-publico",
+    "topico": "orcamento-lrf-arcabouco/limitacao-empenho",
+    "prioridade": "A",
+    "formato": "caso",
+    "dificuldade": 2,
+    "enunciado": "Ao fim de um bimestre, a avaliação de receitas indica que a arrecadação prevista pode não comportar o cumprimento da meta de resultado primário do Anexo de Metas Fiscais.\n\nDe acordo com a LRF, assinale a afirmativa correta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "Os Poderes e o Ministério Público devem limitar, por ato próprio, empenho e movimentação financeira em trinta dias.",
+      "B": "O Poder Executivo deve limitar o empenho de todos os Poderes, por decreto próprio, no prazo de noventa dias.",
+      "C": "A meta deve ser alterada pelo Poder Executivo por decreto, sem necessidade de aprovação de nova lei.",
+      "D": "A limitação de empenho só é exigida ao final do exercício, quando apurado o resultado.",
+      "E": "A limitação alcança prioritariamente as despesas obrigatórias, como a dívida pública."
+    },
+    "gabarito": "A",
+    "comentario": "O art. 9º da LRF determina que, verificado ao fim de um bimestre que a receita pode não comportar as metas, os Poderes e o Ministério Público promovam, por ato próprio e nos trinta dias seguintes, limitação de empenho e movimentação financeira, segundo critérios da LDO.",
+    "distratores": {
+      "B": "Cada Poder age por ato próprio, em trinta dias; o § 3º, que autorizava o Executivo a limitar os demais, foi declarado inconstitucional na ADI 2.238.",
+      "C": "A meta consta de lei e não muda por decreto.",
+      "D": "A avaliação é bimestral.",
+      "E": "Obrigações constitucionais e legais e o serviço da dívida não são objeto de limitação."
+    },
+    "base_legal": [
+      "LC 101/2000, art. 9º"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "SPU-0025",
+    "materia": "setor-publico",
+    "topico": "orcamento-lrf-arcabouco/sustentabilidade",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 3,
+    "enunciado": "A IFI alertou, em 2026, que o próximo mandato enfrentará decisões fiscais difíceis. Considere a dinâmica da dívida pública em proporção do PIB, sem ajustes patrimoniais nem senhoriagem, com taxa real de juros implícita r e crescimento real do PIB g.\n\nAssinale a afirmativa correta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "Se r for maior que g, a relação dívida/PIB se estabiliza com resultado primário nulo.",
+      "B": "A dominância fiscal ocorre quando a política monetária passa a determinar o resultado primário.",
+      "C": "Se r for menor que g, a relação dívida/PIB cresce mesmo com superávit primário.",
+      "D": "O superávit primário necessário independe do nível inicial da dívida.",
+      "E": "Se r for maior que g, estabilizar a relação dívida/PIB exige superávit primário, tanto maior quanto maior a dívida."
+    },
+    "gabarito": "E",
+    "comentario": "O primário que estabiliza a dívida é aproximadamente (r − g) / (1 + g) × d. Com r > g, ele é positivo e cresce com a dívida d. A dominância fiscal ocorre quando a situação fiscal limita a eficácia da política monetária.",
+    "distratores": {
+      "A": "Com r > g e primário nulo, a dívida cresce.",
+      "B": "Na dominância fiscal, é a política fiscal que restringe a monetária.",
+      "C": "Com r < g, a dívida tende a cair com primário nulo ou positivo.",
+      "D": "O superávit necessário é proporcional à dívida."
+    },
+    "base_legal": [],
+    "tema_atual": true,
+    "data_corte": "2026-12",
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  },
+  {
+    "id": "SPU-0026",
+    "materia": "setor-publico",
+    "topico": "orcamento-lrf-arcabouco/gatilhos",
+    "prioridade": "A",
+    "formato": "lacunas",
+    "dificuldade": 2,
+    "enunciado": "Pela LC 200/2023, se a despesa primária obrigatória superar ______ da despesa primária total sujeita aos limites, aplicam-se vedações do art. 167-A da Constituição. Em caso de déficit primário apurado a partir de 2025, fica vedada, até a constatação de superávit, a promulgação de lei que conceda, amplie ou prorrogue ______.\n\nAs lacunas do texto acima são, correta e respectivamente, preenchidas por",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "75% – despesa obrigatória de caráter continuado.",
+      "B": "95% – transferência voluntária a outros entes.",
+      "C": "90% – operação de crédito por antecipação de receita.",
+      "D": "95% – incentivo ou benefício de natureza tributária.",
+      "E": "85% – incentivo ou benefício de natureza tributária."
+    },
+    "gabarito": "D",
+    "comentario": "O art. 8º prevê vedações quando a despesa obrigatória supera 95% da despesa primária total. O art. 6º-A, incluído pela LC 211/2024, veda, após déficit primário apurado a partir de 2025, lei que conceda, amplie ou prorrogue incentivo ou benefício tributário.",
+    "distratores": {
+      "A": "75% é o nível mínimo de despesas discricionárias do art. 7º.",
+      "B": "O objeto da vedação é o benefício tributário.",
+      "C": "O percentual e o objeto da vedação estão errados.",
+      "E": "O percentual é de 95%."
+    },
+    "base_legal": [
+      "LC 200/2023, arts. 6º-A e 8º, incluído o art. 6º-A pela LC 211/2024"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 1,
+    "conferido": true
+  }
+]

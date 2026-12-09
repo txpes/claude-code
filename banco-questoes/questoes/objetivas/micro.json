@@ -143,14 +143,14 @@
       "E": "I, II e III."
     },
     "gabarito": "A",
-    "comentario": "Na otimização, a utilidade marginal de x (1/x) iguala o preço relativo p, logo x = 1/p, independente da renda. Assim, o efeito renda sobre x é nulo; o bem não é inferior. Toda a renda adicional vai para y.",
+    "comentario": "Na otimização, a utilidade marginal de x (1/x) iguala o preço relativo p, logo x = 1/p, independente da renda. Assim, o efeito renda sobre x é nulo: a demanda de x não varia com a renda, e o bem não é inferior. Toda a renda adicional vai para y.",
     "distratores": {
       "B": "Rejeitou a ausência de efeito renda, que decorre de I.",
       "C": "Rejeitou a demanda x = 1/p.",
       "D": "Rejeitou I e aceitou que x é inferior.",
       "E": "Aceitou que x é inferior, o que contraria I."
     },
-    "verificacao": "p=2.0\nx=1/p\nassert abs(1/x-p)<1e-12",
+    "verificacao": "p=2.0\nfor m in (5.0,10.0):\n    xs=[i/1000 for i in range(1,int(m/p*1000))]\n    best=max(xs,key=lambda v: __import__('math').log(v)+(m-p*v))\n    assert abs(best-0.5)<1e-3",
     "base_legal": [],
     "tema_atual": false,
     "fonte": "inedita",
@@ -201,7 +201,7 @@
     "enunciado": "Avalie se as afirmativas a seguir, sobre a relação entre elasticidade-preço da demanda e receita total, são verdadeiras (V) ou falsas (F).\n\nAs afirmativas são, respectivamente,",
     "afirmativas": [
       "Se a demanda é elástica, uma redução de preço aumenta a receita total.",
-      "A receita total é máxima no ponto em que a elasticidade-preço é unitária.",
+      "Em uma curva de demanda linear, a receita total é máxima no ponto em que a elasticidade-preço é unitária.",
       "Se a demanda é inelástica, um aumento de preço reduz a receita total."
     ],
     "alternativas": {
@@ -215,7 +215,7 @@
     "comentario": "I e II são verdadeiras. III é falsa: com demanda inelástica, a quantidade cai proporcionalmente menos que o aumento do preço, e a receita total sobe.",
     "distratores": {
       "A": "Aceitou III, que inverte o efeito da demanda inelástica.",
-      "B": "Rejeitou o máximo da receita na elasticidade unitária.",
+      "B": "Rejeitou o máximo da receita na elasticidade unitária e aceitou III.",
       "C": "Rejeitou o efeito da demanda elástica.",
       "E": "Inverteu as avaliações."
     },
@@ -866,11 +866,11 @@
     "enunciado": "Sobre seleção adversa no mercado de crédito, no sentido do modelo de Stiglitz e Weiss, assinale a afirmativa correta.",
     "afirmativas": [],
     "alternativas": {
-      "A": "Elevar a taxa de juros sempre aumenta o retorno esperado do banco, pois a inadimplência não depende da taxa.",
+      "A": "Elevar a taxa de juros aumenta o retorno esperado do banco, já que não altera o perfil de risco dos tomadores.",
       "B": "Taxas de juros mais altas podem atrair tomadores mais arriscados, e o banco pode preferir racionar o crédito.",
-      "C": "O racionamento de crédito só ocorre quando o banco central fixa teto para as taxas de juros.",
+      "C": "O racionamento de crédito decorre de tetos legais às taxas de juros fixados pelo banco central.",
       "D": "Seleção adversa ocorre depois da contratação, quando o tomador muda de comportamento.",
-      "E": "Com seleção adversa, o mercado de crédito sempre se equilibra pelo preço, sem excesso de demanda."
+      "E": "Com seleção adversa, a taxa de juros se ajusta até eliminar o excesso de demanda por crédito."
     },
     "gabarito": "B",
     "comentario": "Como o banco não distingue bem os tomadores, juros mais altos afastam os bons pagadores e atraem projetos mais arriscados. O retorno esperado pode cair, e o banco prefere racionar o crédito a taxa abaixo da de equilíbrio.",
@@ -896,14 +896,14 @@
     "enunciado": "O Banco Master teve a liquidação extrajudicial decretada em 18/11/2025, e o FGC pagou cerca de R$ 40 bilhões aos depositantes cobertos. Suponha um banco que cresce rapidamente captando CDBs com taxas bem acima do mercado, vendidos com destaque à cobertura do FGC, e aplicando em ativos de alto risco.\n\nDo ponto de vista da teoria econômica, assinale a afirmativa correta.",
     "afirmativas": [],
     "alternativas": {
-      "A": "A cobertura reduz o incentivo dos depositantes a monitorar o banco, o que permite captar caro e assumir risco excessivo.",
+      "A": "A cobertura reduz o incentivo dos depositantes a monitorar o banco, que atrai grandes volumes com taxas altas e assume risco excessivo.",
       "B": "O seguro de depósitos elimina o risco moral, pois os depositantes passam a monitorar o banco com mais cuidado.",
       "C": "O caso ilustra seleção adversa pura, pois o problema surge antes de qualquer contrato de depósito.",
       "D": "A cobertura do FGC aumenta a disciplina de mercado, pois sinaliza a solidez das instituições associadas.",
-      "E": "O risco moral recai apenas sobre o FGC, sem efeito sobre as demais instituições associadas."
+      "E": "O custo do risco moral recai apenas sobre o FGC, sem efeito sobre as demais instituições associadas."
     },
     "gabarito": "A",
-    "comentario": "Com depósitos garantidos, o depositante não exige prêmio pelo risco do banco nem o monitora: a disciplina de mercado enfraquece. O banco capta caro e assume risco, transferindo perdas ao fundo e, por meio das contribuições, às demais associadas.",
+    "comentario": "Com o principal garantido, o depositante é atraído pela taxa alta sem avaliar o risco do banco nem monitorá-lo: a disciplina de mercado enfraquece. O banco cresce com captação cara e assume risco, transferindo perdas ao fundo e, por meio das contribuições, às demais associadas.",
     "distratores": {
       "B": "O seguro reduz, e não aumenta, o monitoramento.",
       "C": "O comportamento arriscado após a garantia caracteriza risco moral.",
