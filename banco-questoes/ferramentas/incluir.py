@@ -54,6 +54,11 @@ def checar_forma(q, rotulo):
     textos = [q["comentario"]] + list(q["distratores"].values())
     if any(CITA_LETRA.search(t) for t in textos):
         problemas.append(f"{rotulo}: comentário ou distrator cita letra de alternativa")
+    if q["formato"] != "calculo":
+        tam = {k: len(str(v)) for k, v in q["alternativas"].items()}
+        maior_errada = max(v for k, v in tam.items() if k != q["gabarito"])
+        if tam[q["gabarito"]] > 1.3 * maior_errada:
+            problemas.append(f"{rotulo}: alternativa correta muito mais longa que as demais (pista)")
     if re.search(r"\brecentemente\b", q["enunciado"], re.I):
         problemas.append(f"{rotulo}: fato sem data ('recentemente')")
     if q.get("tema_atual") and not q.get("data_corte"):

@@ -576,8 +576,8 @@
       "A": "Pela teoria das expectativas puras, a taxa de três anos deveria refletir as taxas futuras esperadas acrescidas de um prêmio de liquidez crescente com o prazo.",
       "B": "Taxas longas abaixo das curtas indicam que o mercado espera alta da taxa básica, pois o prêmio de risco de prazo é necessariamente negativo.",
       "C": "Em caso de queda das taxas de juros, a LFT teria valorização maior do que a de uma LTN longa, por acompanhar a Selic diariamente.",
-      "D": "A inclinação negativa da curva é compatível com a expectativa de redução da taxa básica ao longo do horizonte, e títulos prefixados longos ganhariam mais que os curtos se as taxas caíssem de forma paralela.",
-      "E": "A inclinação negativa da curva obriga o Copom, pelo regime de metas, a reduzir a taxa básica na reunião seguinte."
+      "D": "A curva sugere expectativa de queda da taxa básica, e prefixados longos ganhariam mais que os curtos numa queda paralela das taxas.",
+      "E": "A inclinação negativa da curva obriga o Copom, pelas regras do regime de metas de inflação, a reduzir a taxa básica já na reunião seguinte."
     },
     "gabarito": "D",
     "comentario": "Curva negativamente inclinada sinaliza, pela teoria das expectativas, taxas de curto prazo futuras menores. Como títulos longos têm duration maior, uma queda paralela das taxas os valoriza mais.",
@@ -915,7 +915,7 @@
     "enunciado": "Sobre o CAPM e a Teoria de Precificação por Arbitragem (APT), assinale a afirmativa incorreta.",
     "afirmativas": [],
     "alternativas": {
-      "A": "O CAPM relaciona o retorno esperado de um ativo a um único fator, o prêmio de risco da carteira de mercado.",
+      "A": "O CAPM relaciona o retorno esperado de um ativo a um único fator de risco sistemático, a carteira de mercado, por meio do beta.",
       "B": "A APT admite vários fatores sistemáticos de risco e não exige a identificação da carteira de mercado.",
       "C": "No CAPM, o risco não sistemático não é remunerado, pois pode ser eliminado pela diversificação.",
       "D": "Na APT, a relação linear entre retorno esperado e sensibilidade aos fatores decorre da ausência de arbitragem.",
@@ -1757,10 +1757,10 @@
     "enunciado": "O Banco Kappa estima diariamente o VaR de um dia com 99% de confiança para sua carteira de negociação. Em 250 dias úteis, as perdas efetivas superaram o VaR estimado em 9 dias.\n\nA respeito desse resultado, assinale a afirmativa correta.",
     "afirmativas": [],
     "alternativas": {
-      "A": "O número esperado de exceções era 2,5, e as 9 exceções indicam que o modelo provavelmente subestima o risco, situando-o na zona amarela do critério de semáforo do Comitê de Basileia.",
-      "B": "O número esperado de exceções era 25, e as 9 exceções indicam que o modelo é conservador.",
+      "A": "Eram esperadas 2,5 exceções; as 9 observadas sugerem que o modelo subestima o risco e o situam na zona amarela do semáforo de Basileia.",
+      "B": "Eram esperadas 25 exceções; as 9 observadas indicam que o modelo é conservador e superestima as perdas da carteira de negociação.",
       "C": "O resultado é perfeitamente compatível com um modelo correto, pois o VaR de 99% admite exceções em 9% dos dias.",
-      "D": "As exceções indicam que o modelo superestima o risco, o que exige a redução do capital alocado.",
+      "D": "As exceções indicam que o modelo superestima o risco da carteira, o que justifica a redução do capital alocado para risco de mercado.",
       "E": "Com 9 exceções, o modelo fica na zona verde do critério de semáforo, sem consequências para o capital."
     },
     "gabarito": "A",
@@ -1952,11 +1952,11 @@
     "enunciado": "Em 2025 e 2026, liquidações extrajudiciais de bancos médios provocaram pagamentos bilionários do FGC. Considere o caso hipotético do Banco Teta, que cresceu rapidamente captando CDB com prazos curtos e taxas muito acima das praticadas pelo mercado, vendidos a investidores como produto coberto pelo FGC, e aplicou os recursos em ativos de baixa liquidez e difícil avaliação.\n\nA respeito desse modelo de negócio, assinale a afirmativa correta.",
     "afirmativas": [],
     "alternativas": {
-      "A": "A garantia do FGC reduz o incentivo dos depositantes a monitorar o banco, e o descasamento entre captação curta e ativos ilíquidos eleva o risco de liquidez.",
+      "A": "A garantia reduz o monitoramento pelos depositantes, e captar curto para financiar ativos ilíquidos eleva o risco de liquidez.",
       "B": "Como os depósitos são garantidos pelo FGC, o banco não está exposto a risco de liquidez, mesmo com ativos ilíquidos.",
       "C": "Taxas de captação acima do mercado indicam menor risco da instituição, pois refletem maior confiança dos investidores.",
-      "D": "O risco de liquidez é irrelevante para o banco, pois ele pode sempre recorrer ao redesconto sem garantias.",
-      "E": "O modelo de negócio é neutro do ponto de vista prudencial, desde que o capital mínimo seja cumprido."
+      "D": "O risco de liquidez é irrelevante para o banco, pois ele pode sempre recorrer ao redesconto do Banco Central sem prestar garantias.",
+      "E": "O modelo de negócio é neutro do ponto de vista prudencial, desde que o banco cumpra os requerimentos mínimos de capital regulatório."
     },
     "gabarito": "A",
     "comentario": "Com a garantia, o depositante não exige prêmio compatível com o risco nem monitora o banco: é o risco moral do seguro de depósitos. Captação curta financiando ativos ilíquidos cria descasamento, e qualquer onda de resgates vira crise de liquidez.",
@@ -1980,26 +1980,26 @@
     "prioridade": "A",
     "formato": "calculo",
     "dificuldade": 2,
-    "enunciado": "O conglomerado prudencial liderado pelo Banco Lambda, enquadrado no Segmento 1 (S1), tem montante de ativos ponderados pelo risco (RWA) de R$ 200 bilhões. Suponha que o Adicional Contracíclico de Capital Principal seja de 0% e que o Adicional de Importância Sistêmica aplicável ao conglomerado seja de 1% do RWA.\n\nO capital principal mínimo necessário para cumprir o requerimento mínimo de Capital Principal e o Adicional de Capital Principal (ACP) é de",
+    "enunciado": "O conglomerado prudencial liderado pelo Banco Lambda, enquadrado no Segmento 1 (S1), tem montante de ativos ponderados pelo risco (RWA) de R$ 200 bilhões. Suponha, hipoteticamente, que o Adicional Contracíclico de Capital Principal seja de 0,5% e que o Adicional de Importância Sistêmica aplicável ao conglomerado seja de 1% do RWA. Considere ainda que o conglomerado dispõe de Capital Complementar e de Nível II suficientes para atender aos requerimentos de Nível I e de PR.\n\nO montante de Capital Principal necessário para cumprir, simultaneamente, o requerimento mínimo de Capital Principal e o Adicional de Capital Principal (ACP) é de",
     "afirmativas": [],
     "alternativas": {
       "A": "R$ 9 bilhões.",
-      "B": "R$ 14 bilhões.",
-      "C": "R$ 16 bilhões.",
-      "D": "R$ 21 bilhões.",
+      "B": "R$ 15 bilhões.",
+      "C": "R$ 17 bilhões.",
+      "D": "R$ 24 bilhões.",
       "E": "R$ 12 bilhões."
     },
     "gabarito": "C",
-    "comentario": "Capital Principal mínimo: 4,5% do RWA. ACP: conservação de 2,5%, contracíclico de 0% e sistêmico de 1%. Total: 8% × 200 = R$ 16 bilhões.",
+    "comentario": "Capital Principal mínimo: 4,5% do RWA. ACP: conservação de 2,5%, contracíclico de 0,5% (percentual hipotético; o teto é 2,5%) e sistêmico de 1%. Total: 8,5% × 200 = R$ 17 bilhões.",
     "distratores": {
       "A": "Considerou apenas o mínimo de Capital Principal (4,5%).",
-      "B": "Esqueceu o adicional de importância sistêmica.",
-      "D": "Somou o requerimento de PR (8%) ao adicional de conservação.",
+      "B": "Esqueceu o adicional de importância sistêmica (7,5%).",
+      "D": "Partiu do requerimento de PR (8%), e não do de Capital Principal, e somou o ACP.",
       "E": "Usou o requerimento de Nível I (6%)."
     },
-    "verificacao": "assert round(200*(0.045+0.025+0.0+0.01),2)==16.0\nassert round(200*0.07,2)==14.0\nassert round(200*0.105,2)==21.0",
+    "verificacao": "assert round(200*(0.045+0.025+0.005+0.01),2)==17.0\nassert round(200*0.045,2)==9.0\nassert round(200*0.075,2)==15.0\nassert round(200*(0.08+0.04),2)==24.0\nassert round(200*0.06,2)==12.0",
     "base_legal": [
-      "Resolução CMN nº 4.958/2021, arts. 6º e 8º"
+      "Resolução CMN nº 4.958/2021, arts. 6º, 8º e 9º"
     ],
     "tema_atual": false,
     "fonte": "inedita",
@@ -2016,11 +2016,11 @@
     "enunciado": "Sobre o Adicional de Capital Principal (ACP), assinale a afirmativa correta.",
     "afirmativas": [],
     "alternativas": {
-      "A": "A insuficiência no cumprimento do ACP acarreta a decretação automática de regime especial.",
-      "B": "A insuficiência no cumprimento do ACP acarreta restrições ao pagamento de dividendos e juros sobre capital próprio e de remuneração variável a administradores.",
-      "C": "O ACP Contracíclico pode alcançar até 5% do montante RWA.",
-      "D": "O ACP Sistêmico é exigido de todas as instituições autorizadas a funcionar pelo Banco Central do Brasil.",
-      "E": "O ACP de Conservação corresponde a 1,25% do montante RWA desde abril de 2022."
+      "A": "Sua insuficiência acarreta a decretação automática de regime especial pelo Banco Central, independentemente de outros fatores.",
+      "B": "Sua insuficiência acarreta restrições ao pagamento de dividendos, de juros sobre capital próprio e de remuneração variável.",
+      "C": "O ACP Contracíclico pode alcançar até 5% do montante RWA, a critério do Banco Central, conforme a fase do ciclo de crédito.",
+      "D": "O ACP Sistêmico é exigido de todas as instituições autorizadas a funcionar pelo Banco Central, qualquer que seja o segmento.",
+      "E": "O ACP de Conservação corresponde a 1,25% do montante RWA desde abril de 2022, quando terminou o período de transição."
     },
     "gabarito": "B",
     "comentario": "O ACP funciona como colchão: quando não é cumprido, a instituição sofre restrições a distribuições de resultados, recompra de ações e remuneração variável, e não uma intervenção automática.",
@@ -2049,13 +2049,13 @@
     "afirmativas": [],
     "alternativas": {
       "A": "É composto pelas instituições de qualquer tipo com porte igual ou superior a 1% do PIB.",
-      "B": "É composto pelas instituições controladas pela União, independentemente do porte.",
-      "C": "Reúne bancos e caixas econômicas com porte igual ou superior a 10% do PIB ou que exerçam atividade internacional relevante, independentemente do porte.",
+      "B": "É composto pelas instituições controladas pela União, independentemente de seu porte.",
+      "C": "Pode incluir banco de porte inferior a 10% do PIB, desde que ele exerça atividade internacional relevante.",
       "D": "Considera relevante a atividade internacional quando os ativos no exterior superam US$ 1 bilhão.",
       "E": "Tem finalidade apenas estatística, sem efeito sobre a regulação prudencial aplicável."
     },
     "gabarito": "C",
-    "comentario": "Integram o S1 bancos múltiplos, comerciais, de investimento, de câmbio e caixas econômicas com porte de pelo menos 10% do PIB ou com atividade internacional relevante (ativos no exterior de pelo menos US$ 10 bilhões).",
+    "comentario": "Integram o S1 bancos múltiplos, comerciais, de investimento e de câmbio e caixas econômicas com porte de pelo menos 10% do PIB ou, independentemente do porte, com atividade internacional relevante (ativos no exterior de pelo menos US$ 10 bilhões).",
     "distratores": {
       "A": "Porte de 1% do PIB é o piso do S2.",
       "B": "O controle acionário não é critério de enquadramento.",
@@ -2150,11 +2150,11 @@
     "enunciado": "O Acordo de Basileia III introduziu a razão de alavancagem como complemento aos requerimentos de capital baseados em risco. A respeito desse indicador, assinale a afirmativa correta.",
     "afirmativas": [],
     "alternativas": {
-      "A": "Pondera as exposições pelo risco de crédito, da mesma forma que o RWA.",
-      "B": "Relaciona o capital de Nível I à exposição total, sem ponderação por risco, e serve de salvaguarda contra erros de modelo nos ativos ponderados.",
-      "C": "Substitui os requerimentos baseados em risco para os bancos de maior porte.",
-      "D": "Exclui do cálculo as exposições fora do balanço, como garantias prestadas.",
-      "E": "Usa no numerador o patrimônio de referência total, incluindo o Nível II."
+      "A": "Pondera as exposições pelo risco de crédito, da mesma forma que o RWA, mas com fatores de ponderação mais conservadores.",
+      "B": "Relaciona o Nível I à exposição total, sem ponderação por risco, como salvaguarda contra erros nos modelos de RWA.",
+      "C": "Substitui os requerimentos de capital baseados em risco para os bancos de maior porte, que passam a observar só esse limite.",
+      "D": "Exclui do cálculo as exposições fora do balanço, como garantias prestadas, que já são capturadas pelo RWA de crédito.",
+      "E": "Usa no numerador o patrimônio de referência total, incluindo o Nível II, e no denominador a exposição total sem ponderação."
     },
     "gabarito": "B",
     "comentario": "A razão de alavancagem é um indicador simples: Nível I dividido pela exposição total, sem pesos de risco. Ela limita a alavancagem do sistema e protege contra a subestimação do risco nos modelos de RWA.",
@@ -2180,11 +2180,11 @@
     "enunciado": "Em janeiro de 2026, após as liquidações extrajudiciais do Banco Master (novembro de 2025) e do Will Bank (janeiro de 2026), o Conselho Monetário Nacional aprovou mudanças no estatuto e no regulamento do FGC. Considere que a investidora Maria tenha R$ 200 mil em CDB do Banco Alfa e R$ 200 mil em CDB do Banco Beta, ambos integrantes do mesmo conglomerado financeiro, e que as duas instituições tenham sido liquidadas.\n\nPela regra de garantia ordinária do FGC, assinale a afirmativa correta.",
     "afirmativas": [],
     "alternativas": {
-      "A": "Maria terá garantidos R$ 250 mil, pois o limite se aplica ao total de créditos contra todas as instituições associadas do mesmo conglomerado.",
+      "A": "Maria terá garantidos R$ 250 mil, pois o limite se aplica ao total de créditos contra instituições do mesmo conglomerado.",
       "B": "Maria terá garantidos os R$ 400 mil, pois o limite de R$ 250 mil vale para cada instituição associada.",
-      "C": "Maria não terá garantia, pois o CDB não está entre os créditos cobertos pelo FGC.",
+      "C": "Maria não terá garantia, pois o CDB, por ser título de investimento, não está entre os créditos cobertos pelo FGC.",
       "D": "Maria terá garantidos apenas R$ 200 mil, pois o FGC cobre uma única instituição por conglomerado.",
-      "E": "Maria terá garantidos R$ 500 mil, correspondentes a duas vezes o limite por pessoa."
+      "E": "Maria terá garantidos R$ 500 mil, correspondentes a duas vezes o limite por pessoa, uma para cada instituição liquidada."
     },
     "gabarito": "A",
     "comentario": "O total de créditos de cada pessoa contra a mesma instituição associada, ou contra todas as instituições associadas do mesmo conglomerado, é garantido até R$ 250 mil. Como Alfa e Beta pertencem ao mesmo conglomerado, Maria recebe R$ 250 mil.",
@@ -2247,10 +2247,10 @@
     "enunciado": "Sobre o Patrimônio de Referência (PR) e os requerimentos mínimos de capital das instituições financeiras, assinale a afirmativa incorreta.",
     "afirmativas": [],
     "alternativas": {
-      "A": "O PR consiste no somatório do Nível I e do Nível II.",
+      "A": "O PR consiste no somatório do Nível I e do Nível II, apurados conforme a regulação.",
       "B": "O Nível I consiste no somatório do Capital Principal e do Capital Complementar.",
-      "C": "O requerimento mínimo de PR corresponde a 8% do montante RWA.",
-      "D": "O requerimento mínimo de Nível I corresponde a 4,5% do montante RWA, o mesmo exigido para o Capital Principal.",
+      "C": "O requerimento mínimo de PR corresponde a 8% do montante RWA, pelo fator F.",
+      "D": "O requerimento mínimo de Nível I corresponde a 4,5% do RWA, igual ao do Capital Principal.",
       "E": "O requerimento mínimo de Capital Principal corresponde a 4,5% do montante RWA."
     },
     "gabarito": "D",
