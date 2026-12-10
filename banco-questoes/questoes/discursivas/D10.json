@@ -1,0 +1,70 @@
+{
+  "id": "D10",
+  "materia": "setor-publico",
+  "formato": "calculo",
+  "enunciado": "Em um mercado competitivo, a demanda é Qd = 100 − 2P e a oferta é Qs = 3P − 50. O governo institui um tributo específico de R$ 5 por unidade, recolhido pelos vendedores. Com base nesses dados:\n\n(a) calcule o equilíbrio antes e depois do tributo, informando o preço pago pelos consumidores e o recebido pelos vendedores;\n\n(b) calcule a parcela do tributo suportada por consumidores e produtores e relacione-a às elasticidades;\n\n(c) calcule a arrecadação e o peso morto;\n\n(d) discuta a aplicação dessa análise ao Imposto Seletivo, que incide sobre bens prejudiciais à saúde ou ao meio ambiente.",
+  "tabela": [],
+  "linhas_max": 30,
+  "pontos": 20,
+  "espelho": [
+    {
+      "item": "a",
+      "descricao": "Equilíbrio inicial P = 30 e Q = 40; com tributo, Pc = 33, Ps = 28 e Q = 34",
+      "pontos": 5.0,
+      "palavras_chave": [
+        "P = 30",
+        "Q = 40",
+        "Pc = 33",
+        "Ps = 28",
+        "Q = 34"
+      ],
+      "parcial": "proporcional"
+    },
+    {
+      "item": "b",
+      "descricao": "Consumidores pagam R$ 3 (60%) e produtores R$ 2 (40%); quem é menos elástico (aqui a demanda) suporta mais; incidência econômica independe de quem recolhe",
+      "pontos": 5.0,
+      "palavras_chave": [
+        "60%",
+        "40%",
+        "elasticidade",
+        "incidência econômica"
+      ],
+      "parcial": "proporcional"
+    },
+    {
+      "item": "c",
+      "descricao": "Arrecadação 5 × 34 = 170; peso morto 0,5 × 5 × 6 = 15",
+      "pontos": 4.0,
+      "palavras_chave": [
+        "arrecadação 170",
+        "peso morto 15"
+      ],
+      "parcial": "proporcional"
+    },
+    {
+      "item": "d",
+      "descricao": "Imposto Seletivo: bens de demanda inelástica geram pouco peso morto e ônus maior ao consumidor; objetivo corretivo (pigouviano) de reduzir externalidades, e a redução da quantidade é o efeito desejado",
+      "pontos": 6.0,
+      "palavras_chave": [
+        "Imposto Seletivo",
+        "pigouviano",
+        "externalidade",
+        "demanda inelástica"
+      ],
+      "parcial": "proporcional"
+    }
+  ],
+  "resposta_modelo": "(a) Sem tributo, 100 − 2P = 3P − 50, logo P = 30 e Q = 40. Com o tributo recolhido pelos vendedores, eles recebem Ps = Pc − 5. Assim, 100 − 2Pc = 3(Pc − 5) − 50, o que dá Pc = 33, Ps = 28 e Q = 34.\n\n(b) O preço ao consumidor sobe R$ 3 e o preço recebido pelo vendedor cai R$ 2: consumidores suportam 60% do tributo e produtores, 40%. A divisão depende das inclinações, isto é, das elasticidades: a parcela do consumidor é 3 ÷ (2 + 3), porque a demanda responde menos ao preço do que a oferta. Quem é menos elástico suporta mais o tributo. A incidência econômica independe de quem recolhe: o resultado seria o mesmo se o tributo fosse cobrado dos compradores.\n\n(c) A arrecadação é 5 × 34 = R$ 170. O peso morto é o triângulo entre as curvas, de base igual à redução da quantidade (6) e altura igual ao tributo (5): 0,5 × 5 × 6 = 15. Ele representa trocas que deixam de ocorrer, sem ganho para ninguém.\n\n(d) O Imposto Seletivo incide sobre bens como cigarros e bebidas, cuja demanda tende a ser inelástica. Nesse caso, o peso morto é pequeno e a maior parte do ônus recai sobre o consumidor, o que pode ser regressivo. Mas a finalidade do tributo é corretiva, no sentido de Pigou: o consumo desses bens gera custos para terceiros e para o sistema de saúde que o preço não reflete. A redução da quantidade, que no caso geral é perda de eficiência, aqui é o efeito desejado, e o tributo pode até aumentar o bem-estar quando se aproxima do custo marginal externo.",
+  "erros_comuns": [
+    "Somar o tributo ao preço inicial (Pc = 35), ignorando a reação da quantidade.",
+    "Afirmar que quem recolhe o tributo é quem o suporta.",
+    "Calcular o peso morto com a quantidade final em vez da variação.",
+    "Tratar todo peso morto do Imposto Seletivo como perda, sem considerar a externalidade."
+  ],
+  "verificacao": "Pc=(100+15+50)/5\nassert Pc==33 and Pc-5==28 and 100-2*Pc==34\nassert (100+50)/5==30 and 100-2*30==40\nassert 5*34==170 and 0.5*5*(40-34)==15\nassert round(3/(2+3),2)==0.6",
+  "tema_atual": false,
+  "fonte": "inedita",
+  "lote": 2,
+  "conferido": true
+}

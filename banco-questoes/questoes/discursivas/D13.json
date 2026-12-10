@@ -1,0 +1,76 @@
+{
+  "id": "D13",
+  "materia": "micro",
+  "formato": "subitens",
+  "enunciado": "O Pix, lançado em 2020, e o Open Finance alteraram as condições de concorrência no mercado bancário brasileiro. Com base nesse tema:\n\n(a) explique o papel dos custos de troca e dos efeitos de rede na concentração do mercado bancário;\n\n(b) explique como o Pix e o Open Finance atuam sobre esses fatores;\n\n(c) discuta as vantagens e os riscos de o Banco Central ser, ao mesmo tempo, regulador e operador de uma infraestrutura de pagamentos.",
+  "tabela": [],
+  "linhas_max": 30,
+  "pontos": 20,
+  "espelho": [
+    {
+      "item": "a1",
+      "descricao": "Custos de troca (informação, burocracia, perda de histórico) prendem o cliente e dão poder de mercado",
+      "pontos": 3.0,
+      "palavras_chave": [
+        "custos de troca",
+        "poder de mercado"
+      ],
+      "parcial": "proporcional"
+    },
+    {
+      "item": "a2",
+      "descricao": "Efeitos de rede: o valor de um meio de pagamento cresce com o número de usuários, favorecendo os grandes e criando barreiras à entrada",
+      "pontos": 3.0,
+      "palavras_chave": [
+        "efeitos de rede",
+        "barreiras à entrada"
+      ],
+      "parcial": "proporcional"
+    },
+    {
+      "item": "b1",
+      "descricao": "Pix: infraestrutura pública, aberta e interoperável, instantânea e de baixo custo; rede única para todos os participantes neutraliza a vantagem de rede dos grandes",
+      "pontos": 3.0,
+      "palavras_chave": [
+        "interoperável",
+        "Pix",
+        "baixo custo"
+      ],
+      "parcial": "proporcional"
+    },
+    {
+      "item": "b2",
+      "descricao": "Open Finance: portabilidade de dados com consentimento reduz custos de troca e assimetria de informação, facilitando a entrada de novos concorrentes",
+      "pontos": 3.0,
+      "palavras_chave": [
+        "portabilidade de dados",
+        "consentimento",
+        "novos entrantes"
+      ],
+      "parcial": "proporcional"
+    },
+    {
+      "item": "c",
+      "descricao": "Vantagens, 2,0 cada, até duas: coordenação de padrões, neutralidade, rapidez na adoção. Riscos, 2,0 cada, até duas: conflito de interesses com participantes privados, concentração de risco operacional, inibição de soluções privadas; mitigação por governança e transparência",
+      "pontos": 8.0,
+      "palavras_chave": [
+        "regulador e operador",
+        "conflito de interesses",
+        "risco operacional",
+        "governança"
+      ],
+      "parcial": "por_elemento"
+    }
+  ],
+  "resposta_modelo": "(a) No mercado bancário, o cliente enfrenta custos de troca: precisa buscar informação, cumprir procedimentos e, sobretudo, perde o histórico que o banco atual usa para precificar seu crédito. Esses custos permitem cobrar tarifas e spreads acima do custo sem perder clientes. Os meios de pagamento têm efeitos de rede: quanto mais usuários, mais útil é a rede. Isso favorece as grandes instituições e cria barreira à entrada, reforçando a concentração.\n\n(b) O Pix é uma infraestrutura pública, aberta a todos os participantes autorizados, instantânea, disponível o tempo todo e de baixo custo. Como todos acessam a mesma rede, o efeito de rede deixa de pertencer a um banco: um pequeno participante alcança imediatamente todos os usuários. O Open Finance permite ao cliente, com consentimento, compartilhar seus dados com outras instituições. Isso reduz a assimetria de informação e o custo de troca, porque o histórico passa a acompanhar o cliente, facilitando ofertas de novos concorrentes.\n\n(c) Como operador, o Banco Central coordena padrões técnicos, garante neutralidade entre participantes e acelera a adoção, algo difícil quando a infraestrutura pertence a um grupo de bancos. Por outro lado, há riscos. O regulador pode favorecer a própria infraestrutura em detrimento de soluções privadas concorrentes, e há conflito de interesses quando ele fixa regras para um mercado em que também atua. Além disso, a concentração do sistema em uma única infraestrutura eleva o risco operacional e cibernético. A mitigação exige governança com participação do mercado, transparência das regras, separação interna entre as funções e requisitos rigorosos de segurança e continuidade.",
+  "erros_comuns": [
+    "Tratar custo de troca apenas como tarifa de transferência.",
+    "Dizer que o Open Finance dispensa o consentimento do cliente.",
+    "Citar só vantagens do Banco Central como operador.",
+    "Confundir efeito de rede com economia de escala."
+  ],
+  "tema_atual": false,
+  "fonte": "inedita",
+  "lote": 2,
+  "conferido": true
+}

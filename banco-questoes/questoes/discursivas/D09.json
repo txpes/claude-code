@@ -1,0 +1,82 @@
+{
+  "id": "D09",
+  "materia": "setor-publico",
+  "formato": "subitens",
+  "enunciado": "A EC 132/2023 e a LC 214/2025 reformaram a tributação sobre o consumo no Brasil. Em 2027, a CBS substitui PIS e Cofins, e o ICMS e o ISS serão reduzidos gradualmente até a extinção. Com base nesse tema:\n\n(a) explique o modelo de IVA dual adotado e seus princípios de não cumulatividade e de tributação no destino;\n\n(b) descreva o cronograma da transição;\n\n(c) discuta o efeito da transição sobre a inflação medida e como a política monetária deve tratá-lo.",
+  "tabela": [],
+  "linhas_max": 30,
+  "pontos": 20,
+  "espelho": [
+    {
+      "item": "a1",
+      "descricao": "IVA dual: CBS federal e IBS compartilhado por Estados, DF e Municípios, com base ampla e legislação uniforme",
+      "pontos": 3.0,
+      "palavras_chave": [
+        "IVA dual",
+        "CBS",
+        "IBS",
+        "competência compartilhada"
+      ],
+      "parcial": "proporcional"
+    },
+    {
+      "item": "a2",
+      "descricao": "Não cumulatividade plena (crédito do imposto pago nas etapas anteriores) e cobrança no destino, reduzindo distorções e guerra fiscal",
+      "pontos": 4.0,
+      "palavras_chave": [
+        "não cumulatividade",
+        "crédito",
+        "destino",
+        "guerra fiscal"
+      ],
+      "parcial": "proporcional"
+    },
+    {
+      "item": "b",
+      "descricao": "Marcos da transição, 1,0 cada: 2026 ano-teste (CBS 0,9% e IBS 0,1%, compensáveis); 2027 CBS substitui PIS/Cofins, início do Imposto Seletivo e IPI zerado salvo Zona Franca; redução de ICMS e ISS a partir de 2029; extinção em 2033; alíquota de referência estimada pelo TCU (11,3% para a CBS em 2027)",
+      "pontos": 5.0,
+      "palavras_chave": [
+        "2026",
+        "2027",
+        "Imposto Seletivo",
+        "2029",
+        "2033"
+      ],
+      "parcial": "por_elemento"
+    },
+    {
+      "item": "c1",
+      "descricao": "Mudança de preços relativos: alguns preços sobem (serviços) e outros caem (bens), com efeito de nível sobre o IPCA, não inflação persistente",
+      "pontos": 4.0,
+      "palavras_chave": [
+        "preços relativos",
+        "efeito de nível",
+        "serviços"
+      ],
+      "parcial": "proporcional"
+    },
+    {
+      "item": "c2",
+      "descricao": "Política monetária reage só aos efeitos secundários (indexação, expectativas), olhando através do efeito primário",
+      "pontos": 4.0,
+      "palavras_chave": [
+        "efeitos secundários",
+        "expectativas",
+        "efeito primário"
+      ],
+      "parcial": "proporcional"
+    }
+  ],
+  "resposta_modelo": "(a) O modelo adotado é um IVA dual: a CBS, de competência da União, e o IBS, de competência compartilhada entre Estados, Distrito Federal e Municípios, com base ampla e regras uniformes. Ambos são não cumulativos: cada contribuinte abate como crédito o tributo pago nas etapas anteriores, de modo que a carga recai sobre o valor adicionado e não depende do número de etapas da cadeia. A cobrança no destino desloca a arrecadação para onde o bem ou serviço é consumido, o que esvazia a guerra fiscal entre entes e desonera exportações e investimentos.\n\n(b) Em 2026 houve um ano-teste, com CBS de 0,9% e IBS de 0,1%, compensáveis com outros tributos. Em 1º de janeiro de 2027, a CBS substitui PIS e Cofins, começa o Imposto Seletivo e o IPI é zerado, exceto para produtos da Zona Franca de Manaus; o TCU calculou alíquota de referência da CBS de 11,3% para 2027. ICMS e ISS caem gradualmente a partir de 2029 até a extinção em 2033, quando o IBS assume integralmente.\n\n(c) A troca de tributos altera preços relativos. Setores antes pouco tributados, como vários serviços, tendem a ter aumento de carga, enquanto bens industriais tendem a ficar mais baratos. O efeito sobre o IPCA é, em princípio, de nível: ocorre uma vez, no momento da mudança, e não gera inflação persistente. Por isso, o Banco Central deve olhar através do efeito primário e reagir apenas aos efeitos secundários, se houver repasse a contratos indexados ou desancoragem das expectativas. A comunicação prévia sobre o tratamento desses efeitos ajuda a evitar reação excessiva dos juros.",
+  "erros_comuns": [
+    "Dizer que o IBS é tributo federal.",
+    "Confundir não cumulatividade com alíquota única para todos os bens.",
+    "Afirmar que ICMS e ISS acabam em 2027.",
+    "Tratar o efeito de nível sobre o IPCA como inflação persistente que exige alta de juros."
+  ],
+  "tema_atual": true,
+  "data_corte": "2026-12",
+  "fonte": "inedita",
+  "lote": 2,
+  "conferido": true
+}

@@ -2106,7 +2106,7 @@
       "distratores": {
         "A": "O caminhão é só um elemento do fim da feira.",
         "B": "O caderno aparece no segundo parágrafo.",
-        "C": "O texto não fala da casa do narrador.",
+        "C": "O bairro é citado no primeiro parágrafo, mas “ali”, no último período, retoma a feira.",
         "E": "“Ali” indica lugar, não tempo."
       },
       "base_legal": [],
@@ -2204,7 +2204,7 @@
         "A": "Expressa causa.",
         "B": "Expressa concessão.",
         "C": "Expressa condição, com erro de construção.",
-        "D": "Expressa tempo ou condição."
+        "D": "Com o indicativo, “desde que” expressa tempo, não finalidade."
       },
       "base_legal": [],
       "tema_atual": false,
@@ -2256,7 +2256,7 @@
       "alternativas": {
         "A": "Prefiro mais o índice mensal do que o anual.",
         "B": "As famílias assistem o aumento dos preços.",
-        "C": "O índice a que me refiro é divulgado mensalmente.",
+        "C": "O índice a que o texto se refere é mensal.",
         "D": "O pesquisador esqueceu do prazo de coleta.",
         "E": "Os consumidores obedecem os índices oficiais."
       },

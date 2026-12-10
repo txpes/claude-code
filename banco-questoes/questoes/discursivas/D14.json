@@ -1,0 +1,70 @@
+{
+  "id": "D14",
+  "materia": "micro",
+  "formato": "subitens",
+  "enunciado": "A autonomia de bancos centrais costuma ser defendida como proteção contra pressões políticas, mas também é discutida à luz do risco de captura regulatória. Com base nesse tema:\n\n(a) explique o conceito de captura regulatória;\n\n(b) descreva os principais elementos da autonomia do Banco Central do Brasil na LC 179/2021;\n\n(c) explique o que propõe a PEC 65/2023 e sua situação em 2026;\n\n(d) apresente argumentos a favor e contra a ampliação da autonomia.",
+  "tabela": [],
+  "linhas_max": 30,
+  "pontos": 20,
+  "espelho": [
+    {
+      "item": "a",
+      "descricao": "Captura: regulador passa a servir aos interesses dos regulados (Stigler), por assimetria de informação, porta giratória ou grupos organizados",
+      "pontos": 3.0,
+      "palavras_chave": [
+        "captura regulatória",
+        "Stigler",
+        "porta giratória"
+      ],
+      "parcial": "proporcional"
+    },
+    {
+      "item": "b",
+      "descricao": "LC 179/2021: objetivo fundamental de estabilidade de preços, objetivos secundários (estabilidade e eficiência do sistema financeiro, suavizar flutuações, fomentar o pleno emprego); mandatos de 4 anos não coincidentes; nomeação pelo Presidente após aprovação do Senado; exoneração só em hipóteses legais",
+      "pontos": 5.0,
+      "palavras_chave": [
+        "estabilidade de preços",
+        "mandatos de 4 anos",
+        "não coincidentes",
+        "Senado"
+      ],
+      "parcial": "proporcional"
+    },
+    {
+      "item": "c",
+      "descricao": "PEC 65/2023: autonomia técnica, operacional, administrativa, orçamentária e financeira na Constituição, natureza especial; aprovada na CCJ do Senado em 10/6/2026, aguardando o plenário",
+      "pontos": 4.0,
+      "palavras_chave": [
+        "PEC 65/2023",
+        "autonomia financeira",
+        "CCJ",
+        "plenário"
+      ],
+      "parcial": "proporcional"
+    },
+    {
+      "item": "d",
+      "descricao": "A favor, 1,0 cada, até quatro: credibilidade, horizonte longo, menor viés inflacionário, proteção orçamentária. Contra, 1,0 cada, até quatro: déficit democrático, menor controle, risco de captura pelo mercado, menor coordenação fiscal; contrapesos como prestação de contas ao Senado",
+      "pontos": 8.0,
+      "palavras_chave": [
+        "credibilidade",
+        "prestação de contas",
+        "captura",
+        "controle democrático"
+      ],
+      "parcial": "por_elemento"
+    }
+  ],
+  "resposta_modelo": "(a) Captura regulatória, na formulação de Stigler, ocorre quando o órgão regulador passa a agir segundo os interesses dos regulados, e não do público. Ela decorre da assimetria de informação, que torna o regulador dependente dos dados do setor, da porta giratória entre cargos públicos e privados e da maior capacidade de organização dos grupos regulados.\n\n(b) A LC 179/2021 fixou como objetivo fundamental do Banco Central assegurar a estabilidade de preços e, sem prejuízo dele, zelar pela estabilidade e pela eficiência do sistema financeiro, suavizar as flutuações da atividade e fomentar o pleno emprego. Presidente e diretores são indicados e nomeados pelo Presidente da República após aprovação do Senado, com mandatos de quatro anos não coincidentes com o do chefe do Executivo, e só podem ser exonerados nas hipóteses da lei.\n\n(c) A PEC 65/2023 leva à Constituição a autonomia técnica, operacional, administrativa, orçamentária e financeira do Banco Central, como instituição de natureza especial, e prevê atuação para preservar a liquidez em grave disfuncionalidade dos mercados. Foi aprovada na CCJ do Senado em 10 de junho de 2026 e aguarda votação em plenário, em dois turnos.\n\n(d) A favor, a autonomia protege a política monetária do ciclo eleitoral, reduz o viés inflacionário, aumenta a credibilidade e, com orçamento próprio, evita pressões por meio de cortes de recursos. Contra, argumenta-se que dirigentes não eleitos decidem sobre juros com efeitos distributivos amplos, que a autonomia financeira reduz o controle orçamentário do Congresso e que um banco central blindado do governo pode ficar mais exposto à captura pelo mercado financeiro. A resposta está nos contrapesos: mandato claro, metas fixadas pelo CMN, prestação de contas ao Senado, transparência e regras de quarentena.",
+  "erros_comuns": [
+    "Tratar a PEC 65/2023 como já aprovada.",
+    "Dizer que a LC 179/2021 eliminou objetivos ligados à atividade e ao emprego.",
+    "Confundir autonomia com independência para fixar a meta de inflação.",
+    "Citar captura sem explicar seus mecanismos."
+  ],
+  "tema_atual": true,
+  "data_corte": "2026-12",
+  "fonte": "inedita",
+  "lote": 2,
+  "conferido": true
+}

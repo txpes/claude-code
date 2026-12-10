@@ -1,0 +1,67 @@
+{
+  "id": "D11",
+  "materia": "micro",
+  "formato": "caso",
+  "enunciado": "Um banco de porte médio passou a crescer rapidamente captando CDBs com taxas muito acima das do mercado, distribuídos por plataformas que destacavam a garantia do Fundo Garantidor de Créditos (FGC). Os recursos foram aplicados em ativos de baixa liquidez e risco elevado. Com base nesse caso:\n\n(a) explique por que a garantia de depósitos cria risco moral do lado do banco e do lado do investidor;\n\n(b) explique por que o caso tende a transferir custos para o sistema;\n\n(c) proponha instrumentos para corrigir o problema, mencionando mudanças adotadas no Brasil após episódios em 2025 e 2026.",
+  "tabela": [],
+  "linhas_max": 30,
+  "pontos": 20,
+  "espelho": [
+    {
+      "item": "a1",
+      "descricao": "Banco: com captação garantida, assume risco excessivo, pois ganha no sucesso e repassa parte das perdas ao fundo",
+      "pontos": 3.0,
+      "palavras_chave": [
+        "risco moral",
+        "assunção de risco"
+      ],
+      "parcial": "proporcional"
+    },
+    {
+      "item": "a2",
+      "descricao": "Investidor: com cobertura até o limite, não monitora o banco e escolhe só pela taxa; perda da disciplina de mercado",
+      "pontos": 3.0,
+      "palavras_chave": [
+        "disciplina de mercado",
+        "monitoramento"
+      ],
+      "parcial": "proporcional"
+    },
+    {
+      "item": "b",
+      "descricao": "Prêmio do seguro não ajustado ao risco faz bancos prudentes subsidiarem os arriscados; perdas consomem a liquidez do fundo e exigem contribuições extraordinárias (caso Master: pagamentos de cerca de R$ 40 bilhões e queda de cerca de 41% da liquidez do FGC)",
+      "pontos": 5.0,
+      "palavras_chave": [
+        "subsídio cruzado",
+        "liquidez do FGC",
+        "contribuições"
+      ],
+      "parcial": "proporcional"
+    },
+    {
+      "item": "c",
+      "descricao": "Instrumentos, 1,5 cada, até seis: prêmios ajustados ao risco; limites à captação coberta (regras em vigor desde 1/6/2026); supervisão e capital mais exigentes; intervenção precoce e apoio à transferência de controle ou de ativos antes da liquidação; transparência do saldo coberto por associada; aportes maiores de quem usa mais a garantia",
+      "pontos": 9.0,
+      "palavras_chave": [
+        "prêmio ajustado ao risco",
+        "captação coberta",
+        "supervisão",
+        "transferência de controle",
+        "transparência"
+      ],
+      "parcial": "por_elemento"
+    }
+  ],
+  "resposta_modelo": "(a) O seguro de depósitos protege o pequeno investidor e reduz o risco de corridas, mas cria risco moral dos dois lados. O banco sabe que conseguirá captar mesmo assumindo riscos altos, porque o investidor confia na garantia; se as apostas derem certo, os acionistas ganham; se derem errado, parte da perda recai sobre o fundo. O investidor, coberto até o limite por CPF e por instituição, deixa de examinar a solidez do banco e escolhe só pela taxa, o que elimina a disciplina de mercado que puniria a instituição arriscada.\n\n(b) Quando o prêmio pago ao fundo não reflete o risco de cada associada, bancos prudentes subsidiam os arriscados. O crescimento financiado por captação garantida amplia o passivo coberto, e uma eventual quebra consome a liquidez do fundo. No caso do Banco Master, liquidado em novembro de 2025, o FGC pagou cerca de R$ 40 bilhões, sua liquidez caiu cerca de 41% e os bancos tiveram de antecipar contribuições: o custo foi socializado entre as instituições e, indiretamente, seus clientes.\n\n(c) Os instrumentos combinam incentivos e supervisão. Prêmios ajustados ao risco e aportes maiores para quem depende mais da garantia fazem o banco internalizar o custo. Limites à captação coberta, como as regras em vigor desde 1º de junho de 2026, impedem que o crescimento se apoie só no seguro. Supervisão mais intensa, exigência de capital e liquidez compatíveis com os ativos e intervenção precoce reduzem a perda final. As mudanças aprovadas pelo CMN em janeiro de 2026 também permitem ao FGC apoiar a transferência de controle ou de ativos e passivos antes da liquidação, dão transparência ao saldo coberto por associada e fixam prazo formal para os pagamentos.",
+  "erros_comuns": [
+    "Dizer que o risco moral está só no investidor.",
+    "Propor acabar com o seguro de depósitos, ignorando o risco de corrida.",
+    "Confundir risco moral com seleção adversa.",
+    "Citar instrumentos sem explicar como alteram os incentivos."
+  ],
+  "tema_atual": true,
+  "data_corte": "2026-12",
+  "fonte": "inedita",
+  "lote": 2,
+  "conferido": true
+}

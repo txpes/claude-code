@@ -1,0 +1,77 @@
+{
+  "id": "D15",
+  "materia": "financas",
+  "formato": "subitens",
+  "enunciado": "Um gestor de renda fixa espera um ciclo de alta da taxa básica de juros. Sua carteira tem títulos prefixados de prazos variados e títulos pós-fixados atrelados à taxa básica. Com base nesse cenário:\n\n(a) descreva os formatos da curva de juros (positivamente inclinada, plana e invertida) e o que cada um costuma sinalizar;\n\n(b) explique o efeito esperado da alta de juros sobre os títulos prefixados de curto e de longo prazo e sobre os pós-fixados;\n\n(c) explique como o gestor pode proteger a carteira com contratos futuros de DI e com swap.",
+  "tabela": [],
+  "linhas_max": 30,
+  "pontos": 20,
+  "espelho": [
+    {
+      "item": "a",
+      "descricao": "Positiva: juros futuros acima dos curtos (expectativa de alta ou prêmio de prazo); plana: transição; invertida: expectativa de queda, comum em aperto monetário e associada a desaceleração",
+      "pontos": 5.0,
+      "palavras_chave": [
+        "positivamente inclinada",
+        "invertida",
+        "prêmio de prazo",
+        "expectativas"
+      ],
+      "parcial": "proporcional"
+    },
+    {
+      "item": "b1",
+      "descricao": "Prefixados perdem valor com a alta das taxas; perda maior nos longos, por terem maior duration",
+      "pontos": 4.0,
+      "palavras_chave": [
+        "preço cai",
+        "duration",
+        "prefixado longo"
+      ],
+      "parcial": "proporcional"
+    },
+    {
+      "item": "b2",
+      "descricao": "Pós-fixados quase não sofrem marcação a mercado e passam a render mais",
+      "pontos": 3.0,
+      "palavras_chave": [
+        "pós-fixado",
+        "marcação a mercado"
+      ],
+      "parcial": "proporcional"
+    },
+    {
+      "item": "c1",
+      "descricao": "DI futuro: posição tomada em taxa (vendida em PU) ganha com a alta, compensando a perda dos prefixados; ajuste diário",
+      "pontos": 4.0,
+      "palavras_chave": [
+        "DI futuro",
+        "tomado em taxa",
+        "ajuste diário"
+      ],
+      "parcial": "proporcional"
+    },
+    {
+      "item": "c2",
+      "descricao": "Swap pré × DI: pagar taxa pré e receber DI converte a carteira prefixada em pós-fixada",
+      "pontos": 4.0,
+      "palavras_chave": [
+        "swap",
+        "pagar pré",
+        "receber DI"
+      ],
+      "parcial": "proporcional"
+    }
+  ],
+  "resposta_modelo": "(a) A curva de juros relaciona taxas e prazos. Positivamente inclinada, com taxas longas acima das curtas, ela reflete expectativa de alta dos juros ou prêmio de prazo, e é o formato mais comum. Plana, indica transição ou expectativa de estabilidade. Invertida, com taxas longas abaixo das curtas, sinaliza expectativa de queda dos juros, comum no auge de um aperto monetário, e costuma anteceder desaceleração da atividade.\n\n(b) Na alta de juros, o preço dos títulos prefixados cai, pois seus fluxos fixos passam a ser descontados por taxa maior. A perda é proporcional à duration: títulos longos perdem muito mais do que os curtos, cuja taxa é renovada em pouco tempo. Os títulos pós-fixados atrelados à taxa básica quase não sofrem marcação a mercado, porque seu rendimento acompanha a taxa, e passam a render mais. A estratégia natural é reduzir duration e aumentar a parcela pós-fixada.\n\n(c) Sem vender os títulos, o gestor pode tomar taxa no DI futuro, ou seja, vender contratos em PU. Se as taxas subirem, o PU do contrato cai e a posição ganha, recebendo ajustes diários que compensam a perda dos prefixados. O número de contratos é escolhido para igualar a sensibilidade da carteira, considerando a duration. Outra alternativa é um swap pré × DI em que o gestor paga a taxa prefixada e recebe o DI: a carteira prefixada passa, na prática, a render como pós-fixada. O swap é feito sob medida, mas tem risco de contraparte, enquanto o futuro tem liquidez em bolsa e ajuste diário.",
+  "erros_comuns": [
+    "Dizer que todo título perde valor com a alta de juros, inclusive os pós-fixados.",
+    "Esquecer o papel da duration na diferença entre curtos e longos.",
+    "Indicar a posição comprada em taxa como venda de taxa (sinal trocado).",
+    "Inverter as pontas do swap."
+  ],
+  "tema_atual": false,
+  "fonte": "inedita",
+  "lote": 2,
+  "conferido": true
+}

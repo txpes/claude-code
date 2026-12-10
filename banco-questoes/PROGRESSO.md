@@ -1,14 +1,14 @@
 # Progresso do banco de questões
 
-Última sessão: 2026-12-09
-Próximo passo: Lote 2 em andamento — Finanças, Macro e Estatística prontas; depois COSIF, Direito, Micro, Setor Público, Português, RLM e D09 a D16.
+Última sessão: 2026-12-10
+Próximo passo: Lote 3 — 600 objetivas (70% A, 30% B) e discursivas D17 a D32, na ordem da seção 3; antes, se possível, item 5 da seção 8.2 (outras provas FGV de Português e RLM).
 
 ## Etapas
 - [x] Etapa 0 — preparação
 - [x] Etapa 1 — aplicativo
 - [x] Lote 1 — 400 objetivas (A) + D01 a D08
 - [x] Etapa 5 — fichas de provas reais (itens 1 a 4 da seção 8.2; 565 fichas)
-- [ ] Lote 2 — 600 objetivas + D09 a D16
+- [x] Lote 2 — 600 objetivas + D09 a D16
 - [ ] Lote 3 — 600 objetivas + D17 a D32
 - [ ] Etapa E — edital
 - [ ] Lote 4 — 400 objetivas pelos pesos do edital
@@ -16,18 +16,18 @@ Próximo passo: Lote 2 em andamento — Finanças, Macro e Estatística prontas;
 ## Contagem atual
 | Matéria | Lote 0 (exemplos) | Lote 1 | Lote 2 | Lote 3 | Lote 4 | A conferir |
 |---|---|---|---|---|---|---|
-| financas | 1 | 72 | 0 | 0 | 0 | 0 |
-| macro | 0 | 64 | 0 | 0 | 0 | 0 |
-| estatistica | 0 | 52 | 0 | 0 | 0 | 0 |
-| cosif | 0 | 46 | 0 | 0 | 0 | 0 |
-| direito | 0 | 52 | 0 | 0 | 0 | 13 |
-| micro | 0 | 38 | 0 | 0 | 0 | 0 |
-| setor-publico | 0 | 26 | 0 | 0 | 0 | 0 |
-| portugues | 0 | 30 | 0 | 0 | 0 | 0 |
-| rlm | 0 | 20 | 0 | 0 | 0 | 0 |
-| Discursivas | D01 | D02 a D08 | — | — | — | 0 |
+| financas | 1 | 72 | 108 | 0 | 0 | 1 |
+| macro | 0 | 64 | 96 | 0 | 0 | 0 |
+| estatistica | 0 | 52 | 78 | 0 | 0 | 0 |
+| cosif | 0 | 46 | 69 | 0 | 0 | 48 |
+| direito | 0 | 52 | 78 | 0 | 0 | 29 |
+| micro | 0 | 38 | 57 | 0 | 0 | 0 |
+| setor-publico | 0 | 26 | 39 | 0 | 0 | 16 |
+| portugues | 0 | 30 | 45 | 0 | 0 | 0 |
+| rlm | 0 | 20 | 30 | 0 | 0 | 0 |
+| Discursivas | D01 | D02 a D08 | D09 a D16 | — | — | 0 |
 
-Validador (`validar.py --calc --estrito`): 0 erros, 400 objetivas do lote 1 e 8 discursivas. Testes do aplicativo (`ferramentas/testar_app.py`) aprovados em 1280×800 e 390×844; teste extra com o banco real (baterias de Português, RLM, Setor Público e Direito, lista de discursivas) sem erro no console.
+Validador (`validar.py --calc --estrito`): 0 erros, 1.001 objetivas (lotes 0 a 2) e 16 discursivas; 94 questões com `conferido: false`. Testes do aplicativo (`ferramentas/testar_app.py`) aprovados em 1280×800 e 390×844; teste extra com o banco real (baterias de Português, RLM, Setor Público e Direito, lista de discursivas) sem erro no console.
 
 ## Decisões tomadas
 - 2026-12-09: o projeto fica na pasta `banco-questoes/` do repositório `txpes/claude-code`, ao lado dos arquivos do artigo, que não foram tocados. O validador usa essa pasta como raiz.
@@ -75,6 +75,18 @@ Validador (`validar.py --calc --estrito`): 0 erros, 400 objetivas do lote 1 e 8 
 - 2026-12-10 (Lote 2): criado `ferramentas/ordenar.py`, que põe em ordem crescente ou decrescente as alternativas numéricas das questões de cálculo de um lote (a ordem é escolhida para equilibrar letras). A revisão de Finanças apontou como pista a correta fora da sequência numérica; no lote 1 as alternativas estão todas embaralhadas, sem esse padrão.
 - 2026-12-10 (Lote 2): verificação nova nas questões de lacunas: a alternativa correta não pode ser a única "combinação modal" (o termo mais frequente em cada lacuna). Cinco casos do lote 2 foram corrigidos.
 - 2026-12-10 (Lote 2): revisão independente de Finanças (11 questões) e Macro (10) sem erro de gabarito; ajustes em FIN-0091, 0105, 0118, 0152 (arredondamento de 1.474.000), 0168 e MAC-0067, 0081, 0132, 0140.
+- 2026-12-10 (Lote 2): COSIF com 69 questões (pr-consolidacao 13, controles-auditoria 13, estrutura-cosif 14, tvm 14, res-4966 8, operacoes-credito 7). Conferidas na API do BC as Resoluções CMN 4.955, 4.958, 4.950 e 4.968 e a 4.910; a Resolução CMN 4.818 não está disponível na API. NBC TA e os conceitos gerais de COSIF e TVM saem com `conferido: false`. Na revisão, nenhum gabarito estava errado; foram corrigidas COS-0047 (arredondamento), COS-0057, COS-0066, COS-0101 e COS-0106.
+- 2026-12-10 (Lote 2): Direito com 78 questões (constituição econômica 24, normas do SFN 14, administrativo geral 13, improbidade 13 e licitações 14). As de licitações têm `conferido: false`. As questões sobre a PEC 65/2023 (DIR-0074, DIR-0075) são `tema_atual`, com a situação em junho de 2026, sem tratá-la como aprovada. Na revisão, nenhum gabarito estava errado; foram ajustadas DIR-0074, DIR-0076, DIR-0126 e DIR-0130.
+- 2026-12-10 (Lote 2): Micro com 57 questões (firma 11 e equilíbrio geral 11, ambos B, e 35 A), 20 de cálculo. Na revisão, nenhum gabarito estava errado; foram ajustadas MIC-0044, 0051, 0052, 0063, 0081, 0088 e 0092.
+- 2026-12-10 (Lote 2): Setor Público com 39 questões (economia brasileira 16, todas B; orçamento 11; tributação e reforma 12).
+  - Lei 4.320/1964 (arts. 36, 41, 42, 44, 58, 60, 63 e 64), CF 165/167 e LC 214/2025 (arts. 125, 128, 133 e 146) conferidas no texto do Senado.
+  - Os fatos históricos de economia brasileira têm `conferido: false`.
+  - Na revisão, nenhum gabarito estava errado; foram ajustadas SPU-0056 (alternativa e distrator da curva de Laffer), SPU-0064 (a redução de 60% vale só para os serviços listados em anexo; alíquota zero só para os medicamentos do Anexo XIV) e SPU-0047.
+- 2026-12-10 (Lote 2): Português com 45 questões sobre 12 textos novos. Na revisão, nenhum gabarito estava errado; foram ajustados distratores de POR-0063 e POR-0066, e POR-0068 passou a citar o texto.
+- 2026-12-10 (Lote 2): RLM com 30 questões, 18 de cálculo (60%). Na revisão, nenhum gabarito estava errado; foram corrigidos distratores de RLM-0038 e RLM-0039 e o campo `verificacao` dessas questões.
+- 2026-12-10 (Lote 2): a dificuldade fechou em 24/58/17, com o nível 2 acima dos 50% previstos. Finanças e Macro saíram concentradas no nível 2, e as matérias seguintes compensaram só em parte. No lote 3, a meta é gerar pelo menos 30% de nível 1 e 20% de nível 3 em cada matéria.
+- 2026-12-10 (Lote 2): as discursivas D09, D11 e D14 são `tema_atual` (data de corte 2026-12) e usam só os fatos da seção 7. D10 e D16 têm `verificacao`.
+- 2026-12-10: criado o `CHANGELOG.md`, com um registro por lote, porque não tinha sido criado no lote 1.
 
 ## Pendências de conferência
 - DIR-0027 a DIR-0039 (Lei 14.133/2021): conferir artigos na redação vigente quando o Planalto ou outro texto compilado atualizado estiver acessível.

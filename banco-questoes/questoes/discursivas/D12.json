@@ -1,0 +1,77 @@
+{
+  "id": "D12",
+  "materia": "micro",
+  "formato": "subitens",
+  "enunciado": "No mercado de crédito, o banco conhece menos sobre a qualidade dos projetos do que os tomadores. Com base nesse tema:\n\n(a) explique por que a assimetria de informação pode levar ao racionamento de crédito, em vez de simples elevação dos juros;\n\n(b) explique como as garantias reduzem o problema;\n\n(c) explique o papel do cadastro positivo e do Open Finance na redução da assimetria e seus possíveis efeitos sobre o spread.",
+  "tabela": [],
+  "linhas_max": 30,
+  "pontos": 20,
+  "espelho": [
+    {
+      "item": "a1",
+      "descricao": "Seleção adversa: juros mais altos afastam bons tomadores e atraem os de maior risco",
+      "pontos": 3.0,
+      "palavras_chave": [
+        "seleção adversa",
+        "bons pagadores"
+      ],
+      "parcial": "proporcional"
+    },
+    {
+      "item": "a2",
+      "descricao": "Risco moral: juros altos incentivam projetos mais arriscados",
+      "pontos": 2.0,
+      "palavras_chave": [
+        "risco moral",
+        "projetos arriscados"
+      ],
+      "parcial": "proporcional"
+    },
+    {
+      "item": "a3",
+      "descricao": "O retorno esperado do banco deixa de crescer com o juro; equilíbrio com racionamento (Stiglitz-Weiss)",
+      "pontos": 3.0,
+      "palavras_chave": [
+        "racionamento",
+        "Stiglitz e Weiss",
+        "retorno esperado"
+      ],
+      "parcial": "proporcional"
+    },
+    {
+      "item": "b",
+      "descricao": "Garantias funcionam como sinal e como incentivo (o tomador perde a garantia), reduzem a perda dado o inadimplemento e permitem separar tipos de tomador",
+      "pontos": 4.0,
+      "palavras_chave": [
+        "garantia",
+        "sinalização",
+        "perda dado o inadimplemento"
+      ],
+      "parcial": "proporcional"
+    },
+    {
+      "item": "c",
+      "descricao": "Cadastro positivo registra bom histórico de pagamento; Open Finance permite compartilhar dados com consentimento; menos assimetria, mais concorrência, menor custo de troca e menor spread, sobretudo para bons pagadores sem histórico",
+      "pontos": 8.0,
+      "palavras_chave": [
+        "cadastro positivo",
+        "Open Finance",
+        "consentimento",
+        "spread",
+        "concorrência"
+      ],
+      "parcial": "proporcional"
+    }
+  ],
+  "resposta_modelo": "(a) O banco não distingue bem os tomadores e cobra uma taxa média. Ao elevar os juros, ele afasta primeiro os tomadores mais seguros, cujos projetos têm retorno moderado, e retém os mais arriscados, dispostos a pagar caro porque têm pouco a perder: é a seleção adversa. Juros altos também induzem os tomadores a escolher projetos mais arriscados, o que é risco moral. A partir de certo ponto, o retorno esperado do banco cai com a taxa. Por isso, como mostraram Stiglitz e Weiss, o banco prefere fixar a taxa que maximiza seu retorno e negar crédito a parte dos interessados, mesmo havendo excesso de demanda: há racionamento.\n\n(b) As garantias reduzem a perda dado o inadimplemento e alteram incentivos, pois o tomador que oferece um bem em garantia perde-o se o projeto falhar e, assim, evita riscos excessivos. Elas também funcionam como sinal: quem confia no próprio projeto aceita oferecer garantia, o que permite ao banco separar tipos de tomador e cobrar taxas diferentes.\n\n(c) O cadastro positivo registra o histórico de pagamentos em dia, e não só as inadimplências, permitindo identificar bons pagadores. O Open Finance permite que o cliente, com seu consentimento, compartilhe dados de conta e de operações com outras instituições. Com mais informação, cai a assimetria, as instituições concorrentes conseguem avaliar o risco do cliente de outro banco e o custo de troca diminui. O resultado esperado é menor spread, sobretudo para bons pagadores que antes pagavam a taxa média, e maior oferta de crédito a quem estava racionado. O efeito depende da adesão dos clientes e da qualidade dos dados.",
+  "erros_comuns": [
+    "Dizer que o banco sempre equilibra o mercado subindo os juros.",
+    "Confundir seleção adversa (antes do contrato) com risco moral (depois).",
+    "Afirmar que o Open Finance compartilha dados sem consentimento.",
+    "Ignorar o efeito sobre a concorrência e o custo de troca."
+  ],
+  "tema_atual": false,
+  "fonte": "inedita",
+  "lote": 2,
+  "conferido": true
+}

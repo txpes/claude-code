@@ -614,5 +614,936 @@
     "fonte": "inedita",
     "lote": 1,
     "conferido": true
+  },
+  {
+    "id": "RLM-0021",
+    "materia": "rlm",
+    "topico": "logica-proposicional",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 1,
+    "enunciado": "Considere a afirmação: “Se a taxa básica sobe, então o crédito encarece.” A negação lógica dessa afirmação é",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "A taxa básica sobe e o crédito não encarece.",
+      "B": "Se a taxa básica não sobe, então o crédito não encarece.",
+      "C": "A taxa básica não sobe e o crédito encarece.",
+      "D": "Se o crédito encarece, então a taxa básica sobe.",
+      "E": "A taxa básica não sobe ou o crédito encarece."
+    },
+    "gabarito": "A",
+    "comentario": "A negação de “se P, então Q” é “P e não Q”.",
+    "distratores": {
+      "B": "É a inversa, que não nega a condicional.",
+      "C": "Nega P e mantém Q.",
+      "D": "É a recíproca.",
+      "E": "É equivalente à própria condicional."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "RLM-0022",
+    "materia": "rlm",
+    "topico": "logica-proposicional",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 2,
+    "enunciado": "Uma proposição logicamente equivalente a “Se o relatório foi aprovado, então a auditoria terminou” é",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "Se a auditoria terminou, então o relatório foi aprovado.",
+      "B": "Se o relatório não foi aprovado, então a auditoria não terminou.",
+      "C": "Se a auditoria não terminou, então o relatório não foi aprovado.",
+      "D": "O relatório foi aprovado e a auditoria não terminou.",
+      "E": "O relatório foi aprovado ou a auditoria terminou."
+    },
+    "gabarito": "C",
+    "comentario": "A contrapositiva (“se não Q, então não P”) é equivalente à condicional original.",
+    "distratores": {
+      "A": "É a recíproca.",
+      "B": "É a inversa.",
+      "D": "É a negação.",
+      "E": "Equivaleria a “se não P, então Q”."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "RLM-0023",
+    "materia": "rlm",
+    "topico": "logica-proposicional",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 1,
+    "enunciado": "A negação de “Todos os bancos auditados apresentaram ressalvas” é",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "Nenhum banco auditado apresentou ressalvas.",
+      "B": "Algum banco auditado não apresentou ressalvas.",
+      "C": "Todos os bancos auditados não apresentaram ressalvas.",
+      "D": "Algum banco auditado apresentou ressalvas.",
+      "E": "Nenhum banco não auditado apresentou ressalvas."
+    },
+    "gabarito": "B",
+    "comentario": "A negação de “todo A é B” é “algum A não é B”.",
+    "distratores": {
+      "A": "É a contrária, não a negação.",
+      "C": "Equivale a “nenhum”.",
+      "D": "É compatível com a original.",
+      "E": "Trata de outro conjunto."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "RLM-0024",
+    "materia": "rlm",
+    "topico": "logica-proposicional",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 1,
+    "enunciado": "A negação de “Ana é auditora e Bruno é economista” é",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "Ana não é auditora e Bruno não é economista.",
+      "B": "Ana não é auditora ou Bruno não é economista.",
+      "C": "Ana é auditora ou Bruno é economista.",
+      "D": "Se Ana é auditora, então Bruno é economista.",
+      "E": "Ana não é auditora se e somente se Bruno é economista."
+    },
+    "gabarito": "B",
+    "comentario": "Pela lei de De Morgan, a negação de “P e Q” é “não P ou não Q”.",
+    "distratores": {
+      "A": "Trocou a conjunção errada.",
+      "C": "Não negou as partes.",
+      "D": "Não é negação da conjunção.",
+      "E": "Não é negação da conjunção."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "RLM-0025",
+    "materia": "rlm",
+    "topico": "logica-proposicional",
+    "prioridade": "A",
+    "formato": "vf",
+    "dificuldade": 2,
+    "enunciado": "Sabe-se que a proposição “Se P, então Q” é falsa. Avalie se as afirmativas a seguir são verdadeiras (V) ou falsas (F).\n\nAs afirmativas são, respectivamente,",
+    "afirmativas": [
+      "P é verdadeira.",
+      "Q é verdadeira.",
+      "“P ou Q” é verdadeira."
+    ],
+    "alternativas": {
+      "A": "V – V – V.",
+      "B": "F – V – F.",
+      "C": "V – V – F.",
+      "D": "V – F – V.",
+      "E": "F – F – V."
+    },
+    "gabarito": "D",
+    "comentario": "A condicional só é falsa com P verdadeira e Q falsa. Logo, “P ou Q” é verdadeira.",
+    "distratores": {
+      "A": "Q é falsa.",
+      "B": "Errou as três: P é verdadeira, Q é falsa e “P ou Q” é verdadeira.",
+      "C": "Q é falsa e “P ou Q” é verdadeira.",
+      "E": "P é verdadeira."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "RLM-0026",
+    "materia": "rlm",
+    "topico": "logica-proposicional",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 3,
+    "enunciado": "A negação de “O índice sobe se e somente se a meta é descumprida” é",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "Ou o índice sobe, ou a meta é descumprida, mas não ambos.",
+      "B": "O índice sobe e a meta é descumprida.",
+      "C": "O índice não sobe e a meta não é descumprida.",
+      "D": "O índice não sobe se e somente se a meta não é descumprida.",
+      "E": "Se o índice sobe, então a meta não é descumprida."
+    },
+    "gabarito": "A",
+    "comentario": "A bicondicional é verdadeira quando as partes têm o mesmo valor; sua negação é a disjunção exclusiva.",
+    "distratores": {
+      "B": "É um dos casos que tornam a original verdadeira.",
+      "C": "É um dos casos que tornam a original verdadeira.",
+      "D": "É equivalente à original.",
+      "E": "Não cobre o caso em que o índice não sobe e a meta é descumprida."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "RLM-0027",
+    "materia": "rlm",
+    "topico": "argumentacao",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 1,
+    "enunciado": "Considere as premissas: “Todo auditor é servidor” e “Nenhum servidor é sócio de empresa fiscalizada”. Conclui-se necessariamente que",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "algum servidor é auditor e sócio.",
+      "B": "nenhum servidor é auditor.",
+      "C": "todo servidor é auditor.",
+      "D": "algum sócio de empresa fiscalizada é auditor.",
+      "E": "nenhum auditor é sócio de empresa fiscalizada."
+    },
+    "gabarito": "E",
+    "comentario": "Se todos os auditores estão entre os servidores e nenhum servidor é sócio, nenhum auditor é sócio.",
+    "distratores": {
+      "A": "Contradiz a segunda premissa.",
+      "B": "Contradiz a primeira premissa.",
+      "C": "Inverte a primeira premissa.",
+      "D": "Contradiz as premissas."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "RLM-0028",
+    "materia": "rlm",
+    "topico": "argumentacao",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 2,
+    "enunciado": "Assinale o argumento logicamente válido.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "Se chove, a rua molha. A rua está molhada. Logo, choveu.",
+      "B": "Se chove, a rua molha. Não choveu. Logo, a rua não está molhada.",
+      "C": "Se chove, a rua molha. A rua não está molhada. Logo, não choveu.",
+      "D": "Alguns dias são chuvosos. Hoje é um dia. Logo, hoje chove.",
+      "E": "Se chove, a rua molha. Logo, se a rua molha, choveu."
+    },
+    "gabarito": "C",
+    "comentario": "De “se P, então Q” e “não Q” conclui-se “não P” (modus tollens).",
+    "distratores": {
+      "A": "Afirmação do consequente.",
+      "B": "Negação do antecedente.",
+      "D": "“Alguns” não permite concluir sobre um caso.",
+      "E": "Confunde a condicional com a recíproca."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "RLM-0029",
+    "materia": "rlm",
+    "topico": "argumentacao",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 3,
+    "enunciado": "Um dos três analistas, Ana, Beto ou Caio, elaborou um relatório. Ana disse: “Fui eu.” Beto disse: “Não fui eu.” Caio disse: “Foi a Ana.” Sabe-se que exatamente um deles disse a verdade. Quem elaborou o relatório foi",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "Ana.",
+      "B": "Beto.",
+      "C": "Caio.",
+      "D": "Ana ou Caio, sem como distinguir.",
+      "E": "impossível determinar."
+    },
+    "gabarito": "C",
+    "comentario": "Se fosse Ana, três diriam a verdade; se fosse Beto, nenhum. Se foi Caio, só Beto diz a verdade.",
+    "distratores": {
+      "A": "Haveria três verdades.",
+      "B": "Não haveria nenhuma verdade.",
+      "D": "Ana é descartada.",
+      "E": "Só uma hipótese é consistente."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "RLM-0030",
+    "materia": "rlm",
+    "topico": "argumentacao",
+    "prioridade": "A",
+    "formato": "afirmativas",
+    "dificuldade": 2,
+    "enunciado": "Considere as premissas: “Nenhum relatório atrasado foi aprovado” e “Alguns relatórios do setor X foram aprovados”. Analise as conclusões a seguir.\n\nDecorre necessariamente das premissas o que se afirma em",
+    "afirmativas": [
+      "Alguns relatórios do setor X não estão atrasados.",
+      "Nenhum relatório do setor X está atrasado.",
+      "Todo relatório aprovado não está atrasado."
+    ],
+    "alternativas": {
+      "A": "I, apenas.",
+      "B": "I e II, apenas.",
+      "C": "I e III, apenas.",
+      "D": "II e III, apenas.",
+      "E": "I, II e III."
+    },
+    "gabarito": "C",
+    "comentario": "Os relatórios aprovados do setor X não podem estar atrasados (I). Todo aprovado não é atrasado equivale à primeira premissa (III). Nada impede que outros relatórios do setor X estejam atrasados (II).",
+    "distratores": {
+      "A": "Omitiu III.",
+      "B": "Aceitou II.",
+      "D": "Aceitou II e rejeitou I.",
+      "E": "Aceitou II."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "RLM-0031",
+    "materia": "rlm",
+    "topico": "conjuntos",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 1,
+    "enunciado": "Em uma pesquisa com 100 clientes, 60 usam Pix, 45 usam cartão de crédito e 20 usam os dois meios. O número de clientes que não usam nenhum dos dois é",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "85.",
+      "B": "40.",
+      "C": "25.",
+      "D": "20.",
+      "E": "15."
+    },
+    "gabarito": "E",
+    "comentario": "Usam ao menos um: 60 + 45 − 20 = 85. Nenhum: 100 − 85 = 15.",
+    "distratores": {
+      "A": "Informou quem usa ao menos um.",
+      "B": "Informou quem usa só Pix.",
+      "C": "Informou quem usa só cartão.",
+      "D": "Informou a interseção."
+    },
+    "verificacao": "assert 100-(60+45-20)==15 and 45-20==25 and 60-20==40",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "RLM-0032",
+    "materia": "rlm",
+    "topico": "conjuntos",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 3,
+    "enunciado": "De 200 empresas, 90 exportam, 80 importam e 70 têm filial no exterior. Exportam e importam 30; exportam e têm filial 25; importam e têm filial 20; as três atividades, 10. O número de empresas sem nenhuma das três atividades é",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "55.",
+      "B": "45.",
+      "C": "35.",
+      "D": "25.",
+      "E": "15."
+    },
+    "gabarito": "D",
+    "comentario": "União = 90 + 80 + 70 − 30 − 25 − 20 + 10 = 175. Nenhuma: 200 − 175 = 25.",
+    "distratores": {
+      "A": "Subtraiu a tripla em vez de somar.",
+      "B": "Errou a soma das interseções duplas.",
+      "C": "Esqueceu de somar a interseção tripla.",
+      "E": "Somou a interseção tripla duas vezes."
+    },
+    "verificacao": "assert 200-(90+80+70-30-25-20+10)==25 and 200-(90+80+70-30-25-20)==35 and 200-(90+80+70-30-25-20+20)==15 and 200-(90+80+70-30-25-20-10)==45",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "RLM-0033",
+    "materia": "rlm",
+    "topico": "conjuntos",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 2,
+    "enunciado": "Dos 80 servidores de um órgão, 50 falam inglês, 35 falam espanhol e 10 não falam nenhum dos dois idiomas. O número de servidores que falam apenas um desses idiomas é",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "15.",
+      "B": "20.",
+      "C": "35.",
+      "D": "55.",
+      "E": "70."
+    },
+    "gabarito": "D",
+    "comentario": "Falam ao menos um: 70. Ambos: 50 + 35 − 70 = 15. Apenas um: 70 − 15 = 55.",
+    "distratores": {
+      "A": "Informou quem fala os dois.",
+      "B": "Informou quem fala só espanhol.",
+      "C": "Informou quem fala só inglês.",
+      "E": "Informou quem fala ao menos um."
+    },
+    "verificacao": "assert 50+35-70==15 and 70-15==55 and (50-15)+(35-15)==55",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "RLM-0034",
+    "materia": "rlm",
+    "topico": "conjuntos",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 2,
+    "enunciado": "Em uma cidade, 70% dos moradores leem o jornal A e 60% leem o jornal B. O percentual mínimo de moradores que leem os dois jornais é",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "10%.",
+      "B": "30%.",
+      "C": "40%.",
+      "D": "60%.",
+      "E": "70%."
+    },
+    "gabarito": "B",
+    "comentario": "A interseção mínima ocorre quando a união é 100%: 70 + 60 − 100 = 30%.",
+    "distratores": {
+      "A": "Subtraiu 60 de 70.",
+      "C": "Subtraiu 60 de 100.",
+      "D": "Informou a interseção máxima.",
+      "E": "Informou o maior dos percentuais."
+    },
+    "verificacao": "assert 70+60-100==30 and min(70,60)==60",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "RLM-0035",
+    "materia": "rlm",
+    "topico": "contagem",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 1,
+    "enunciado": "Uma senha bancária tem 4 dígitos, escolhidos de 0 a 9, todos distintos. O número de senhas possíveis é",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "210.",
+      "B": "2.520.",
+      "C": "5.040.",
+      "D": "6.561.",
+      "E": "10.000."
+    },
+    "gabarito": "C",
+    "comentario": "Arranjo de 10 dígitos, 4 a 4: 10 × 9 × 8 × 7 = 5.040.",
+    "distratores": {
+      "A": "Calculou combinação, ignorando a ordem.",
+      "B": "Dividiu o arranjo por 2.",
+      "D": "Calculou 9 elevado a 4.",
+      "E": "Permitiu repetição."
+    },
+    "verificacao": "import math\nassert math.perm(10,4)==5040 and math.comb(10,4)==210 and 9**4==6561",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "RLM-0036",
+    "materia": "rlm",
+    "topico": "contagem",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 1,
+    "enunciado": "Uma comissão de 3 membros será escolhida entre 8 servidores, sem distinção de cargos. O número de comissões possíveis é",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "512.",
+      "B": "336.",
+      "C": "112.",
+      "D": "56.",
+      "E": "24."
+    },
+    "gabarito": "D",
+    "comentario": "Combinação: C(8, 3) = 8 × 7 × 6 ÷ 6 = 56.",
+    "distratores": {
+      "A": "Calculou 8 elevado a 3.",
+      "B": "Calculou arranjo, considerando a ordem.",
+      "C": "Dobrou a combinação.",
+      "E": "Multiplicou 8 por 3."
+    },
+    "verificacao": "import math\nassert math.comb(8,3)==56 and math.perm(8,3)==336",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "RLM-0037",
+    "materia": "rlm",
+    "topico": "contagem",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 2,
+    "enunciado": "Considerando os anagramas da palavra BANCO, o número daqueles em que as vogais aparecem juntas é",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "24.",
+      "B": "48.",
+      "C": "72.",
+      "D": "96.",
+      "E": "120."
+    },
+    "gabarito": "B",
+    "comentario": "Trata-se o bloco de vogais como uma letra: 4! = 24 arranjos; as vogais trocam entre si (2!): 48.",
+    "distratores": {
+      "A": "Esqueceu a permutação interna das vogais.",
+      "C": "Contou os anagramas com as vogais separadas (120 − 48).",
+      "D": "Multiplicou pela troca das vogais duas vezes.",
+      "E": "Informou o total de anagramas."
+    },
+    "verificacao": "import math\nassert math.factorial(4)*2==48 and math.factorial(5)==120 and 120-48==72",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "RLM-0038",
+    "materia": "rlm",
+    "topico": "contagem",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 3,
+    "enunciado": "Uma equipe de 4 pessoas será formada a partir de 6 homens e 5 mulheres, com pelo menos uma mulher. O número de equipes possíveis é",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "15.",
+      "B": "150.",
+      "C": "300.",
+      "D": "315.",
+      "E": "330."
+    },
+    "gabarito": "D",
+    "comentario": "Total: C(11, 4) = 330. Sem mulheres: C(6, 4) = 15. Com pelo menos uma: 330 − 15 = 315.",
+    "distratores": {
+      "A": "Informou as equipes só de homens.",
+      "B": "Contou só as equipes com exatamente duas mulheres.",
+      "C": "Subtraiu duas vezes as equipes só de homens.",
+      "E": "Informou o total sem restrição."
+    },
+    "verificacao": "import math\nassert math.comb(11,4)-math.comb(6,4)==315 and math.comb(5,2)*math.comb(6,2)==150 and math.comb(11,4)-2*math.comb(6,4)==300",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "RLM-0039",
+    "materia": "rlm",
+    "topico": "probabilidade",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 2,
+    "enunciado": "Uma urna contém 5 bolas vermelhas e 3 azuis. Retiram-se duas bolas, sucessivamente e sem reposição. A probabilidade de ambas serem azuis é",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "3/28.",
+      "B": "9/64.",
+      "C": "1/7.",
+      "D": "3/14.",
+      "E": "3/8."
+    },
+    "gabarito": "A",
+    "comentario": "P = 3/8 × 2/7 = 6/56 = 3/28.",
+    "distratores": {
+      "B": "Supôs reposição.",
+      "C": "Considerou 7 bolas no total (3/7 × 2/6).",
+      "D": "Dobrou o resultado, contando a ordem duas vezes.",
+      "E": "Informou só a primeira retirada."
+    },
+    "verificacao": "from fractions import Fraction as F\nassert F(3,8)*F(2,7)==F(3,28) and F(3,8)**2==F(9,64) and 2*F(3,28)==F(3,14) and F(3,7)*F(2,6)==F(1,7)",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "RLM-0040",
+    "materia": "rlm",
+    "topico": "probabilidade",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 1,
+    "enunciado": "Lançam-se dois dados comuns, não viciados. A probabilidade de a soma das faces ser 7 é",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "1/12.",
+      "B": "1/9.",
+      "C": "1/6.",
+      "D": "7/36.",
+      "E": "1/2."
+    },
+    "gabarito": "C",
+    "comentario": "Há 6 pares com soma 7 entre 36 resultados: 6/36 = 1/6.",
+    "distratores": {
+      "A": "Contou só 3 pares.",
+      "B": "Contou só 4 pares.",
+      "D": "Usou a soma como número de casos.",
+      "E": "Confundiu com a chance de soma ímpar."
+    },
+    "verificacao": "from fractions import Fraction as F\nassert F(sum(1 for a in range(1,7) for b in range(1,7) if a+b==7),36)==F(1,6) and F(sum(1 for a in range(1,7) for b in range(1,7) if (a+b)%2),36)==F(1,2)",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "RLM-0041",
+    "materia": "rlm",
+    "topico": "probabilidade",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 3,
+    "enunciado": "Em uma carteira de transações, 2% são fraudulentas. Um sistema de alerta marca 90% das transações fraudulentas e, por engano, 5% das legítimas. Dado que uma transação foi marcada, a probabilidade de ser fraudulenta é de aproximadamente",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "1,8%.",
+      "B": "2,0%.",
+      "C": "6,7%.",
+      "D": "26,9%.",
+      "E": "90,0%."
+    },
+    "gabarito": "D",
+    "comentario": "P(marcada) = 0,02 × 0,9 + 0,98 × 0,05 = 0,018 + 0,049 = 0,067. P(fraude | marcada) = 0,018 ÷ 0,067 ≈ 26,9%.",
+    "distratores": {
+      "A": "Informou a probabilidade conjunta.",
+      "B": "Informou a probabilidade a priori.",
+      "C": "Informou a probabilidade de ser marcada.",
+      "E": "Confundiu com a sensibilidade do sistema."
+    },
+    "verificacao": "assert round(0.018/(0.018+0.049)*100,1)==26.9 and round((0.018+0.049)*100,1)==6.7",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "RLM-0042",
+    "materia": "rlm",
+    "topico": "probabilidade",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 2,
+    "enunciado": "Três auditorias independentes examinam a mesma operação irregular, e cada uma a detecta com probabilidade de 50%. A probabilidade de pelo menos uma delas detectar a irregularidade é",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "100%.",
+      "B": "87,5%.",
+      "C": "75,0%.",
+      "D": "50,0%.",
+      "E": "12,5%."
+    },
+    "gabarito": "B",
+    "comentario": "P(nenhuma) = 0,5³ = 12,5%. P(pelo menos uma) = 1 − 0,125 = 87,5%.",
+    "distratores": {
+      "A": "Somou as probabilidades, limitando a 100%.",
+      "C": "Considerou só duas auditorias.",
+      "D": "Considerou uma auditoria só.",
+      "E": "Informou a chance de nenhuma detectar."
+    },
+    "verificacao": "assert 1-0.5**3==0.875 and 1-0.5**2==0.75",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "RLM-0043",
+    "materia": "rlm",
+    "topico": "probabilidade",
+    "prioridade": "A",
+    "formato": "afirmativas",
+    "dificuldade": 3,
+    "enunciado": "Sejam A e B eventos com probabilidades positivas. Analise as afirmativas a seguir.\n\nEstá correto o que se afirma em",
+    "afirmativas": [
+      "Se A e B são mutuamente excludentes, então não são independentes.",
+      "Se A e B são independentes, então A e o complementar de B também são independentes.",
+      "P(A ∪ B) = P(A) + P(B) − P(A ∩ B)."
+    ],
+    "alternativas": {
+      "A": "I, apenas.",
+      "B": "I e II, apenas.",
+      "C": "I e III, apenas.",
+      "D": "II e III, apenas.",
+      "E": "I, II e III."
+    },
+    "gabarito": "E",
+    "comentario": "Excludentes têm P(A ∩ B) = 0 ≠ P(A)P(B) > 0. A independência se estende aos complementares. III é a regra da adição.",
+    "distratores": {
+      "A": "Rejeitou II e III.",
+      "B": "Rejeitou a regra da adição.",
+      "C": "Rejeitou a independência com o complementar.",
+      "D": "Confundiu excludentes com independentes."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "RLM-0044",
+    "materia": "rlm",
+    "topico": "sequencias",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 1,
+    "enunciado": "Na sequência 3, 7, 15, 31, ..., cada termo é obtido a partir do anterior por uma mesma regra. O próximo termo é",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "47.",
+      "B": "55.",
+      "C": "62.",
+      "D": "63.",
+      "E": "64."
+    },
+    "gabarito": "D",
+    "comentario": "Cada termo é o dobro do anterior mais 1: 2 × 31 + 1 = 63.",
+    "distratores": {
+      "A": "Somou 16 ao último termo.",
+      "B": "Somou 24 ao último termo.",
+      "C": "Dobrou sem somar 1.",
+      "E": "Somou 2 ao dobro."
+    },
+    "verificacao": "assert 2*31+1==63 and 2*15+1==31",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "RLM-0045",
+    "materia": "rlm",
+    "topico": "sequencias",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 2,
+    "enunciado": "Uma progressão aritmética tem primeiro termo 5 e razão 4. A soma dos 20 primeiros termos é",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "820.",
+      "B": "860.",
+      "C": "900.",
+      "D": "1.640.",
+      "E": "1.720."
+    },
+    "gabarito": "B",
+    "comentario": "a20 = 5 + 19 × 4 = 81. S = (5 + 81) × 20 ÷ 2 = 860.",
+    "distratores": {
+      "A": "Usou 18 razões no último termo.",
+      "C": "Usou 20 razões no último termo.",
+      "D": "Usou 18 razões e não dividiu por 2.",
+      "E": "Esqueceu de dividir por 2."
+    },
+    "verificacao": "assert sum(5+4*i for i in range(20))==860 and (5+77)*10==820 and (5+85)*10==900",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "RLM-0046",
+    "materia": "rlm",
+    "topico": "sequencias",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 3,
+    "enunciado": "Em uma sequência, cada termo a partir do terceiro é a soma dos dois anteriores: 2, 5, 7, 12, 19, ... A soma dos oito primeiros termos é",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "126.",
+      "B": "176.",
+      "C": "207.",
+      "D": "212.",
+      "E": "338."
+    },
+    "gabarito": "C",
+    "comentario": "Termos: 2, 5, 7, 12, 19, 31, 50, 81. Soma: 207.",
+    "distratores": {
+      "A": "Somou só os sete primeiros.",
+      "B": "Omitiu o sexto termo.",
+      "D": "Informou o décimo termo.",
+      "E": "Somou os nove primeiros termos."
+    },
+    "verificacao": "s=[2,5]\nwhile len(s)<10: s.append(s[-1]+s[-2])\nassert sum(s[:8])==207 and sum(s[:7])==126 and sum(s[:8])-s[5]==176 and s[9]==212 and sum(s[:9])==338",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "RLM-0047",
+    "materia": "rlm",
+    "topico": "porcentagem",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 1,
+    "enunciado": "O preço de um produto aumentou 20% e, no mês seguinte, caiu 20%. Em relação ao preço inicial, o preço final apresenta",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "queda de 20%.",
+      "B": "queda de 4%.",
+      "C": "queda de 2%.",
+      "D": "nenhuma variação.",
+      "E": "aumento de 4%."
+    },
+    "gabarito": "B",
+    "comentario": "1,2 × 0,8 = 0,96: queda de 4%.",
+    "distratores": {
+      "A": "Considerou só a queda.",
+      "C": "Dividiu a variação por 2.",
+      "D": "Somou as taxas.",
+      "E": "Inverteu o sinal."
+    },
+    "verificacao": "assert round(1.2*0.8,2)==0.96",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "RLM-0048",
+    "materia": "rlm",
+    "topico": "porcentagem",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 1,
+    "enunciado": "Após desconto de 25%, um produto passou a custar R$ 300. O preço antes do desconto era",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "R$ 225.",
+      "B": "R$ 325.",
+      "C": "R$ 375.",
+      "D": "R$ 400.",
+      "E": "R$ 1.200."
+    },
+    "gabarito": "D",
+    "comentario": "300 = 0,75 × P. P = 400.",
+    "distratores": {
+      "A": "Aplicou o desconto sobre 300.",
+      "B": "Somou 25 reais.",
+      "C": "Acrescentou 25% sobre 300.",
+      "E": "Dividiu 300 por 0,25."
+    },
+    "verificacao": "assert 300/0.75==400 and 300*1.25==375",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "RLM-0049",
+    "materia": "rlm",
+    "topico": "porcentagem",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 2,
+    "enunciado": "Em um período, a inflação acumulada foi de 25%, e o salário nominal de um trabalhador ficou constante. A perda de poder de compra do salário foi de",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "12,5%.",
+      "B": "20%.",
+      "C": "25%.",
+      "D": "75%.",
+      "E": "80%."
+    },
+    "gabarito": "B",
+    "comentario": "Poder de compra = 1 ÷ 1,25 = 0,8: perda de 20%.",
+    "distratores": {
+      "A": "Tomou metade da inflação.",
+      "C": "Igualou a perda à inflação.",
+      "D": "Calculou 1 − 0,25.",
+      "E": "Informou o poder de compra remanescente."
+    },
+    "verificacao": "assert round(1-1/1.25,2)==0.2",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "RLM-0050",
+    "materia": "rlm",
+    "topico": "porcentagem",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 3,
+    "enunciado": "Em uma empresa, 40% dos empregados são mulheres. São auditores 30% das mulheres e 20% dos homens. Entre os auditores, a porcentagem de mulheres é",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "24%.",
+      "B": "30%.",
+      "C": "40%.",
+      "D": "50%.",
+      "E": "60%."
+    },
+    "gabarito": "D",
+    "comentario": "Mulheres auditoras: 0,4 × 0,3 = 12%. Homens auditores: 0,6 × 0,2 = 12%. Mulheres entre auditores: 12 ÷ 24 = 50%.",
+    "distratores": {
+      "A": "Informou o percentual de auditores na empresa.",
+      "B": "Informou a taxa entre as mulheres.",
+      "C": "Informou a fração de mulheres na empresa.",
+      "E": "Informou a fração de homens na empresa."
+    },
+    "verificacao": "assert round(0.4*0.3/(0.4*0.3+0.6*0.2),2)==0.5",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
   }
 ]

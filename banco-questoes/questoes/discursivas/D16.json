@@ -1,0 +1,79 @@
+{
+  "id": "D16",
+  "materia": "financas",
+  "formato": "calculo",
+  "enunciado": "Um banco tem ativos prefixados de R$ 1.000 milhões, com duration de Macaulay de 4 anos, financiados por passivos de R$ 900 milhões, com duration de 1 ano. A taxa de juros de mercado, para todos os prazos, é de 10% ao ano e sobe 1 ponto percentual. Com base nesses dados:\n\n(a) calcule a variação aproximada do valor dos ativos, dos passivos e do patrimônio econômico, usando a duration modificada;\n\n(b) calcule o gap de duration e interprete o resultado;\n\n(c) explique o papel da convexidade na estimativa;\n\n(d) proponha formas de hedge e explique como a regulação trata o risco de taxa de juros da carteira bancária.",
+  "tabela": [],
+  "linhas_max": 30,
+  "pontos": 20,
+  "espelho": [
+    {
+      "item": "a",
+      "descricao": "Duration modificada 4/1,1 e 1/1,1; ΔA ≈ −36,4; ΔP ≈ −8,2; ΔPL ≈ −28,2 milhões",
+      "pontos": 6.0,
+      "palavras_chave": [
+        "duration modificada",
+        "−36,4",
+        "−8,2",
+        "−28,2"
+      ],
+      "parcial": "proporcional"
+    },
+    {
+      "item": "b",
+      "descricao": "Gap de duration = 4 − 0,9 × 1 = 3,1 anos; positivo: o patrimônio perde com alta de juros (descasamento entre ativos longos e passivos curtos)",
+      "pontos": 4.0,
+      "palavras_chave": [
+        "gap de duration",
+        "3,1",
+        "descasamento"
+      ],
+      "parcial": "proporcional"
+    },
+    {
+      "item": "c",
+      "descricao": "Convexidade positiva torna a queda de preço menor que a estimada pela duration na alta (e o ganho maior na queda); importante em choques grandes",
+      "pontos": 3.0,
+      "palavras_chave": [
+        "convexidade",
+        "aproximação de primeira ordem"
+      ],
+      "parcial": "proporcional"
+    },
+    {
+      "item": "d1",
+      "descricao": "Hedge: alongar passivos, encurtar ativos, swap pagando pré e recebendo pós, ou tomar taxa no DI futuro",
+      "pontos": 4.0,
+      "palavras_chave": [
+        "swap",
+        "DI futuro",
+        "alongar passivos"
+      ],
+      "parcial": "proporcional"
+    },
+    {
+      "item": "d2",
+      "descricao": "Regulação do IRRBB: medição pelo valor econômico (ΔEVE) e pelo resultado de intermediação (ΔNII), com cenários de choque e capital para o risco",
+      "pontos": 3.0,
+      "palavras_chave": [
+        "IRRBB",
+        "ΔEVE",
+        "ΔNII",
+        "cenários de choque"
+      ],
+      "parcial": "proporcional"
+    }
+  ],
+  "resposta_modelo": "(a) A duration modificada é a de Macaulay dividida por (1 + y): 4 ÷ 1,1 ≈ 3,64 para os ativos e 1 ÷ 1,1 ≈ 0,91 para os passivos. Para alta de 0,01, a variação dos ativos é −3,64 × 0,01 × 1.000 ≈ −36,4 milhões, e a dos passivos, −0,91 × 0,01 × 900 ≈ −8,2 milhões. O patrimônio econômico varia −36,4 − (−8,2) ≈ −28,2 milhões.\n\n(b) O gap de duration é DA − (P/A) × DP = 4 − 0,9 × 1 = 3,1 anos. Assim, ΔPL ≈ −3,1 ÷ 1,1 × 0,01 × 1.000 ≈ −28,2 milhões, o mesmo resultado. O gap positivo mostra descasamento: o banco financia ativos longos e prefixados com passivos curtos, que se renovam a taxas maiores, e perde valor quando os juros sobem.\n\n(c) A duration é aproximação de primeira ordem: supõe relação linear entre preço e taxa. Como a relação é convexa, para títulos sem opcionalidade a queda efetiva de preço na alta é menor que a estimada, e o ganho na queda é maior. Em choques pequenos o erro é reduzido; em choques grandes, a convexidade deve ser incluída.\n\n(d) O banco pode reduzir o gap alongando passivos, encurtando ou tornando pós-fixados os ativos, contratando swap em que paga taxa prefixada e recebe taxa pós-fixada ou tomando taxa no DI futuro, cuja posição ganha com a alta. A regulação prudencial trata esse risco como IRRBB, o risco de taxa de juros da carteira bancária. As instituições devem medi-lo pelo valor econômico (ΔEVE) e pelo resultado de intermediação financeira (ΔNII), sob cenários padronizados de choque na curva, e manter capital e limites compatíveis com a exposição.",
+  "erros_comuns": [
+    "Usar a duration de Macaulay sem dividir por (1 + y).",
+    "Calcular o gap sem ponderar a duration do passivo por P/A.",
+    "Dizer que a convexidade aumenta a perda na alta de juros.",
+    "Propor hedge que ganha com a queda de juros."
+  ],
+  "verificacao": "a=-4/1.1*0.01*1000; p=-1/1.1*0.01*900\nassert round(a,1)==-36.4 and round(p,1)==-8.2 and round(a-p,1)==-28.2\ngap=4-0.9*1\nassert round(gap,1)==3.1 and round(-gap/1.1*0.01*1000,1)==-28.2",
+  "tema_atual": false,
+  "fonte": "inedita",
+  "lote": 2,
+  "conferido": true
+}
