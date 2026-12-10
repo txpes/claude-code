@@ -4297,5 +4297,2557 @@
     "fonte": "inedita",
     "lote": 2,
     "conferido": false
+  },
+  {
+    "id": "DIR-0131",
+    "materia": "direito",
+    "topico": "constituicao-economica/planejamento",
+    "prioridade": "B",
+    "formato": "lacunas",
+    "dificuldade": 1,
+    "enunciado": "Como agente normativo e regulador da atividade econômica, o Estado exerce as funções de fiscalização, incentivo e planejamento, sendo este _____ para o setor público e _____ para o setor privado.\n\nAs lacunas do texto acima são, correta e respectivamente, preenchidas por",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "determinante, determinante.",
+      "B": "indicativo, determinante.",
+      "C": "determinante, indicativo.",
+      "D": "indicativo, facultativo.",
+      "E": "obrigatório, vinculante."
+    },
+    "gabarito": "C",
+    "comentario": "Art. 174, caput.",
+    "distratores": {
+      "A": "O privado é só indicativo.",
+      "B": "Inverteu.",
+      "D": "O público é determinante.",
+      "E": "Não vincula o privado."
+    },
+    "base_legal": [
+      "Constituição Federal, art. 174"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0132",
+    "materia": "direito",
+    "topico": "constituicao-economica/exploracao-requisitos",
+    "prioridade": "B",
+    "formato": "correta",
+    "dificuldade": 1,
+    "enunciado": "Ressalvados os casos previstos na Constituição, a exploração direta de atividade econômica pelo Estado só é permitida quando necessária",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "à segurança nacional ou a relevante interesse coletivo.",
+      "B": "à arrecadação de receitas para o Tesouro Nacional.",
+      "C": "ao controle de preços em mercados concentrados.",
+      "D": "à concorrência com empresas de capital estrangeiro.",
+      "E": "ao equilíbrio das contas externas do País."
+    },
+    "gabarito": "A",
+    "comentario": "Art. 173, caput, conforme definidos em lei.",
+    "distratores": {
+      "B": "Não é fundamento.",
+      "C": "Não é fundamento.",
+      "D": "Não é fundamento.",
+      "E": "Não é fundamento."
+    },
+    "base_legal": [
+      "Constituição Federal, art. 173"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0133",
+    "materia": "direito",
+    "topico": "constituicao-economica/estatuto-estatais",
+    "prioridade": "B",
+    "formato": "incorreta",
+    "dificuldade": 2,
+    "enunciado": "A lei que estabelece o estatuto jurídico das empresas públicas e sociedades de economia mista exploradoras de atividade econômica deve dispor sobre os temas abaixo, à exceção de um. Assinale-o.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "Função social e fiscalização pelo Estado e pela sociedade.",
+      "B": "Imunidade tributária recíproca.",
+      "C": "Sujeição ao regime próprio das empresas privadas.",
+      "D": "Licitação e contratação, observados os princípios da administração.",
+      "E": "Conselhos de administração e fiscal, com minoritários."
+    },
+    "gabarito": "B",
+    "comentario": "O § 1º lista os incisos I a V; o § 2º veda privilégios fiscais não extensivos ao setor privado.",
+    "distratores": {
+      "A": "Inciso I.",
+      "C": "Inciso II.",
+      "D": "Inciso III.",
+      "E": "Inciso IV."
+    },
+    "base_legal": [
+      "Constituição Federal, art. 173, § 1º"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0134",
+    "materia": "direito",
+    "topico": "constituicao-economica/servicos-licitacao",
+    "prioridade": "B",
+    "formato": "correta",
+    "dificuldade": 1,
+    "enunciado": "A prestação de serviços públicos sob regime de concessão ou permissão, segundo a Constituição, ocorre",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "mediante autorização do Senado.",
+      "B": "mediante licitação, salvo urgência.",
+      "C": "por ato discricionário do Executivo.",
+      "D": "sempre através de licitação.",
+      "E": "por contratação direta, se houver lei."
+    },
+    "gabarito": "D",
+    "comentario": "Art. 175, caput.",
+    "distratores": {
+      "A": "Não é exigido.",
+      "B": "A Constituição diz sempre.",
+      "C": "Exige licitação.",
+      "E": "Exige licitação."
+    },
+    "base_legal": [
+      "Constituição Federal, art. 175"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0135",
+    "materia": "direito",
+    "topico": "constituicao-economica/recursos-minerais",
+    "prioridade": "B",
+    "formato": "vf",
+    "dificuldade": 2,
+    "enunciado": "Sobre os recursos minerais na Constituição, avalie se as afirmativas a seguir são verdadeiras (V) ou falsas (F).\n\nAs afirmativas são, respectivamente,",
+    "afirmativas": [
+      "Jazidas constituem propriedade distinta da do solo e pertencem à União.",
+      "Ao concessionário é garantida a propriedade do produto da lavra.",
+      "Autorizações e concessões podem ser livremente cedidas, sem anuência do poder concedente."
+    ],
+    "alternativas": {
+      "A": "V – V – V.",
+      "B": "F – V – F.",
+      "C": "V – V – F.",
+      "D": "V – F – V.",
+      "E": "F – F – V."
+    },
+    "gabarito": "C",
+    "comentario": "Art. 176, caput e § 3º, que exige prévia anuência.",
+    "distratores": {
+      "A": "III é falsa.",
+      "B": "I é verdadeira.",
+      "D": "II é verdadeira.",
+      "E": "I e II verdadeiras."
+    },
+    "base_legal": [
+      "Constituição Federal, art. 176"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0136",
+    "materia": "direito",
+    "topico": "constituicao-economica/me-epp",
+    "prioridade": "B",
+    "formato": "correta",
+    "dificuldade": 1,
+    "enunciado": "O tratamento jurídico diferenciado às microempresas e empresas de pequeno porte, previsto na Constituição, deve ser dispensado",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "apenas pelas instituições financeiras oficiais.",
+      "B": "apenas pela União, por lei nacional.",
+      "C": "apenas pelos Municípios, por lei local.",
+      "D": "apenas pelos Estados e pelo Distrito Federal.",
+      "E": "por todos os entes da Federação."
+    },
+    "gabarito": "E",
+    "comentario": "Art. 179, incluindo simplificação de obrigações creditícias.",
+    "distratores": {
+      "A": "Não é o destinatário.",
+      "B": "Todos os entes.",
+      "C": "Todos os entes.",
+      "D": "Todos os entes."
+    },
+    "base_legal": [
+      "Constituição Federal, art. 179"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0137",
+    "materia": "direito",
+    "topico": "constituicao-economica/requisicao-estrangeira",
+    "prioridade": "B",
+    "formato": "caso",
+    "dificuldade": 2,
+    "enunciado": "Autoridade administrativa estrangeira requisitou diretamente a empresa domiciliada no Brasil documentos de natureza comercial. Pela Constituição, o atendimento",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "depende apenas de tradução juramentada.",
+      "B": "é obrigatório, por reciprocidade.",
+      "C": "depende de autorização do Poder competente.",
+      "D": "é livre, por se tratar de informação privada.",
+      "E": "depende de autorização do Banco Central."
+    },
+    "gabarito": "C",
+    "comentario": "Art. 181.",
+    "distratores": {
+      "A": "Não basta.",
+      "B": "Não há obrigação automática.",
+      "D": "Exige autorização.",
+      "E": "Não é o órgão."
+    },
+    "base_legal": [
+      "Constituição Federal, art. 181"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0138",
+    "materia": "direito",
+    "topico": "constituicao-economica/capital-estrangeiro-lei",
+    "prioridade": "B",
+    "formato": "correta",
+    "dificuldade": 1,
+    "enunciado": "Segundo a Constituição, a lei disciplinará, com base no interesse nacional, os investimentos de capital estrangeiro e",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "proibirá reinvestimentos de lucros no País.",
+      "B": "vedará a remessa de lucros ao exterior.",
+      "C": "incentivará reinvestimentos e regulará remessa de lucros.",
+      "D": "tributará exclusivamente os dividendos remetidos.",
+      "E": "limitará a participação estrangeira a 49% do capital."
+    },
+    "gabarito": "C",
+    "comentario": "Art. 172.",
+    "distratores": {
+      "A": "Incentiva.",
+      "B": "Regula, não veda.",
+      "D": "Não previsto.",
+      "E": "Não previsto."
+    },
+    "base_legal": [
+      "Constituição Federal, art. 172"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0139",
+    "materia": "direito",
+    "topico": "constituicao-economica/livre-exercicio",
+    "prioridade": "B",
+    "formato": "caso",
+    "dificuldade": 2,
+    "enunciado": "Um município exigiu autorização prévia para abertura de qualquer atividade econômica, sem lei que a preveja. À luz da Constituição, a exigência",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "depende de aprovação prévia do CADE.",
+      "B": "é válida pelo poder de polícia municipal.",
+      "C": "é válida se houver cobrança de taxa.",
+      "D": "só é inválida para microempresas e EPP.",
+      "E": "afronta o livre exercício da atividade econômica."
+    },
+    "gabarito": "E",
+    "comentario": "Art. 170, parágrafo único: independente de autorização, salvo casos previstos em lei.",
+    "distratores": {
+      "A": "Não é o órgão.",
+      "B": "Exige lei.",
+      "C": "Não supre a lei.",
+      "D": "Vale para todos."
+    },
+    "base_legal": [
+      "Constituição Federal, art. 170, parágrafo único"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0140",
+    "materia": "direito",
+    "topico": "constituicao-economica/competencia-uniao-emissao",
+    "prioridade": "B",
+    "formato": "afirmativas",
+    "dificuldade": 2,
+    "enunciado": "Sobre competências administrativas da União, analise as afirmativas a seguir.\n\nEstá correto o que se afirma em",
+    "afirmativas": [
+      "Compete à União emitir moeda.",
+      "Compete à União administrar as reservas cambiais do País.",
+      "Compete aos Estados fiscalizar as operações de crédito e câmbio."
+    ],
+    "alternativas": {
+      "A": "I, apenas.",
+      "B": "I e II, apenas.",
+      "C": "I e III, apenas.",
+      "D": "II e III, apenas.",
+      "E": "I, II e III."
+    },
+    "gabarito": "B",
+    "comentario": "Art. 21, VII e VIII; a fiscalização de operações financeiras é da União.",
+    "distratores": {
+      "A": "II também.",
+      "C": "III é falsa.",
+      "D": "I é verdadeira.",
+      "E": "III é falsa."
+    },
+    "base_legal": [
+      "Constituição Federal, art. 21, VII e VIII"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0141",
+    "materia": "direito",
+    "topico": "constituicao-economica/legislar-credito",
+    "prioridade": "B",
+    "formato": "correta",
+    "dificuldade": 1,
+    "enunciado": "Compete privativamente à União legislar sobre",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "organização das juntas comerciais.",
+      "B": "direito financeiro, em concorrência com os Estados.",
+      "C": "orçamento anual dos Municípios.",
+      "D": "política de crédito, câmbio, seguros e transferência de valores.",
+      "E": "custas dos serviços forenses estaduais."
+    },
+    "gabarito": "D",
+    "comentario": "Art. 22, VII.",
+    "distratores": {
+      "A": "Concorrente.",
+      "B": "É concorrente (art. 24, I).",
+      "C": "Não é privativa da União.",
+      "E": "Concorrente."
+    },
+    "base_legal": [
+      "Constituição Federal, art. 22, VII"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0142",
+    "materia": "direito",
+    "topico": "constituicao-economica/congresso-materia",
+    "prioridade": "B",
+    "formato": "correta",
+    "dificuldade": 2,
+    "enunciado": "Cabe ao Congresso Nacional, com a sanção do Presidente da República, dispor sobre",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "autorização de operações externas dos Municípios.",
+      "B": "aprovação dos diretores do Banco Central do Brasil.",
+      "C": "limites globais da dívida consolidada dos Estados.",
+      "D": "moeda, limites de emissão e dívida mobiliária federal.",
+      "E": "suspensão de lei declarada inconstitucional pelo STF."
+    },
+    "gabarito": "D",
+    "comentario": "Art. 48, XIV; as demais são competências privativas do Senado (art. 52).",
+    "distratores": {
+      "A": "Senado (art. 52, V).",
+      "B": "Senado (art. 52, III).",
+      "C": "Senado (art. 52, VI).",
+      "E": "Senado (art. 52, X)."
+    },
+    "base_legal": [
+      "Constituição Federal, art. 48, XIII e XIV"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0143",
+    "materia": "direito",
+    "topico": "constituicao-economica/senado-divida",
+    "prioridade": "B",
+    "formato": "colunas",
+    "dificuldade": 3,
+    "enunciado": "Relacione as competências privativas do Senado Federal ao seu conteúdo.\n\n1. Autorizar\n2. Fixar, por proposta do Presidente da República\n3. Estabelecer\n\nA relação correta, de cima para baixo, é",
+    "afirmativas": [
+      "( ) Limites globais para o montante da dívida consolidada dos entes.",
+      "( ) Operações externas de natureza financeira de interesse dos entes.",
+      "( ) Limites globais e condições para a dívida mobiliária de Estados, DF e Municípios."
+    ],
+    "alternativas": {
+      "A": "2 – 1 – 3.",
+      "B": "1 – 2 – 3.",
+      "C": "3 – 1 – 2.",
+      "D": "2 – 3 – 1.",
+      "E": "1 – 3 – 2."
+    },
+    "gabarito": "A",
+    "comentario": "Art. 52, VI (fixar), V (autorizar) e IX (estabelecer).",
+    "distratores": {
+      "B": "Trocou 1 e 2.",
+      "C": "Trocou fixar e estabelecer.",
+      "D": "Trocou autorizar e estabelecer.",
+      "E": "Ordem errada."
+    },
+    "base_legal": [
+      "Constituição Federal, art. 52, V, VI, VII e IX"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0144",
+    "materia": "direito",
+    "topico": "constituicao-economica/mp-poupanca",
+    "prioridade": "B",
+    "formato": "caso",
+    "dificuldade": 1,
+    "enunciado": "Diante de crise, cogita-se medida provisória para reter temporariamente saldos de cadernetas de poupança. Pela Constituição, essa medida provisória",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "é válida apenas em estado de sítio.",
+      "B": "é válida, se aprovada em 60 dias.",
+      "C": "é válida apenas com prévia oitiva do CMN.",
+      "D": "depende de lei complementar autorizativa.",
+      "E": "é vedada."
+    },
+    "gabarito": "E",
+    "comentario": "É vedada MP que vise detenção ou sequestro de poupança popular ou outro ativo financeiro.",
+    "distratores": {
+      "A": "Vedada.",
+      "B": "Vedação material.",
+      "C": "Vedada.",
+      "D": "Vedada."
+    },
+    "base_legal": [
+      "Constituição Federal, art. 62, § 1º, II"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0145",
+    "materia": "direito",
+    "topico": "constituicao-economica/mp-orcamento",
+    "prioridade": "B",
+    "formato": "correta",
+    "dificuldade": 2,
+    "enunciado": "É vedada a edição de medida provisória sobre planos plurianuais, diretrizes orçamentárias, orçamento e créditos adicionais e suplementares, ressalvada",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "a transposição de dotações.",
+      "B": "a abertura de crédito especial.",
+      "C": "a reestimativa de receitas.",
+      "D": "a alteração da meta fiscal.",
+      "E": "a abertura de crédito extraordinário."
+    },
+    "gabarito": "E",
+    "comentario": "A ressalva remete ao art. 167, § 3º: crédito extraordinário para despesas imprevisíveis e urgentes.",
+    "distratores": {
+      "A": "Exige autorização legislativa.",
+      "B": "Exige lei.",
+      "C": "Não é a ressalva.",
+      "D": "Não é a ressalva."
+    },
+    "base_legal": [
+      "Constituição Federal, art. 62, § 1º, I, d"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0146",
+    "materia": "direito",
+    "topico": "constituicao-economica/vedacoes-orcamentarias",
+    "prioridade": "B",
+    "formato": "incorreta",
+    "dificuldade": 2,
+    "enunciado": "Entre as vedações orçamentárias da Constituição, não se inclui:",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "a vinculação de receita de taxas a despesas do órgão que as cobra.",
+      "B": "o início de programas não incluídos na lei orçamentária anual.",
+      "C": "a concessão ou utilização de créditos ilimitados.",
+      "D": "a instituição de fundos sem prévia autorização legislativa.",
+      "E": "a abertura de crédito suplementar sem prévia autorização legislativa."
+    },
+    "gabarito": "A",
+    "comentario": "O art. 167, IV, veda vincular receita de impostos, não de taxas; os demais estão nos incisos I, VII, IX e V.",
+    "distratores": {
+      "B": "Inciso I.",
+      "C": "Inciso VII.",
+      "D": "Inciso IX.",
+      "E": "Inciso V."
+    },
+    "base_legal": [
+      "Constituição Federal, art. 167"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0147",
+    "materia": "direito",
+    "topico": "constituicao-economica/regra-ouro",
+    "prioridade": "B",
+    "formato": "correta",
+    "dificuldade": 2,
+    "enunciado": "A chamada regra de ouro das finanças públicas veda operações de crédito que excedam",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "a receita corrente líquida do exercício.",
+      "B": "o montante das despesas de capital, com ressalvas.",
+      "C": "o resultado primário apurado no exercício.",
+      "D": "o montante das despesas correntes.",
+      "E": "120% da receita corrente do exercício."
+    },
+    "gabarito": "B",
+    "comentario": "Art. 167, III: ressalvam-se créditos suplementares ou especiais com finalidade precisa, aprovados por maioria absoluta.",
+    "distratores": {
+      "A": "Não é o parâmetro.",
+      "C": "Não é o parâmetro.",
+      "D": "O parâmetro são as de capital.",
+      "E": "Não existe."
+    },
+    "base_legal": [
+      "Constituição Federal, art. 167, III"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0148",
+    "materia": "direito",
+    "topico": "constituicao-economica/ldo-conteudo",
+    "prioridade": "B",
+    "formato": "vf",
+    "dificuldade": 2,
+    "enunciado": "Sobre a lei de diretrizes orçamentárias, avalie se as afirmativas a seguir são verdadeiras (V) ou falsas (F).\n\nAs afirmativas são, respectivamente,",
+    "afirmativas": [
+      "Estabelece as diretrizes de política fiscal e metas, em consonância com trajetória sustentável da dívida.",
+      "Estabelece a política de aplicação das agências financeiras oficiais de fomento.",
+      "Fixa, de forma regionalizada, as metas para despesas de capital de programas de duração continuada."
+    ],
+    "alternativas": {
+      "A": "V – V – V.",
+      "B": "F – V – F.",
+      "C": "V – V – F.",
+      "D": "V – F – V.",
+      "E": "F – F – V."
+    },
+    "gabarito": "C",
+    "comentario": "I e II estão no § 2º; III é conteúdo do plano plurianual (§ 1º).",
+    "distratores": {
+      "A": "III é do PPA.",
+      "B": "I é verdadeira.",
+      "D": "II é verdadeira.",
+      "E": "I e II verdadeiras."
+    },
+    "base_legal": [
+      "Constituição Federal, art. 165, § 2º"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0149",
+    "materia": "direito",
+    "topico": "constituicao-economica/rreo",
+    "prioridade": "B",
+    "formato": "correta",
+    "dificuldade": 1,
+    "enunciado": "O relatório resumido da execução orçamentária deve ser publicado pelo Poder Executivo até",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "trinta dias após o encerramento de cada bimestre.",
+      "B": "sessenta dias após cada trimestre.",
+      "C": "trinta dias após cada quadrimestre.",
+      "D": "o fim do mês seguinte a cada semestre.",
+      "E": "noventa dias após o encerramento do exercício."
+    },
+    "gabarito": "A",
+    "comentario": "Art. 165, § 3º.",
+    "distratores": {
+      "B": "Prazo errado.",
+      "C": "Periodicidade do RGF.",
+      "D": "Prazo errado.",
+      "E": "Prazo errado."
+    },
+    "base_legal": [
+      "Constituição Federal, art. 165, § 3º"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0150",
+    "materia": "direito",
+    "topico": "constituicao-economica/sustentabilidade-164a",
+    "prioridade": "B",
+    "formato": "correta",
+    "dificuldade": 2,
+    "enunciado": "O art. 164-A da Constituição determina que os entes conduzam suas políticas fiscais de forma a",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "zerar a dívida pública no prazo de dez anos.",
+      "B": "manter a dívida pública em níveis sustentáveis.",
+      "C": "limitar a dívida bruta a 60% do PIB.",
+      "D": "vincular a trajetória da dívida à meta de inflação.",
+      "E": "submeter a gestão da dívida ao Banco Central."
+    },
+    "gabarito": "B",
+    "comentario": "Art. 164-A, remetendo ao art. 163, VIII.",
+    "distratores": {
+      "A": "Não previsto.",
+      "C": "Não previsto.",
+      "D": "Não previsto.",
+      "E": "Não previsto."
+    },
+    "base_legal": [
+      "Constituição Federal, art. 164-A"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0151",
+    "materia": "direito",
+    "topico": "constituicao-economica/lc-163",
+    "prioridade": "B",
+    "formato": "afirmativas",
+    "dificuldade": 2,
+    "enunciado": "Segundo o art. 163 da Constituição, cabe à lei complementar dispor sobre:\n\nEstá correto o que se afirma em",
+    "afirmativas": [
+      "operações de câmbio realizadas por órgãos e entidades dos entes federativos.",
+      "emissão e resgate de títulos da dívida pública.",
+      "fixação da taxa básica de juros."
+    ],
+    "alternativas": {
+      "A": "I, apenas.",
+      "B": "I e II, apenas.",
+      "C": "I e III, apenas.",
+      "D": "II e III, apenas.",
+      "E": "I, II e III."
+    },
+    "gabarito": "B",
+    "comentario": "Art. 163, VI e IV; a taxa de juros é instrumento de política monetária, não matéria do artigo.",
+    "distratores": {
+      "A": "II também.",
+      "C": "III não consta.",
+      "D": "I consta.",
+      "E": "III não consta."
+    },
+    "base_legal": [
+      "Constituição Federal, art. 163"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0152",
+    "materia": "direito",
+    "topico": "constituicao-economica/bc-titulos",
+    "prioridade": "B",
+    "formato": "caso",
+    "dificuldade": 3,
+    "enunciado": "O Banco Central comprou títulos do Tesouro no mercado secundário para regular a liquidez. Em outra situação, cogitou emprestar diretamente a uma empresa estatal não financeira. À luz da Constituição,",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "ambas são vedadas.",
+      "B": "ambas são permitidas.",
+      "C": "a primeira é permitida e a segunda é vedada.",
+      "D": "a primeira é vedada e a segunda permitida.",
+      "E": "ambas dependem de autorização do Senado."
+    },
+    "gabarito": "C",
+    "comentario": "§ 2º permite compra e venda de títulos para regular moeda ou juros; § 1º veda empréstimo a entidade que não seja instituição financeira.",
+    "distratores": {
+      "A": "A primeira é permitida.",
+      "B": "A segunda é vedada.",
+      "D": "Inverteu.",
+      "E": "Não há essa exigência."
+    },
+    "base_legal": [
+      "Constituição Federal, art. 164, §§ 1º e 2º"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0153",
+    "materia": "direito",
+    "topico": "constituicao-economica/desapropriacao-agraria",
+    "prioridade": "B",
+    "formato": "correta",
+    "dificuldade": 2,
+    "enunciado": "Na desapropriação por interesse social para reforma agrária, a indenização da terra nua é paga em",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "títulos da dívida agrária resgatáveis em até vinte anos.",
+      "B": "dinheiro, previamente.",
+      "C": "títulos da dívida pública resgatáveis em dez anos.",
+      "D": "precatórios.",
+      "E": "ações de empresas estatais."
+    },
+    "gabarito": "A",
+    "comentario": "Art. 184; benfeitorias úteis e necessárias são pagas em dinheiro (§ 1º).",
+    "distratores": {
+      "B": "Vale para benfeitorias.",
+      "C": "Regra da política urbana (art. 182).",
+      "D": "Não é a forma.",
+      "E": "Não previsto."
+    },
+    "base_legal": [
+      "Constituição Federal, art. 184"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0154",
+    "materia": "direito",
+    "topico": "constituicao-economica/pec-65-tema",
+    "prioridade": "B",
+    "formato": "correta",
+    "dificuldade": 2,
+    "enunciado": "A PEC 65/2023, em tramitação no Congresso (situação em junho de 2026, sem aprovação), propõe principalmente",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "extinguir o Conselho Monetário Nacional.",
+      "B": "dar autonomia financeira e orçamentária ao banco central.",
+      "C": "transferir a emissão de moeda ao Tesouro Nacional.",
+      "D": "eliminar o mandato fixo dos dirigentes da autarquia.",
+      "E": "submeter as decisões do Copom ao Senado Federal."
+    },
+    "gabarito": "B",
+    "comentario": "A proposta trata de autonomia financeira e orçamentária e de natureza jurídica da instituição; até o corte, não estava aprovada.",
+    "distratores": {
+      "A": "Não é o objeto.",
+      "C": "Contraria o art. 164.",
+      "D": "Não é o objeto.",
+      "E": "Não é o objeto."
+    },
+    "base_legal": [
+      "PEC 65/2023"
+    ],
+    "tema_atual": true,
+    "data_corte": "2026-06",
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": false
+  },
+  {
+    "id": "DIR-0155",
+    "materia": "direito",
+    "topico": "normas-sfn/intervencao-causas",
+    "prioridade": "A",
+    "formato": "afirmativas",
+    "dificuldade": 2,
+    "enunciado": "Segundo a Lei nº 6.024/1974, a intervenção em instituição financeira ocorre quando:\n\nEstá correto o que se afirma em",
+    "afirmativas": [
+      "a entidade sofre prejuízo, decorrente de má administração, que sujeite a riscos seus credores.",
+      "há reiteradas infrações à legislação bancária não regularizadas após determinações do Banco Central.",
+      "a instituição deixa de distribuir dividendos por dois exercícios consecutivos."
+    ],
+    "alternativas": {
+      "A": "I, apenas.",
+      "B": "I e II, apenas.",
+      "C": "I e III, apenas.",
+      "D": "II e III, apenas.",
+      "E": "I, II e III."
+    },
+    "gabarito": "B",
+    "comentario": "Art. 2º, I e II; o inciso III trata de fatos falimentares em que a intervenção possa evitar a liquidação.",
+    "distratores": {
+      "A": "II também.",
+      "C": "III não é hipótese.",
+      "D": "I é hipótese.",
+      "E": "III não é hipótese."
+    },
+    "base_legal": [
+      "Lei nº 6.024/1974, art. 2º"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0156",
+    "materia": "direito",
+    "topico": "normas-sfn/interventor-autorizacao",
+    "prioridade": "A",
+    "formato": "caso",
+    "dificuldade": 2,
+    "enunciado": "Durante a intervenção, o interventor pretende alienar imóvel da instituição e demitir funcionários. Pela Lei nº 6.024/1974, esses atos",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "dependem de autorização judicial.",
+      "B": "dependem de prévia e expressa autorização do Banco Central.",
+      "C": "podem ser praticados livremente pelo interventor.",
+      "D": "exigem aprovação da assembleia de acionistas.",
+      "E": "exigem anuência dos credores quirografários."
+    },
+    "gabarito": "B",
+    "comentario": "Art. 5º, parágrafo único: disposição ou oneração do patrimônio, admissão e demissão de pessoal.",
+    "distratores": {
+      "A": "Não é judicial.",
+      "C": "Há restrição.",
+      "D": "Os acionistas não decidem.",
+      "E": "Não previsto."
+    },
+    "base_legal": [
+      "Lei nº 6.024/1974, art. 5º"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0157",
+    "materia": "direito",
+    "topico": "normas-sfn/liquidante-alienacao",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 2,
+    "enunciado": "Pela Lei nº 6.024/1974, a alienação de bens da instituição em liquidação extrajudicial pelo liquidante exige prévia autorização do Banco Central e ocorre",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "por decisão da assembleia de credores.",
+      "B": "por venda direta ao maior credor.",
+      "C": "por leilão judicial.",
+      "D": "por meio de licitações.",
+      "E": "por dação aos acionistas."
+    },
+    "gabarito": "D",
+    "comentario": "Art. 16, § 1º.",
+    "distratores": {
+      "A": "Não previsto.",
+      "B": "Não previsto.",
+      "C": "Não é judicial.",
+      "E": "Não previsto."
+    },
+    "base_legal": [
+      "Lei nº 6.024/1974, art. 16, § 1º"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0158",
+    "materia": "direito",
+    "topico": "normas-sfn/encerramento-liquidacao",
+    "prioridade": "A",
+    "formato": "incorreta",
+    "dificuldade": 3,
+    "enunciado": "Pela redação dada pela Lei nº 13.506/2017 ao art. 19 da Lei nº 6.024/1974, a liquidação extrajudicial é encerrada por decisão do Banco Central em várias hipóteses. Não é uma delas:",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "a convolação em liquidação ordinária.",
+      "B": "a transferência do controle societário.",
+      "C": "o pagamento de metade dos credores quirografários.",
+      "D": "a exaustão do ativo, ainda sem pagamento integral.",
+      "E": "a mudança do objeto social para atividade fora do SFN."
+    },
+    "gabarito": "C",
+    "comentario": "A alínea a exige pagamento integral dos quirografários.",
+    "distratores": {
+      "A": "Alínea d.",
+      "B": "Alínea c.",
+      "D": "Alínea e.",
+      "E": "Alínea b."
+    },
+    "base_legal": [
+      "Lei nº 6.024/1974, art. 19, I"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0159",
+    "materia": "direito",
+    "topico": "normas-sfn/lei-falencias-subsidiaria",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 3,
+    "enunciado": "Na aplicação subsidiária da lei de falências à liquidação extrajudicial, a Lei nº 6.024/1974 equipara",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "o conselho fiscal ao comitê de credores.",
+      "B": "o liquidante ao juiz e o Banco Central ao síndico.",
+      "C": "o interventor ao síndico.",
+      "D": "o liquidante ao síndico e o Banco Central ao juiz da falência.",
+      "E": "o Banco Central ao Ministério Público."
+    },
+    "gabarito": "D",
+    "comentario": "Art. 34.",
+    "distratores": {
+      "A": "Não previsto.",
+      "B": "Inverteu.",
+      "C": "Trata-se do liquidante.",
+      "E": "Não previsto."
+    },
+    "base_legal": [
+      "Lei nº 6.024/1974, art. 34"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0160",
+    "materia": "direito",
+    "topico": "normas-sfn/solidariedade-administradores",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 2,
+    "enunciado": "Pela Lei nº 6.024/1974, os administradores de instituições financeiras respondem pelas obrigações assumidas durante sua gestão",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "solidariamente, até o montante dos prejuízos.",
+      "B": "subsidiariamente e sem limite de valor.",
+      "C": "apenas se houver dolo comprovado em juízo.",
+      "D": "somente após o encerramento da liquidação.",
+      "E": "proporcionalmente à participação no capital."
+    },
+    "gabarito": "A",
+    "comentario": "Art. 40 e parágrafo único.",
+    "distratores": {
+      "B": "É solidária e limitada.",
+      "C": "Não exige dolo.",
+      "D": "Não há tal condição.",
+      "E": "Não é o critério."
+    },
+    "base_legal": [
+      "Lei nº 6.024/1974, art. 40"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0161",
+    "materia": "direito",
+    "topico": "normas-sfn/sigilo-bc",
+    "prioridade": "A",
+    "formato": "caso",
+    "dificuldade": 1,
+    "enunciado": "Na fiscalização de um banco, o Banco Central requisitou dados de contas de depósito de administradores, para apurar ilícitos. Pela Lei Complementar nº 105/2001, o sigilo bancário",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "não pode ser oposto ao Banco Central.",
+      "B": "exige autorização judicial prévia.",
+      "C": "só cede com consentimento dos titulares.",
+      "D": "só cede em inquérito policial.",
+      "E": "exige autorização da CVM."
+    },
+    "gabarito": "A",
+    "comentario": "Art. 2º, § 1º, I.",
+    "distratores": {
+      "B": "Não exige.",
+      "C": "Não exige.",
+      "D": "Não é a hipótese.",
+      "E": "Não exige."
+    },
+    "base_legal": [
+      "Lei Complementar nº 105/2001, art. 2º, § 1º"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0162",
+    "materia": "direito",
+    "topico": "normas-sfn/rol-instituicoes",
+    "prioridade": "A",
+    "formato": "incorreta",
+    "dificuldade": 2,
+    "enunciado": "Para os efeitos da Lei Complementar nº 105/2001, não está no rol de instituições financeiras do § 1º do art. 1º:",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "a sociedade de arrendamento mercantil.",
+      "B": "a cooperativa de crédito.",
+      "C": "a administradora de cartões de crédito.",
+      "D": "a empresa de factoring.",
+      "E": "a entidade de liquidação e compensação."
+    },
+    "gabarito": "D",
+    "comentario": "O factoring não está no § 1º; o § 2º manda aplicar-lhe as normas das instituições financeiras.",
+    "distratores": {
+      "A": "Inciso VII.",
+      "B": "Inciso IX.",
+      "C": "Inciso VI.",
+      "E": "Inciso XII."
+    },
+    "base_legal": [
+      "Lei Complementar nº 105/2001, art. 1º, §§ 1º e 2º"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0163",
+    "materia": "direito",
+    "topico": "normas-sfn/fisco-exame",
+    "prioridade": "A",
+    "formato": "vf",
+    "dificuldade": 3,
+    "enunciado": "Sobre o acesso do fisco a informações bancárias na Lei Complementar nº 105/2001, avalie se as afirmativas a seguir são verdadeiras (V) ou falsas (F).\n\nAs afirmativas são, respectivamente,",
+    "afirmativas": [
+      "Agentes fiscais dos Estados e Municípios podem examinar registros bancários havendo processo ou procedimento fiscal em curso.",
+      "O exame exige ser considerado indispensável pela autoridade administrativa competente.",
+      "As informações obtidas perdem o caráter sigiloso."
+    ],
+    "alternativas": {
+      "A": "V – V – V.",
+      "B": "F – V – F.",
+      "C": "V – V – F.",
+      "D": "V – F – V.",
+      "E": "F – F – V."
+    },
+    "gabarito": "C",
+    "comentario": "Art. 6º, caput e parágrafo único: o resultado é conservado em sigilo.",
+    "distratores": {
+      "A": "III é falsa.",
+      "B": "I é verdadeira.",
+      "D": "II é verdadeira.",
+      "E": "I e II verdadeiras."
+    },
+    "base_legal": [
+      "Lei Complementar nº 105/2001, arts. 5º e 6º"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0164",
+    "materia": "direito",
+    "topico": "normas-sfn/judiciario-informacoes",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 2,
+    "enunciado": "Informações sigilosas prestadas por ordem do Poder Judiciário, segundo a Lei Complementar nº 105/2001,",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "podem ser usadas livremente pelas partes.",
+      "B": "tornam-se públicas após o trânsito da sentença.",
+      "C": "têm acesso restrito às partes, só para a lide.",
+      "D": "dependem de concordância prévia do titular.",
+      "E": "só podem ser prestadas pelo Banco Central."
+    },
+    "gabarito": "C",
+    "comentario": "Art. 3º, caput.",
+    "distratores": {
+      "A": "Vedado.",
+      "B": "Não previsto.",
+      "D": "Não depende.",
+      "E": "Também CVM e instituições."
+    },
+    "base_legal": [
+      "Lei Complementar nº 105/2001, art. 3º"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0165",
+    "materia": "direito",
+    "topico": "normas-sfn/multa-teto",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 2,
+    "enunciado": "Pela Lei nº 13.506/2017, a multa aplicada pelo Banco Central não excederá o maior entre",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "2% da receita bruta e R$ 200 milhões.",
+      "B": "1% do patrimônio líquido e R$ 1 bilhão.",
+      "C": "5% do lucro líquido e R$ 500 milhões.",
+      "D": "0,5% do ativo total e R$ 2 bilhões.",
+      "E": "0,5% da receita financeira e R$ 2 bilhões."
+    },
+    "gabarito": "E",
+    "comentario": "Art. 7º, I e II: 0,5% da receita de serviços e de produtos financeiros do ano anterior à consumação, ou R$ 2 bilhões.",
+    "distratores": {
+      "A": "Valores errados.",
+      "B": "Valores errados.",
+      "C": "Valores errados.",
+      "D": "Base errada."
+    },
+    "base_legal": [
+      "Lei nº 13.506/2017, art. 7º"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0166",
+    "materia": "direito",
+    "topico": "normas-sfn/prazo-proibicoes",
+    "prioridade": "A",
+    "formato": "lacunas",
+    "dificuldade": 2,
+    "enunciado": "Na Lei nº 13.506/2017, as penalidades de proibição de prestar serviços, proibição de atividades, inabilitação e cassação restringem-se à infração _____, e o prazo das três primeiras não excede _____ anos.\n\nAs lacunas do texto acima são, correta e respectivamente, preenchidas por",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "dolosa, vinte.",
+      "B": "grave, dez.",
+      "C": "grave, vinte.",
+      "D": "reincidente, cinco.",
+      "E": "dolosa, dez."
+    },
+    "gabarito": "C",
+    "comentario": "Art. 9º, caput e § 1º.",
+    "distratores": {
+      "A": "O critério é a gravidade.",
+      "B": "Prazo errado.",
+      "D": "Critério e prazo errados.",
+      "E": "Critério e prazo errados."
+    },
+    "base_legal": [
+      "Lei nº 13.506/2017, art. 9º"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0167",
+    "materia": "direito",
+    "topico": "normas-sfn/infracoes-rol",
+    "prioridade": "A",
+    "formato": "incorreta",
+    "dificuldade": 2,
+    "enunciado": "Entre as infrações previstas no art. 3º da Lei nº 13.506/2017, não se inclui:",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "deixar de fornecer informações exigidas por norma.",
+      "B": "opor embaraço à fiscalização do Banco Central.",
+      "C": "reduzir a taxa de juros cobrada dos clientes.",
+      "D": "fornecer informações incorretas ou fora do prazo.",
+      "E": "atuar como administrador sem prévia aprovação do Banco Central."
+    },
+    "gabarito": "C",
+    "comentario": "Incisos III, IV, V e VI; reduzir juros não é infração.",
+    "distratores": {
+      "A": "Inciso IV.",
+      "B": "Inciso III.",
+      "D": "Inciso V.",
+      "E": "Inciso VI."
+    },
+    "base_legal": [
+      "Lei nº 13.506/2017, art. 3º"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0168",
+    "materia": "direito",
+    "topico": "normas-sfn/autorizacao-estrangeira",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 1,
+    "enunciado": "Pelo art. 18 da Lei nº 4.595/1964, as instituições financeiras estrangeiras somente podem funcionar no País mediante",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "registro na junta comercial.",
+      "B": "autorização da CVM.",
+      "C": "lei específica.",
+      "D": "resolução do Senado.",
+      "E": "decreto do Poder Executivo."
+    },
+    "gabarito": "E",
+    "comentario": "Nacionais dependem de autorização do Banco Central; estrangeiras, de decreto do Executivo.",
+    "distratores": {
+      "A": "Não basta.",
+      "B": "Não é o órgão.",
+      "C": "Não é exigida.",
+      "D": "Não é exigida."
+    },
+    "base_legal": [
+      "Lei nº 4.595/1964, art. 18"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0169",
+    "materia": "direito",
+    "topico": "administrativo-geral/indelegaveis",
+    "prioridade": "A",
+    "formato": "incorreta",
+    "dificuldade": 1,
+    "enunciado": "Pela Lei nº 9.784/1999, pode ser objeto de delegação:",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "as matérias de competência exclusiva.",
+      "B": "a edição de atos de caráter normativo.",
+      "C": "a decisão de recursos administrativos.",
+      "D": "a prática de atos de instrução processual.",
+      "E": "a edição de regulamentos de alcance geral."
+    },
+    "gabarito": "D",
+    "comentario": "O art. 13 veda delegar atos normativos, decisão de recursos e competência exclusiva.",
+    "distratores": {
+      "A": "Inciso III.",
+      "B": "Inciso I.",
+      "C": "Inciso II.",
+      "E": "Ato normativo."
+    },
+    "base_legal": [
+      "Lei nº 9.784/1999, art. 13"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0170",
+    "materia": "direito",
+    "topico": "administrativo-geral/intimacao-prova",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 1,
+    "enunciado": "Pela Lei nº 9.784/1999, os interessados devem ser intimados de prova ou diligência ordenada com antecedência mínima de",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "três dias úteis.",
+      "B": "cinco dias corridos.",
+      "C": "dez dias.",
+      "D": "quinze dias.",
+      "E": "vinte e quatro horas."
+    },
+    "gabarito": "A",
+    "comentario": "Art. 41.",
+    "distratores": {
+      "B": "Prazo errado.",
+      "C": "Prazo das alegações finais.",
+      "D": "Prazo errado.",
+      "E": "Prazo errado."
+    },
+    "base_legal": [
+      "Lei nº 9.784/1999, art. 41"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0171",
+    "materia": "direito",
+    "topico": "administrativo-geral/prazos-sequencia",
+    "prioridade": "A",
+    "formato": "colunas",
+    "dificuldade": 2,
+    "enunciado": "Relacione os prazos da Lei nº 9.784/1999.\n\n1. Dez dias\n2. Trinta dias\n\nA relação correta, de cima para baixo, é",
+    "afirmativas": [
+      "( ) Manifestação do interessado após encerrada a instrução.",
+      "( ) Decisão da Administração após concluída a instrução.",
+      "( ) Interposição de recurso, salvo disposição específica.",
+      "( ) Decisão do recurso, quando a lei não fixar outro prazo."
+    ],
+    "alternativas": {
+      "A": "1 – 2 – 1 – 2.",
+      "B": "2 – 1 – 1 – 2.",
+      "C": "1 – 1 – 2 – 2.",
+      "D": "2 – 2 – 1 – 1.",
+      "E": "1 – 2 – 2 – 1."
+    },
+    "gabarito": "A",
+    "comentario": "Art. 44 (10), art. 49 (30), art. 59 (10) e § 1º (30).",
+    "distratores": {
+      "B": "Trocou os dois primeiros.",
+      "C": "Errou decisão e interposição.",
+      "D": "Errou três.",
+      "E": "Trocou os recursos."
+    },
+    "base_legal": [
+      "Lei nº 9.784/1999, arts. 44, 49 e 59"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0172",
+    "materia": "direito",
+    "topico": "administrativo-geral/instancias",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 1,
+    "enunciado": "Salvo disposição legal diversa, o recurso administrativo na Lei nº 9.784/1999 tramita por no máximo",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "quatro instâncias.",
+      "B": "duas instâncias.",
+      "C": "três instâncias.",
+      "D": "uma instância.",
+      "E": "cinco instâncias."
+    },
+    "gabarito": "C",
+    "comentario": "Art. 57.",
+    "distratores": {
+      "A": "São três.",
+      "B": "São três.",
+      "D": "São três.",
+      "E": "São três."
+    },
+    "base_legal": [
+      "Lei nº 9.784/1999, art. 57"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0173",
+    "materia": "direito",
+    "topico": "administrativo-geral/revisao-sancao",
+    "prioridade": "A",
+    "formato": "caso",
+    "dificuldade": 2,
+    "enunciado": "Dois anos após a aplicação de multa administrativa, surgiram fatos novos que indicam inadequação da sanção. Pela Lei nº 9.784/1999,",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "cabe revisão apenas em cinco dias.",
+      "B": "a revisão é vedada pela preclusão.",
+      "C": "cabe revisão, podendo agravar a sanção.",
+      "D": "só cabe ação judicial.",
+      "E": "cabe revisão a qualquer tempo, sem agravamento."
+    },
+    "gabarito": "E",
+    "comentario": "Art. 65 e parágrafo único.",
+    "distratores": {
+      "A": "Não há prazo.",
+      "B": "A qualquer tempo.",
+      "C": "Vedado agravar.",
+      "D": "Cabe revisão."
+    },
+    "base_legal": [
+      "Lei nº 9.784/1999, art. 65"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0174",
+    "materia": "direito",
+    "topico": "administrativo-geral/remocao-redistribuicao",
+    "prioridade": "A",
+    "formato": "caso",
+    "dificuldade": 1,
+    "enunciado": "Um cargo efetivo ocupado foi deslocado para outro órgão do mesmo Poder, com apreciação do órgão central do SIPEC. Pela Lei nº 8.112/1990, trata-se de",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "recondução.",
+      "B": "remoção de ofício.",
+      "C": "remoção a pedido.",
+      "D": "reversão.",
+      "E": "redistribuição."
+    },
+    "gabarito": "E",
+    "comentario": "Redistribuição desloca o cargo para outro órgão (art. 37); remoção desloca o servidor no mesmo quadro (art. 36).",
+    "distratores": {
+      "A": "Retorno ao cargo anterior.",
+      "B": "No mesmo quadro.",
+      "C": "No mesmo quadro.",
+      "D": "Retorno do aposentado."
+    },
+    "base_legal": [
+      "Lei nº 8.112/1990, arts. 36 e 37"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0175",
+    "materia": "direito",
+    "topico": "administrativo-geral/suspensao-limite",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 1,
+    "enunciado": "Pela Lei nº 8.112/1990, a penalidade de suspensão não pode exceder",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "cento e vinte dias.",
+      "B": "trinta dias.",
+      "C": "sessenta dias.",
+      "D": "noventa dias.",
+      "E": "quinze dias."
+    },
+    "gabarito": "D",
+    "comentario": "Art. 130; a recusa a inspeção médica gera suspensão de até 15 dias (§ 1º).",
+    "distratores": {
+      "A": "Errado.",
+      "B": "Errado.",
+      "C": "Errado.",
+      "E": "Caso específico do § 1º."
+    },
+    "base_legal": [
+      "Lei nº 8.112/1990, art. 130"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0176",
+    "materia": "direito",
+    "topico": "administrativo-geral/suspensao-multa",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 2,
+    "enunciado": "Por conveniência do serviço, a suspensão de um servidor foi convertida em multa. Pela Lei nº 8.112/1990, a multa corresponde a",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "50% por dia de remuneração, em serviço.",
+      "B": "100% da remuneração, com afastamento.",
+      "C": "25% por dia de remuneração, com afastamento.",
+      "D": "50% da remuneração mensal, em parcela única.",
+      "E": "10% por dia de remuneração, em serviço."
+    },
+    "gabarito": "A",
+    "comentario": "Art. 130, § 2º: o servidor fica obrigado a permanecer em serviço.",
+    "distratores": {
+      "B": "Errado.",
+      "C": "Errado.",
+      "D": "Errado.",
+      "E": "Percentual errado."
+    },
+    "base_legal": [
+      "Lei nº 8.112/1990, art. 130, § 2º"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0177",
+    "materia": "direito",
+    "topico": "administrativo-geral/cancelamento-registros",
+    "prioridade": "A",
+    "formato": "lacunas",
+    "dificuldade": 2,
+    "enunciado": "Pela Lei nº 8.112/1990, os registros de advertência e de suspensão são cancelados após _____ e _____ anos de efetivo exercício, respectivamente, sem nova infração, e o cancelamento _____ efeitos retroativos.\n\nAs lacunas do texto acima são, correta e respectivamente, preenchidas por",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "cinco, três, surte.",
+      "B": "três, cinco, surte.",
+      "C": "dois, quatro, surte.",
+      "D": "três, cinco, não surte.",
+      "E": "cinco, dez, surte."
+    },
+    "gabarito": "D",
+    "comentario": "Art. 131 e parágrafo único.",
+    "distratores": {
+      "A": "Inverteu os prazos e o efeito.",
+      "B": "O cancelamento não retroage.",
+      "C": "Prazos e efeito errados.",
+      "E": "Prazos e efeito errados."
+    },
+    "base_legal": [
+      "Lei nº 8.112/1990, art. 131"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0178",
+    "materia": "direito",
+    "topico": "administrativo-geral/prazo-pad",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 1,
+    "enunciado": "Pela Lei nº 8.112/1990, o prazo para conclusão do processo disciplinar não excede",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "cento e vinte dias, sem prorrogação.",
+      "B": "trinta dias, sem prorrogação possível.",
+      "C": "noventa dias, prorrogáveis uma única vez.",
+      "D": "sessenta dias, prorrogáveis por igual prazo.",
+      "E": "trinta dias, prorrogáveis por igual prazo."
+    },
+    "gabarito": "D",
+    "comentario": "Art. 152, contado da publicação do ato que constituir a comissão.",
+    "distratores": {
+      "A": "Errado.",
+      "B": "Prazo da sindicância, que é prorrogável.",
+      "C": "Errado.",
+      "E": "Prazo da sindicância."
+    },
+    "base_legal": [
+      "Lei nº 8.112/1990, art. 152"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0179",
+    "materia": "direito",
+    "topico": "administrativo-geral/criterios-processo",
+    "prioridade": "A",
+    "formato": "incorreta",
+    "dificuldade": 2,
+    "enunciado": "Entre os critérios que a Lei nº 9.784/1999 manda observar nos processos administrativos, não se inclui:",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "a interpretação que garanta o fim público, vedada retroatividade de nova interpretação.",
+      "B": "a atuação conforme a lei e o Direito.",
+      "C": "a divulgação oficial dos atos, ressalvado o sigilo.",
+      "D": "a adequação entre meios e fins.",
+      "E": "a cobrança de despesas processuais como regra."
+    },
+    "gabarito": "E",
+    "comentario": "O inciso XI proíbe a cobrança de despesas processuais, ressalvadas as previstas em lei.",
+    "distratores": {
+      "A": "Inciso XIII.",
+      "B": "Inciso I.",
+      "C": "Inciso V.",
+      "D": "Inciso VI."
+    },
+    "base_legal": [
+      "Lei nº 9.784/1999, art. 2º, parágrafo único"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": false
+  },
+  {
+    "id": "DIR-0180",
+    "materia": "direito",
+    "topico": "administrativo-geral/remocao-conjuge",
+    "prioridade": "A",
+    "formato": "caso",
+    "dificuldade": 2,
+    "enunciado": "Servidora federal pediu remoção para acompanhar o cônjuge, também servidor federal, deslocado no interesse da Administração. Pela Lei nº 8.112/1990, a remoção",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "só ocorre de ofício.",
+      "B": "fica a critério da Administração.",
+      "C": "independe do interesse da Administração.",
+      "D": "exige vaga no cargo de destino.",
+      "E": "depende de permuta com outro servidor."
+    },
+    "gabarito": "C",
+    "comentario": "Art. 36, parágrafo único, III, a: remoção a pedido para outra localidade, independentemente do interesse da Administração.",
+    "distratores": {
+      "A": "É a pedido.",
+      "B": "É a remoção a pedido do inciso II.",
+      "D": "Não é requisito legal.",
+      "E": "Não exigida."
+    },
+    "base_legal": [
+      "Lei nº 8.112/1990, art. 36, parágrafo único, III, a"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0181",
+    "materia": "direito",
+    "topico": "administrativo-geral/recurso-decisao-prazo",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 2,
+    "enunciado": "Pela Lei nº 9.784/1999, quando a lei não fixar prazo diferente, o recurso administrativo deve ser decidido em",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "sessenta dias, prorrogáveis uma única vez.",
+      "B": "dez dias, sem possibilidade de prorrogação.",
+      "C": "trinta dias, prorrogáveis por igual período.",
+      "D": "quinze dias, prorrogáveis por igual período.",
+      "E": "noventa dias, sem possibilidade de prorrogação."
+    },
+    "gabarito": "C",
+    "comentario": "Prazo contado do recebimento dos autos pelo órgão competente.",
+    "distratores": {
+      "A": "Errado.",
+      "B": "Prazo de interposição.",
+      "D": "Errado.",
+      "E": "Errado."
+    },
+    "base_legal": [
+      "Lei nº 9.784/1999, art. 59, §§ 1º e 2º"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0182",
+    "materia": "direito",
+    "topico": "licitacoes/prazo-bens-menor-preco",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 1,
+    "enunciado": "Pela Lei nº 14.133/2021, o prazo mínimo para apresentação de propostas na aquisição de bens com critério de menor preço é de",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "25 dias úteis.",
+      "B": "10 dias úteis.",
+      "C": "15 dias úteis.",
+      "D": "5 dias úteis.",
+      "E": "8 dias úteis."
+    },
+    "gabarito": "E",
+    "comentario": "Art. 55, I, a, contado da divulgação do edital.",
+    "distratores": {
+      "A": "Serviços especiais.",
+      "B": "Serviços comuns.",
+      "C": "Bens em outros critérios.",
+      "D": "Não previsto."
+    },
+    "base_legal": [
+      "Lei nº 14.133/2021, art. 55, I, a"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": false
+  },
+  {
+    "id": "DIR-0183",
+    "materia": "direito",
+    "topico": "licitacoes/prazo-integrada",
+    "prioridade": "A",
+    "formato": "colunas",
+    "dificuldade": 3,
+    "enunciado": "Relacione o caso ao prazo mínimo para propostas na Lei nº 14.133/2021.\n\n1. 10 dias úteis\n2. 25 dias úteis\n3. 60 dias úteis\n\nA relação correta, de cima para baixo, é",
+    "afirmativas": [
+      "( ) Contratação integrada.",
+      "( ) Serviços comuns com menor preço.",
+      "( ) Serviços especiais de engenharia com menor preço."
+    ],
+    "alternativas": {
+      "A": "3 – 1 – 2.",
+      "B": "1 – 2 – 3.",
+      "C": "2 – 1 – 3.",
+      "D": "3 – 2 – 1.",
+      "E": "1 – 3 – 2."
+    },
+    "gabarito": "A",
+    "comentario": "Art. 55, II, c, a e b.",
+    "distratores": {
+      "B": "Ordem errada.",
+      "C": "Trocou integrada.",
+      "D": "Trocou comuns e especiais.",
+      "E": "Ordem errada."
+    },
+    "base_legal": [
+      "Lei nº 14.133/2021, art. 55, II"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": false
+  },
+  {
+    "id": "DIR-0184",
+    "materia": "direito",
+    "topico": "licitacoes/acrescimos-reforma",
+    "prioridade": "A",
+    "formato": "lacunas",
+    "dificuldade": 2,
+    "enunciado": "Nas alterações unilaterais, o contratado deve aceitar acréscimos ou supressões de até _____ do valor inicial atualizado do contrato; na reforma de edifício ou equipamento, o limite para acréscimos é de _____.\n\nAs lacunas do texto acima são, correta e respectivamente, preenchidas por",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "25%, 50%.",
+      "B": "50%, 25%.",
+      "C": "25%, 25%.",
+      "D": "10%, 50%.",
+      "E": "50%, 100%."
+    },
+    "gabarito": "A",
+    "comentario": "Art. 125.",
+    "distratores": {
+      "B": "Inverteu.",
+      "C": "Reforma é 50%.",
+      "D": "Errado.",
+      "E": "Errado."
+    },
+    "base_legal": [
+      "Lei nº 14.133/2021, art. 125"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": false
+  },
+  {
+    "id": "DIR-0185",
+    "materia": "direito",
+    "topico": "licitacoes/ata-vigencia",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 1,
+    "enunciado": "Na redação original da Lei nº 14.133/2021, a ata de registro de preços tem vigência de",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "um ano, sem possibilidade de prorrogação.",
+      "B": "seis meses, sem possibilidade de prorrogação.",
+      "C": "dois anos, sem possibilidade de prorrogação.",
+      "D": "um ano, prorrogável se o preço for vantajoso.",
+      "E": "cinco anos, como os contratos continuados."
+    },
+    "gabarito": "D",
+    "comentario": "Art. 84, caput.",
+    "distratores": {
+      "A": "Admite prorrogação.",
+      "B": "Errado.",
+      "C": "Errado.",
+      "E": "Confunde com contratos."
+    },
+    "base_legal": [
+      "Lei nº 14.133/2021, art. 84"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": false
+  },
+  {
+    "id": "DIR-0186",
+    "materia": "direito",
+    "topico": "licitacoes/irp",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 3,
+    "enunciado": "O procedimento público de intenção de registro de preços, previsto na Lei nº 14.133/2021, permite a participação de outros órgãos pelo prazo mínimo de",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "3 dias úteis.",
+      "B": "5 dias corridos.",
+      "C": "15 dias úteis.",
+      "D": "30 dias corridos.",
+      "E": "8 dias úteis."
+    },
+    "gabarito": "E",
+    "comentario": "Art. 86, caput; é dispensável quando o gerenciador for o único contratante (§ 1º).",
+    "distratores": {
+      "A": "Errado.",
+      "B": "Errado.",
+      "C": "Errado.",
+      "D": "Errado."
+    },
+    "base_legal": [
+      "Lei nº 14.133/2021, art. 86"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": false
+  },
+  {
+    "id": "DIR-0187",
+    "materia": "direito",
+    "topico": "licitacoes/adesao-limites",
+    "prioridade": "A",
+    "formato": "vf",
+    "dificuldade": 3,
+    "enunciado": "Sobre a adesão de órgão não participante à ata de registro de preços na Lei nº 14.133/2021, avalie se as afirmativas a seguir são verdadeiras (V) ou falsas (F).\n\nAs afirmativas são, respectivamente,",
+    "afirmativas": [
+      "Exige prévia consulta e aceitação do gerenciador e do fornecedor.",
+      "Cada aderente pode contratar até 50% dos quantitativos registrados para gerenciador e participantes.",
+      "O total das adesões é ilimitado quando houver vários aderentes."
+    ],
+    "alternativas": {
+      "A": "V – V – V.",
+      "B": "F – V – F.",
+      "C": "V – V – F.",
+      "D": "V – F – V.",
+      "E": "F – F – V."
+    },
+    "gabarito": "C",
+    "comentario": "O § 5º limita o total ao dobro do quantitativo de cada item.",
+    "distratores": {
+      "A": "III é falsa.",
+      "B": "I é verdadeira.",
+      "D": "II é verdadeira.",
+      "E": "I e II verdadeiras."
+    },
+    "base_legal": [
+      "Lei nº 14.133/2021, art. 86, §§ 2º, 4º e 5º"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": false
+  },
+  {
+    "id": "DIR-0188",
+    "materia": "direito",
+    "topico": "licitacoes/inexigibilidade-publicidade",
+    "prioridade": "A",
+    "formato": "caso",
+    "dificuldade": 1,
+    "enunciado": "Um órgão pretende contratar por inexigibilidade agência de notória especialização para campanha de publicidade. Pela Lei nº 14.133/2021, a contratação",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "é válida até o limite de dispensa.",
+      "B": "é válida pela notória especialização.",
+      "C": "é válida se houver parecer jurídico.",
+      "D": "não pode ser feita por inexigibilidade.",
+      "E": "depende de autorização do TCU."
+    },
+    "gabarito": "D",
+    "comentario": "O inciso III veda a inexigibilidade para serviços de publicidade e divulgação.",
+    "distratores": {
+      "A": "Não se confunde com dispensa.",
+      "B": "Vedada para publicidade.",
+      "C": "Não supre a vedação.",
+      "E": "Não previsto."
+    },
+    "base_legal": [
+      "Lei nº 14.133/2021, art. 74, III"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": false
+  },
+  {
+    "id": "DIR-0189",
+    "materia": "direito",
+    "topico": "licitacoes/artista",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 1,
+    "enunciado": "A contratação de profissional do setor artístico por inexigibilidade, na Lei nº 14.133/2021, exige que ele seja",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "consagrado pela crítica ou pela opinião pública.",
+      "B": "servidor público efetivo do órgão contratante.",
+      "C": "representado por cooperativa de artistas.",
+      "D": "selecionado pelo critério de menor preço.",
+      "E": "inscrito em conselho profissional da categoria."
+    },
+    "gabarito": "A",
+    "comentario": "Art. 74, II, diretamente ou por empresário exclusivo.",
+    "distratores": {
+      "B": "Não exigido.",
+      "C": "Não exigido.",
+      "D": "Não há disputa.",
+      "E": "Não exigido."
+    },
+    "base_legal": [
+      "Lei nº 14.133/2021, art. 74, II"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": false
+  },
+  {
+    "id": "DIR-0190",
+    "materia": "direito",
+    "topico": "licitacoes/autoridade-superior",
+    "prioridade": "A",
+    "formato": "incorreta",
+    "dificuldade": 3,
+    "enunciado": "Encerradas julgamento, habilitação e recursos, a autoridade superior pode, pela Lei nº 14.133/2021, adotar as medidas abaixo, à exceção de uma. Assinale-a.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "Devolver os autos para saneamento de irregularidades.",
+      "B": "Alterar o vencedor por critério de conveniência.",
+      "C": "Revogar a licitação por conveniência e oportunidade.",
+      "D": "Anular a licitação por ilegalidade insanável.",
+      "E": "Adjudicar o objeto e homologar a licitação."
+    },
+    "gabarito": "B",
+    "comentario": "O art. 71 prevê os incisos I a IV; não há troca discricionária do vencedor.",
+    "distratores": {
+      "A": "Inciso I.",
+      "C": "Inciso II.",
+      "D": "Inciso III.",
+      "E": "Inciso IV."
+    },
+    "base_legal": [
+      "Lei nº 14.133/2021, art. 71"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": false
+  },
+  {
+    "id": "DIR-0191",
+    "materia": "direito",
+    "topico": "licitacoes/revogacao-motivo",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 2,
+    "enunciado": "Na Lei nº 14.133/2021, a revogação da licitação deve resultar de",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "qualquer juízo de conveniência, sem contraditório.",
+      "B": "fato superveniente comprovado, ouvidos os interessados.",
+      "C": "ilegalidade insanável apurada de ofício.",
+      "D": "decisão fundamentada do pregoeiro ou agente.",
+      "E": "pedido formal do licitante classificado em primeiro."
+    },
+    "gabarito": "B",
+    "comentario": "§ 2º exige fato superveniente comprovado; § 3º assegura prévia manifestação.",
+    "distratores": {
+      "A": "Exige fato superveniente e manifestação.",
+      "C": "Seria anulação.",
+      "D": "Competência da autoridade superior.",
+      "E": "Não é motivo."
+    },
+    "base_legal": [
+      "Lei nº 14.133/2021, art. 71, §§ 2º e 3º"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": false
+  },
+  {
+    "id": "DIR-0192",
+    "materia": "direito",
+    "topico": "licitacoes/habilitacao-dimensoes",
+    "prioridade": "A",
+    "formato": "incorreta",
+    "dificuldade": 1,
+    "enunciado": "A Lei nº 14.133/2021 divide a habilitação em dimensões. Não é uma delas a habilitação",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "jurídica.",
+      "B": "comercial.",
+      "C": "técnica.",
+      "D": "fiscal, social e trabalhista.",
+      "E": "econômico-financeira."
+    },
+    "gabarito": "B",
+    "comentario": "Art. 62, I a IV.",
+    "distratores": {
+      "A": "Inciso I.",
+      "C": "Inciso II.",
+      "D": "Inciso III.",
+      "E": "Inciso IV."
+    },
+    "base_legal": [
+      "Lei nº 14.133/2021, art. 62"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": false
+  },
+  {
+    "id": "DIR-0193",
+    "materia": "direito",
+    "topico": "licitacoes/habilitacao-vencedor",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 2,
+    "enunciado": "Pela Lei nº 14.133/2021, em regra, os documentos de habilitação são exigidos",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "de todos os licitantes, antes das propostas.",
+      "B": "apenas do licitante vencedor.",
+      "C": "dos três primeiros classificados.",
+      "D": "de todos, após o julgamento.",
+      "E": "apenas em licitações de obras."
+    },
+    "gabarito": "B",
+    "comentario": "Art. 63, II, salvo quando a fase de habilitação anteceder o julgamento.",
+    "distratores": {
+      "A": "Não é a regra.",
+      "C": "Não previsto.",
+      "D": "Não previsto.",
+      "E": "Regra geral."
+    },
+    "base_legal": [
+      "Lei nº 14.133/2021, art. 63, II"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": false
+  },
+  {
+    "id": "DIR-0194",
+    "materia": "direito",
+    "topico": "licitacoes/extincao-motivos",
+    "prioridade": "A",
+    "formato": "afirmativas",
+    "dificuldade": 3,
+    "enunciado": "Constituem motivos para extinção do contrato na Lei nº 14.133/2021:\n\nEstá correto o que se afirma em",
+    "afirmativas": [
+      "decretação de falência do contratado.",
+      "caso fortuito ou força maior, comprovados, impeditivos da execução.",
+      "razões de interesse público justificadas pela autoridade máxima."
+    ],
+    "alternativas": {
+      "A": "I, apenas.",
+      "B": "I e II, apenas.",
+      "C": "I e III, apenas.",
+      "D": "II e III, apenas.",
+      "E": "I, II e III."
+    },
+    "gabarito": "E",
+    "comentario": "Art. 137, IV, V e VIII, assegurados contraditório e ampla defesa.",
+    "distratores": {
+      "A": "II e III também.",
+      "B": "III também.",
+      "C": "II também.",
+      "D": "I também."
+    },
+    "base_legal": [
+      "Lei nº 14.133/2021, art. 137"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": false
+  },
+  {
+    "id": "DIR-0195",
+    "materia": "direito",
+    "topico": "licitacoes/recebimento",
+    "prioridade": "A",
+    "formato": "caso",
+    "dificuldade": 2,
+    "enunciado": "Concluída uma obra, o fiscal do contrato verificou o cumprimento das exigências técnicas. Pela Lei nº 14.133/2021, cabe-lhe",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "o pagamento independentemente de termo.",
+      "B": "o recebimento definitivo, sumariamente.",
+      "C": "a homologação da obra.",
+      "D": "a adjudicação do objeto.",
+      "E": "o recebimento provisório, por termo detalhado."
+    },
+    "gabarito": "E",
+    "comentario": "Provisório pelo fiscal; definitivo por servidor ou comissão designada (art. 140, I).",
+    "distratores": {
+      "A": "Exige recebimento.",
+      "B": "O definitivo é por servidor ou comissão.",
+      "C": "Ato da licitação.",
+      "D": "Ato da licitação."
+    },
+    "base_legal": [
+      "Lei nº 14.133/2021, art. 140, I"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": false
+  },
+  {
+    "id": "DIR-0196",
+    "materia": "direito",
+    "topico": "improbidade-responsabilidade/sancoes-art9",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 1,
+    "enunciado": "Para ato de improbidade que importa enriquecimento ilícito (art. 9º da Lei nº 8.429/1992), a suspensão dos direitos políticos pode chegar a",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "10 anos.",
+      "B": "12 anos.",
+      "C": "8 anos.",
+      "D": "14 anos.",
+      "E": "4 anos."
+    },
+    "gabarito": "D",
+    "comentario": "Art. 12, I, com proibição de contratar por até 14 anos.",
+    "distratores": {
+      "A": "Regra anterior.",
+      "B": "Lesão ao erário.",
+      "C": "Prazo prescricional.",
+      "E": "Proibição de contratar no art. 11."
+    },
+    "base_legal": [
+      "Lei nº 8.429/1992, art. 12, I"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0197",
+    "materia": "direito",
+    "topico": "improbidade-responsabilidade/multa-art11",
+    "prioridade": "A",
+    "formato": "caso",
+    "dificuldade": 2,
+    "enunciado": "Agente público com remuneração mensal de R$ 15 mil foi condenado por ato contra os princípios da administração (art. 11). Pela Lei nº 8.429/1992, a multa civil máxima, sem o aumento do § 2º, é de",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "R$ 180 mil.",
+      "B": "R$ 360 mil.",
+      "C": "R$ 720 mil.",
+      "D": "R$ 210 mil.",
+      "E": "R$ 30 mil."
+    },
+    "gabarito": "B",
+    "comentario": "Até 24 vezes a remuneração: 24 × 15 = 360 mil.",
+    "distratores": {
+      "A": "Usou 12 vezes.",
+      "C": "Aplicou o dobro do § 2º.",
+      "D": "Usou 14 vezes.",
+      "E": "Usou 2 vezes."
+    },
+    "base_legal": [
+      "Lei nº 8.429/1992, art. 12, III"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0198",
+    "materia": "direito",
+    "topico": "improbidade-responsabilidade/multa-dobro",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 2,
+    "enunciado": "Pela Lei nº 8.429/1992, a multa civil pode ser aumentada até o dobro quando o juiz considerar que, pela situação econômica do réu, o valor calculado é",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "desproporcional à remuneração do agente.",
+      "B": "superior ao dano efetivamente causado.",
+      "C": "inferior ao valor do contrato firmado.",
+      "D": "ineficaz para reprovação e prevenção.",
+      "E": "inferior à multa penal aplicada ao réu."
+    },
+    "gabarito": "D",
+    "comentario": "Art. 12, § 2º.",
+    "distratores": {
+      "A": "Não é o critério.",
+      "B": "Não é o critério.",
+      "C": "Não é o critério.",
+      "E": "Não é o critério."
+    },
+    "base_legal": [
+      "Lei nº 8.429/1992, art. 12, § 2º"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0199",
+    "materia": "direito",
+    "topico": "improbidade-responsabilidade/menor-ofensa",
+    "prioridade": "A",
+    "formato": "caso",
+    "dificuldade": 2,
+    "enunciado": "O juiz reconheceu ato de improbidade de menor ofensa aos bens jurídicos tutelados. Pela Lei nº 8.429/1992, a sanção",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "limita-se à multa, sem prejuízo do ressarcimento.",
+      "B": "deve incluir perda da função.",
+      "C": "deve incluir suspensão dos direitos políticos.",
+      "D": "não pode ser aplicada.",
+      "E": "é convertida em advertência."
+    },
+    "gabarito": "A",
+    "comentario": "Art. 12, § 5º.",
+    "distratores": {
+      "B": "Limita-se à multa.",
+      "C": "Limita-se à multa.",
+      "D": "Aplica-se multa.",
+      "E": "Não há advertência."
+    },
+    "base_legal": [
+      "Lei nº 8.429/1992, art. 12, § 5º"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0200",
+    "materia": "direito",
+    "topico": "improbidade-responsabilidade/perda-funcao-extensao",
+    "prioridade": "A",
+    "formato": "vf",
+    "dificuldade": 3,
+    "enunciado": "Sobre a sanção de perda da função pública na Lei nº 8.429/1992, avalie se as afirmativas a seguir são verdadeiras (V) ou falsas (F).\n\nAs afirmativas são, respectivamente,",
+    "afirmativas": [
+      "Atinge, em regra, apenas o vínculo de mesma qualidade e natureza detido na época da infração.",
+      "Excepcionalmente, nos casos de enriquecimento ilícito, o juiz pode estendê-la aos demais vínculos.",
+      "Nos atos contra princípios (art. 11), a perda da função é sanção cabível."
+    ],
+    "alternativas": {
+      "A": "V – V – V.",
+      "B": "F – V – F.",
+      "C": "V – V – F.",
+      "D": "V – F – V.",
+      "E": "F – F – V."
+    },
+    "gabarito": "C",
+    "comentario": "§ 1º; o inciso III do art. 12 não prevê perda da função.",
+    "distratores": {
+      "A": "III é falsa.",
+      "B": "I é verdadeira.",
+      "D": "II é verdadeira.",
+      "E": "I e II verdadeiras."
+    },
+    "base_legal": [
+      "Lei nº 8.429/1992, art. 12, § 1º"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0201",
+    "materia": "direito",
+    "topico": "improbidade-responsabilidade/pj-efeitos",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 3,
+    "enunciado": "Na responsabilização de pessoa jurídica por improbidade, a Lei nº 8.429/1992 manda considerar",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "exclusivamente o lucro obtido com o ato ilícito.",
+      "B": "os efeitos econômicos e sociais das sanções.",
+      "C": "a dissolução compulsória como sanção principal.",
+      "D": "o capital social como limite máximo da multa.",
+      "E": "a responsabilidade objetiva de todos os sócios."
+    },
+    "gabarito": "B",
+    "comentario": "§ 3º; o § 4º admite, excepcionalmente, proibição de contratar além do ente lesado.",
+    "distratores": {
+      "A": "Não é o critério.",
+      "C": "Não previsto.",
+      "D": "Não previsto.",
+      "E": "Não previsto."
+    },
+    "base_legal": [
+      "Lei nº 8.429/1992, art. 12, §§ 3º e 4º"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0202",
+    "materia": "direito",
+    "topico": "improbidade-responsabilidade/divergencia-interpretativa",
+    "prioridade": "A",
+    "formato": "caso",
+    "dificuldade": 2,
+    "enunciado": "Um gestor adotou interpretação da lei apoiada em jurisprudência não pacificada, depois superada pelos tribunais. Pela Lei nº 8.429/1992,",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "há improbidade culposa.",
+      "B": "não há improbidade.",
+      "C": "há improbidade, se houve dano.",
+      "D": "há improbidade contra princípios.",
+      "E": "há improbidade, se o TCU discordar."
+    },
+    "gabarito": "B",
+    "comentario": "Art. 1º, § 8º.",
+    "distratores": {
+      "A": "Não existe modalidade culposa.",
+      "C": "Não configura.",
+      "D": "Não configura.",
+      "E": "Não configura."
+    },
+    "base_legal": [
+      "Lei nº 8.429/1992, art. 1º, § 8º"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0203",
+    "materia": "direito",
+    "topico": "improbidade-responsabilidade/dano-independencia",
+    "prioridade": "A",
+    "formato": "afirmativas",
+    "dificuldade": 3,
+    "enunciado": "Segundo o art. 21 da Lei nº 8.429/1992, a aplicação das sanções:\n\nEstá correto o que se afirma em",
+    "afirmativas": [
+      "independe da aprovação ou rejeição das contas pelo tribunal de contas.",
+      "independe de dano efetivo, salvo quanto ao ressarcimento e às condutas do art. 10.",
+      "independe de dolo do agente."
+    ],
+    "alternativas": {
+      "A": "I, apenas.",
+      "B": "I e II, apenas.",
+      "C": "I e III, apenas.",
+      "D": "II e III, apenas.",
+      "E": "I, II e III."
+    },
+    "gabarito": "B",
+    "comentario": "Art. 21, I e II; o dolo é exigido (art. 1º, §§ 1º e 2º).",
+    "distratores": {
+      "A": "II também.",
+      "C": "III é falsa.",
+      "D": "I é verdadeira.",
+      "E": "III é falsa."
+    },
+    "base_legal": [
+      "Lei nº 8.429/1992, art. 21"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0204",
+    "materia": "direito",
+    "topico": "improbidade-responsabilidade/prescricao-interrupcao",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 3,
+    "enunciado": "Pela Lei nº 8.429/1992, interrompida a prescrição, o prazo recomeça a correr do dia da interrupção, por",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "quatro anos.",
+      "B": "oito anos.",
+      "C": "dois anos.",
+      "D": "cinco anos.",
+      "E": "dez anos."
+    },
+    "gabarito": "A",
+    "comentario": "Metade do prazo do caput (8 anos): 4 anos.",
+    "distratores": {
+      "B": "Prazo integral.",
+      "C": "Um quarto.",
+      "D": "Errado.",
+      "E": "Errado."
+    },
+    "base_legal": [
+      "Lei nº 8.429/1992, art. 23, caput e § 5º"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0205",
+    "materia": "direito",
+    "topico": "improbidade-responsabilidade/prescricao-permanente",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 1,
+    "enunciado": "Nas infrações permanentes, o prazo prescricional da ação de improbidade conta-se",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "do fim do mandato.",
+      "B": "da ocorrência do fato.",
+      "C": "da ciência pelo Ministério Público.",
+      "D": "do dia em que cessou a permanência.",
+      "E": "do trânsito em julgado penal."
+    },
+    "gabarito": "D",
+    "comentario": "Art. 23, caput.",
+    "distratores": {
+      "A": "Regra revogada.",
+      "B": "Regra para as instantâneas.",
+      "C": "Regra revogada.",
+      "E": "Não previsto."
+    },
+    "base_legal": [
+      "Lei nº 8.429/1992, art. 23"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0206",
+    "materia": "direito",
+    "topico": "improbidade-responsabilidade/legitimidade",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 3,
+    "enunciado": "A Lei nº 14.230/2021 atribuiu ao Ministério Público a propositura da ação de improbidade. No julgamento das ADIs 7.042 e 7.043, o STF",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "atribuiu legitimidade ativa a qualquer cidadão.",
+      "B": "declarou a lei inteiramente inconstitucional.",
+      "C": "transferiu a legitimidade à Advocacia-Geral da União.",
+      "D": "manteve a exclusividade do Ministério Público.",
+      "E": "admitiu também a pessoa jurídica interessada."
+    },
+    "gabarito": "E",
+    "comentario": "O STF reconheceu a legitimidade ativa concorrente do Ministério Público e das pessoas jurídicas interessadas.",
+    "distratores": {
+      "A": "Seria ação popular.",
+      "B": "Não houve.",
+      "C": "Não houve.",
+      "D": "Foi afastada."
+    },
+    "base_legal": [
+      "Lei nº 8.429/1992, art. 17",
+      "STF, ADIs 7.042 e 7.043"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": false
+  },
+  {
+    "id": "DIR-0207",
+    "materia": "direito",
+    "topico": "improbidade-responsabilidade/lesao-dano-efetivo",
+    "prioridade": "A",
+    "formato": "caso",
+    "dificuldade": 2,
+    "enunciado": "Servidor dispensou licitação de forma dolosa, mas o contrato foi executado a preço de mercado, sem prejuízo comprovado. Pela redação vigente da Lei nº 8.429/1992, a tipificação no art. 10 (lesão ao erário)",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "exige perda patrimonial efetiva.",
+      "B": "dispensa qualquer dano.",
+      "C": "exige apenas culpa grave.",
+      "D": "se presume pela ausência de licitação.",
+      "E": "depende do tribunal de contas."
+    },
+    "gabarito": "A",
+    "comentario": "O art. 21, I, ressalva as condutas do art. 10, que exigem dano efetivo.",
+    "distratores": {
+      "B": "Exige dano.",
+      "C": "Exige dolo.",
+      "D": "Não há presunção.",
+      "E": "Independe das contas."
+    },
+    "base_legal": [
+      "Lei nº 8.429/1992, arts. 10 e 21, I"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": false
+  },
+  {
+    "id": "DIR-0208",
+    "materia": "direito",
+    "topico": "improbidade-responsabilidade/ressarcimento-imprescritivel",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 3,
+    "enunciado": "Segundo o entendimento do STF (Tema 897 da repercussão geral), são imprescritíveis as ações de ressarcimento ao erário fundadas em",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "responsabilidade objetiva do Estado.",
+      "B": "qualquer ilícito civil.",
+      "C": "ato culposo de servidor.",
+      "D": "decisão de tribunal de contas.",
+      "E": "ato doloso tipificado na Lei de Improbidade."
+    },
+    "gabarito": "E",
+    "comentario": "A imprescritibilidade alcança o ressarcimento por ato doloso de improbidade.",
+    "distratores": {
+      "A": "Não abrangido.",
+      "B": "Prescreve (Tema 666).",
+      "C": "Não abrangido.",
+      "D": "Prescreve (Tema 899)."
+    },
+    "base_legal": [
+      "Constituição Federal, art. 37, § 5º",
+      "STF, Tema 897"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": false
   }
 ]

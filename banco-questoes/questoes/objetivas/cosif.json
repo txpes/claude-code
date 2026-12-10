@@ -4072,28 +4072,28 @@
     "prioridade": "A",
     "formato": "correta",
     "dificuldade": 3,
-    "enunciado": "Pela redação vigente da Resolução CMN nº 4.966/2021 (situação em junho de 2026), o uso da taxa de juros efetiva repactuada para o valor presente dos fluxos reestruturados é",
+    "enunciado": "Pela redação vigente da Resolução CMN nº 4.966/2021 (situação em dezembro de 2026), o uso da taxa de juros efetiva repactuada para o valor presente dos fluxos reestruturados é",
     "afirmativas": [],
     "alternativas": {
       "A": "vedado em qualquer hipótese.",
       "B": "obrigatório desde 1º de janeiro de 2025.",
       "C": "facultado até 31 de dezembro de 2027.",
-      "D": "facultado até 31 de dezembro de 2025.",
+      "D": "facultado até 31 de dezembro de 2026.",
       "E": "obrigatório para instituições do S4 e do S5."
     },
     "gabarito": "C",
-    "comentario": "O art. 71-A, na redação vigente, faculta o uso da taxa repactuada até 31/12/2027; a regra permanente é a taxa original (art. 22).",
+    "comentario": "O art. 71-A, na redação dada pela Resolução CMN nº 5.346/2026, faculta o uso da taxa repactuada até 31/12/2027, com plano de adoção plena até 30/6/2027 (§ 1º); a regra permanente é a taxa original (art. 22).",
     "distratores": {
       "A": "Há faculdade transitória.",
       "B": "A regra é a taxa original.",
-      "D": "O prazo foi estendido.",
+      "D": "Prazo anterior (Resolução CMN nº 5.146/2024), prorrogado pela Resolução CMN nº 5.346/2026.",
       "E": "Não há tal obrigação."
     },
     "base_legal": [
       "Resolução CMN nº 4.966/2021, art. 71-A"
     ],
     "tema_atual": true,
-    "data_corte": "2026-06",
+    "data_corte": "2026-12",
     "fonte": "inedita",
     "lote": 3,
     "conferido": true
@@ -5128,7 +5128,7 @@
     "dificuldade": 3,
     "enunciado": "Sobre a metodologia simplificada na Resolução CMN nº 4.966/2021, avalie se as afirmativas a seguir são verdadeiras (V) ou falsas (F).\n\nAs afirmativas são, respectivamente,",
     "afirmativas": [
-      "É obrigatória para instituições do S4 e do S5.",
+      "Como regra, deve ser utilizada pelas instituições enquadradas no S4 e no S5.",
       "Instituições do S4 podem usar a metodologia completa mediante prévia autorização do Banco Central.",
       "Instituições do S5 podem optar livremente pela metodologia completa."
     ],
@@ -5145,7 +5145,7 @@
       "A": "III é falsa.",
       "B": "I é verdadeira.",
       "D": "II é verdadeira.",
-      "E": "Inverteu."
+      "E": "Considerou I e II falsas e III verdadeira."
     },
     "base_legal": [
       "Resolução CMN nº 4.966/2021, art. 50"
@@ -5433,7 +5433,7 @@
     "gabarito": "C",
     "comentario": "Nível I = 70 + 10 = 80; mínimo de 6% × 1.000 = 60; folga de 20.",
     "distratores": {
-      "A": "Há folga.",
+      "A": "Aplicou o requerimento de PR (8%) em vez do de Nível I (6%).",
       "B": "Comparou o CP com o mínimo de Nível I.",
       "D": "Comparou o CP com 4,5%.",
       "E": "Comparou o CP com 3,5%."
