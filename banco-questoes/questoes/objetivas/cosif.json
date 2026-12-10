@@ -1519,5 +1519,2254 @@
     "fonte": "inedita",
     "lote": 1,
     "conferido": true
+  },
+  {
+    "id": "COS-0047",
+    "materia": "cosif",
+    "topico": "pr-consolidacao/indice-basileia",
+    "prioridade": "B",
+    "formato": "calculo",
+    "dificuldade": 1,
+    "enunciado": "Um banco apresenta Capital Principal de R$ 600 milhões, Capital Complementar de R$ 100 milhões, Nível II de R$ 300 milhões e ativos ponderados pelo risco (RWA) de R$ 10 bilhões. A razão entre o Patrimônio de Referência e o RWA é de",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "12,5%.",
+      "B": "10,0%.",
+      "C": "8,0%.",
+      "D": "7,0%.",
+      "E": "6,0%."
+    },
+    "gabarito": "B",
+    "comentario": "O PR é a soma do Nível I (Capital Principal mais Capital Complementar) com o Nível II: 600 + 100 + 300 = 1.000 milhões, ou 10% do RWA.",
+    "distratores": {
+      "A": "Calculou o inverso do fator F.",
+      "C": "Informou o requerimento mínimo de PR.",
+      "D": "Considerou só o Nível I.",
+      "E": "Considerou só o Capital Principal."
+    },
+    "verificacao": "assert round((600+100+300)/10000*100,2)==10 and round((600+100)/10000*100,2)==7",
+    "base_legal": [
+      "Resolução CMN nº 4.955/2021, art. 2º",
+      "Resolução CMN nº 4.958/2021, art. 4º"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "COS-0048",
+    "materia": "cosif",
+    "topico": "pr-consolidacao/folga-capital-principal",
+    "prioridade": "B",
+    "formato": "calculo",
+    "dificuldade": 2,
+    "enunciado": "Uma instituição fora do Segmento 1 tem RWA de R$ 20 bilhões e Capital Principal de R$ 1,7 bilhão. O Adicional Contracíclico está fixado em zero. Considerando o requerimento mínimo de Capital Principal e o Adicional de Conservação vigentes, a folga de Capital Principal da instituição é de",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "R$ 1,2 bilhão.",
+      "B": "R$ 100 milhões.",
+      "C": "R$ 300 milhões.",
+      "D": "R$ 500 milhões.",
+      "E": "R$ 800 milhões."
+    },
+    "gabarito": "C",
+    "comentario": "Exigência: 4,5% de mínimo mais 2,5% de conservação, ou 7% de R$ 20 bilhões = R$ 1,4 bilhão. Folga: 1,7 − 1,4 = R$ 300 milhões.",
+    "distratores": {
+      "A": "Considerou só o adicional de 2,5%.",
+      "B": "Aplicou o fator de 8% do PR ao Capital Principal.",
+      "D": "Usou o mínimo de Nível I, de 6%, sem o adicional.",
+      "E": "Considerou só o mínimo de 4,5%, sem o adicional."
+    },
+    "verificacao": "assert round(1700-20000*0.07)==300 and round(1700-20000*0.045)==800 and round(1700-20000*0.06)==500",
+    "base_legal": [
+      "Resolução CMN nº 4.958/2021, arts. 6º e 8º"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "COS-0049",
+    "materia": "cosif",
+    "topico": "pr-consolidacao/redutor-nivel-ii",
+    "prioridade": "B",
+    "formato": "calculo",
+    "dificuldade": 2,
+    "enunciado": "Um banco tem R$ 500 milhões em dívida subordinada autorizada a compor o Nível II, com vencimento em 30 meses. Pela regra de redutores aplicável a esses instrumentos, o valor computado no Nível II é de",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "R$ 100 milhões.",
+      "B": "R$ 200 milhões.",
+      "C": "R$ 300 milhões.",
+      "D": "R$ 400 milhões.",
+      "E": "R$ 500 milhões."
+    },
+    "gabarito": "B",
+    "comentario": "Do 36º ao 25º mês anterior ao vencimento, o redutor é de 60%. Computa-se 40% de R$ 500 milhões, ou R$ 200 milhões.",
+    "distratores": {
+      "A": "Aplicou o redutor de 80%, próprio do 24º ao 13º mês.",
+      "C": "Computou 60%, invertendo o redutor.",
+      "D": "Aplicou o redutor de 20%, próprio do 60º ao 49º mês.",
+      "E": "Ignorou o redutor."
+    },
+    "verificacao": "assert 500*(1-0.6)==200",
+    "base_legal": [
+      "Resolução CMN nº 4.955/2021, art. 29"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "COS-0050",
+    "materia": "cosif",
+    "topico": "pr-consolidacao/indice-nivel-i",
+    "prioridade": "B",
+    "formato": "calculo",
+    "dificuldade": 1,
+    "enunciado": "Uma instituição tem Capital Principal de R$ 450 milhões, Capital Complementar de R$ 150 milhões e RWA de R$ 8 bilhões. O seu índice de Nível I é de",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "1,9%.",
+      "B": "4,5%.",
+      "C": "5,6%.",
+      "D": "6,0%.",
+      "E": "7,5%."
+    },
+    "gabarito": "E",
+    "comentario": "Nível I = Capital Principal + Capital Complementar = R$ 600 milhões; 600 ÷ 8.000 = 7,5%, acima do mínimo de 6%.",
+    "distratores": {
+      "A": "Considerou só o Capital Complementar.",
+      "B": "Informou o mínimo de Capital Principal.",
+      "C": "Considerou só o Capital Principal.",
+      "D": "Informou o mínimo de Nível I."
+    },
+    "verificacao": "assert 600/8000*100==7.5 and round(450/8000*100,1)==5.6 and round(150/8000*100,1)==1.9",
+    "base_legal": [
+      "Resolução CMN nº 4.955/2021, art. 2º",
+      "Resolução CMN nº 4.958/2021, art. 5º"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "COS-0051",
+    "materia": "cosif",
+    "topico": "pr-consolidacao/rwa-maximo",
+    "prioridade": "B",
+    "formato": "calculo",
+    "dificuldade": 2,
+    "enunciado": "Uma instituição tem Patrimônio de Referência de R$ 800 milhões. Considerando apenas o requerimento mínimo de PR, o maior montante de RWA compatível com esse patrimônio é de",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "R$ 6,4 bilhões.",
+      "B": "R$ 8,0 bilhões.",
+      "C": "R$ 10,0 bilhões.",
+      "D": "R$ 13,3 bilhões.",
+      "E": "R$ 32,0 bilhões."
+    },
+    "gabarito": "C",
+    "comentario": "O requerimento mínimo de PR é 8% do RWA. O RWA máximo é 800 ÷ 0,08 = R$ 10 bilhões.",
+    "distratores": {
+      "A": "Multiplicou o PR por 8.",
+      "B": "Multiplicou o PR por 10.",
+      "D": "Usou o mínimo de Nível I, de 6%.",
+      "E": "Usou o percentual do Adicional de Conservação."
+    },
+    "verificacao": "assert round(800/0.08)==10000 and round(800/0.06)==13333 and round(800/0.025)==32000",
+    "base_legal": [
+      "Resolução CMN nº 4.958/2021, art. 4º"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "COS-0052",
+    "materia": "cosif",
+    "topico": "pr-consolidacao/acp-total",
+    "prioridade": "B",
+    "formato": "calculo",
+    "dificuldade": 2,
+    "enunciado": "Uma instituição do Segmento 1 tem RWA de R$ 50 bilhões. O Adicional Contracíclico está em zero e o Adicional de Importância Sistêmica aplicável a ela é de 1%. Somadas as parcelas, o Adicional de Capital Principal exigido é de",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "R$ 1,25 bilhão.",
+      "B": "R$ 1,75 bilhão.",
+      "C": "R$ 2,25 bilhões.",
+      "D": "R$ 4,0 bilhões.",
+      "E": "R$ 500 milhões."
+    },
+    "gabarito": "B",
+    "comentario": "ACP = conservação (2,5%) + contracíclico (0%) + sistêmico (1%) = 3,5% × 50 bilhões = R$ 1,75 bilhão.",
+    "distratores": {
+      "A": "Considerou só a parcela de conservação.",
+      "C": "Usou o mínimo de Capital Principal.",
+      "D": "Usou o fator de 8% do PR.",
+      "E": "Considerou só a parcela sistêmica."
+    },
+    "verificacao": "assert round(50000*0.035)==1750 and round(50000*0.045)==2250",
+    "base_legal": [
+      "Resolução CMN nº 4.958/2021, art. 8º"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "COS-0053",
+    "materia": "cosif",
+    "topico": "pr-consolidacao/composicao-pr",
+    "prioridade": "B",
+    "formato": "colunas",
+    "dificuldade": 2,
+    "enunciado": "Relacione cada elemento ao tratamento no cálculo do Patrimônio de Referência.\n\n1. Capital Principal\n2. Capital Complementar\n3. Nível II\n4. Ajuste prudencial (dedução)\n\nA relação correta, de cima para baixo, é",
+    "afirmativas": [
+      "( ) Instrumento perpétuo, subordinado, com remuneração paga só com lucros distribuíveis.",
+      "( ) Ativos intangíveis.",
+      "( ) Reservas de lucros.",
+      "( ) Dívida subordinada com prazo mínimo de cinco anos até o vencimento."
+    ],
+    "alternativas": {
+      "A": "2 – 4 – 1 – 3.",
+      "B": "3 – 4 – 1 – 2.",
+      "C": "2 – 1 – 4 – 3.",
+      "D": "2 – 4 – 3 – 1.",
+      "E": "1 – 4 – 2 – 3."
+    },
+    "gabarito": "A",
+    "comentario": "Instrumentos perpétuos subordinados compõem o Capital Complementar (2); intangíveis são deduzidos (4); reservas de lucros integram o Capital Principal (1); dívida subordinada com prazo compõe o Nível II (3).",
+    "distratores": {
+      "B": "Trocou Capital Complementar e Nível II.",
+      "C": "Trocou dedução e Capital Principal.",
+      "D": "Trocou Capital Principal e Nível II.",
+      "E": "Trocou Capital Principal e Capital Complementar."
+    },
+    "base_legal": [
+      "Resolução CMN nº 4.955/2021, arts. 4º, 5º, 15 e 20"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "COS-0054",
+    "materia": "cosif",
+    "topico": "pr-consolidacao/restricoes-acp",
+    "prioridade": "B",
+    "formato": "incorreta",
+    "dificuldade": 2,
+    "enunciado": "A insuficiência no cumprimento do Adicional de Capital Principal acarreta restrições à instituição. Assinale a opção que não corresponde a uma dessas restrições.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "Pagamento de dividendos e de juros sobre o capital próprio.",
+      "B": "Pagamento de remuneração variável a diretores.",
+      "C": "Recompra de ações próprias.",
+      "D": "Concessão de novas operações de crédito.",
+      "E": "Redução do capital social, quando legalmente possível."
+    },
+    "gabarito": "D",
+    "comentario": "As restrições alcançam distribuições ao acionista e remuneração variável, recompra de ações e redução de capital. A norma não proíbe novas operações de crédito.",
+    "distratores": {
+      "A": "É restrição prevista.",
+      "B": "É restrição prevista.",
+      "C": "É restrição prevista.",
+      "E": "É restrição prevista."
+    },
+    "base_legal": [
+      "Resolução CMN nº 4.958/2021, art. 9º"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "COS-0055",
+    "materia": "cosif",
+    "topico": "pr-consolidacao/capital-complementar",
+    "prioridade": "B",
+    "formato": "vf",
+    "dificuldade": 3,
+    "enunciado": "Avalie se as afirmativas a seguir, sobre os requisitos dos instrumentos elegíveis ao Capital Complementar, são verdadeiras (V) ou falsas (F).\n\nAs afirmativas são, respectivamente,",
+    "afirmativas": [
+      "Devem ter caráter de perpetuidade.",
+      "Podem ter opção de recompra exercível pelo emissor a partir do segundo ano, sem autorização prévia.",
+      "Devem prever extinção ou conversão em ações se o Capital Principal ficar abaixo de 5,125% do RWA."
+    ],
+    "alternativas": {
+      "A": "V – V – V.",
+      "B": "F – V – F.",
+      "C": "V – V – F.",
+      "D": "V – F – V.",
+      "E": "F – F – V."
+    },
+    "gabarito": "D",
+    "comentario": "O instrumento é perpétuo e tem mecanismo de absorção de perdas com gatilho de 5,125%. A opção de recompra exige ao menos cinco anos da emissão e autorização do Banco Central.",
+    "distratores": {
+      "A": "Aceitou a recompra livre no segundo ano.",
+      "B": "Negou a perpetuidade e o gatilho e aceitou a recompra.",
+      "C": "Aceitou a recompra e negou o gatilho.",
+      "E": "Negou a perpetuidade."
+    },
+    "base_legal": [
+      "Resolução CMN nº 4.955/2021, arts. 15 e 16"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "COS-0056",
+    "materia": "cosif",
+    "topico": "pr-consolidacao/conglomerado-prudencial",
+    "prioridade": "B",
+    "formato": "correta",
+    "dificuldade": 2,
+    "enunciado": "Sobre a composição do conglomerado prudencial, assinale a afirmativa correta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "Só integram o conglomerado entidades sediadas no País.",
+      "B": "Sociedades seguradoras controladas integram obrigatoriamente o conglomerado.",
+      "C": "Entidades controladas em conjunto integram o conglomerado pela fração detida.",
+      "D": "Entidades em liquidação extrajudicial continuam no conglomerado até o encerramento.",
+      "E": "Fundos de investimento controlados pela instituição líder integram o conglomerado."
+    },
+    "gabarito": "E",
+    "comentario": "Integram o conglomerado as entidades controladas, no País ou no exterior, entre elas instituições financeiras, de pagamento, adquirentes de crédito e fundos. Seguradoras não estão no rol; controladas em conjunto e entidades em liquidação ficam fora.",
+    "distratores": {
+      "A": "Controladas no exterior também integram.",
+      "B": "Seguradoras não constam do rol da norma.",
+      "C": "Controladas em conjunto são excluídas.",
+      "D": "Entidades em liquidação são excluídas."
+    },
+    "base_legal": [
+      "Resolução CMN nº 4.950/2021, art. 2º"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "COS-0057",
+    "materia": "cosif",
+    "topico": "pr-consolidacao/controle-marca",
+    "prioridade": "B",
+    "formato": "caso",
+    "dificuldade": 3,
+    "enunciado": "O Banco Alfa não detém participação societária relevante na Financeira Beta, mas ambas atuam no mercado sob a mesma marca e têm administração comum. Sobre a inclusão de Beta no conglomerado prudencial de Alfa, assinale a afirmativa correta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "Beta pode integrar o conglomerado, pois controle por gestão comum ou mesma marca caracteriza controle.",
+      "B": "Beta não integra o conglomerado, pois controle exige maioria do capital votante.",
+      "C": "Beta integra o conglomerado só se Alfa detiver mais de 20% do seu capital.",
+      "D": "A inclusão de Beta depende de aprovação da assembleia de acionistas de Alfa.",
+      "E": "Beta só integra o conglomerado se for instituição de pagamento."
+    },
+    "gabarito": "A",
+    "comentario": "A norma caracteriza o controle também pela administração ou gerência comum ou pela atuação sob a mesma marca. A controladora deve ser definida por critérios consistentes e informada ao Banco Central.",
+    "distratores": {
+      "B": "O controle não depende só de participação acionária.",
+      "C": "Não há esse percentual na norma.",
+      "D": "A inclusão decorre da norma, e não de deliberação.",
+      "E": "Instituições financeiras também integram."
+    },
+    "base_legal": [
+      "Resolução CMN nº 4.950/2021, art. 2º, § 1º"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "COS-0058",
+    "materia": "cosif",
+    "topico": "pr-consolidacao/data-base",
+    "prioridade": "B",
+    "formato": "lacunas",
+    "dificuldade": 2,
+    "enunciado": "Na consolidação do conglomerado prudencial, admite-se demonstração de controlada com data-base distinta da controladora, desde que seja _____ obter a informação na mesma data, que a diferença seja de, no máximo, _____ meses e que sejam reconhecidos os efeitos de transações _____ entre as datas.\n\nAs lacunas do texto acima são, correta e respectivamente, preenchidas por",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "impraticável, dois, significativas.",
+      "B": "impraticável, três, quaisquer.",
+      "C": "oneroso, dois, quaisquer.",
+      "D": "oneroso, seis, significativas.",
+      "E": "impraticável, seis, quaisquer."
+    },
+    "gabarito": "A",
+    "comentario": "A exceção vale para certas controladas quando é impraticável obter a informação, com defasagem de até dois meses e reconhecimento dos efeitos de transações significativas no intervalo.",
+    "distratores": {
+      "B": "O prazo é de dois meses, e só transações significativas são ajustadas.",
+      "C": "O critério é a impraticabilidade, e não o custo.",
+      "D": "Errou o critério e o prazo.",
+      "E": "Errou o prazo e a extensão do ajuste."
+    },
+    "base_legal": [
+      "Resolução CMN nº 4.950/2021, art. 4º, § 2º"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "COS-0059",
+    "materia": "cosif",
+    "topico": "pr-consolidacao/consolidacao-criterios",
+    "prioridade": "B",
+    "formato": "afirmativas",
+    "dificuldade": 2,
+    "enunciado": "Analise as afirmativas a seguir, sobre a apuração consolidada de capital.\n\nEstá correto o que se afirma em",
+    "afirmativas": [
+      "Os requerimentos mínimos de PR, Nível I e Capital Principal são apurados de forma consolidada para o conglomerado prudencial.",
+      "As demonstrações das controladas não reguladas devem ser ajustadas aos critérios contábeis do Cosif.",
+      "O Banco Central pode determinar a inclusão ou a exclusão de entidades do conglomerado para evitar distorções."
+    ],
+    "alternativas": {
+      "A": "I, apenas.",
+      "B": "I e II, apenas.",
+      "C": "I e III, apenas.",
+      "D": "II e III, apenas.",
+      "E": "I, II e III."
+    },
+    "gabarito": "E",
+    "comentario": "As três afirmativas reproduzem regras da apuração consolidada: requerimentos em base consolidada, uniformização de critérios pelo Cosif e poder do Banco Central de ajustar o perímetro.",
+    "distratores": {
+      "A": "Rejeitou a uniformização e o poder de ajuste.",
+      "B": "Rejeitou o poder de ajuste do perímetro.",
+      "C": "Rejeitou a uniformização de critérios.",
+      "D": "Rejeitou a apuração consolidada."
+    },
+    "base_legal": [
+      "Resolução CMN nº 4.958/2021, art. 2º",
+      "Resolução CMN nº 4.950/2021, arts. 3º e 6º"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "COS-0060",
+    "materia": "cosif",
+    "topico": "controles-auditoria/objetivos-controles",
+    "prioridade": "B",
+    "formato": "colunas",
+    "dificuldade": 1,
+    "enunciado": "Relacione cada objetivo dos sistemas de controles internos à situação correspondente.\n\n1. Desempenho\n2. Informação\n3. Conformidade\n\nA relação correta, de cima para baixo, é",
+    "afirmativas": [
+      "( ) Assegurar que as demonstrações divulgadas ao mercado sejam fidedignas.",
+      "( ) Verificar o cumprimento das normas de prevenção à lavagem de dinheiro.",
+      "( ) Reduzir o custo de processamento de operações sem perda de qualidade.",
+      "( ) Garantir que os relatórios gerenciais apoiem a decisão da diretoria."
+    ],
+    "alternativas": {
+      "A": "2 – 1 – 3 – 2.",
+      "B": "2 – 3 – 1 – 2.",
+      "C": "3 – 2 – 1 – 2.",
+      "D": "2 – 3 – 2 – 1.",
+      "E": "1 – 3 – 1 – 2."
+    },
+    "gabarito": "B",
+    "comentario": "Informação abrange dados financeiros e gerenciais úteis à decisão (2); conformidade, o cumprimento de normas (3); desempenho, a eficiência no uso de recursos (1).",
+    "distratores": {
+      "A": "Trocou conformidade e desempenho.",
+      "C": "Trocou informação e conformidade.",
+      "D": "Trocou desempenho e informação nos dois últimos itens.",
+      "E": "Classificou a informação externa como desempenho."
+    },
+    "base_legal": [
+      "Resolução CMN nº 4.968/2021, art. 3º"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "COS-0061",
+    "materia": "cosif",
+    "topico": "controles-auditoria/relatorio-controles",
+    "prioridade": "B",
+    "formato": "vf",
+    "dificuldade": 2,
+    "enunciado": "Avalie se as afirmativas a seguir, sobre o relatório anual de acompanhamento dos sistemas de controles internos, são verdadeiras (V) ou falsas (F).\n\nAs afirmativas são, respectivamente,",
+    "afirmativas": [
+      "Deve conter recomendações sobre deficiências, com cronograma de saneamento, quando for o caso.",
+      "Deve ser submetido ao conselho de administração e às auditorias interna e externa.",
+      "Deve permanecer à disposição do Banco Central pelo prazo de dez anos."
+    ],
+    "alternativas": {
+      "A": "V – V – V.",
+      "B": "F – V – F.",
+      "C": "V – V – F.",
+      "D": "V – F – V.",
+      "E": "F – F – V."
+    },
+    "gabarito": "C",
+    "comentario": "O relatório anual avalia os controles, traz recomendações com cronograma e é submetido ao conselho (ou à diretoria) e às auditorias. O prazo de guarda é de cinco anos.",
+    "distratores": {
+      "A": "Aceitou o prazo de dez anos.",
+      "B": "Negou o conteúdo do relatório.",
+      "D": "Negou a submissão e aceitou o prazo errado.",
+      "E": "Inverteu as três afirmativas."
+    },
+    "base_legal": [
+      "Resolução CMN nº 4.968/2021, art. 6º"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "COS-0062",
+    "materia": "cosif",
+    "topico": "controles-auditoria/metas-incentivo",
+    "prioridade": "B",
+    "formato": "caso",
+    "dificuldade": 2,
+    "enunciado": "Uma instituição fixou, para gerentes de agência, bônus proporcional ao volume de crédito concedido, sem considerar inadimplência nem limites de risco aprovados pela alta administração. Sob a ótica dos sistemas de controles internos, essa prática",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "é vedada, pois metas não podem incentivar riscos em desacordo com os níveis aprovados.",
+      "B": "é válida, pois a fixação de metas comerciais é competência exclusiva da diretoria.",
+      "C": "é válida, desde que o código de ética seja divulgado aos funcionários.",
+      "D": "só é vedada se o gerente acumular funções de concessão e cobrança.",
+      "E": "é matéria de risco de mercado, alheia aos controles internos."
+    },
+    "gabarito": "A",
+    "comentario": "A cultura de controle inclui a proibição de metas de desempenho que incentivem a tomada de riscos em desacordo com os níveis determinados pela alta administração.",
+    "distratores": {
+      "B": "A competência não afasta a vedação.",
+      "C": "A divulgação do código não supre a vedação.",
+      "D": "A vedação independe da segregação.",
+      "E": "É tema típico de controles internos."
+    },
+    "base_legal": [
+      "Resolução CMN nº 4.968/2021, art. 5º, I, c"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "COS-0063",
+    "materia": "cosif",
+    "topico": "controles-auditoria/segregacao",
+    "prioridade": "B",
+    "formato": "caso",
+    "dificuldade": 1,
+    "enunciado": "Em uma tesouraria, o mesmo operador fecha operações com contrapartes, registra-as no sistema e concilia as posições ao fim do dia. A deficiência de controle mais evidente é a ausência de",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "auditoria externa.",
+      "B": "plano de continuidade de negócios.",
+      "C": "código de ética.",
+      "D": "testes de segurança da informação.",
+      "E": "segregação de funções."
+    },
+    "gabarito": "E",
+    "comentario": "Execução, registro e conciliação pela mesma pessoa permitem ocultar erros e fraudes; a segregação de funções evita esse conflito.",
+    "distratores": {
+      "A": "A auditoria externa não substitui o controle interno.",
+      "B": "Continuidade trata de interrupções de serviço.",
+      "C": "O código não resolve o acúmulo de funções.",
+      "D": "O problema não é de segurança de sistemas."
+    },
+    "base_legal": [
+      "Resolução CMN nº 4.968/2021, art. 5º, III, g"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "COS-0064",
+    "materia": "cosif",
+    "topico": "controles-auditoria/preventivo-detectivo",
+    "prioridade": "B",
+    "formato": "colunas",
+    "dificuldade": 2,
+    "enunciado": "Relacione cada controle à sua natureza.\n\n1. Preventivo\n2. Detectivo\n3. Corretivo\n\nA relação correta, de cima para baixo, é",
+    "afirmativas": [
+      "( ) Dupla assinatura para liberação de pagamentos acima de um limite.",
+      "( ) Conciliação diária entre o sistema de custódia e a contabilidade.",
+      "( ) Plano de recuperação de dados após falha de sistema.",
+      "( ) Bloqueio de acesso a sistemas por usuários sem perfil autorizado."
+    ],
+    "alternativas": {
+      "A": "1 – 2 – 1 – 3.",
+      "B": "2 – 1 – 3 – 1.",
+      "C": "1 – 3 – 2 – 1.",
+      "D": "1 – 2 – 3 – 1.",
+      "E": "3 – 2 – 1 – 1."
+    },
+    "gabarito": "D",
+    "comentario": "Dupla assinatura e bloqueio de acesso impedem o evento (1); a conciliação identifica divergências já ocorridas (2); a recuperação restaura a situação (3).",
+    "distratores": {
+      "A": "Trocou recuperação e bloqueio.",
+      "B": "Trocou preventivo e detectivo.",
+      "C": "Trocou detectivo e corretivo.",
+      "E": "Classificou a dupla assinatura como corretiva."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": false
+  },
+  {
+    "id": "COS-0065",
+    "materia": "cosif",
+    "topico": "controles-auditoria/responsabilidades",
+    "prioridade": "B",
+    "formato": "incorreta",
+    "dificuldade": 2,
+    "enunciado": "Sobre as responsabilidades da administração quanto aos sistemas de controles internos, assinale a afirmativa incorreta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "O conselho de administração deve garantir que as falhas identificadas sejam corrigidas tempestivamente.",
+      "B": "A diretoria implementa as diretrizes aprovadas pelo conselho de administração.",
+      "C": "A instituição deve designar diretor responsável perante o Banco Central.",
+      "D": "O diretor responsável não pode exercer nenhuma outra função na instituição.",
+      "E": "Sem conselho de administração, suas responsabilidades cabem à diretoria."
+    },
+    "gabarito": "D",
+    "comentario": "O diretor responsável pode desempenhar outras funções, desde que não haja conflito de interesses. As demais afirmativas reproduzem a norma.",
+    "distratores": {
+      "A": "É verdadeira.",
+      "B": "É verdadeira.",
+      "C": "É verdadeira.",
+      "E": "É verdadeira."
+    },
+    "base_legal": [
+      "Resolução CMN nº 4.968/2021, arts. 8º a 10"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "COS-0066",
+    "materia": "cosif",
+    "topico": "controles-auditoria/rodizio-auditor",
+    "prioridade": "B",
+    "formato": "lacunas",
+    "dificuldade": 2,
+    "enunciado": "O responsável técnico e os integrantes com função de gerência da equipe de auditoria independente devem ser substituídos após relatórios relativos a _____ exercícios sociais completos e consecutivos, e só podem retornar após o intervalo mínimo de _____ exercícios. O mandato dos integrantes do comitê de auditoria é de até _____ anos.\n\nAs lacunas do texto acima são, correta e respectivamente, preenchidas por",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "cinco, três, cinco.",
+      "B": "quatro, dois, cinco.",
+      "C": "quatro, três, três.",
+      "D": "três, dois, cinco.",
+      "E": "quatro, três, dez."
+    },
+    "gabarito": "A",
+    "comentario": "O rodízio ocorre após cinco exercícios completos, com interstício de três exercícios. O mandato no comitê de auditoria é de até cinco anos.",
+    "distratores": {
+      "B": "Errou o rodízio e o interstício.",
+      "C": "Errou o rodízio e o mandato.",
+      "D": "Errou o rodízio e o interstício.",
+      "E": "Errou o rodízio e confundiu o mandato com o limite de permanência."
+    },
+    "base_legal": [
+      "Resolução CMN nº 4.910/2021, arts. 6º, 7º e 10"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "COS-0067",
+    "materia": "cosif",
+    "topico": "controles-auditoria/comite-auditoria",
+    "prioridade": "B",
+    "formato": "afirmativas",
+    "dificuldade": 3,
+    "enunciado": "Analise as afirmativas a seguir, sobre o comitê de auditoria das instituições autorizadas pelo Banco Central.\n\nEstá correto o que se afirma em",
+    "afirmativas": [
+      "É obrigatório para instituições registradas como companhia aberta.",
+      "Deve ter, no mínimo, três integrantes.",
+      "Deve comunicar ao Banco Central, em até três dias úteis, fraudes de qualquer valor perpetradas pela administração."
+    ],
+    "alternativas": {
+      "A": "I, apenas.",
+      "B": "II, apenas.",
+      "C": "I e II, apenas.",
+      "D": "II e III, apenas.",
+      "E": "I, II e III."
+    },
+    "gabarito": "E",
+    "comentario": "O comitê é exigido de companhias abertas e de líderes de conglomerados S1 a S3, tem no mínimo três integrantes e comunica ao Banco Central, em três dias úteis, fraudes da administração de qualquer valor.",
+    "distratores": {
+      "A": "Rejeitou a composição mínima e o dever de comunicação.",
+      "B": "Rejeitou a obrigatoriedade e o dever de comunicação.",
+      "C": "Rejeitou o dever de comunicação.",
+      "D": "Rejeitou a obrigatoriedade para companhias abertas."
+    },
+    "base_legal": [
+      "Resolução CMN nº 4.910/2021, arts. 8º, 9º e 13"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "COS-0068",
+    "materia": "cosif",
+    "topico": "controles-auditoria/opiniao-modificada",
+    "prioridade": "B",
+    "formato": "caso",
+    "dificuldade": 2,
+    "enunciado": "O auditor concluiu que a provisão para perdas esperadas de uma carteira relevante está subavaliada. A distorção é relevante, mas restrita a essa conta, sem efeito generalizado sobre as demonstrações. A opinião adequada é",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "com ressalva.",
+      "B": "adversa.",
+      "C": "abstenção de opinião.",
+      "D": "sem modificação, com parágrafo de ênfase.",
+      "E": "sem modificação, com principais assuntos de auditoria."
+    },
+    "gabarito": "A",
+    "comentario": "Distorção relevante e não generalizada leva à opinião com ressalva. Se fosse generalizada, a opinião seria adversa; a abstenção decorre de falta de evidência.",
+    "distratores": {
+      "B": "A adversa exige efeito generalizado.",
+      "C": "A abstenção decorre de impossibilidade de obter evidência.",
+      "D": "Ênfase não trata distorção não corrigida.",
+      "E": "PAA não substitui a modificação da opinião."
+    },
+    "base_legal": [
+      "NBC TA 705"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": false
+  },
+  {
+    "id": "COS-0069",
+    "materia": "cosif",
+    "topico": "controles-auditoria/paa",
+    "prioridade": "B",
+    "formato": "correta",
+    "dificuldade": 2,
+    "enunciado": "Sobre os principais assuntos de auditoria (PAA) no relatório do auditor independente, assinale a afirmativa correta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "Representam opiniões separadas do auditor sobre cada conta ou transação neles descrita.",
+      "B": "Substituem a opinião com ressalva quando a distorção relevante é descrita em seção própria do relatório.",
+      "C": "São os assuntos de maior importância na auditoria, escolhidos entre os comunicados aos responsáveis pela governança.",
+      "D": "Devem incluir todos os assuntos discutidos com a administração ao longo do trabalho de auditoria.",
+      "E": "Só podem ser comunicados quando houver opinião adversa ou abstenção de opinião sobre as demonstrações."
+    },
+    "gabarito": "C",
+    "comentario": "Os PAA são selecionados, segundo o julgamento do auditor, entre os assuntos comunicados à governança. Não substituem a modificação da opinião nem constituem opiniões separadas.",
+    "distratores": {
+      "A": "Não há opinião separada por assunto.",
+      "B": "PAA não substituem opinião modificada.",
+      "D": "A seleção é de maior importância, não de todos.",
+      "E": "São comunicados também com opinião sem modificação."
+    },
+    "base_legal": [
+      "NBC TA 701"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": false
+  },
+  {
+    "id": "COS-0070",
+    "materia": "cosif",
+    "topico": "controles-auditoria/materialidade",
+    "prioridade": "B",
+    "formato": "calculo",
+    "dificuldade": 1,
+    "enunciado": "O auditor de uma instituição fixou a materialidade global em 5% do lucro antes do imposto de renda, de R$ 40 milhões, e a materialidade para execução em 75% da materialidade global. A materialidade para execução é de",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "R$ 0,5 milhão.",
+      "B": "R$ 1,5 milhão.",
+      "C": "R$ 2,0 milhões.",
+      "D": "R$ 3,0 milhões.",
+      "E": "R$ 30,0 milhões."
+    },
+    "gabarito": "B",
+    "comentario": "Materialidade global: 5% × 40 = R$ 2 milhões. Para execução: 75% × 2 = R$ 1,5 milhão.",
+    "distratores": {
+      "A": "Aplicou 25% à materialidade global.",
+      "C": "Informou a materialidade global.",
+      "D": "Aplicou 7,5% ao lucro.",
+      "E": "Aplicou 75% ao lucro."
+    },
+    "verificacao": "assert 40*0.05*0.75==1.5",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "COS-0071",
+    "materia": "cosif",
+    "topico": "estrutura-cosif/resultado-intermediacao",
+    "prioridade": "B",
+    "formato": "calculo",
+    "dificuldade": 1,
+    "enunciado": "No semestre, um banco registrou receitas de operações de crédito de R$ 700 milhões, receitas com títulos de R$ 200 milhões, despesas de captação de R$ 500 milhões e despesa de provisão para perdas esperadas de crédito de R$ 100 milhões. O resultado bruto da intermediação financeira foi de",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "R$ 1,5 bilhão.",
+      "B": "R$ 200 milhões.",
+      "C": "R$ 300 milhões.",
+      "D": "R$ 400 milhões.",
+      "E": "R$ 800 milhões."
+    },
+    "gabarito": "C",
+    "comentario": "Receitas da intermediação (900) menos despesas da intermediação, que incluem captação (500) e provisão para perdas de crédito (100): R$ 300 milhões.",
+    "distratores": {
+      "A": "Somou receitas e despesas.",
+      "B": "Deduziu a provisão duas vezes.",
+      "D": "Não deduziu a provisão.",
+      "E": "Deduziu só a provisão."
+    },
+    "verificacao": "assert 700+200-500-100==300",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": false
+  },
+  {
+    "id": "COS-0072",
+    "materia": "cosif",
+    "topico": "estrutura-cosif/resultado-abrangente",
+    "prioridade": "B",
+    "formato": "calculo",
+    "dificuldade": 2,
+    "enunciado": "No exercício, uma instituição apurou lucro líquido de R$ 120 milhões, ganho não realizado líquido de tributos de R$ 30 milhões em títulos de dívida avaliados ao valor justo em outros resultados abrangentes e perda líquida de R$ 10 milhões em hedge de fluxo de caixa reconhecida no patrimônio. O resultado abrangente total foi de",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "R$ 100 milhões.",
+      "B": "R$ 120 milhões.",
+      "C": "R$ 140 milhões.",
+      "D": "R$ 150 milhões.",
+      "E": "R$ 160 milhões."
+    },
+    "gabarito": "C",
+    "comentario": "Resultado abrangente = lucro líquido + outros resultados abrangentes = 120 + 30 − 10 = R$ 140 milhões.",
+    "distratores": {
+      "A": "Inverteu os sinais dos outros resultados abrangentes.",
+      "B": "Informou só o lucro líquido.",
+      "D": "Ignorou a perda do hedge.",
+      "E": "Somou a perda como se fosse ganho."
+    },
+    "verificacao": "assert 120+30-10==140",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": false
+  },
+  {
+    "id": "COS-0073",
+    "materia": "cosif",
+    "topico": "estrutura-cosif/indice-eficiencia",
+    "prioridade": "B",
+    "formato": "calculo",
+    "dificuldade": 2,
+    "enunciado": "Um banco teve despesas de pessoal e administrativas de R$ 600 milhões, margem financeira de R$ 1,0 bilhão e receitas de prestação de serviços e tarifas de R$ 500 milhões. O índice de eficiência, definido como despesas operacionais divididas pela soma da margem financeira com as receitas de serviços, é de",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "28,6%.",
+      "B": "40,0%.",
+      "C": "60,0%.",
+      "D": "120,0%.",
+      "E": "250,0%."
+    },
+    "gabarito": "B",
+    "comentario": "Índice = 600 ÷ (1.000 + 500) = 40%. Quanto menor, mais eficiente o banco.",
+    "distratores": {
+      "A": "Somou as despesas ao denominador.",
+      "C": "Usou só a margem financeira no denominador.",
+      "D": "Usou só as receitas de serviços no denominador.",
+      "E": "Inverteu a razão."
+    },
+    "verificacao": "assert round(600/1500*100,1)==40 and round(600/2100*100,1)==28.6",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": false
+  },
+  {
+    "id": "COS-0074",
+    "materia": "cosif",
+    "topico": "estrutura-cosif/rentabilidade",
+    "prioridade": "B",
+    "formato": "calculo",
+    "dificuldade": 2,
+    "enunciado": "Uma instituição teve lucro líquido semestral de R$ 60 milhões e patrimônio líquido médio de R$ 800 milhões no semestre. Supondo a mesma rentabilidade no semestre seguinte, o retorno anual sobre o patrimônio líquido, em regime composto, é de aproximadamente",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "3,8%.",
+      "B": "7,5%.",
+      "C": "15,0%.",
+      "D": "15,6%.",
+      "E": "30,0%."
+    },
+    "gabarito": "D",
+    "comentario": "Retorno semestral: 60 ÷ 800 = 7,5%. Anual composto: 1,075² − 1 ≈ 15,6%.",
+    "distratores": {
+      "A": "Dividiu o retorno semestral por 2.",
+      "B": "Informou o retorno semestral.",
+      "C": "Anualizou em regime simples.",
+      "E": "Multiplicou o retorno semestral por 4."
+    },
+    "verificacao": "assert round((1.075**2-1)*100,1)==15.6",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": false
+  },
+  {
+    "id": "COS-0075",
+    "materia": "cosif",
+    "topico": "estrutura-cosif/finalidade",
+    "prioridade": "B",
+    "formato": "correta",
+    "dificuldade": 1,
+    "enunciado": "Sobre a finalidade do Padrão Contábil das Instituições Reguladas pelo Banco Central do Brasil (Cosif), assinale a afirmativa correta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "Destina-se exclusivamente à apuração de tributos.",
+      "B": "Substitui a lei societária na elaboração de todas as demonstrações das instituições.",
+      "C": "Aplica-se apenas às instituições financeiras de capital aberto.",
+      "D": "Permite que cada instituição escolha seu próprio elenco de contas.",
+      "E": "Uniformiza os registros contábeis, permitindo comparabilidade e supervisão das instituições."
+    },
+    "gabarito": "E",
+    "comentario": "O Cosif unifica critérios e procedimentos contábeis e o elenco de contas, dando comparabilidade às demonstrações e base à supervisão.",
+    "distratores": {
+      "A": "A finalidade não é tributária.",
+      "B": "O Cosif convive com a lei societária.",
+      "C": "Alcança as instituições reguladas, abertas ou não.",
+      "D": "O elenco de contas é padronizado."
+    },
+    "base_legal": [
+      "Resolução CMN nº 4.950/2021, art. 4º, § 1º"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": false
+  },
+  {
+    "id": "COS-0076",
+    "materia": "cosif",
+    "topico": "estrutura-cosif/demonstracoes",
+    "prioridade": "B",
+    "formato": "incorreta",
+    "dificuldade": 1,
+    "enunciado": "Sobre as demonstrações financeiras das instituições obrigadas ao Cosif, assinale a afirmativa incorreta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "Incluem balanço patrimonial e demonstração do resultado.",
+      "B": "Incluem demonstração do resultado abrangente e dos fluxos de caixa.",
+      "C": "Incluem demonstração das mutações do patrimônio líquido.",
+      "D": "As semestrais referem-se a semestres findos em 31 de março e 30 de setembro.",
+      "E": "Devem ser acompanhadas de notas explicativas."
+    },
+    "gabarito": "D",
+    "comentario": "As demonstrações semestrais referem-se aos semestres findos em 30 de junho e 31 de dezembro. As demais afirmativas listam o conjunto obrigatório.",
+    "distratores": {
+      "A": "É verdadeira.",
+      "B": "É verdadeira.",
+      "C": "É verdadeira.",
+      "E": "É verdadeira."
+    },
+    "base_legal": [
+      "Resolução BCB nº 2/2020, art. 2º"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": false
+  },
+  {
+    "id": "COS-0077",
+    "materia": "cosif",
+    "topico": "estrutura-cosif/compensacao",
+    "prioridade": "B",
+    "formato": "vf",
+    "dificuldade": 2,
+    "enunciado": "Avalie se as afirmativas a seguir, sobre as contas de compensação no Cosif, são verdadeiras (V) ou falsas (F).\n\nAs afirmativas são, respectivamente,",
+    "afirmativas": [
+      "Registram atos que podem vir a afetar o patrimônio, como garantias prestadas.",
+      "Integram o total do ativo para fins de cálculo da alavancagem contábil.",
+      "Seus saldos são apresentados em grupos de contas devedoras e credoras que se equivalem."
+    ],
+    "alternativas": {
+      "A": "V – V – V.",
+      "B": "F – V – F.",
+      "C": "V – V – F.",
+      "D": "V – F – V.",
+      "E": "F – F – V."
+    },
+    "gabarito": "D",
+    "comentario": "As contas de compensação registram atos administrativos e responsabilidades que podem afetar o patrimônio, em grupos devedor e credor de igual saldo, fora do ativo e do passivo.",
+    "distratores": {
+      "A": "Incluiu as compensações no ativo.",
+      "B": "Negou a natureza das compensações.",
+      "C": "Incluiu as compensações no ativo e negou a equivalência.",
+      "E": "Negou a natureza das compensações."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": false
+  },
+  {
+    "id": "COS-0078",
+    "materia": "cosif",
+    "topico": "estrutura-cosif/competencia",
+    "prioridade": "B",
+    "formato": "caso",
+    "dificuldade": 1,
+    "enunciado": "Um banco concedeu empréstimo com pagamento único de principal e juros ao fim de doze meses. Na contabilização, as receitas de juros devem ser",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "apropriadas metade na concessão e metade no vencimento.",
+      "B": "reconhecidas integralmente no recebimento, ao fim do contrato.",
+      "C": "reconhecidas integralmente na concessão do empréstimo.",
+      "D": "registradas apenas em contas de compensação até o vencimento.",
+      "E": "apropriadas mensalmente, pro rata temporis, pelo regime de competência."
+    },
+    "gabarito": "E",
+    "comentario": "Pelo regime de competência, os juros são apropriados ao resultado conforme o tempo decorrido, independentemente do recebimento.",
+    "distratores": {
+      "A": "Não há critério de apropriação pela metade.",
+      "B": "Descreveu o regime de caixa.",
+      "C": "Antecipou receitas não auferidas.",
+      "D": "Juros auferidos afetam o resultado."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": false
+  },
+  {
+    "id": "COS-0079",
+    "materia": "cosif",
+    "topico": "estrutura-cosif/fluxo-caixa",
+    "prioridade": "B",
+    "formato": "colunas",
+    "dificuldade": 2,
+    "enunciado": "Relacione cada evento de um banco à atividade em que é classificado na demonstração dos fluxos de caixa.\n\n1. Operacional\n2. Investimento\n3. Financiamento\n\nA relação correta, de cima para baixo, é",
+    "afirmativas": [
+      "( ) Pagamento de dividendos aos acionistas.",
+      "( ) Captação de depósitos a prazo de clientes.",
+      "( ) Aquisição de imobilizado para agências.",
+      "( ) Concessão de empréstimos a clientes."
+    ],
+    "alternativas": {
+      "A": "3 – 1 – 2 – 2.",
+      "B": "1 – 3 – 2 – 1.",
+      "C": "3 – 1 – 1 – 2.",
+      "D": "3 – 1 – 2 – 1.",
+      "E": "2 – 1 – 3 – 1."
+    },
+    "gabarito": "D",
+    "comentario": "Em banco, captação e concessão de crédito são atividades operacionais (1); imobilizado é investimento (2); dividendos, financiamento (3).",
+    "distratores": {
+      "A": "Tratou a concessão de crédito como investimento.",
+      "B": "Trocou dividendos e captação.",
+      "C": "Trocou imobilizado e crédito.",
+      "E": "Classificou dividendos como investimento."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": false
+  },
+  {
+    "id": "COS-0080",
+    "materia": "cosif",
+    "topico": "estrutura-cosif/notas-explicativas",
+    "prioridade": "B",
+    "formato": "afirmativas",
+    "dificuldade": 2,
+    "enunciado": "Analise as afirmativas a seguir, sobre as notas explicativas das demonstrações das instituições reguladas.\n\nEstá correto o que se afirma em",
+    "afirmativas": [
+      "Integram as demonstrações financeiras.",
+      "Devem divulgar as políticas contábeis relevantes adotadas.",
+      "Podem corrigir erros de registro feitos nas demonstrações, dispensando o ajuste dos saldos."
+    ],
+    "alternativas": {
+      "A": "I, apenas.",
+      "B": "II, apenas.",
+      "C": "I e II, apenas.",
+      "D": "II e III, apenas.",
+      "E": "I, II e III."
+    },
+    "gabarito": "C",
+    "comentario": "As notas integram as demonstrações e descrevem políticas e informações complementares. A divulgação não corrige erro: o saldo deve ser ajustado.",
+    "distratores": {
+      "A": "Rejeitou a divulgação de políticas.",
+      "B": "Rejeitou que as notas integram as demonstrações.",
+      "D": "Aceitou III, que é falsa.",
+      "E": "Aceitou III, que é falsa."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": false
+  },
+  {
+    "id": "COS-0081",
+    "materia": "cosif",
+    "topico": "estrutura-cosif/periodicidade",
+    "prioridade": "B",
+    "formato": "lacunas",
+    "dificuldade": 1,
+    "enunciado": "Pelo Cosif, as instituições elaboram balancetes _____ e balanços _____, estes nas datas-base de 30 de junho e 31 de dezembro. Os lançamentos devem observar o regime de _____.\n\nAs lacunas do texto acima são, correta e respectivamente, preenchidas por",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "mensais, semestrais, competência.",
+      "B": "mensais, anuais, caixa.",
+      "C": "trimestrais, semestrais, competência.",
+      "D": "mensais, semestrais, caixa.",
+      "E": "trimestrais, anuais, caixa."
+    },
+    "gabarito": "A",
+    "comentario": "Balancetes são mensais; balanços, semestrais; a escrituração segue o regime de competência.",
+    "distratores": {
+      "B": "Os balanços são semestrais, e o regime é de competência.",
+      "C": "Os balancetes são mensais.",
+      "D": "O regime é de competência.",
+      "E": "Errou as três lacunas."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": false
+  },
+  {
+    "id": "COS-0082",
+    "materia": "cosif",
+    "topico": "estrutura-cosif/estrutura-resultado",
+    "prioridade": "B",
+    "formato": "correta",
+    "dificuldade": 2,
+    "enunciado": "Sobre a estrutura da demonstração do resultado de uma instituição financeira, assinale a afirmativa correta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "A provisão para perdas de crédito é registrada fora do resultado.",
+      "B": "As despesas de captação integram as despesas da intermediação financeira.",
+      "C": "As receitas de tarifas integram as receitas da intermediação financeira.",
+      "D": "As despesas de pessoal integram as despesas da intermediação financeira.",
+      "E": "O imposto de renda é deduzido antes do resultado da intermediação financeira."
+    },
+    "gabarito": "B",
+    "comentario": "Despesas de captação e provisão para perdas de crédito compõem as despesas da intermediação. Tarifas e despesas de pessoal ficam em outras receitas e despesas operacionais; o imposto vem depois.",
+    "distratores": {
+      "A": "A provisão afeta o resultado.",
+      "C": "Tarifas são receitas de prestação de serviços.",
+      "D": "Pessoal é despesa operacional, fora da intermediação.",
+      "E": "O imposto incide sobre o resultado antes dos tributos."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": false
+  },
+  {
+    "id": "COS-0083",
+    "materia": "cosif",
+    "topico": "estrutura-cosif/reclassificacao-ora",
+    "prioridade": "B",
+    "formato": "caso",
+    "dificuldade": 3,
+    "enunciado": "Um banco tinha títulos de dívida avaliados ao valor justo em outros resultados abrangentes, com ganho acumulado de R$ 40 milhões no patrimônio líquido. Os títulos foram vendidos pelo valor justo. Na venda, o ganho acumulado em outros resultados abrangentes deve ser",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "registrado em contas de compensação.",
+      "B": "mantido no patrimônio líquido indefinidamente.",
+      "C": "transferido diretamente para lucros acumulados, sem passar pelo resultado.",
+      "D": "estornado contra o valor do ativo vendido.",
+      "E": "transferido para o resultado do período."
+    },
+    "gabarito": "E",
+    "comentario": "Para instrumentos de dívida avaliados em outros resultados abrangentes, o ganho acumulado é reclassificado para o resultado na baixa. A transferência direta a lucros acumulados é própria de instrumentos patrimoniais designados.",
+    "distratores": {
+      "A": "Compensação não registra resultados.",
+      "B": "O saldo de ORA de dívida não permanece após a baixa.",
+      "C": "Esse tratamento é de instrumentos patrimoniais designados.",
+      "D": "O ativo já foi baixado pela venda."
+    },
+    "base_legal": [
+      "Resolução CMN nº 4.966/2021"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": false
+  },
+  {
+    "id": "COS-0084",
+    "materia": "cosif",
+    "topico": "estrutura-cosif/compensacao-saldos",
+    "prioridade": "B",
+    "formato": "incorreta",
+    "dificuldade": 2,
+    "enunciado": "Sobre os critérios gerais de escrituração no Cosif, assinale a afirmativa incorreta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "A escrituração deve observar o regime de competência na apropriação de receitas e despesas.",
+      "B": "As receitas e despesas podem ser compensadas entre si para simplificar a apresentação.",
+      "C": "As instituições devem usar o elenco de contas padronizado, observadas as funções de cada conta.",
+      "D": "Os registros devem ser apoiados em documentação hábil que comprove as operações realizadas.",
+      "E": "Os critérios contábeis devem ser aplicados de forma uniforme entre os períodos."
+    },
+    "gabarito": "B",
+    "comentario": "A compensação de receitas com despesas, ou de ativos com passivos, é vedada como regra geral, para não ocultar a natureza das operações.",
+    "distratores": {
+      "A": "É verdadeira.",
+      "C": "É verdadeira.",
+      "D": "É verdadeira.",
+      "E": "É verdadeira."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": false
+  },
+  {
+    "id": "COS-0085",
+    "materia": "cosif",
+    "topico": "controles-auditoria/abstencao",
+    "prioridade": "B",
+    "formato": "caso",
+    "dificuldade": 2,
+    "enunciado": "Os registros de uma instituição foram destruídos em incidente, e o auditor não conseguiu obter evidência suficiente sobre diversas contas relevantes, com possíveis efeitos generalizados nas demonstrações. A opinião adequada é",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "abstenção de opinião.",
+      "B": "com ressalva.",
+      "C": "adversa.",
+      "D": "sem modificação, com parágrafo de ênfase.",
+      "E": "sem modificação, com outros assuntos."
+    },
+    "gabarito": "A",
+    "comentario": "Quando não há evidência suficiente e os possíveis efeitos são relevantes e generalizados, o auditor se abstém de opinar.",
+    "distratores": {
+      "B": "A ressalva cabe quando os efeitos não são generalizados.",
+      "C": "A adversa exige distorção constatada.",
+      "D": "Ênfase não supre falta de evidência.",
+      "E": "Outros assuntos não tratam limitação de escopo."
+    },
+    "base_legal": [
+      "NBC TA 705"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": false
+  },
+  {
+    "id": "COS-0086",
+    "materia": "cosif",
+    "topico": "controles-auditoria/auditoria-interna",
+    "prioridade": "B",
+    "formato": "correta",
+    "dificuldade": 2,
+    "enunciado": "Sobre a atividade de auditoria interna em instituições financeiras, assinale a afirmativa correta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "Pode ser exercida pela mesma equipe que executa os controles avaliados.",
+      "B": "Deve ser subordinada à diretoria comercial, para conhecer as operações.",
+      "C": "Substitui a auditoria independente das demonstrações financeiras.",
+      "D": "Deve ser independente das áreas auditadas e reportar-se ao conselho de administração.",
+      "E": "Restringe-se à revisão das demonstrações contábeis."
+    },
+    "gabarito": "D",
+    "comentario": "A auditoria interna avalia de forma independente os controles, a gestão de riscos e a governança, com reporte ao conselho. Não substitui a auditoria externa nem avalia seus próprios controles.",
+    "distratores": {
+      "A": "Haveria autoavaliação.",
+      "B": "Subordinação à área de negócios compromete a independência.",
+      "C": "As funções são distintas.",
+      "E": "O escopo abrange controles e riscos."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": false
+  },
+  {
+    "id": "COS-0087",
+    "materia": "cosif",
+    "topico": "tvm-derivativos-cambio/swap",
+    "prioridade": "B",
+    "formato": "calculo",
+    "dificuldade": 2,
+    "enunciado": "Um banco tem swap com valor de referência de R$ 10 milhões, em que recebe taxa prefixada e paga DI. No período, a parte prefixada acumulou 1,2% e o DI acumulou 1,5%. Na liquidação por diferença, o resultado do banco foi",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "ganho de R$ 30.000,00.",
+      "B": "perda de R$ 30.000,00.",
+      "C": "perda de R$ 120.000,00.",
+      "D": "perda de R$ 150.000,00.",
+      "E": "ganho de R$ 270.000,00."
+    },
+    "gabarito": "B",
+    "comentario": "Recebe 10 milhões × 1,2% = 120 mil e paga 10 milhões × 1,5% = 150 mil. Perda líquida de R$ 30 mil.",
+    "distratores": {
+      "A": "Inverteu as pontas do swap.",
+      "C": "Considerou só a ponta recebida, como perda.",
+      "D": "Considerou só a ponta paga.",
+      "E": "Somou as pontas."
+    },
+    "verificacao": "assert round(10e6*(0.012-0.015))==-30000",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": false
+  },
+  {
+    "id": "COS-0088",
+    "materia": "cosif",
+    "topico": "tvm-derivativos-cambio/termo-moeda",
+    "prioridade": "B",
+    "formato": "calculo",
+    "dificuldade": 1,
+    "enunciado": "Um banco comprou a termo US$ 1 milhão à taxa de R$ 5,00, com liquidação financeira pela diferença. No vencimento, a taxa de referência foi de R$ 5,20. O resultado do banco na liquidação foi",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "ganho de R$ 40.000,00.",
+      "B": "ganho de R$ 200.000,00.",
+      "C": "perda de R$ 200.000,00.",
+      "D": "ganho de R$ 1.000.000,00.",
+      "E": "ganho de R$ 5.200.000,00."
+    },
+    "gabarito": "B",
+    "comentario": "Comprado a 5,00 e liquidado a 5,20: ganho de 0,20 × 1 milhão = R$ 200 mil.",
+    "distratores": {
+      "A": "Aplicou a variação percentual ao valor em dólares sem converter.",
+      "C": "Inverteu a posição.",
+      "D": "Confundiu o ganho com o valor de referência.",
+      "E": "Informou o valor da posição em reais."
+    },
+    "verificacao": "assert round((5.20-5.00)*1e6)==200000",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": false
+  },
+  {
+    "id": "COS-0089",
+    "materia": "cosif",
+    "topico": "tvm-derivativos-cambio/variacao-cambial",
+    "prioridade": "B",
+    "formato": "calculo",
+    "dificuldade": 1,
+    "enunciado": "Um banco captou US$ 100 mil quando a taxa era de R$ 5,00. Na data do balanço, a taxa é de R$ 5,30. Desconsiderando juros, a variação cambial reconhecida no resultado é",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "receita de R$ 30.000,00.",
+      "B": "despesa de R$ 6.000,00.",
+      "C": "despesa de R$ 30.000,00.",
+      "D": "despesa de R$ 500.000,00.",
+      "E": "despesa de R$ 530.000,00."
+    },
+    "gabarito": "C",
+    "comentario": "O passivo em moeda estrangeira passa de R$ 500 mil para R$ 530 mil: despesa de variação cambial de R$ 30 mil.",
+    "distratores": {
+      "A": "Tratou o passivo como ativo.",
+      "B": "Aplicou a variação percentual ao valor em dólares.",
+      "D": "Informou o saldo inicial.",
+      "E": "Informou o saldo atualizado."
+    },
+    "verificacao": "assert round(100e3*(5.30-5.00))==30000",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": false
+  },
+  {
+    "id": "COS-0090",
+    "materia": "cosif",
+    "topico": "tvm-derivativos-cambio/compromissada",
+    "prioridade": "B",
+    "formato": "calculo",
+    "dificuldade": 3,
+    "enunciado": "Um banco vendeu títulos por R$ 1.000.000,00 com compromisso de recompra em 30 dias úteis por R$ 1.010.000,00. Com apropriação exponencial da despesa e usando √1,01 ≈ 1,004988, o saldo da obrigação após 15 dias úteis é de",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "R$ 1.000.000,00.",
+      "B": "R$ 1.004.988,00.",
+      "C": "R$ 1.005.000,00.",
+      "D": "R$ 1.010.000,00.",
+      "E": "R$ 1.020.100,00."
+    },
+    "gabarito": "B",
+    "comentario": "O banco reconhece a captação no passivo e apropria a despesa pela taxa efetiva: 1.000.000 × 1,01^(15/30) ≈ R$ 1.004.988,00.",
+    "distratores": {
+      "A": "Não apropriou a despesa.",
+      "C": "Apropriou de forma linear.",
+      "D": "Apropriou toda a despesa antecipadamente.",
+      "E": "Elevou o fator ao quadrado."
+    },
+    "verificacao": "assert round(1e6*1.01**0.5)==1004988",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": false
+  },
+  {
+    "id": "COS-0091",
+    "materia": "cosif",
+    "topico": "tvm-derivativos-cambio/venda-vjora",
+    "prioridade": "B",
+    "formato": "calculo",
+    "dificuldade": 3,
+    "enunciado": "Um título de dívida sem cupom no período, adquirido por R$ 1.000 mil e avaliado ao valor justo em outros resultados abrangentes, estava registrado por R$ 1.040 mil no fim do exercício. No exercício seguinte, foi vendido por R$ 1.050 mil. Desconsiderando juros e tributos, o ganho reconhecido no resultado na venda é de",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "R$ 10 mil.",
+      "B": "R$ 40 mil.",
+      "C": "R$ 50 mil.",
+      "D": "R$ 90 mil.",
+      "E": "R$ 1.050 mil."
+    },
+    "gabarito": "C",
+    "comentario": "Reconhecem-se R$ 10 mil de ganho novo e R$ 40 mil reclassificados de outros resultados abrangentes: R$ 50 mil no resultado.",
+    "distratores": {
+      "A": "Não reclassificou o ganho acumulado.",
+      "B": "Considerou só a reclassificação.",
+      "D": "Contou duas vezes o ganho acumulado.",
+      "E": "Informou o preço de venda."
+    },
+    "verificacao": "assert (1050-1040)+40==50",
+    "base_legal": [
+      "Resolução CMN nº 4.966/2021"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": false
+  },
+  {
+    "id": "COS-0092",
+    "materia": "cosif",
+    "topico": "tvm-derivativos-cambio/derivativos-classificacao",
+    "prioridade": "B",
+    "formato": "correta",
+    "dificuldade": 2,
+    "enunciado": "Sobre a mensuração de instrumentos financeiros derivativos pelas instituições reguladas, assinale a afirmativa correta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "São avaliados ao valor justo, com variação no resultado, salvo quando designados em hedge contábil.",
+      "B": "São avaliados ao custo amortizado, com apropriação dos rendimentos pela taxa de juros efetiva.",
+      "C": "São registrados apenas em contas de compensação, pelo valor de referência, até a liquidação.",
+      "D": "Podem ser classificados em custo amortizado se a instituição tiver intenção de mantê-los até o vencimento.",
+      "E": "Têm a variação de valor justo sempre registrada no patrimônio líquido, em outros resultados abrangentes."
+    },
+    "gabarito": "A",
+    "comentario": "Derivativos não passam no teste de fluxos de principal e juros e são mensurados ao valor justo no resultado, salvo o tratamento específico de hedge contábil.",
+    "distratores": {
+      "B": "Derivativos não se qualificam ao custo amortizado.",
+      "C": "Derivativos são reconhecidos no balanço.",
+      "D": "A intenção de manter não altera a natureza do derivativo.",
+      "E": "O patrimônio só recebe a parcela efetiva de certos hedges."
+    },
+    "base_legal": [
+      "Resolução CMN nº 4.966/2021"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": false
+  },
+  {
+    "id": "COS-0093",
+    "materia": "cosif",
+    "topico": "tvm-derivativos-cambio/compromissada-registro",
+    "prioridade": "B",
+    "formato": "vf",
+    "dificuldade": 2,
+    "enunciado": "Avalie se as afirmativas a seguir, sobre operações compromissadas do ponto de vista do banco vendedor dos títulos, são verdadeiras (V) ou falsas (F).\n\nAs afirmativas são, respectivamente,",
+    "afirmativas": [
+      "Os títulos vendidos com compromisso de recompra são baixados do ativo do vendedor.",
+      "O recurso recebido é registrado como obrigação por operações compromissadas.",
+      "A diferença entre os preços de recompra e de venda é apropriada como despesa ao longo do prazo."
+    ],
+    "alternativas": {
+      "A": "V – V – V.",
+      "B": "F – V – F.",
+      "C": "V – V – F.",
+      "D": "V – F – V.",
+      "E": "F – F – V."
+    },
+    "gabarito": "B",
+    "comentario": "O vendedor mantém os riscos e benefícios dos títulos, que permanecem no ativo; registra a obrigação e apropria a despesa de captação pelo prazo.",
+    "distratores": {
+      "A": "Aceitou a baixa dos títulos.",
+      "C": "Aceitou a baixa e negou a apropriação da despesa.",
+      "D": "Aceitou a baixa e negou o registro da obrigação.",
+      "E": "Negou o registro da obrigação."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": false
+  },
+  {
+    "id": "COS-0094",
+    "materia": "cosif",
+    "topico": "tvm-derivativos-cambio/posicao-cambial",
+    "prioridade": "B",
+    "formato": "calculo",
+    "dificuldade": 2,
+    "enunciado": "Um banco tem ativos de US$ 3 milhões e passivos de US$ 2 milhões em moeda estrangeira. A taxa de câmbio sobe de R$ 5,00 para R$ 5,50. Desconsiderando juros, o efeito no resultado é",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "ganho de R$ 500.000,00.",
+      "B": "perda de R$ 500.000,00.",
+      "C": "ganho de R$ 1.500.000,00.",
+      "D": "perda de R$ 1.000.000,00.",
+      "E": "ganho de R$ 2.500.000,00."
+    },
+    "gabarito": "A",
+    "comentario": "A posição líquida é comprada em US$ 1 milhão. A alta de R$ 0,50 gera ganho de R$ 500 mil.",
+    "distratores": {
+      "B": "Tratou a posição como vendida.",
+      "C": "Considerou só os ativos.",
+      "D": "Considerou só os passivos.",
+      "E": "Somou ativos e passivos."
+    },
+    "verificacao": "assert round((3e6-2e6)*0.5)==500000",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": false
+  },
+  {
+    "id": "COS-0095",
+    "materia": "cosif",
+    "topico": "tvm-derivativos-cambio/tipos-derivativos",
+    "prioridade": "B",
+    "formato": "colunas",
+    "dificuldade": 1,
+    "enunciado": "Relacione cada derivativo à sua característica.\n\n1. Termo\n2. Futuro\n3. Swap\n4. Opção\n\nA relação correta, de cima para baixo, é",
+    "afirmativas": [
+      "( ) Contrato padronizado em bolsa, com ajuste diário das posições.",
+      "( ) Direito, e não obrigação, de comprar ou vender, mediante pagamento de prêmio.",
+      "( ) Troca de fluxos referenciados em indexadores diferentes.",
+      "( ) Contrato bilateral, liquidado no vencimento, sem ajuste diário."
+    ],
+    "alternativas": {
+      "A": "2 – 4 – 3 – 1.",
+      "B": "1 – 4 – 3 – 2.",
+      "C": "2 – 3 – 4 – 1.",
+      "D": "2 – 4 – 1 – 3.",
+      "E": "4 – 2 – 3 – 1."
+    },
+    "gabarito": "A",
+    "comentario": "Futuro: padronizado e com ajuste diário (2); opção: direito mediante prêmio (4); swap: troca de indexadores (3); termo: liquidação no vencimento (1).",
+    "distratores": {
+      "B": "Trocou futuro e termo.",
+      "C": "Trocou opção e swap.",
+      "D": "Trocou swap e termo.",
+      "E": "Trocou futuro e opção."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": false
+  },
+  {
+    "id": "COS-0096",
+    "materia": "cosif",
+    "topico": "tvm-derivativos-cambio/mercado-futuro",
+    "prioridade": "B",
+    "formato": "lacunas",
+    "dificuldade": 2,
+    "enunciado": "No mercado futuro, as posições têm ajuste _____, e as garantias ficam depositadas na _____, o que reduz o risco de _____.\n\nAs lacunas do texto acima são, correta e respectivamente, preenchidas por",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "mensal, contraparte central, mercado.",
+      "B": "mensal, própria instituição, contraparte.",
+      "C": "diário, própria instituição, liquidez.",
+      "D": "no vencimento, própria instituição, mercado.",
+      "E": "diário, contraparte central, contraparte."
+    },
+    "gabarito": "E",
+    "comentario": "O ajuste diário e as garantias na contraparte central limitam as perdas acumuladas e reduzem o risco de contraparte; o risco de mercado da posição permanece.",
+    "distratores": {
+      "A": "O ajuste é diário, e o risco de mercado permanece.",
+      "B": "O ajuste é diário, e as garantias ficam na contraparte central.",
+      "C": "As garantias ficam na contraparte central, e o risco reduzido é o de contraparte.",
+      "D": "Descreveu um contrato a termo."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": false
+  },
+  {
+    "id": "COS-0097",
+    "materia": "cosif",
+    "topico": "tvm-derivativos-cambio/opcoes",
+    "prioridade": "B",
+    "formato": "incorreta",
+    "dificuldade": 2,
+    "enunciado": "Sobre opções, assinale a afirmativa incorreta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "O titular paga o prêmio ao lançador.",
+      "B": "A perda máxima do titular é o prêmio pago.",
+      "C": "O titular de opção de venda ganha com a queda do ativo-objeto.",
+      "D": "O lançador de opção de compra tem o direito de vender o ativo-objeto.",
+      "E": "O lançador de opção de compra a descoberto tem perda potencial ilimitada."
+    },
+    "gabarito": "D",
+    "comentario": "O direito é sempre do titular. O lançador da opção de compra tem a obrigação de vender, se o titular exercer.",
+    "distratores": {
+      "A": "É verdadeira.",
+      "B": "É verdadeira.",
+      "C": "É verdadeira.",
+      "E": "É verdadeira."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": false
+  },
+  {
+    "id": "COS-0098",
+    "materia": "cosif",
+    "topico": "tvm-derivativos-cambio/hedge-economico",
+    "prioridade": "B",
+    "formato": "caso",
+    "dificuldade": 2,
+    "enunciado": "Um banco tem captação de US$ 10 milhões e, para se proteger, compra contratos futuros de dólar no mesmo montante. Se o real se desvalorizar, o efeito esperado é que",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "o ganho nos futuros compense a despesa cambial da captação.",
+      "B": "as perdas nos futuros somem-se à despesa cambial da captação.",
+      "C": "a captação deixe de sofrer variação cambial.",
+      "D": "o banco passe a ter posição vendida em dólar.",
+      "E": "o ganho nos futuros seja registrado só no vencimento."
+    },
+    "gabarito": "A",
+    "comentario": "A posição comprada em futuros ganha com a alta do dólar, compensando a despesa de variação cambial do passivo. O ajuste diário reconhece o ganho ao longo do tempo.",
+    "distratores": {
+      "B": "A posição comprada ganha com a alta do dólar.",
+      "C": "O passivo continua sofrendo variação; o hedge compensa.",
+      "D": "A posição líquida fica neutra.",
+      "E": "Os futuros têm ajuste diário."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": false
+  },
+  {
+    "id": "COS-0099",
+    "materia": "cosif",
+    "topico": "tvm-derivativos-cambio/titulos-publicos",
+    "prioridade": "B",
+    "formato": "afirmativas",
+    "dificuldade": 1,
+    "enunciado": "Analise as afirmativas a seguir, sobre títulos públicos federais comuns nas carteiras dos bancos.\n\nEstá correto o que se afirma em",
+    "afirmativas": [
+      "A LTN é prefixada e não paga cupom.",
+      "A LFT é remunerada pela taxa Selic.",
+      "A NTN-B é corrigida pelo IGP-M e não paga cupom."
+    ],
+    "alternativas": {
+      "A": "I, apenas.",
+      "B": "II, apenas.",
+      "C": "I e II, apenas.",
+      "D": "II e III, apenas.",
+      "E": "I, II e III."
+    },
+    "gabarito": "C",
+    "comentario": "LTN é prefixada sem cupom e LFT segue a Selic. A NTN-B é corrigida pelo IPCA e paga cupom semestral.",
+    "distratores": {
+      "A": "Rejeitou a remuneração da LFT.",
+      "B": "Rejeitou a descrição da LTN.",
+      "D": "Aceitou III, que é falsa.",
+      "E": "Aceitou III, que é falsa."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": false
+  },
+  {
+    "id": "COS-0100",
+    "materia": "cosif",
+    "topico": "tvm-derivativos-cambio/carteira-negociacao",
+    "prioridade": "B",
+    "formato": "caso",
+    "dificuldade": 2,
+    "enunciado": "A tesouraria de um banco compra títulos públicos para obter ganhos com oscilações de curto prazo, com giro frequente da carteira. Esses títulos devem ser mensurados",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "ao valor justo no resultado.",
+      "B": "ao custo amortizado.",
+      "C": "ao valor justo em outros resultados abrangentes.",
+      "D": "pelo custo histórico, sem atualização.",
+      "E": "pelo menor entre custo e valor de mercado."
+    },
+    "gabarito": "A",
+    "comentario": "O modelo de negócios de negociação leva à mensuração ao valor justo no resultado, independentemente das características dos fluxos.",
+    "distratores": {
+      "B": "Exigiria modelo de manter para receber fluxos.",
+      "C": "Exigiria modelo de receber e vender.",
+      "D": "Não há essa categoria.",
+      "E": "Não há essa categoria."
+    },
+    "base_legal": [
+      "Resolução CMN nº 4.966/2021"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": false
+  },
+  {
+    "id": "COS-0101",
+    "materia": "cosif",
+    "topico": "res-4966/custo-amortizado-saldo",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 1,
+    "enunciado": "Um empréstimo de R$ 100.000,00 tem taxa de juros efetiva de 10% ao ano. Ao fim do primeiro ano, o cliente paga parcela de R$ 30.000,00. O valor contábil bruto ao custo amortizado após o pagamento é de",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "R$ 110.000,00.",
+      "B": "R$ 100.000,00.",
+      "C": "R$ 90.000,00.",
+      "D": "R$ 80.000,00.",
+      "E": "R$ 70.000,00."
+    },
+    "gabarito": "D",
+    "comentario": "Saldo = 100.000 × 1,10 − 30.000 = R$ 80.000,00.",
+    "distratores": {
+      "A": "Não abateu o pagamento.",
+      "B": "Ignorou juros e pagamento.",
+      "C": "Apropriou os juros só sobre a parcela.",
+      "E": "Abateu a parcela sem apropriar os juros."
+    },
+    "verificacao": "assert round(100000*1.1-30000)==80000",
+    "base_legal": [
+      "Resolução CMN nº 4.966/2021"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": false
+  },
+  {
+    "id": "COS-0102",
+    "materia": "cosif",
+    "topico": "res-4966/vjora-perda-esperada",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 3,
+    "enunciado": "Um título de dívida avaliado ao valor justo em outros resultados abrangentes tem custo amortizado de R$ 1.000 mil e valor justo de R$ 950 mil. A provisão para perda esperada reconhecida no resultado é de R$ 20 mil. Em módulo, o saldo negativo acumulado em outros resultados abrangentes é de",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "R$ 20 mil.",
+      "B": "R$ 30 mil.",
+      "C": "R$ 50 mil.",
+      "D": "R$ 70 mil.",
+      "E": "R$ 970 mil."
+    },
+    "gabarito": "B",
+    "comentario": "A perda esperada vai ao resultado sem reduzir o valor justo do ativo. A queda total de 50 se divide em 20 no resultado e 30 em outros resultados abrangentes.",
+    "distratores": {
+      "A": "Informou a perda esperada.",
+      "C": "Lançou toda a queda em outros resultados abrangentes.",
+      "D": "Somou a perda esperada à queda.",
+      "E": "Subtraiu a perda esperada do valor justo."
+    },
+    "verificacao": "assert (1000-950)-20==30",
+    "base_legal": [
+      "Resolução CMN nº 4.966/2021"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": false
+  },
+  {
+    "id": "COS-0103",
+    "materia": "cosif",
+    "topico": "res-4966/teste-fluxos",
+    "prioridade": "A",
+    "formato": "caso",
+    "dificuldade": 2,
+    "enunciado": "O Banco Sigma adquiriu debêntures conversíveis em ações da emissora, a critério do investidor. O modelo de negócios é manter os ativos para receber fluxos contratuais. A classificação adequada é",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "valor justo no resultado.",
+      "B": "custo amortizado.",
+      "C": "valor justo em outros resultados abrangentes.",
+      "D": "custo amortizado, separando a conversão como derivativo.",
+      "E": "valor justo em outros resultados abrangentes, por designação irrevogável."
+    },
+    "gabarito": "A",
+    "comentario": "A cláusula de conversão faz os fluxos dependerem do preço das ações, e eles deixam de ser só principal e juros. Sem passar no teste, o ativo vai ao valor justo no resultado.",
+    "distratores": {
+      "B": "O modelo de negócios não supre a falha no teste de fluxos.",
+      "C": "Também exige fluxos só de principal e juros.",
+      "D": "Ativos financeiros híbridos não têm o derivativo separado.",
+      "E": "A designação irrevogável é para instrumentos patrimoniais."
+    },
+    "base_legal": [
+      "Resolução CMN nº 4.966/2021"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": false
+  },
+  {
+    "id": "COS-0104",
+    "materia": "cosif",
+    "topico": "res-4966/modelos-negocios",
+    "prioridade": "A",
+    "formato": "colunas",
+    "dificuldade": 1,
+    "enunciado": "Relacione cada modelo de negócios, para ativos cujos fluxos são só principal e juros, à categoria de mensuração.\n\n1. Custo amortizado\n2. Valor justo em outros resultados abrangentes\n3. Valor justo no resultado\n\nA relação correta, de cima para baixo, é",
+    "afirmativas": [
+      "( ) Carteira gerida para obter ganhos de curto prazo.",
+      "( ) Carteira mantida tanto para receber fluxos quanto para vender.",
+      "( ) Carteira de crédito mantida para receber os fluxos contratuais.",
+      "( ) Títulos de liquidez comprados para receber juros e vendidos conforme a necessidade de caixa."
+    ],
+    "alternativas": {
+      "A": "3 – 1 – 2 – 2.",
+      "B": "3 – 2 – 1 – 2.",
+      "C": "2 – 3 – 1 – 2.",
+      "D": "3 – 2 – 1 – 1.",
+      "E": "1 – 2 – 3 – 2."
+    },
+    "gabarito": "B",
+    "comentario": "Negociação leva ao valor justo no resultado (3); receber e vender, aos outros resultados abrangentes (2); manter para receber, ao custo amortizado (1). A carteira de liquidez é de receber e vender (2).",
+    "distratores": {
+      "A": "Trocou custo amortizado e outros resultados abrangentes.",
+      "C": "Trocou negociação e receber e vender.",
+      "D": "Tratou a carteira de liquidez como manter para receber.",
+      "E": "Trocou negociação e manter para receber."
+    },
+    "base_legal": [
+      "Resolução CMN nº 4.966/2021"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": false
+  },
+  {
+    "id": "COS-0105",
+    "materia": "cosif",
+    "topico": "res-4966/custos-transacao",
+    "prioridade": "A",
+    "formato": "vf",
+    "dificuldade": 2,
+    "enunciado": "Avalie se as afirmativas a seguir, sobre custos de transação e tarifas na originação de operações ao custo amortizado, são verdadeiras (V) ou falsas (F).\n\nAs afirmativas são, respectivamente,",
+    "afirmativas": [
+      "Integram o cálculo da taxa de juros efetiva.",
+      "São apropriados ao resultado ao longo do prazo da operação.",
+      "Em ativos ao valor justo no resultado, também são diferidos pela taxa efetiva."
+    ],
+    "alternativas": {
+      "A": "V – V – V.",
+      "B": "F – V – F.",
+      "C": "V – V – F.",
+      "D": "V – F – V.",
+      "E": "F – F – V."
+    },
+    "gabarito": "C",
+    "comentario": "No custo amortizado, custos e tarifas de originação entram na taxa efetiva e são apropriados pelo prazo. No valor justo no resultado, vão direto ao resultado.",
+    "distratores": {
+      "A": "Aceitou o diferimento no valor justo no resultado.",
+      "B": "Negou a inclusão na taxa efetiva.",
+      "D": "Negou a apropriação pelo prazo e aceitou III.",
+      "E": "Inverteu as três afirmativas."
+    },
+    "base_legal": [
+      "Resolução CMN nº 4.966/2021"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": false
+  },
+  {
+    "id": "COS-0106",
+    "materia": "cosif",
+    "topico": "res-4966/vjora-lancamentos",
+    "prioridade": "A",
+    "formato": "lacunas",
+    "dificuldade": 2,
+    "enunciado": "Em um título de dívida avaliado ao valor justo em outros resultados abrangentes, os juros são reconhecidos no _____ pela taxa efetiva, a perda esperada é reconhecida no _____, e as demais variações do valor justo vão para _____.\n\nAs lacunas do texto acima são, correta e respectivamente, preenchidas por",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "patrimônio, patrimônio, outros resultados abrangentes.",
+      "B": "patrimônio, resultado, outros resultados abrangentes.",
+      "C": "patrimônio, patrimônio, lucros acumulados.",
+      "D": "resultado, patrimônio, lucros acumulados.",
+      "E": "resultado, resultado, outros resultados abrangentes."
+    },
+    "gabarito": "E",
+    "comentario": "A categoria combina o resultado de custo amortizado (juros e perda esperada) com o ajuste ao valor justo no patrimônio.",
+    "distratores": {
+      "A": "Juros e perda esperada afetam o resultado.",
+      "B": "Os juros vão para o resultado.",
+      "C": "Juros e perda esperada afetam o resultado, e as demais variações vão para outros resultados abrangentes.",
+      "D": "A perda esperada vai para o resultado, e as demais variações, para outros resultados abrangentes."
+    },
+    "base_legal": [
+      "Resolução CMN nº 4.966/2021"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": false
+  },
+  {
+    "id": "COS-0107",
+    "materia": "cosif",
+    "topico": "res-4966/vendas-modelo",
+    "prioridade": "A",
+    "formato": "incorreta",
+    "dificuldade": 3,
+    "enunciado": "Sobre o modelo de negócios de manter ativos para receber fluxos contratuais, assinale a afirmativa incorreta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "Vendas raras ou pouco relevantes podem ser compatíveis com o modelo.",
+      "B": "Vendas decorrentes de aumento do risco de crédito podem ser compatíveis com o modelo.",
+      "C": "Vendas próximas ao vencimento, por valor próximo aos fluxos restantes, podem ser compatíveis.",
+      "D": "Vendas frequentes e relevantes para obter ganhos são compatíveis com o modelo.",
+      "E": "O modelo é definido pela gestão da carteira, e não pela intenção para cada ativo."
+    },
+    "gabarito": "D",
+    "comentario": "Vendas frequentes e relevantes para realizar ganhos descaracterizam o modelo de manter para receber. As demais situações são admitidas.",
+    "distratores": {
+      "A": "É verdadeira.",
+      "B": "É verdadeira.",
+      "C": "É verdadeira.",
+      "E": "É verdadeira."
+    },
+    "base_legal": [
+      "Resolução CMN nº 4.966/2021"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": false
+  },
+  {
+    "id": "COS-0108",
+    "materia": "cosif",
+    "topico": "res-4966/documentacao-hedge",
+    "prioridade": "A",
+    "formato": "afirmativas",
+    "dificuldade": 3,
+    "enunciado": "Analise as afirmativas a seguir, sobre os requisitos para a contabilidade de hedge.\n\nEstá correto o que se afirma em",
+    "afirmativas": [
+      "A relação de hedge deve ser designada e documentada formalmente no início.",
+      "Deve haver relação econômica entre o objeto e o instrumento de hedge.",
+      "A parcela inefetiva do hedge de fluxo de caixa é registrada em outros resultados abrangentes."
+    ],
+    "alternativas": {
+      "A": "I, apenas.",
+      "B": "II, apenas.",
+      "C": "I e II, apenas.",
+      "D": "II e III, apenas.",
+      "E": "I, II e III."
+    },
+    "gabarito": "C",
+    "comentario": "Exigem-se designação e documentação formais e relação econômica entre objeto e instrumento. A parcela inefetiva vai ao resultado; só a efetiva vai ao patrimônio.",
+    "distratores": {
+      "A": "Rejeitou a relação econômica.",
+      "B": "Rejeitou a documentação formal.",
+      "D": "Aceitou III, que é falsa.",
+      "E": "Aceitou III, que é falsa."
+    },
+    "base_legal": [
+      "Resolução CMN nº 4.966/2021"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": false
+  },
+  {
+    "id": "COS-0109",
+    "materia": "cosif",
+    "topico": "operacoes-credito/ead-limite",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 2,
+    "enunciado": "Um cliente usou R$ 40.000,00 de um limite de R$ 100.000,00. O fator de conversão em crédito do limite não utilizado é de 50%, a probabilidade de descumprimento em 12 meses é de 5% e a perda dado o descumprimento é de 60%. A perda esperada em 12 meses é de",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "R$ 42.000,00.",
+      "B": "R$ 3.500,00.",
+      "C": "R$ 3.000,00.",
+      "D": "R$ 2.100,00.",
+      "E": "R$ 1.200,00."
+    },
+    "gabarito": "D",
+    "comentario": "Exposição = 40.000 + 50% × 60.000 = 70.000. Perda esperada = 70.000 × 5% × 60% = R$ 2.100,00.",
+    "distratores": {
+      "A": "Não aplicou a probabilidade de descumprimento.",
+      "B": "Não aplicou a perda dado o descumprimento.",
+      "C": "Usou o limite total como exposição.",
+      "E": "Ignorou o limite não utilizado."
+    },
+    "verificacao": "ead=40000+0.5*60000\nassert round(ead*0.05*0.6)==2100 and round(100000*0.05*0.6)==3000",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": false
+  },
+  {
+    "id": "COS-0110",
+    "materia": "cosif",
+    "topico": "operacoes-credito/cessao-sem-retencao",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 2,
+    "enunciado": "Um banco cedeu, sem coobrigação e sem retenção de riscos e benefícios, uma carteira com valor contábil bruto de R$ 1.000 mil e provisão para perdas de R$ 50 mil, pelo preço de R$ 970 mil. O resultado da cessão é",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "ganho de R$ 970 mil.",
+      "B": "ganho de R$ 70 mil.",
+      "C": "ganho de R$ 50 mil.",
+      "D": "perda de R$ 30 mil.",
+      "E": "ganho de R$ 20 mil."
+    },
+    "gabarito": "E",
+    "comentario": "Sem retenção, a carteira é baixada pelo valor líquido de 950; o preço de 970 gera ganho de R$ 20 mil.",
+    "distratores": {
+      "A": "Informou o preço recebido.",
+      "B": "Somou ganho e provisão.",
+      "C": "Considerou só a reversão da provisão.",
+      "D": "Comparou o preço com o valor bruto, ignorando a provisão."
+    },
+    "verificacao": "assert 970-(1000-50)==20",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": false
+  },
+  {
+    "id": "COS-0111",
+    "materia": "cosif",
+    "topico": "operacoes-credito/cessao-com-retencao",
+    "prioridade": "A",
+    "formato": "caso",
+    "dificuldade": 3,
+    "enunciado": "O Banco Tau cedeu carteira de crédito a um fundo, com coobrigação integral por inadimplência, retendo substancialmente os riscos e benefícios. O tratamento contábil adequado no cedente é",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "baixar os créditos e registrar a coobrigação só em compensação.",
+      "B": "baixar os créditos e reconhecer o resultado da venda de imediato.",
+      "C": "manter os créditos no ativo e registrar o valor recebido como passivo.",
+      "D": "manter os créditos e reconhecer o resultado da venda de imediato.",
+      "E": "baixar metade dos créditos, refletindo a partilha de riscos."
+    },
+    "gabarito": "C",
+    "comentario": "Com retenção substancial de riscos e benefícios, não há baixa: o ativo permanece, o valor recebido é passivo e o resultado é apropriado pelo prazo.",
+    "distratores": {
+      "A": "A coobrigação integral impede a baixa.",
+      "B": "Exigiria transferência substancial de riscos.",
+      "D": "O resultado é apropriado pelo prazo.",
+      "E": "Não há baixa proporcional nesse caso."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": false
+  },
+  {
+    "id": "COS-0112",
+    "materia": "cosif",
+    "topico": "operacoes-credito/cessao-lancamentos",
+    "prioridade": "A",
+    "formato": "lacunas",
+    "dificuldade": 2,
+    "enunciado": "Na cessão de crédito com retenção substancial de riscos e benefícios, os créditos _____ no ativo do cedente, o valor recebido é registrado como _____, e as receitas e despesas da operação são apropriadas _____.\n\nAs lacunas do texto acima são, correta e respectivamente, preenchidas por",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "permanecem, receita, pelo prazo remanescente.",
+      "B": "são baixados, passivo, pelo prazo remanescente.",
+      "C": "permanecem, receita, de imediato.",
+      "D": "são baixados, receita, de imediato.",
+      "E": "permanecem, passivo, pelo prazo remanescente."
+    },
+    "gabarito": "E",
+    "comentario": "Sem transferência substancial de riscos, os créditos permanecem no ativo, o recurso recebido é passivo e os resultados são apropriados pelo prazo.",
+    "distratores": {
+      "A": "O recurso recebido é passivo.",
+      "B": "Não há baixa com retenção de riscos.",
+      "C": "O recurso é passivo, e o resultado não é imediato.",
+      "D": "Descreveu a cessão sem retenção."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": false
+  },
+  {
+    "id": "COS-0113",
+    "materia": "cosif",
+    "topico": "operacoes-credito/garantias",
+    "prioridade": "A",
+    "formato": "colunas",
+    "dificuldade": 2,
+    "enunciado": "Relacione cada garantia à sua característica.\n\n1. Alienação fiduciária\n2. Hipoteca\n3. Aval\n4. Fiança\n\nA relação correta, de cima para baixo, é",
+    "afirmativas": [
+      "( ) Garantia pessoal prestada em título de crédito.",
+      "( ) Transferência da propriedade resolúvel do bem ao credor.",
+      "( ) Garantia pessoal prestada em contrato.",
+      "( ) Direito real sobre imóvel que permanece na posse do devedor."
+    ],
+    "alternativas": {
+      "A": "3 – 2 – 4 – 1.",
+      "B": "4 – 1 – 3 – 2.",
+      "C": "3 – 1 – 2 – 4.",
+      "D": "1 – 3 – 4 – 2.",
+      "E": "3 – 1 – 4 – 2."
+    },
+    "gabarito": "E",
+    "comentario": "Aval é garantia cambial (3); alienação fiduciária transfere a propriedade resolúvel (1); fiança é garantia contratual (4); hipoteca grava imóvel na posse do devedor (2).",
+    "distratores": {
+      "A": "Trocou alienação fiduciária e hipoteca.",
+      "B": "Trocou aval e fiança.",
+      "C": "Trocou fiança e hipoteca.",
+      "D": "Trocou aval e alienação fiduciária."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": false
+  },
+  {
+    "id": "COS-0114",
+    "materia": "cosif",
+    "topico": "operacoes-credito/modelo-anterior",
+    "prioridade": "A",
+    "formato": "incorreta",
+    "dificuldade": 2,
+    "enunciado": "Sobre o tratamento da provisão para perdas de crédito após a vigência da Resolução CMN nº 4.966/2021, assinale a afirmativa incorreta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "O modelo de perda esperada substituiu o de perda incorrida.",
+      "B": "A provisão considera a alocação dos instrumentos em três estágios.",
+      "C": "As instituições na metodologia simplificada observam níveis mínimos de provisão.",
+      "D": "A classificação das operações nos níveis AA a H continua a ser a base obrigatória da provisão.",
+      "E": "A receita de juros de ativo problemático tem tratamento específico."
+    },
+    "gabarito": "D",
+    "comentario": "A Resolução CMN nº 4.966/2021 substituiu o modelo da Resolução nº 2.682/1999, com seus níveis AA a H, pela perda esperada em estágios.",
+    "distratores": {
+      "A": "É verdadeira.",
+      "B": "É verdadeira.",
+      "C": "É verdadeira.",
+      "E": "É verdadeira."
+    },
+    "base_legal": [
+      "Resolução CMN nº 4.966/2021"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": false
+  },
+  {
+    "id": "COS-0115",
+    "materia": "cosif",
+    "topico": "operacoes-credito/cessao-baixa",
+    "prioridade": "A",
+    "formato": "vf",
+    "dificuldade": 2,
+    "enunciado": "Avalie se as afirmativas a seguir, sobre a cessão de créditos sem retenção de riscos e benefícios, são verdadeiras (V) ou falsas (F).\n\nAs afirmativas são, respectivamente,",
+    "afirmativas": [
+      "O cedente baixa os créditos cedidos.",
+      "A provisão constituída para os créditos cedidos é revertida na baixa.",
+      "O resultado da cessão é diferido pelo prazo remanescente dos créditos."
+    ],
+    "alternativas": {
+      "A": "V – V – V.",
+      "B": "F – V – F.",
+      "C": "V – V – F.",
+      "D": "V – F – V.",
+      "E": "F – F – V."
+    },
+    "gabarito": "C",
+    "comentario": "Sem retenção, o ativo é baixado com sua provisão, e o resultado é reconhecido de imediato. O diferimento é próprio da cessão com retenção.",
+    "distratores": {
+      "A": "Aceitou o diferimento do resultado.",
+      "B": "Negou a baixa dos créditos.",
+      "D": "Negou a reversão da provisão e aceitou III.",
+      "E": "Inverteu as três afirmativas."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": false
   }
 ]
