@@ -1627,7 +1627,7 @@
       "E": "16."
     },
     "gabarito": "D",
-    "comentario": "TMS = UMgx/UMgy = (0,5 y/x^0,5... ) = y/x = 16/4 = 4.",
+    "comentario": "UMgx = 0,5 (y/x)^0,5 e UMgy = 0,5 (x/y)^0,5; logo, TMS = UMgx/UMgy = y/x = 16/4 = 4.",
     "distratores": {
       "A": "Calculou x/y.",
       "B": "Supôs TMS unitária.",
@@ -1648,7 +1648,7 @@
     "prioridade": "B",
     "formato": "calculo",
     "dificuldade": 3,
-    "enunciado": "Em uma caixa de Edgeworth, A e B têm utilidade u = xy, e as quantidades totais são 10 unidades de x e 20 de y. Na curva de contrato, se A consome 4 unidades de x, consome de y",
+    "enunciado": "Em uma caixa de Edgeworth, os consumidores A e B têm ambos utilidade u = xy, e as dotações totais são 10 unidades de x e 20 de y. Na curva de contrato, se A consome 4 unidades de x, a quantidade de y consumida por A é",
     "afirmativas": [],
     "alternativas": {
       "A": "2.",
@@ -1658,12 +1658,12 @@
       "E": "16."
     },
     "gabarito": "D",
-    "comentario": "UMgx = 0,5 (y/x)^0,5 e UMgy = 0,5 (x/y)^0,5; logo, TMS = UMgx/UMgy = y/x = 16/4 = 4.",
+    "comentario": "Com u = xy, TMS = y/x. Na curva de contrato, yA/xA = (20 − yA)/(10 − xA). Com xA = 4: 6yA = 80 − 4yA, logo yA = 8. A curva de contrato é a diagonal y = 2x.",
     "distratores": {
       "A": "Usou a razão invertida, x/y.",
       "B": "Igualou as quantidades dos bens.",
-      "C": "Usou a diferença entre os totais.",
-      "E": "Usou o consumo de y de B."
+      "C": "Informou o consumo de x de B (10 − 4).",
+      "E": "Subtraiu de 20 o consumo de x de A (20 − 4)."
     },
     "verificacao": "xA=4;yA=2*xA\nassert yA/xA==(20-yA)/(10-xA) and yA==8",
     "base_legal": [],
@@ -2004,7 +2004,7 @@
       "E": "1.300."
     },
     "gabarito": "B",
-    "comentario": "O preço máximo é 50. Excedente a 20: (50 − 20) × 60 ÷ 2 = 900; a 30: (50 − 30) × 40 ÷ 2 = 400. Perda: 500.",
+    "comentario": "O preço de reserva (intercepto da demanda) é 50. Excedente a 20: (50 − 20) × 60 ÷ 2 = 900; a 30: (50 − 30) × 40 ÷ 2 = 400. Perda: 500.",
     "distratores": {
       "A": "Informou o excedente final.",
       "C": "Multiplicou a alta pela quantidade inicial.",
@@ -2793,11 +2793,11 @@
       "A": "Licenças negociáveis fixam a quantidade total de emissões.",
       "B": "Um imposto pigouviano fixa o preço da emissão.",
       "C": "Com incerteza sobre os custos de abatimento, os dois instrumentos podem gerar resultados diferentes.",
-      "D": "Licenças negociáveis alocam o abatimento para quem tem menor custo.",
-      "E": "Licenças negociáveis fixam o preço da emissão, deixando a quantidade incerta."
+      "D": "Licenças negociáveis concentram o abatimento nas firmas de menor custo marginal.",
+      "E": "Com custos de abatimento conhecidos, imposto e licenças não podem levar ao mesmo nível de emissões."
     },
     "gabarito": "E",
-    "comentario": "Licenças fixam a quantidade, e o preço resulta do mercado; o imposto fixa o preço, e a quantidade fica incerta.",
+    "comentario": "Sem incerteza, um imposto igual ao preço de equilíbrio das licenças gera o mesmo nível de emissões; os instrumentos só divergem sob incerteza (Weitzman). Licenças fixam a quantidade, e o imposto, o preço.",
     "distratores": {
       "A": "É verdadeira.",
       "B": "É verdadeira.",
@@ -2911,7 +2911,7 @@
     "prioridade": "A",
     "formato": "colunas",
     "dificuldade": 2,
-    "enunciado": "Relacione cada problema ou mecanismo de informação ao exemplo correspondente.\n\n1. Triagem\n2. Sinalização\n3. Monitoramento\n4. Cosseguro\n\nA relação correta, de cima para baixo, é",
+    "enunciado": "Relacione cada mecanismo ao exemplo correspondente.\n\n1. Triagem\n2. Sinalização\n3. Monitoramento\n4. Cosseguro\n\nA relação correta, de cima para baixo, é",
     "afirmativas": [
       "( ) Candidato a emprego obtém certificação custosa para mostrar produtividade.",
       "( ) Seguradora oferece menu de contratos com franquias diferentes.",

@@ -859,5 +859,1261 @@
     "fonte": "inedita",
     "lote": 1,
     "conferido": true
+  },
+  {
+    "id": "SPU-0027",
+    "materia": "setor-publico",
+    "topico": "economia-brasileira/plano-real-fases",
+    "prioridade": "B",
+    "formato": "colunas",
+    "dificuldade": 2,
+    "enunciado": "Relacione cada fase do Plano Real à medida correspondente.\n\n1. Ajuste fiscal prévio\n2. Unidade Real de Valor (URV)\n3. Introdução da nova moeda\n\nA relação correta, de cima para baixo, é",
+    "afirmativas": [
+      "( ) Criação do Fundo Social de Emergência, que desvinculou receitas da União.",
+      "( ) Indexador diário que alinhou preços e salários antes da troca de moeda.",
+      "( ) Emissão do real, em julho de 1994.",
+      "( ) Conversão voluntária de contratos e preços para uma unidade de conta estável."
+    ],
+    "alternativas": {
+      "A": "1 – 2 – 3 – 2.",
+      "B": "2 – 1 – 3 – 2.",
+      "C": "1 – 3 – 2 – 2.",
+      "D": "1 – 2 – 2 – 3.",
+      "E": "3 – 2 – 1 – 2."
+    },
+    "gabarito": "A",
+    "comentario": "O plano começou pelo ajuste fiscal (Fundo Social de Emergência), passou pela URV, que coordenou a desindexação, e terminou com a emissão do real em julho de 1994.",
+    "distratores": {
+      "B": "Trocou ajuste fiscal e URV.",
+      "C": "Trocou URV e nova moeda.",
+      "D": "Trocou as duas últimas fases.",
+      "E": "Trocou ajuste fiscal e nova moeda."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": false
+  },
+  {
+    "id": "SPU-0028",
+    "materia": "setor-publico",
+    "topico": "economia-brasileira/inflacao-inercial",
+    "prioridade": "B",
+    "formato": "correta",
+    "dificuldade": 2,
+    "enunciado": "Sobre o diagnóstico de inflação inercial que fundamentou o Plano Real, assinale a afirmativa correta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "A indexação reduzia a persistência da inflação.",
+      "B": "A inflação decorria só de excesso de demanda agregada.",
+      "C": "O congelamento de preços era a principal solução proposta.",
+      "D": "A inflação inercial desaparece com a simples troca de moeda.",
+      "E": "A indexação generalizada transmitia a inflação passada para a futura."
+    },
+    "gabarito": "E",
+    "comentario": "Com contratos indexados, a inflação passada se reproduzia. A URV coordenou a desindexação, sem congelamento, antes da nova moeda.",
+    "distratores": {
+      "A": "A indexação aumentava a persistência.",
+      "B": "O diagnóstico enfatizava a inércia.",
+      "C": "O Real evitou congelamentos.",
+      "D": "Exige coordenação da desindexação."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": false
+  },
+  {
+    "id": "SPU-0029",
+    "materia": "setor-publico",
+    "topico": "economia-brasileira/crise-1999",
+    "prioridade": "B",
+    "formato": "caso",
+    "dificuldade": 2,
+    "enunciado": "Entre 1994 e 1998, o Brasil manteve câmbio administrado, com valorização real da moeda e déficits externos crescentes. Após as crises asiática e russa, a perda de reservas levou, em janeiro de 1999, à",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "adoção do câmbio flutuante.",
+      "B": "volta do câmbio fixo com paridade de um para um.",
+      "C": "adoção de um currency board.",
+      "D": "dolarização oficial da economia.",
+      "E": "proibição de saída de capitais."
+    },
+    "gabarito": "A",
+    "comentario": "Em janeiro de 1999, o país abandonou a banda cambial e passou ao câmbio flutuante, seguido pelas metas de inflação.",
+    "distratores": {
+      "B": "O país abandonou a âncora cambial.",
+      "C": "Não houve currency board.",
+      "D": "Não houve dolarização.",
+      "E": "Não houve proibição geral."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": false
+  },
+  {
+    "id": "SPU-0030",
+    "materia": "setor-publico",
+    "topico": "economia-brasileira/tripe",
+    "prioridade": "B",
+    "formato": "lacunas",
+    "dificuldade": 1,
+    "enunciado": "O tripé macroeconômico adotado a partir de 1999 combinou regime de metas de _____, câmbio _____ e metas de resultado _____.\n\nAs lacunas do texto acima são, correta e respectivamente, preenchidas por",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "crescimento, flutuante, nominal.",
+      "B": "inflação, fixo, nominal.",
+      "C": "inflação, flutuante, primário.",
+      "D": "crescimento, fixo, primário.",
+      "E": "inflação, fixo, primário."
+    },
+    "gabarito": "C",
+    "comentario": "O tripé reuniu metas de inflação, câmbio flutuante e metas de superávit primário.",
+    "distratores": {
+      "A": "A meta é de inflação.",
+      "B": "O câmbio passou a flutuar, e a meta fiscal é primária.",
+      "D": "Errou a meta e o câmbio.",
+      "E": "O câmbio é flutuante."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": false
+  },
+  {
+    "id": "SPU-0031",
+    "materia": "setor-publico",
+    "topico": "economia-brasileira/metas-inflacao",
+    "prioridade": "B",
+    "formato": "vf",
+    "dificuldade": 2,
+    "enunciado": "Avalie se as afirmativas a seguir, sobre o regime de metas de inflação no Brasil, são verdadeiras (V) ou falsas (F).\n\nAs afirmativas são, respectivamente,",
+    "afirmativas": [
+      "Foi instituído em 1999.",
+      "A meta é fixada pelo Conselho Monetário Nacional.",
+      "O índice de referência é o IGP-M."
+    ],
+    "alternativas": {
+      "A": "V – V – V.",
+      "B": "F – V – F.",
+      "C": "V – V – F.",
+      "D": "V – F – V.",
+      "E": "F – F – V."
+    },
+    "gabarito": "C",
+    "comentario": "O regime foi adotado em 1999, com meta fixada pelo CMN e medida pelo IPCA.",
+    "distratores": {
+      "A": "O índice é o IPCA.",
+      "B": "Negou a data de instituição.",
+      "D": "Negou a competência do CMN e aceitou III.",
+      "E": "Inverteu as três afirmativas."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": false
+  },
+  {
+    "id": "SPU-0032",
+    "materia": "setor-publico",
+    "topico": "economia-brasileira/plano-cruzado",
+    "prioridade": "B",
+    "formato": "incorreta",
+    "dificuldade": 2,
+    "enunciado": "Sobre o Plano Cruzado, de 1986, assinale a afirmativa incorreta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "Congelou preços.",
+      "B": "Criou nova moeda, o cruzado.",
+      "C": "Teve sucesso inicial na queda da inflação.",
+      "D": "Garantiu ajuste fiscal duradouro e estável.",
+      "E": "Enfrentou desabastecimento e cobrança de ágio nos preços."
+    },
+    "gabarito": "D",
+    "comentario": "O Cruzado congelou preços e trocou a moeda; a inflação caiu de início, mas o excesso de demanda e a falta de ajuste fiscal levaram a desabastecimento e ao fracasso.",
+    "distratores": {
+      "A": "É verdadeira.",
+      "B": "É verdadeira.",
+      "C": "É verdadeira.",
+      "E": "É verdadeira."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": false
+  },
+  {
+    "id": "SPU-0033",
+    "materia": "setor-publico",
+    "topico": "economia-brasileira/plano-collor",
+    "prioridade": "B",
+    "formato": "caso",
+    "dificuldade": 1,
+    "enunciado": "Em 1990, um plano de estabilização bloqueou parte dos depósitos e aplicações financeiras de pessoas e empresas, para reduzir a liquidez da economia. Trata-se do",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "Plano Collor.",
+      "B": "Plano Real.",
+      "C": "Plano Cruzado.",
+      "D": "Plano Bresser.",
+      "E": "Plano Verão."
+    },
+    "gabarito": "A",
+    "comentario": "O Plano Collor, de março de 1990, bloqueou ativos financeiros para conter a liquidez, com forte recessão e volta da inflação.",
+    "distratores": {
+      "B": "O Real, de 1994, não bloqueou ativos.",
+      "C": "O Cruzado é de 1986, com congelamento.",
+      "D": "O Bresser é de 1987.",
+      "E": "O Verão é de 1989."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": false
+  },
+  {
+    "id": "SPU-0034",
+    "materia": "setor-publico",
+    "topico": "economia-brasileira/ii-pnd",
+    "prioridade": "B",
+    "formato": "correta",
+    "dificuldade": 3,
+    "enunciado": "Sobre o II Plano Nacional de Desenvolvimento (II PND), lançado em 1974, assinale a afirmativa correta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "Teve como foco principal a estabilização da inflação.",
+      "B": "Promoveu abertura comercial ampla e privatizações.",
+      "C": "Respondeu ao choque do petróleo com forte contração da demanda interna.",
+      "D": "Eliminou a dependência de financiamento externo.",
+      "E": "Ampliou bens de capital e insumos básicos, com dívida externa."
+    },
+    "gabarito": "E",
+    "comentario": "O II PND manteve o crescimento após o primeiro choque do petróleo, investindo em bens de capital e insumos básicos com crédito externo, o que elevou a dívida externa.",
+    "distratores": {
+      "A": "O foco era o crescimento.",
+      "B": "A abertura ocorreu nos anos 1990.",
+      "C": "A opção foi manter o crescimento.",
+      "D": "Aumentou a dívida externa."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": false
+  },
+  {
+    "id": "SPU-0035",
+    "materia": "setor-publico",
+    "topico": "economia-brasileira/crise-divida",
+    "prioridade": "B",
+    "formato": "afirmativas",
+    "dificuldade": 2,
+    "enunciado": "Analise as afirmativas a seguir, sobre a crise da dívida externa dos anos 1980.\n\nEstá correto o que se afirma em",
+    "afirmativas": [
+      "A alta dos juros nos Estados Unidos, a partir de 1979, elevou o serviço da dívida.",
+      "O Brasil declarou moratória em 1987.",
+      "A crise foi marcada por forte entrada de capitais voluntários."
+    ],
+    "alternativas": {
+      "A": "I, apenas.",
+      "B": "I e II, apenas.",
+      "C": "I e III, apenas.",
+      "D": "II e III, apenas.",
+      "E": "I, II e III."
+    },
+    "gabarito": "B",
+    "comentario": "O choque de juros de 1979 elevou o serviço da dívida, e o Brasil declarou moratória em 1987. A década teve escassez de financiamento voluntário.",
+    "distratores": {
+      "A": "Rejeitou a moratória de 1987.",
+      "C": "Aceitou III e rejeitou II.",
+      "D": "Aceitou III e rejeitou I.",
+      "E": "Aceitou III, que é falsa."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": false
+  },
+  {
+    "id": "SPU-0036",
+    "materia": "setor-publico",
+    "topico": "economia-brasileira/milagre",
+    "prioridade": "B",
+    "formato": "vf",
+    "dificuldade": 1,
+    "enunciado": "Avalie se as afirmativas a seguir, sobre o milagre econômico (1968–1973), são verdadeiras (V) ou falsas (F).\n\nAs afirmativas são, respectivamente,",
+    "afirmativas": [
+      "O PIB cresceu a taxas elevadas.",
+      "Houve redução da concentração de renda.",
+      "A expansão contou com crédito externo abundante."
+    ],
+    "alternativas": {
+      "A": "V – V – V.",
+      "B": "F – V – F.",
+      "C": "V – V – F.",
+      "D": "V – F – V.",
+      "E": "F – F – V."
+    },
+    "gabarito": "D",
+    "comentario": "O período teve crescimento elevado, apoiado em crédito externo e expansão do crédito, com aumento da concentração de renda.",
+    "distratores": {
+      "A": "A concentração de renda aumentou.",
+      "B": "Negou o crescimento e o crédito externo.",
+      "C": "Negou o crédito externo e aceitou a desconcentração.",
+      "E": "Negou o crescimento elevado."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": false
+  },
+  {
+    "id": "SPU-0037",
+    "materia": "setor-publico",
+    "topico": "economia-brasileira/nova-matriz",
+    "prioridade": "B",
+    "formato": "caso",
+    "dificuldade": 3,
+    "enunciado": "Entre 2011 e 2014, a política econômica combinou redução de juros, desonerações tributárias setoriais, expansão do crédito de bancos públicos e controle de preços administrados. Sobre esse conjunto, conhecido como nova matriz econômica, assinale a avaliação mais aceita.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "Eliminou a inflação de preços administrados no período seguinte.",
+      "B": "Gerou superávits primários crescentes e queda da dívida.",
+      "C": "Deteriorou as contas públicas e precedeu a recessão de 2015–2016.",
+      "D": "Foi seguida de forte expansão do PIB em 2015 e 2016.",
+      "E": "Consistiu em austeridade fiscal e monetária."
+    },
+    "gabarito": "C",
+    "comentario": "As desonerações e o crédito subsidiado pressionaram as contas públicas; o represamento de preços administrados gerou correção em 2015, em meio a recessão.",
+    "distratores": {
+      "A": "Houve correção forte dos administrados em 2015.",
+      "B": "O resultado primário piorou.",
+      "D": "Houve recessão em 2015 e 2016.",
+      "E": "Foi uma política expansionista."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": false
+  },
+  {
+    "id": "SPU-0038",
+    "materia": "setor-publico",
+    "topico": "economia-brasileira/teto-arcabouco",
+    "prioridade": "B",
+    "formato": "lacunas",
+    "dificuldade": 2,
+    "enunciado": "A EC 95/2016 instituiu teto para as despesas primárias da União, corrigido pela inflação e previsto para _____ exercícios. Esse regime foi substituído pelo _____, instituído pela LC 200/2023, que limita o crescimento real da despesa a uma fração do crescimento da _____.\n\nAs lacunas do texto acima são, correta e respectivamente, preenchidas por",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "dez, regime de metas, despesa.",
+      "B": "dez, arcabouço fiscal, receita.",
+      "C": "vinte, regime de metas, despesa.",
+      "D": "vinte, arcabouço fiscal, receita.",
+      "E": "vinte, arcabouço fiscal, despesa."
+    },
+    "gabarito": "D",
+    "comentario": "O teto valia por vinte exercícios. O arcabouço da LC 200/2023 limita o crescimento real da despesa a uma fração do crescimento real da receita.",
+    "distratores": {
+      "A": "Errou o prazo e o regime.",
+      "B": "O teto foi previsto para vinte exercícios.",
+      "C": "O novo regime é o arcabouço, ligado à receita.",
+      "E": "O limite é ligado à receita."
+    },
+    "base_legal": [
+      "EC 95/2016",
+      "LC 200/2023"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "SPU-0039",
+    "materia": "setor-publico",
+    "topico": "economia-brasileira/lrf-contexto",
+    "prioridade": "B",
+    "formato": "correta",
+    "dificuldade": 2,
+    "enunciado": "Sobre o contexto de aprovação da Lei de Responsabilidade Fiscal, em 2000, assinale a afirmativa correta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "Extinguiu a possibilidade de endividamento dos entes.",
+      "B": "Antecedeu o Plano Real e a estabilização monetária.",
+      "C": "Foi aprovada para financiar a expansão de gastos estaduais.",
+      "D": "Seguiu-se à renegociação das dívidas estaduais pela União.",
+      "E": "Substituiu o regime de metas de inflação."
+    },
+    "gabarito": "D",
+    "comentario": "A LRF veio após a renegociação das dívidas estaduais no fim dos anos 1990 e o ajuste de 1999, consolidando regras de disciplina fiscal.",
+    "distratores": {
+      "A": "Limita, mas não extingue, o endividamento.",
+      "B": "O Real é de 1994.",
+      "C": "O objetivo era disciplinar gastos.",
+      "E": "É norma fiscal, não monetária."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": false
+  },
+  {
+    "id": "SPU-0040",
+    "materia": "setor-publico",
+    "topico": "economia-brasileira/proer",
+    "prioridade": "B",
+    "formato": "caso",
+    "dificuldade": 2,
+    "enunciado": "Após a estabilização de 1994, bancos que dependiam de receitas inflacionárias enfrentaram dificuldades. Em 1995, o governo criou programa de estímulo à reestruturação e ao fortalecimento do sistema financeiro, conhecido como",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "Proes.",
+      "B": "Proer.",
+      "C": "Pronaf.",
+      "D": "Proálcool.",
+      "E": "Prouni."
+    },
+    "gabarito": "B",
+    "comentario": "O Proer, de 1995, financiou a reestruturação de bancos privados; o Proes, de 1996, tratou dos bancos estaduais.",
+    "distratores": {
+      "A": "O Proes tratou dos bancos estaduais.",
+      "C": "É programa de agricultura familiar.",
+      "D": "É programa energético.",
+      "E": "É programa educacional."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": false
+  },
+  {
+    "id": "SPU-0041",
+    "materia": "setor-publico",
+    "topico": "economia-brasileira/cronologia-recente",
+    "prioridade": "B",
+    "formato": "afirmativas",
+    "dificuldade": 1,
+    "enunciado": "Analise as afirmativas a seguir, sobre marcos recentes do sistema financeiro e da política econômica.\n\nEstá correto o que se afirma em",
+    "afirmativas": [
+      "O Pix entrou em operação em 2020.",
+      "A autonomia do Banco Central foi aprovada pela LC 179/2021.",
+      "O arcabouço fiscal foi aprovado pela EC 95/2016."
+    ],
+    "alternativas": {
+      "A": "I, apenas.",
+      "B": "I e II, apenas.",
+      "C": "I e III, apenas.",
+      "D": "II e III, apenas.",
+      "E": "I, II e III."
+    },
+    "gabarito": "B",
+    "comentario": "O Pix começou em 2020 e a LC 179/2021 trouxe a autonomia do Banco Central. A EC 95/2016 criou o teto; o arcabouço é a LC 200/2023.",
+    "distratores": {
+      "A": "Rejeitou a LC 179/2021.",
+      "C": "Aceitou III e rejeitou II.",
+      "D": "Aceitou III e rejeitou I.",
+      "E": "Aceitou III, que é falsa."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": false
+  },
+  {
+    "id": "SPU-0042",
+    "materia": "setor-publico",
+    "topico": "economia-brasileira/juro-real",
+    "prioridade": "B",
+    "formato": "calculo",
+    "dificuldade": 1,
+    "enunciado": "Em um ano, a taxa Selic acumulada foi de 13,75% e a inflação medida pelo IPCA foi de 5%. A taxa real de juros ex post foi de aproximadamente",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "18,75%.",
+      "B": "13,75%.",
+      "C": "8,75%.",
+      "D": "8,33%.",
+      "E": "5,00%."
+    },
+    "gabarito": "D",
+    "comentario": "Pela equação de Fisher: 1,1375 ÷ 1,05 − 1 ≈ 8,33%.",
+    "distratores": {
+      "A": "Somou as taxas.",
+      "B": "Informou a taxa nominal.",
+      "C": "Subtraiu as taxas, sem a correção exata.",
+      "E": "Informou a inflação."
+    },
+    "verificacao": "assert round((1.1375/1.05-1)*100,2)==8.33",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": false
+  },
+  {
+    "id": "SPU-0043",
+    "materia": "setor-publico",
+    "topico": "orcamento-lrf-arcabouco/resultado-nominal",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 1,
+    "enunciado": "Em um ano, o setor público obteve superávit primário de 1% do PIB e pagou juros nominais de 7% do PIB. O resultado nominal foi",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "déficit de 1% do PIB.",
+      "B": "déficit de 6% do PIB.",
+      "C": "déficit de 7% do PIB.",
+      "D": "déficit de 8% do PIB.",
+      "E": "superávit de 6% do PIB."
+    },
+    "gabarito": "B",
+    "comentario": "Resultado nominal = primário − juros nominais = 1 − 7 = déficit de 6% do PIB.",
+    "distratores": {
+      "A": "Confundiu com o primário.",
+      "C": "Considerou só os juros.",
+      "D": "Somou superávit e juros.",
+      "E": "Inverteu o sinal."
+    },
+    "verificacao": "assert 1-7==-6",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "SPU-0044",
+    "materia": "setor-publico",
+    "topico": "orcamento-lrf-arcabouco/dinamica-divida",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 3,
+    "enunciado": "A dívida líquida é de 60% do PIB. No ano, o déficit nominal é de 5% do PIB do ano anterior e o PIB nominal cresce 8%. Sem outros ajustes, a dívida ao fim do ano será de aproximadamente",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "55,6% do PIB.",
+      "B": "60,0% do PIB.",
+      "C": "60,2% do PIB.",
+      "D": "65,0% do PIB.",
+      "E": "70,2% do PIB."
+    },
+    "gabarito": "C",
+    "comentario": "Dívida nova = 65 (em % do PIB anterior). Dividindo pelo PIB 8% maior: 65 ÷ 1,08 ≈ 60,2% do PIB.",
+    "distratores": {
+      "A": "Dividiu só a dívida inicial pelo crescimento.",
+      "B": "Supôs estabilidade da razão.",
+      "D": "Não considerou o crescimento do PIB.",
+      "E": "Multiplicou pelo crescimento."
+    },
+    "verificacao": "assert round(65/1.08,1)==60.2 and round(60/1.08,1)==55.6 and round(65*1.08,1)==70.2",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "SPU-0045",
+    "materia": "setor-publico",
+    "topico": "orcamento-lrf-arcabouco/creditos-adicionais",
+    "prioridade": "A",
+    "formato": "colunas",
+    "dificuldade": 2,
+    "enunciado": "Relacione cada tipo de crédito adicional da Lei nº 4.320/1964 à sua finalidade.\n\n1. Suplementar\n2. Especial\n3. Extraordinário\n\nA relação correta, de cima para baixo, é",
+    "afirmativas": [
+      "( ) Despesa sem dotação orçamentária específica.",
+      "( ) Despesa urgente e imprevista, como em calamidade pública.",
+      "( ) Reforço de dotação orçamentária existente.",
+      "( ) Programa novo, não previsto na lei orçamentária."
+    ],
+    "alternativas": {
+      "A": "2 – 3 – 1 – 2.",
+      "B": "1 – 3 – 2 – 2.",
+      "C": "2 – 1 – 3 – 2.",
+      "D": "3 – 2 – 1 – 2.",
+      "E": "2 – 3 – 2 – 1."
+    },
+    "gabarito": "A",
+    "comentario": "Especial: sem dotação específica (2); extraordinário: urgente e imprevisto (3); suplementar: reforço (1).",
+    "distratores": {
+      "B": "Trocou especial e suplementar.",
+      "C": "Trocou extraordinário e suplementar.",
+      "D": "Trocou especial e extraordinário.",
+      "E": "Trocou os dois últimos itens."
+    },
+    "base_legal": [
+      "Lei nº 4.320/1964, art. 41"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "SPU-0046",
+    "materia": "setor-publico",
+    "topico": "orcamento-lrf-arcabouco/estagios-despesa",
+    "prioridade": "A",
+    "formato": "caso",
+    "dificuldade": 1,
+    "enunciado": "Um órgão reservou dotação para compra de computadores, recebeu os equipamentos e conferiu a nota fiscal com o contrato. Falta apenas a autoridade determinar que a despesa seja paga. Os estágios cumpridos foram",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "empenho e liquidação.",
+      "B": "empenho e pagamento.",
+      "C": "liquidação e pagamento.",
+      "D": "fixação e pagamento.",
+      "E": "apenas o empenho."
+    },
+    "gabarito": "A",
+    "comentario": "O empenho cria a obrigação; a liquidação verifica o direito do credor com base nos documentos; falta a ordem de pagamento e o pagamento.",
+    "distratores": {
+      "B": "O pagamento não ocorreu.",
+      "C": "O pagamento não ocorreu.",
+      "D": "O pagamento não ocorreu.",
+      "E": "A conferência da nota é liquidação."
+    },
+    "base_legal": [
+      "Lei nº 4.320/1964, arts. 58, 63 e 64"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "SPU-0047",
+    "materia": "setor-publico",
+    "topico": "orcamento-lrf-arcabouco/restos-pagar",
+    "prioridade": "A",
+    "formato": "lacunas",
+    "dificuldade": 2,
+    "enunciado": "Restos a pagar são despesas _____ e não pagas até 31 de dezembro. Os processados correspondem a despesas já _____, enquanto os não processados ainda dependem de _____.\n\nAs lacunas do texto acima são, correta e respectivamente, preenchidas por",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "liquidadas, pagas, empenho.",
+      "B": "liquidadas, empenhadas, empenho.",
+      "C": "empenhadas, pagas, liquidação.",
+      "D": "fixadas, liquidadas, empenho.",
+      "E": "empenhadas, liquidadas, liquidação."
+    },
+    "gabarito": "E",
+    "comentario": "O art. 36 da Lei nº 4.320/1964 define restos a pagar como despesas empenhadas e não pagas; processados já foram liquidados. Os não processados ainda aguardam liquidação.",
+    "distratores": {
+      "A": "Errou as três lacunas.",
+      "B": "Restos a pagar partem do empenho.",
+      "C": "Pagas não são restos a pagar.",
+      "D": "Fixação não gera restos a pagar."
+    },
+    "base_legal": [
+      "Lei nº 4.320/1964, art. 36"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "SPU-0048",
+    "materia": "setor-publico",
+    "topico": "orcamento-lrf-arcabouco/orcamentos-loa",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 1,
+    "enunciado": "Segundo a Constituição Federal, a lei orçamentária anual da União compreende",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "apenas o orçamento fiscal.",
+      "B": "os orçamentos fiscal, de investimento e da seguridade.",
+      "C": "os orçamentos fiscal e monetário.",
+      "D": "o plano plurianual e a lei de diretrizes orçamentárias.",
+      "E": "os orçamentos fiscal e de custeio das empresas estatais."
+    },
+    "gabarito": "B",
+    "comentario": "O art. 165, § 5º, prevê três orçamentos na LOA: fiscal, de investimento das empresas controladas e da seguridade social.",
+    "distratores": {
+      "A": "São três orçamentos.",
+      "C": "Não há orçamento monetário.",
+      "D": "PPA e LDO são leis distintas.",
+      "E": "O orçamento das estatais é de investimento."
+    },
+    "base_legal": [
+      "CF, art. 165, § 5º"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "SPU-0049",
+    "materia": "setor-publico",
+    "topico": "orcamento-lrf-arcabouco/exclusividade",
+    "prioridade": "A",
+    "formato": "caso",
+    "dificuldade": 2,
+    "enunciado": "Um projeto de lei orçamentária anual inclui artigo que altera regras de concurso público. À luz da Constituição, esse dispositivo",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "viola o princípio da exclusividade.",
+      "B": "é válido, pois a LOA pode tratar de qualquer matéria.",
+      "C": "viola o princípio da anualidade.",
+      "D": "é válido, se aprovado por maioria absoluta.",
+      "E": "viola o princípio da unidade de tesouraria."
+    },
+    "gabarito": "A",
+    "comentario": "O art. 165, § 8º, veda dispositivo estranho à previsão da receita e à fixação da despesa, salvo créditos suplementares e operações de crédito.",
+    "distratores": {
+      "B": "A LOA tem conteúdo restrito.",
+      "C": "O vício é de conteúdo.",
+      "D": "O quórum não supre o vício.",
+      "E": "Não é questão de tesouraria."
+    },
+    "base_legal": [
+      "CF, art. 165, § 8º"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "SPU-0050",
+    "materia": "setor-publico",
+    "topico": "orcamento-lrf-arcabouco/regra-ouro",
+    "prioridade": "A",
+    "formato": "vf",
+    "dificuldade": 2,
+    "enunciado": "Avalie se as afirmativas a seguir, sobre vedações orçamentárias do art. 167 da Constituição, são verdadeiras (V) ou falsas (F).\n\nAs afirmativas são, respectivamente,",
+    "afirmativas": [
+      "É vedada operação de crédito que exceda as despesas de capital, ressalvadas as autorizadas por maioria absoluta do Legislativo.",
+      "É vedado o início de programa não incluído na lei orçamentária anual.",
+      "É permitida a concessão de créditos ilimitados em casos de urgência."
+    ],
+    "alternativas": {
+      "A": "V – V – V.",
+      "B": "F – V – F.",
+      "C": "V – V – F.",
+      "D": "V – F – V.",
+      "E": "F – F – V."
+    },
+    "gabarito": "C",
+    "comentario": "O art. 167 traz a regra de ouro (III), veda programas fora da LOA (I) e veda créditos ilimitados (VII).",
+    "distratores": {
+      "A": "Créditos ilimitados são vedados.",
+      "B": "Negou a regra de ouro.",
+      "D": "Negou a vedação a programas fora da LOA e aceitou III.",
+      "E": "Inverteu as três afirmativas."
+    },
+    "base_legal": [
+      "CF, art. 167, I, III e VII"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "SPU-0051",
+    "materia": "setor-publico",
+    "topico": "orcamento-lrf-arcabouco/vinculacao-impostos",
+    "prioridade": "A",
+    "formato": "incorreta",
+    "dificuldade": 3,
+    "enunciado": "A Constituição veda a vinculação de receita de impostos a órgão, fundo ou despesa, com ressalvas. Assinale a opção que não constitui ressalva prevista no art. 167, IV.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "Repartição do produto da arrecadação com Estados e Municípios.",
+      "B": "Ações e serviços públicos de saúde.",
+      "C": "Manutenção e desenvolvimento do ensino.",
+      "D": "Pagamento de pessoal ativo do Poder Executivo.",
+      "E": "Atividades da administração tributária."
+    },
+    "gabarito": "D",
+    "comentario": "O art. 167, IV, ressalva repartições constitucionais, saúde, ensino, administração tributária e garantias a operações por antecipação de receita. Não há ressalva para pessoal.",
+    "distratores": {
+      "A": "É ressalva prevista.",
+      "B": "É ressalva prevista.",
+      "C": "É ressalva prevista.",
+      "E": "É ressalva prevista."
+    },
+    "base_legal": [
+      "CF, art. 167, IV"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "SPU-0052",
+    "materia": "setor-publico",
+    "topico": "orcamento-lrf-arcabouco/ldo",
+    "prioridade": "A",
+    "formato": "afirmativas",
+    "dificuldade": 2,
+    "enunciado": "Analise as afirmativas a seguir, sobre o conteúdo da lei de diretrizes orçamentárias da União, segundo a Constituição.\n\nEstá correto o que se afirma em",
+    "afirmativas": [
+      "Orienta a elaboração da lei orçamentária anual.",
+      "Dispõe sobre as alterações na legislação tributária.",
+      "Estabelece a política de aplicação das agências financeiras oficiais de fomento."
+    ],
+    "alternativas": {
+      "A": "I, apenas.",
+      "B": "I e II, apenas.",
+      "C": "I e III, apenas.",
+      "D": "II e III, apenas.",
+      "E": "I, II e III."
+    },
+    "gabarito": "E",
+    "comentario": "O art. 165, § 2º, inclui as três matérias entre os conteúdos da LDO, ao lado das metas e prioridades da administração.",
+    "distratores": {
+      "A": "Omitiu II e III.",
+      "B": "Omitiu as agências de fomento.",
+      "C": "Omitiu a legislação tributária.",
+      "D": "Omitiu a orientação da LOA."
+    },
+    "base_legal": [
+      "CF, art. 165, § 2º"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "SPU-0053",
+    "materia": "setor-publico",
+    "topico": "orcamento-lrf-arcabouco/rreo",
+    "prioridade": "A",
+    "formato": "lacunas",
+    "dificuldade": 1,
+    "enunciado": "Segundo a Constituição, o Poder Executivo publicará, até _____ dias após o encerramento de cada _____, relatório resumido da execução _____.\n\nAs lacunas do texto acima são, correta e respectivamente, preenchidas por",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "trinta, bimestre, orçamentária.",
+      "B": "trinta, quadrimestre, fiscal.",
+      "C": "sessenta, bimestre, orçamentária.",
+      "D": "trinta, bimestre, fiscal.",
+      "E": "sessenta, quadrimestre, financeira."
+    },
+    "gabarito": "A",
+    "comentario": "O art. 165, § 3º, prevê o RREO até trinta dias após cada bimestre. O relatório de gestão fiscal da LRF é quadrimestral.",
+    "distratores": {
+      "B": "Confundiu com o relatório de gestão fiscal.",
+      "C": "O prazo é de trinta dias.",
+      "D": "O relatório é de execução orçamentária.",
+      "E": "Errou as três lacunas."
+    },
+    "base_legal": [
+      "CF, art. 165, § 3º"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "SPU-0054",
+    "materia": "setor-publico",
+    "topico": "tributacao-reforma/por-dentro",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 2,
+    "enunciado": "Um tributo tem alíquota nominal de 25% calculada por fora, isto é, sobre o preço sem o tributo. A alíquota equivalente, calculada por dentro (sobre o preço com o tributo), é de",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "33,3%.",
+      "B": "31,3%.",
+      "C": "25,0%.",
+      "D": "22,5%.",
+      "E": "20,0%."
+    },
+    "gabarito": "E",
+    "comentario": "Preço sem tributo 100, tributo 25, preço final 125. Por dentro: 25 ÷ 125 = 20%.",
+    "distratores": {
+      "A": "Fez a conversão inversa (25 ÷ 75).",
+      "B": "Calculou 25 ÷ 80.",
+      "C": "Repetiu a alíquota por fora.",
+      "D": "Fez média entre 20% e 25%."
+    },
+    "verificacao": "assert round(25/125*100,1)==20.0 and round(25/75*100,1)==33.3",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "SPU-0055",
+    "materia": "setor-publico",
+    "topico": "tributacao-reforma/aliquota-media",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 3,
+    "enunciado": "Um imposto de renda tem a seguinte tabela: renda até 2.000, alíquota zero; parcela entre 2.000 e 5.000, 10%; parcela acima de 5.000, 20%. Para renda de 8.000, a alíquota média é de",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "10,00%.",
+      "B": "11,25%.",
+      "C": "15,00%.",
+      "D": "17,50%.",
+      "E": "20,00%."
+    },
+    "gabarito": "B",
+    "comentario": "Imposto = 10% × 3.000 + 20% × 3.000 = 300 + 600 = 900. Alíquota média = 900 ÷ 8.000 = 11,25%; a marginal é 20%.",
+    "distratores": {
+      "A": "Usou a alíquota da faixa intermediária.",
+      "C": "Fez média simples das alíquotas positivas.",
+      "D": "Calculou 20% sobre 7.000.",
+      "E": "Informou a alíquota marginal."
+    },
+    "verificacao": "assert 0.1*3000+0.2*3000==900 and round(900/8000*100,2)==11.25 and round(0.2*7000/8000*100,2)==17.5",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "SPU-0056",
+    "materia": "setor-publico",
+    "topico": "tributacao-reforma/laffer",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 2,
+    "enunciado": "A base tributável de uma economia responde à alíquota t segundo B(t) = 1.000 × (1 − t), com 0 ≤ t ≤ 1. A receita máxima obtida é",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "125.",
+      "B": "187,5.",
+      "C": "250.",
+      "D": "500.",
+      "E": "1.000."
+    },
+    "gabarito": "C",
+    "comentario": "R(t) = 1.000 t (1 − t), máxima em t = 0,5 (curva de Laffer). R = 1.000 × 0,5 × 0,5 = 250.",
+    "distratores": {
+      "A": "Aplicou a alíquota ótima sobre metade da base ótima (1.000 × 0,5 × 0,25).",
+      "B": "Calculou a receita com t = 0,25 ou t = 0,75 (1.000 × 0,25 × 0,75).",
+      "D": "Informou a base na alíquota ótima.",
+      "E": "Informou a base sem tributo."
+    },
+    "verificacao": "assert max(round(1000*t/100*(1-t/100),2) for t in range(101))==250 and 1000*0.25*0.75==187.5 and 1000*0.5*0.25==125",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "SPU-0057",
+    "materia": "setor-publico",
+    "topico": "tributacao-reforma/equidade",
+    "prioridade": "A",
+    "formato": "colunas",
+    "dificuldade": 1,
+    "enunciado": "Relacione cada conceito de equidade tributária à sua definição.\n\n1. Equidade horizontal\n2. Equidade vertical\n3. Princípio do benefício\n\nA relação correta, de cima para baixo, é",
+    "afirmativas": [
+      "( ) Quem tem maior capacidade contributiva deve pagar mais.",
+      "( ) Contribuintes em situação igual devem pagar o mesmo.",
+      "( ) Cada um paga conforme o que recebe de serviços públicos.",
+      "( ) Pedágio cobrado de quem usa a rodovia."
+    ],
+    "alternativas": {
+      "A": "1 – 2 – 3 – 3.",
+      "B": "2 – 1 – 3 – 3.",
+      "C": "2 – 3 – 1 – 3.",
+      "D": "3 – 1 – 2 – 2.",
+      "E": "2 – 1 – 3 – 1."
+    },
+    "gabarito": "B",
+    "comentario": "Vertical: tratar desigualmente os desiguais (2). Horizontal: iguais pagam o mesmo (1). Benefício: pagamento conforme o uso, como o pedágio (3).",
+    "distratores": {
+      "A": "Trocou horizontal e vertical.",
+      "C": "Trocou horizontal e benefício.",
+      "D": "Trocou vertical e benefício.",
+      "E": "Classificou o pedágio como equidade horizontal."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "SPU-0058",
+    "materia": "setor-publico",
+    "topico": "tributacao-reforma/regressividade",
+    "prioridade": "A",
+    "formato": "caso",
+    "dificuldade": 2,
+    "enunciado": "Família A, com renda de 2.000, consome toda a renda. Família B, com renda de 20.000, consome 8.000 e poupa o restante. Ambas pagam 20% de tributo sobre o consumo. Em relação à renda, o tributo é",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "proporcional, com 20% para as duas famílias.",
+      "B": "progressivo, pois B paga mais em valor absoluto.",
+      "C": "regressivo, com 20% para A e 8% para B.",
+      "D": "regressivo, com 20% para A e 10% para B.",
+      "E": "progressivo, com 8% para A e 20% para B."
+    },
+    "gabarito": "C",
+    "comentario": "A paga 400 (20% da renda); B paga 1.600 (8% da renda). A carga relativa cai com a renda: o tributo é regressivo.",
+    "distratores": {
+      "A": "Confundiu base consumo com base renda.",
+      "B": "Olhou só o valor absoluto.",
+      "D": "Errou o cálculo da carga de B.",
+      "E": "Inverteu as famílias."
+    },
+    "verificacao": "assert 0.2*2000/2000==0.2 and round(0.2*8000/20000,2)==0.08",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "SPU-0059",
+    "materia": "setor-publico",
+    "topico": "tributacao-reforma/cashback",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 2,
+    "enunciado": "Na reforma da tributação sobre o consumo (EC 132/2023 e LC 214/2025), o mecanismo de devolução personalizada do IBS e da CBS tem por objetivo",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "substituir a alíquota zero da cesta básica nacional.",
+      "B": "eliminar a não cumulatividade dos novos tributos.",
+      "C": "compensar Estados pela perda de arrecadação.",
+      "D": "devolver tributo a exportadores de serviços.",
+      "E": "reduzir a regressividade em favor de famílias de baixa renda."
+    },
+    "gabarito": "E",
+    "comentario": "A devolução personalizada (cashback) restitui parte do IBS e da CBS a famílias de baixa renda inscritas em cadastro oficial, para atenuar a regressividade.",
+    "distratores": {
+      "A": "Os dois mecanismos coexistem.",
+      "B": "A não cumulatividade é princípio dos novos tributos.",
+      "C": "A compensação a entes usa fundos próprios.",
+      "D": "Exportações já são desoneradas."
+    },
+    "base_legal": [
+      "LC nº 214/2025"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "SPU-0060",
+    "materia": "setor-publico",
+    "topico": "tributacao-reforma/ibs-cbs",
+    "prioridade": "A",
+    "formato": "vf",
+    "dificuldade": 3,
+    "enunciado": "Avalie se as afirmativas a seguir, sobre o IBS na reforma tributária, são verdadeiras (V) ou falsas (F).\n\nAs afirmativas são, respectivamente,",
+    "afirmativas": [
+      "É imposto de competência compartilhada entre Estados, Distrito Federal e Municípios.",
+      "É gerido por um Comitê Gestor.",
+      "Admite a figura do split payment, com segregação do tributo no momento do pagamento."
+    ],
+    "alternativas": {
+      "A": "V – V – V.",
+      "B": "F – V – F.",
+      "C": "V – V – F.",
+      "D": "V – F – V.",
+      "E": "F – F – V."
+    },
+    "gabarito": "A",
+    "comentario": "O art. 156-A da Constituição cria o IBS de competência compartilhada, administrado pelo Comitê Gestor; a LC 214/2025 prevê o recolhimento na liquidação financeira (split payment).",
+    "distratores": {
+      "B": "Negou a competência compartilhada e o split payment.",
+      "C": "Negou o split payment.",
+      "D": "Negou o Comitê Gestor.",
+      "E": "Negou a competência compartilhada e o Comitê Gestor."
+    },
+    "base_legal": [
+      "CF, art. 156-A",
+      "LC nº 214/2025"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "SPU-0061",
+    "materia": "setor-publico",
+    "topico": "tributacao-reforma/iva-neutralidade",
+    "prioridade": "A",
+    "formato": "incorreta",
+    "dificuldade": 2,
+    "enunciado": "Sobre um imposto sobre valor adicionado (IVA) amplo e não cumulativo, assinale a afirmativa incorreta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "Reduz distorções na organização das cadeias produtivas.",
+      "B": "Permite crédito do imposto pago nas etapas anteriores.",
+      "C": "Favorece a desoneração das exportações.",
+      "D": "Estimula a verticalização das empresas para evitar cumulatividade.",
+      "E": "Tende a ser cobrado no destino do bem ou serviço."
+    },
+    "gabarito": "D",
+    "comentario": "Com crédito integral, o IVA é neutro quanto ao número de etapas: não há incentivo à verticalização, que era efeito típico dos tributos cumulativos.",
+    "distratores": {
+      "A": "É verdadeira.",
+      "B": "É verdadeira.",
+      "C": "É verdadeira.",
+      "E": "É verdadeira."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "SPU-0062",
+    "materia": "setor-publico",
+    "topico": "tributacao-reforma/itcmd",
+    "prioridade": "A",
+    "formato": "lacunas",
+    "dificuldade": 2,
+    "enunciado": "Após a EC 132/2023, o ITCMD, de competência _____, passou a ser _____ em razão do valor do quinhão, do legado ou da doação.\n\nAs lacunas do texto acima são, correta e respectivamente, preenchidas por",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "municipal, progressivo.",
+      "B": "estadual, proporcional.",
+      "C": "estadual, progressivo.",
+      "D": "federal, progressivo.",
+      "E": "municipal, regressivo."
+    },
+    "gabarito": "C",
+    "comentario": "O art. 155, § 1º, VI, determina que o ITCMD, estadual, seja progressivo em razão do valor transmitido.",
+    "distratores": {
+      "A": "O ITCMD é estadual.",
+      "B": "A EC 132 impôs progressividade.",
+      "D": "O ITCMD é estadual.",
+      "E": "Errou a competência e a progressividade."
+    },
+    "base_legal": [
+      "CF, art. 155, § 1º, VI"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "SPU-0063",
+    "materia": "setor-publico",
+    "topico": "tributacao-reforma/incidencia",
+    "prioridade": "A",
+    "formato": "caso",
+    "dificuldade": 3,
+    "enunciado": "Um tributo sobre um produto é recolhido pelos vendedores. A demanda pelo produto é muito inelástica e a oferta, muito elástica. A carga econômica do tributo recai",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "sobre os vendedores, quando a demanda é inelástica.",
+      "B": "principalmente sobre os vendedores, que recolhem o tributo.",
+      "C": "igualmente sobre compradores e vendedores.",
+      "D": "sobre o governo, por meio da redução da arrecadação.",
+      "E": "principalmente sobre os compradores."
+    },
+    "gabarito": "E",
+    "comentario": "A incidência econômica independe de quem recolhe: recai mais sobre o lado menos elástico. Com demanda inelástica, os compradores suportam a maior parte.",
+    "distratores": {
+      "A": "Inverteu a relação com a elasticidade.",
+      "B": "Confundiu incidência legal e econômica.",
+      "C": "A divisão depende das elasticidades.",
+      "D": "O governo arrecada o tributo."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "SPU-0064",
+    "materia": "setor-publico",
+    "topico": "tributacao-reforma/regimes-favorecidos",
+    "prioridade": "A",
+    "formato": "afirmativas",
+    "dificuldade": 3,
+    "enunciado": "Analise as afirmativas a seguir, sobre regimes diferenciados da LC 214/2025.\n\nEstá correto o que se afirma em",
+    "afirmativas": [
+      "Os produtos da cesta básica nacional têm alíquotas de IBS e CBS reduzidas a zero.",
+      "Os serviços de educação e de saúde relacionados em anexo da lei têm redução de 60% das alíquotas.",
+      "Todos os medicamentos têm alíquota zero."
+    ],
+    "alternativas": {
+      "A": "I, apenas.",
+      "B": "I e II, apenas.",
+      "C": "I e III, apenas.",
+      "D": "II e III, apenas.",
+      "E": "I, II e III."
+    },
+    "gabarito": "B",
+    "comentario": "O art. 125 zera as alíquotas da cesta básica nacional, e o art. 128 reduz em 60% as alíquotas dos serviços de educação e de saúde listados em anexo. A alíquota zero alcança apenas os medicamentos do Anexo XIV (art. 146); os demais registrados na Anvisa têm redução de 60% (art. 133).",
+    "distratores": {
+      "A": "Omitiu a redução de 60%.",
+      "C": "Aceitou III e rejeitou II.",
+      "D": "Aceitou III e rejeitou I.",
+      "E": "Aceitou III, que é falsa."
+    },
+    "base_legal": [
+      "LC nº 214/2025, arts. 125, 128, 133 e 146"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "SPU-0065",
+    "materia": "setor-publico",
+    "topico": "tributacao-reforma/sistema-tributario",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 1,
+    "enunciado": "Na reforma da tributação sobre o consumo, o IBS e a CBS substituirão, ao fim da transição,",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "ITCMD, ICMS, ISS e IOF.",
+      "B": "IR, CSLL, PIS e Cofins.",
+      "C": "ICMS, IPVA, ISS e IPTU.",
+      "D": "ICMS, ISS, PIS e Cofins.",
+      "E": "IPTU, ISS, PIS e IR."
+    },
+    "gabarito": "D",
+    "comentario": "O IBS, de competência compartilhada, substitui ICMS e ISS; a CBS, federal, substitui PIS e Cofins.",
+    "distratores": {
+      "A": "ITCMD e IOF permanecem.",
+      "B": "IR e CSLL incidem sobre renda.",
+      "C": "IPVA e IPTU são patrimoniais.",
+      "E": "IPTU e IR permanecem."
+    },
+    "base_legal": [
+      "CF, art. 156-A"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": false
   }
 ]
