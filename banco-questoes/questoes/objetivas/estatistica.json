@@ -1749,5 +1749,815 @@
     "fonte": "inedita",
     "lote": 1,
     "conferido": true
+  },
+  {
+    "id": "EST-0053",
+    "materia": "estatistica",
+    "topico": "amostragem-indices/laspeyres",
+    "prioridade": "B",
+    "formato": "calculo",
+    "dificuldade": 2,
+    "tabela": [
+      [
+        "Bem",
+        "Preço em t0",
+        "Preço em t1",
+        "Quantidade em t0",
+        "Quantidade em t1"
+      ],
+      [
+        "X",
+        "10",
+        "12",
+        "5",
+        "6"
+      ],
+      [
+        "Y",
+        "20",
+        "22",
+        "10",
+        "8"
+      ]
+    ],
+    "enunciado": "A tabela apresenta preços e quantidades de dois bens nos períodos t0 (base) e t1. O índice de preços de Laspeyres de t1, com base t0 = 100, é de",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "112,00.",
+      "B": "112,36.",
+      "C": "112,73.",
+      "D": "113,33.",
+      "E": "115,00."
+    },
+    "gabarito": "A",
+    "comentario": "Laspeyres pondera pelas quantidades da base: (12 × 5 + 22 × 10) ÷ (10 × 5 + 20 × 10) = 280 ÷ 250 = 1,12, ou 112,00.",
+    "distratores": {
+      "B": "Calculou o índice de Fisher.",
+      "C": "Calculou o índice de Paasche, com quantidades de t1.",
+      "D": "Usou a razão entre as somas simples de preços.",
+      "E": "Fez a média simples dos relativos de preço."
+    },
+    "verificacao": "L=(12*5+22*10)/(10*5+20*10);P=(12*6+22*8)/(10*6+20*8)\nassert round(L*100,2)==112.0 and round(P*100,2)==112.73 and round((L*P)**.5*100,2)==112.36\nassert round(34/30*100,2)==113.33 and round((1.2+1.1)/2*100,2)==115.0",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "EST-0054",
+    "materia": "estatistica",
+    "topico": "amostragem-indices/fisher",
+    "prioridade": "B",
+    "formato": "calculo",
+    "dificuldade": 1,
+    "enunciado": "Entre dois períodos, o índice de preços de Laspeyres variou de 100 para 121 e o de Paasche ficou em 100. O índice de Fisher no segundo período é de",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "100,0.",
+      "B": "105,0.",
+      "C": "110,0.",
+      "D": "110,5.",
+      "E": "121,0."
+    },
+    "gabarito": "C",
+    "comentario": "Fisher é a média geométrica de Laspeyres e Paasche: √(1,21 × 1,00) = 1,10, ou 110,0.",
+    "distratores": {
+      "A": "Usou o índice de Paasche.",
+      "B": "Calculou a raiz do índice de Laspeyres sobre a base errada.",
+      "D": "Fez a média aritmética, e não a geométrica.",
+      "E": "Usou o índice de Laspeyres."
+    },
+    "verificacao": "assert round((1.21*1.0)**.5*100,1)==110.0 and (121+100)/2==110.5",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "EST-0055",
+    "materia": "estatistica",
+    "topico": "amostragem-indices/deflacao",
+    "prioridade": "B",
+    "formato": "calculo",
+    "dificuldade": 1,
+    "enunciado": "O salário de um servidor passou de R$ 3.000,00, em 2025, para R$ 3.300,00, em 2026. No mesmo período, o índice de preços ao consumidor passou de 100 para 106. A variação real do salário foi de aproximadamente",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "3,77%.",
+      "B": "4,00%.",
+      "C": "6,00%.",
+      "D": "10,00%.",
+      "E": "16,60%."
+    },
+    "gabarito": "A",
+    "comentario": "Variação real = 1,10 ÷ 1,06 − 1 ≈ 3,77%.",
+    "distratores": {
+      "B": "Subtraiu as taxas.",
+      "C": "Informou a inflação.",
+      "D": "Informou a variação nominal.",
+      "E": "Multiplicou os fatores em vez de dividi-los."
+    },
+    "verificacao": "assert round((1.1/1.06-1)*100,2)==3.77 and round((1.1*1.06-1)*100,2)==16.6",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "EST-0056",
+    "materia": "estatistica",
+    "topico": "amostragem-indices/encadeamento",
+    "prioridade": "B",
+    "formato": "calculo",
+    "dificuldade": 1,
+    "enunciado": "Um índice de preços variou 1,0% em janeiro, 2,0% em fevereiro e −1,0% em março. A variação acumulada no trimestre foi de aproximadamente",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "1,00%.",
+      "B": "1,99%.",
+      "C": "2,00%.",
+      "D": "3,02%.",
+      "E": "4,00%."
+    },
+    "gabarito": "B",
+    "comentario": "As variações se compõem: 1,01 × 1,02 × 0,99 − 1 ≈ 1,99%.",
+    "distratores": {
+      "A": "Fez a média aritmética das variações.",
+      "C": "Somou as variações.",
+      "D": "Ignorou a queda de março.",
+      "E": "Somou os módulos das variações."
+    },
+    "verificacao": "assert round((1.01*1.02*0.99-1)*100,2)==1.99 and round((1.01*1.02-1)*100,2)==3.02",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "EST-0057",
+    "materia": "estatistica",
+    "topico": "amostragem-indices/mudanca-de-base",
+    "prioridade": "B",
+    "formato": "calculo",
+    "dificuldade": 1,
+    "enunciado": "Um índice com base 2020 = 100 marcou 125 em 2023 e 150 em 2026. Mudando a base para 2023 = 100, o índice de 2026 passa a ser",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "83,3.",
+      "B": "120,0.",
+      "C": "125,0.",
+      "D": "150,0.",
+      "E": "187,5."
+    },
+    "gabarito": "B",
+    "comentario": "Novo índice = 150 ÷ 125 × 100 = 120,0.",
+    "distratores": {
+      "A": "Inverteu a razão.",
+      "C": "Subtraiu 25 pontos do índice de 2026.",
+      "D": "Não mudou a base.",
+      "E": "Multiplicou em vez de dividir."
+    },
+    "verificacao": "assert 150/125*100==120 and 150*1.25==187.5",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "EST-0058",
+    "materia": "estatistica",
+    "topico": "amostragem-indices/tamanho-amostra",
+    "prioridade": "B",
+    "formato": "calculo",
+    "dificuldade": 2,
+    "enunciado": "Uma auditoria quer estimar a proporção de contratos com falhas documentais, com margem de erro de 5 pontos percentuais e nível de confiança que corresponde a z = 2. Sem informação prévia sobre a proporção, o tamanho mínimo da amostra aleatória simples, desprezando a correção para população finita, é de",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "100.",
+      "B": "200.",
+      "C": "400.",
+      "D": "800.",
+      "E": "1.600."
+    },
+    "gabarito": "C",
+    "comentario": "Sem informação, usa-se p = 0,5 (variância máxima): n = z² × p(1 − p) ÷ E² = 4 × 0,25 ÷ 0,0025 = 400.",
+    "distratores": {
+      "A": "Usou margem de 10 pontos.",
+      "B": "Não elevou z ao quadrado.",
+      "D": "Esqueceu o fator (1 − p).",
+      "E": "Usou margem de 2,5 pontos."
+    },
+    "verificacao": "assert round(4*0.25/0.0025)==400 and round(2*0.25/0.0025)==200 and round(4*0.5/0.0025)==800",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "EST-0059",
+    "materia": "estatistica",
+    "topico": "amostragem-indices/estratificada",
+    "prioridade": "B",
+    "formato": "calculo",
+    "dificuldade": 1,
+    "enunciado": "Uma carteira de 10.000 contratos está dividida em três estratos: 6.000 de pessoas físicas, 3.000 de pequenas empresas e 1.000 de grandes empresas. Em uma amostra estratificada proporcional de 500 contratos, o número de contratos de pequenas empresas é de",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "50.",
+      "B": "100.",
+      "C": "150.",
+      "D": "167.",
+      "E": "300."
+    },
+    "gabarito": "C",
+    "comentario": "Na alocação proporcional, cada estrato recebe a fração do seu tamanho: 500 × 3.000 ÷ 10.000 = 150.",
+    "distratores": {
+      "A": "Usou a fração do estrato de grandes empresas.",
+      "B": "Errou a fração do estrato.",
+      "D": "Dividiu a amostra igualmente entre os estratos.",
+      "E": "Usou a fração do estrato de pessoas físicas."
+    },
+    "verificacao": "assert 500*3000/10000==150 and round(500/3)==167",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "EST-0060",
+    "materia": "estatistica",
+    "topico": "amostragem-indices/populacao-finita",
+    "prioridade": "B",
+    "formato": "calculo",
+    "dificuldade": 2,
+    "enunciado": "O cálculo inicial do tamanho de amostra para uma auditoria resultou em n₀ = 400, sem considerar o tamanho da população. A população tem N = 2.000 elementos. Com a correção para população finita, n = n₀ ÷ (1 + n₀ ÷ N), o tamanho mínimo da amostra é de",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "320.",
+      "B": "334.",
+      "C": "400.",
+      "D": "480.",
+      "E": "500."
+    },
+    "gabarito": "B",
+    "comentario": "n = 400 ÷ (1 + 400 ÷ 2.000) = 400 ÷ 1,2 ≈ 333,3, arredondado para cima: 334.",
+    "distratores": {
+      "A": "Multiplicou por (1 − n₀ ÷ N).",
+      "C": "Ignorou a correção.",
+      "D": "Multiplicou por 1,2 em vez de dividir.",
+      "E": "Dividiu por (1 − n₀ ÷ N)."
+    },
+    "verificacao": "import math\nassert math.ceil(400/1.2)==334 and 400*0.8==320 and 400/0.8==500",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "EST-0061",
+    "materia": "estatistica",
+    "topico": "amostragem-indices/indice-ponderado",
+    "prioridade": "B",
+    "formato": "calculo",
+    "dificuldade": 1,
+    "enunciado": "Em um índice de preços ao consumidor, o grupo alimentação tem peso de 30% e variou 2,0% no mês; os demais grupos, com peso de 70%, variaram 0,5%. A variação do índice no mês foi de",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "0,50%.",
+      "B": "0,95%.",
+      "C": "1,25%.",
+      "D": "1,55%.",
+      "E": "2,50%."
+    },
+    "gabarito": "B",
+    "comentario": "Variação = 0,3 × 2,0% + 0,7 × 0,5% = 0,60% + 0,35% = 0,95%.",
+    "distratores": {
+      "A": "Considerou só os demais grupos.",
+      "C": "Fez a média simples.",
+      "D": "Trocou os pesos.",
+      "E": "Somou as variações."
+    },
+    "verificacao": "assert round(.3*2+.7*.5,2)==0.95 and round(.7*2+.3*.5,2)==1.55",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "EST-0062",
+    "materia": "estatistica",
+    "topico": "amostragem-indices/tipos-amostragem",
+    "prioridade": "B",
+    "formato": "colunas",
+    "dificuldade": 1,
+    "enunciado": "Relacione cada procedimento ao tipo de amostragem.\n\n1. Aleatória simples\n2. Estratificada\n3. Por conglomerados\n4. Sistemática\n\nA relação correta, de cima para baixo, é",
+    "afirmativas": [
+      "( ) Sorteiam-se agências e examinam-se todos os contratos das agências sorteadas.",
+      "( ) Seleciona-se um contrato a cada 20 em uma lista ordenada, a partir de início aleatório.",
+      "( ) Divide-se a população por porte do cliente e sorteia-se uma amostra em cada grupo.",
+      "( ) Sorteiam-se contratos diretamente do cadastro completo, com igual probabilidade."
+    ],
+    "alternativas": {
+      "A": "3 – 4 – 2 – 1.",
+      "B": "2 – 4 – 3 – 1.",
+      "C": "3 – 1 – 2 – 4.",
+      "D": "4 – 3 – 2 – 1.",
+      "E": "3 – 4 – 1 – 2."
+    },
+    "gabarito": "A",
+    "comentario": "Sortear grupos inteiros é conglomerado (3); um a cada k, sistemática (4); grupos homogêneos com sorteio em cada um, estratificada (2); sorteio direto, aleatória simples (1).",
+    "distratores": {
+      "B": "Trocou estratificada e conglomerados.",
+      "C": "Trocou sistemática e aleatória simples.",
+      "D": "Trocou conglomerados e sistemática.",
+      "E": "Trocou estratificada e aleatória simples."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "EST-0063",
+    "materia": "estatistica",
+    "topico": "amostragem-indices/vies-selecao",
+    "prioridade": "B",
+    "formato": "caso",
+    "dificuldade": 2,
+    "enunciado": "Para estimar a satisfação dos clientes, uma instituição enviou questionário por aplicativo e obteve 20% de respostas, quase todas de clientes jovens e de alta renda. O gerente propõe aumentar o número de convites para reduzir o problema. Assinale a avaliação correta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "Aumentar os convites reduz o erro amostral, mas não corrige o viés de não resposta e de cobertura.",
+      "B": "Aumentar os convites elimina o viés, porque amostras grandes são sempre representativas.",
+      "C": "O problema é apenas de erro amostral, que se resolve com maior nível de confiança.",
+      "D": "Não há viés, porque todos os clientes receberam o convite.",
+      "E": "O viés só existiria se a amostra fosse estratificada."
+    },
+    "gabarito": "A",
+    "comentario": "O erro sistemático (cobertura e não resposta) não cai com o tamanho da amostra. A correção exige reponderação, estratificação ou outros canais de coleta.",
+    "distratores": {
+      "B": "Tamanho não corrige viés de seleção.",
+      "C": "O problema é não amostral.",
+      "D": "O viés decorre de quem responde.",
+      "E": "O viés independe do desenho estratificado."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "EST-0064",
+    "materia": "estatistica",
+    "topico": "amostragem-indices/laspeyres-paasche",
+    "prioridade": "B",
+    "formato": "vf",
+    "dificuldade": 2,
+    "enunciado": "Avalie se as afirmativas a seguir, sobre índices de preços, são verdadeiras (V) ou falsas (F).\n\nAs afirmativas são, respectivamente,",
+    "afirmativas": [
+      "O índice de Laspeyres tende a superestimar a variação do custo de vida, por ignorar a substituição entre bens.",
+      "O índice de Paasche usa as quantidades do período base como ponderação.",
+      "O índice de Fisher é a média geométrica dos índices de Laspeyres e de Paasche."
+    ],
+    "alternativas": {
+      "A": "V – V – V.",
+      "B": "F – V – F.",
+      "C": "V – V – F.",
+      "D": "V – F – V.",
+      "E": "F – F – V."
+    },
+    "gabarito": "D",
+    "comentario": "Laspeyres fixa a cesta da base e ignora a substituição; Paasche usa as quantidades do período atual; Fisher é a média geométrica dos dois.",
+    "distratores": {
+      "A": "Aceitou que Paasche usa a cesta da base.",
+      "B": "Inverteu as três afirmativas.",
+      "C": "Aceitou II e negou a definição de Fisher.",
+      "E": "Negou o viés de substituição de Laspeyres."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "EST-0065",
+    "materia": "estatistica",
+    "topico": "amostragem-indices/fisher",
+    "prioridade": "B",
+    "formato": "correta",
+    "dificuldade": 3,
+    "enunciado": "Sobre as propriedades dos números-índice, assinale a afirmativa correta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "O índice de Fisher satisfaz a reversão no tempo e a de fatores, por isso é chamado de ideal.",
+      "B": "O índice de Laspeyres satisfaz o critério de reversão no tempo.",
+      "C": "O índice de Paasche satisfaz o critério de reversão de fatores.",
+      "D": "Nenhum índice ponderado satisfaz o critério de reversão no tempo.",
+      "E": "O índice de Fisher é a média aritmética dos índices de Laspeyres e Paasche."
+    },
+    "gabarito": "A",
+    "comentario": "Com a média geométrica, o índice de Fisher passa nos testes de reversão no tempo e de fatores, o que Laspeyres e Paasche, isoladamente, não fazem.",
+    "distratores": {
+      "B": "Laspeyres falha na reversão no tempo.",
+      "C": "Paasche falha na reversão de fatores.",
+      "D": "Fisher satisfaz a reversão no tempo.",
+      "E": "É a média geométrica."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "EST-0066",
+    "materia": "estatistica",
+    "topico": "amostragem-indices/erros",
+    "prioridade": "B",
+    "formato": "afirmativas",
+    "dificuldade": 2,
+    "enunciado": "Analise as afirmativas a seguir, sobre erros em pesquisas amostrais.\n\nEstá correto o que se afirma em",
+    "afirmativas": [
+      "O erro amostral decorre de observar só parte da população e diminui com o aumento da amostra.",
+      "Erros de mensuração e de processamento são não amostrais e podem existir até em censos.",
+      "O erro não amostral é eliminado quando a amostra é aleatória simples."
+    ],
+    "alternativas": {
+      "A": "I, apenas.",
+      "B": "I e II, apenas.",
+      "C": "I e III, apenas.",
+      "D": "II e III, apenas.",
+      "E": "I, II e III."
+    },
+    "gabarito": "B",
+    "comentario": "I e II são corretas. III é falsa: a aleatoriedade controla o erro amostral, mas não impede erros de mensuração, de cobertura ou de não resposta.",
+    "distratores": {
+      "A": "Rejeitou a existência de erro não amostral em censos.",
+      "C": "Aceitou III, que é falsa.",
+      "D": "Aceitou III e rejeitou o conceito de erro amostral.",
+      "E": "Aceitou III, que é falsa."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "EST-0067",
+    "materia": "estatistica",
+    "topico": "amostragem-indices/deflacao",
+    "prioridade": "B",
+    "formato": "lacunas",
+    "dificuldade": 1,
+    "enunciado": "Para comparar valores monetários de anos diferentes, usa-se um índice de preços para _____ a série, expressando-a em valores _____. Se o índice sobe 10% e o valor nominal fica constante, o valor real _____.\n\nAs lacunas do texto acima são, correta e respectivamente, preenchidas por",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "deflacionar, reais, cai.",
+      "B": "inflacionar, nominais, sobe.",
+      "C": "deflacionar, nominais, cai.",
+      "D": "deflacionar, reais, sobe.",
+      "E": "encadear, reais, fica constante."
+    },
+    "gabarito": "A",
+    "comentario": "Deflacionar divide os valores nominais pelo índice de preços, gerando valores reais; com preços em alta e valor nominal fixo, o poder de compra cai.",
+    "distratores": {
+      "B": "Inverteu a operação e o efeito.",
+      "C": "O resultado é em valores reais.",
+      "D": "O valor real cai com a inflação.",
+      "E": "Encadear é outra operação."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "EST-0068",
+    "materia": "estatistica",
+    "topico": "amostragem-indices/conglomerados",
+    "prioridade": "B",
+    "formato": "incorreta",
+    "dificuldade": 2,
+    "enunciado": "Sobre amostragem estratificada e por conglomerados, assinale a afirmativa incorreta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "A estratificação aumenta a precisão quando os estratos são internamente homogêneos.",
+      "B": "A amostragem por conglomerados reduz custos quando a população está geograficamente dispersa.",
+      "C": "Conglomerados internamente heterogêneos tornam a amostragem por conglomerados mais eficiente.",
+      "D": "Conglomerados internamente homogêneos e diferentes entre si aumentam a eficiência.",
+      "E": "Na estratificação, todos os estratos são representados na amostra."
+    },
+    "gabarito": "D",
+    "comentario": "Para conglomerados, o ideal é o oposto da estratificação: cada conglomerado deve ser heterogêneo, como uma miniatura da população. Conglomerados homogêneos e diferentes entre si elevam a variância.",
+    "distratores": {
+      "A": "É verdadeira: estratos homogêneos reduzem a variância.",
+      "B": "É verdadeira: é a principal vantagem dos conglomerados.",
+      "C": "É verdadeira: heterogeneidade interna aproxima cada conglomerado da população.",
+      "E": "É verdadeira: cada estrato é amostrado."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "EST-0069",
+    "materia": "estatistica",
+    "topico": "painel-mle-escolha/logit-probabilidade",
+    "prioridade": "B",
+    "formato": "calculo",
+    "dificuldade": 2,
+    "enunciado": "Um modelo logit para a probabilidade de inadimplência estimou o índice z = −1 + 0,2 × comprometimento de renda, em pontos percentuais. Para um cliente com comprometimento de 10 pontos, a probabilidade estimada de inadimplência é de aproximadamente (use e ≈ 2,718)",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "26,9%.",
+      "B": "50,0%.",
+      "C": "73,1%.",
+      "D": "84,1%.",
+      "E": "100,0%."
+    },
+    "gabarito": "C",
+    "comentario": "z = −1 + 2 = 1. No logit, p = e^z ÷ (1 + e^z) = 2,718 ÷ 3,718 ≈ 73,1%.",
+    "distratores": {
+      "A": "Calculou a probabilidade de adimplência.",
+      "B": "Supôs z = 0.",
+      "D": "Usou a normal acumulada, própria do probit.",
+      "E": "Tratou o índice z como probabilidade."
+    },
+    "verificacao": "import math\np=math.e/(1+math.e)\nassert round(p*100,1)==73.1 and round((1-p)*100,1)==26.9",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "EST-0070",
+    "materia": "estatistica",
+    "topico": "painel-mle-escolha/razao-de-chances",
+    "prioridade": "B",
+    "formato": "calculo",
+    "dificuldade": 2,
+    "enunciado": "Em um logit de inadimplência, o coeficiente da variável binária atraso anterior é 0,4. A razão de chances (odds ratio) associada a ter atraso anterior é de aproximadamente (use e^0,4 ≈ 1,49)",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "0,40.",
+      "B": "0,67.",
+      "C": "1,40.",
+      "D": "1,49.",
+      "E": "2,98."
+    },
+    "gabarito": "D",
+    "comentario": "No logit, a razão de chances é e^β = e^0,4 ≈ 1,49: as chances de inadimplência são 49% maiores para quem tem atraso anterior.",
+    "distratores": {
+      "A": "Informou o coeficiente, e não a razão de chances.",
+      "B": "Usou e^(−0,4).",
+      "C": "Somou 1 ao coeficiente.",
+      "E": "Dobrou a razão de chances."
+    },
+    "verificacao": "import math\nassert round(math.exp(.4),2)==1.49 and round(math.exp(-.4),2)==0.67",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "EST-0071",
+    "materia": "estatistica",
+    "topico": "painel-mle-escolha/hausman",
+    "prioridade": "B",
+    "formato": "caso",
+    "dificuldade": 3,
+    "enunciado": "Um analista estimou, com dados em painel de 200 bancos por 10 anos, um modelo de rentabilidade por efeitos fixos e por efeitos aleatórios. O teste de Hausman rejeitou a hipótese nula com p-valor de 0,001. Assinale a conclusão correta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "Deve-se preferir efeitos fixos, porque há evidência de correlação entre os efeitos individuais e os regressores.",
+      "B": "Deve-se preferir efeitos aleatórios, porque são mais eficientes e o teste rejeitou a diferença.",
+      "C": "Deve-se preferir MQO agrupado, porque a rejeição indica ausência de efeitos individuais.",
+      "D": "Os dois estimadores são consistentes e equivalentes, e a escolha é indiferente.",
+      "E": "O teste indica heterocedasticidade, e a solução é usar mínimos quadrados ponderados."
+    },
+    "gabarito": "A",
+    "comentario": "Sob a nula, os dois estimadores são consistentes e efeitos aleatórios é eficiente. Rejeitar a nula indica correlação entre efeito individual e regressores, que torna efeitos aleatórios inconsistente.",
+    "distratores": {
+      "B": "Inverteu a conclusão do teste.",
+      "C": "O Hausman não testa a presença de efeitos individuais.",
+      "D": "A rejeição indica diferença sistemática.",
+      "E": "O Hausman não é teste de heterocedasticidade."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "EST-0072",
+    "materia": "estatistica",
+    "topico": "painel-mle-escolha/efeitos-fixos",
+    "prioridade": "B",
+    "formato": "correta",
+    "dificuldade": 2,
+    "enunciado": "Sobre o estimador de efeitos fixos (within) em dados em painel, assinale a afirmativa correta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "Elimina a heterogeneidade não observada constante no tempo, mesmo correlacionada com os regressores.",
+      "B": "Permite estimar o efeito de variáveis constantes no tempo, como o setor da empresa.",
+      "C": "Exige que o efeito individual seja não correlacionado com os regressores para ser consistente.",
+      "D": "É sempre mais eficiente que o estimador de efeitos aleatórios.",
+      "E": "Usa apenas a variação entre indivíduos, descartando a variação no tempo."
+    },
+    "gabarito": "A",
+    "comentario": "A transformação within subtrai médias individuais e elimina o efeito fixo; por isso não identifica variáveis constantes no tempo e usa só a variação dentro de cada indivíduo.",
+    "distratores": {
+      "B": "Variáveis constantes no tempo são eliminadas.",
+      "C": "Essa exigência é do estimador de efeitos aleatórios.",
+      "D": "Sob a nula de Hausman, efeitos aleatórios é mais eficiente.",
+      "E": "Usa a variação dentro, e não entre indivíduos."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "EST-0073",
+    "materia": "estatistica",
+    "topico": "painel-mle-escolha/maxima-verossimilhanca",
+    "prioridade": "B",
+    "formato": "vf",
+    "dificuldade": 2,
+    "enunciado": "Avalie se as afirmativas a seguir, sobre o estimador de máxima verossimilhança, sob condições de regularidade, são verdadeiras (V) ou falsas (F).\n\nAs afirmativas são, respectivamente,",
+    "afirmativas": [
+      "É consistente.",
+      "É assintoticamente normal e eficiente.",
+      "É sempre não viesado em amostras finitas."
+    ],
+    "alternativas": {
+      "A": "V – V – V.",
+      "B": "V – F – F.",
+      "C": "F – V – V.",
+      "D": "V – V – F.",
+      "E": "F – F – V."
+    },
+    "gabarito": "D",
+    "comentario": "As propriedades do estimador de máxima verossimilhança são assintóticas: consistência, normalidade e eficiência. Em amostras finitas pode ser viesado, como o estimador da variância da normal.",
+    "distratores": {
+      "A": "Aceitou ausência de viés em amostras finitas.",
+      "B": "Negou as propriedades assintóticas.",
+      "C": "Negou a consistência e aceitou III.",
+      "E": "Inverteu as três afirmativas."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "EST-0074",
+    "materia": "estatistica",
+    "topico": "painel-mle-escolha/modelos-escolha",
+    "prioridade": "B",
+    "formato": "colunas",
+    "dificuldade": 2,
+    "enunciado": "Relacione cada modelo à sua característica.\n\n1. Modelo de probabilidade linear\n2. Logit\n3. Probit\n4. Tobit\n\nA relação correta, de cima para baixo, é",
+    "afirmativas": [
+      "( ) Usa a função de distribuição acumulada da normal padrão.",
+      "( ) Variável dependente censurada, com massa de observações em zero.",
+      "( ) Pode gerar probabilidades previstas fora do intervalo entre 0 e 1.",
+      "( ) Usa a função logística, e seus coeficientes se interpretam por razões de chances."
+    ],
+    "alternativas": {
+      "A": "3 – 4 – 1 – 2.",
+      "B": "2 – 4 – 1 – 3.",
+      "C": "3 – 1 – 4 – 2.",
+      "D": "4 – 3 – 1 – 2.",
+      "E": "3 – 4 – 2 – 1."
+    },
+    "gabarito": "A",
+    "comentario": "Probit usa a normal (3); Tobit trata censura (4); o MPL estimado por MQO pode prever fora de [0, 1] (1); logit usa a logística e razões de chances (2).",
+    "distratores": {
+      "B": "Trocou probit e logit.",
+      "C": "Trocou Tobit e MPL.",
+      "D": "Trocou probit e Tobit.",
+      "E": "Trocou MPL e logit."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "EST-0075",
+    "materia": "estatistica",
+    "topico": "painel-mle-escolha/heckman",
+    "prioridade": "B",
+    "formato": "afirmativas",
+    "dificuldade": 3,
+    "enunciado": "Um pesquisador quer estimar a equação de salários de mulheres, mas só observa salários de quem trabalha. Analise as afirmativas a seguir, sobre o procedimento de Heckman.\n\nEstá correto o que se afirma em",
+    "afirmativas": [
+      "Estimar a equação de salários só com quem trabalha pode gerar viés de seleção amostral.",
+      "O primeiro estágio é um probit para a decisão de participar do mercado de trabalho.",
+      "O segundo estágio inclui a razão inversa de Mills para corrigir a seleção."
+    ],
+    "alternativas": {
+      "A": "I, apenas.",
+      "B": "II, apenas.",
+      "C": "I e III, apenas.",
+      "D": "II e III, apenas.",
+      "E": "I, II e III."
+    },
+    "gabarito": "E",
+    "comentario": "As três afirmativas descrevem o procedimento: a seleção não aleatória viesa o MQO; o probit modela a participação e a razão inversa de Mills entra no segundo estágio.",
+    "distratores": {
+      "A": "Rejeitou as duas etapas do procedimento.",
+      "B": "Rejeitou o problema e a correção.",
+      "C": "Rejeitou o primeiro estágio probit.",
+      "D": "Rejeitou a origem do viés."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "EST-0076",
+    "materia": "estatistica",
+    "topico": "painel-mle-escolha/tobit",
+    "prioridade": "B",
+    "formato": "correta",
+    "dificuldade": 2,
+    "enunciado": "Em uma pesquisa sobre gastos com seguros, muitas famílias têm gasto igual a zero. Sobre a modelagem dessa variável, assinale a afirmativa correta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "O modelo Tobit é adequado para variável censurada em zero, combinando a decisão de gastar e o montante.",
+      "B": "O MQO com todas as observações produz estimativas consistentes, porque os zeros são informativos.",
+      "C": "Deve-se usar um logit para o valor do gasto, porque a variável é contínua.",
+      "D": "Deve-se excluir as famílias com gasto zero, o que elimina qualquer viés.",
+      "E": "O modelo de probabilidade linear é o mais indicado para estimar o montante gasto."
+    },
+    "gabarito": "A",
+    "comentario": "Com massa em zero, o MQO é inconsistente; excluir os zeros gera viés de seleção. O Tobit modela a variável latente censurada.",
+    "distratores": {
+      "B": "O MQO ignora a censura e é inconsistente.",
+      "C": "O logit modela variáveis binárias.",
+      "D": "Excluir os zeros gera viés de truncagem.",
+      "E": "O MPL modela probabilidades, e não montantes."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "EST-0077",
+    "materia": "estatistica",
+    "topico": "painel-mle-escolha/primeira-diferenca",
+    "prioridade": "B",
+    "formato": "incorreta",
+    "dificuldade": 3,
+    "enunciado": "Sobre estimadores para dados em painel, assinale a afirmativa incorreta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "Com dois períodos, os estimadores de primeira diferença e de efeitos fixos coincidem.",
+      "B": "A primeira diferença também elimina efeitos individuais constantes no tempo.",
+      "C": "O MQO agrupado é consistente mesmo quando o efeito individual é correlacionado com os regressores.",
+      "D": "Efeitos aleatórios supõem efeito individual não correlacionado com os regressores.",
+      "E": "Erros-padrão agrupados por indivíduo (cluster) corrigem a correlação serial dentro de cada indivíduo."
+    },
+    "gabarito": "C",
+    "comentario": "Se o efeito individual omitido é correlacionado com os regressores, o MQO agrupado sofre viés de variável omitida e é inconsistente. As demais afirmativas são corretas.",
+    "distratores": {
+      "A": "É verdadeira: com T = 2 as transformações são equivalentes.",
+      "B": "É verdadeira: diferenciar elimina o efeito fixo.",
+      "D": "É verdadeira: é a hipótese-chave de efeitos aleatórios.",
+      "E": "É verdadeira: é a função dos erros-padrão agrupados."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
   }
 ]

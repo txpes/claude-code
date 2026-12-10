@@ -1,7 +1,7 @@
 # Progresso do banco de questões
 
 Última sessão: 2026-12-09
-Próximo passo: Lote 2 — 600 objetivas (70% A, 30% B) + D09 a D16, começando por Finanças.
+Próximo passo: Lote 2 em andamento — Finanças e Macro prontas; Estatística com 25 de 78; depois COSIF, Direito, Micro, Setor Público, Português, RLM e D09 a D16.
 
 ## Etapas
 - [x] Etapa 0 — preparação
@@ -71,6 +71,10 @@ Validador (`validar.py --calc --estrito`): 0 erros, 400 objetivas do lote 1 e 8 
 - 2026-12-09 (Etapa 5): Senado 2022, Consultor Legislativo, tipo 1, prova objetiva única (turno “único”), 100 questões por especialidade: Política Econômica e Finanças Públicas, Políticas Microeconômicas e Economia do Trabalho, Renda e Previdência. As questões 1 a 70 são comuns; o caderno de Economia do Trabalho troca a ordem de 7 a 9 e de 31 a 35, e o mapeamento de tópicos acompanha essa troca (as anulações batem entre os cadernos).
 - 2026-12-09 (Etapa 5): questões fora do mapa da seção 6 (inglês, mercado de capitais, contabilidade, tributário, aduaneiro, ciência política, previdência, economia do trabalho etc.) usam `materia: "outras"` e `topico: "outras/<tema>"`; o aplicativo agrupa essas questões como “Outras disciplinas” na nota da folha de respostas.
 - 2026-12-09 (Etapa 5): item 5 da seção 8.2 (outras provas FGV com Português e RLM) fica para depois do Lote 2, entre lotes; o banco já tem 3 provas de básicos FGV catalogadas para treino de Português e RLM.
+- 2026-12-10 (Lote 2): os 30% de tópicos B (180 questões) ficam nas matérias que têm tópicos B: Macro 32 (contas nacionais e BP 16, crescimento e ciclos 16), Micro 22 (firma 11, equilíbrio geral 11), Setor Público 16 (economia brasileira), Estatística 32 (painel/MLE/escolha 16, amostragem e índices 16), COSIF 54 (estrutura 14, TVM/derivativos/câmbio 14, PR e consolidação 13, controles e auditoria 13), Direito 24 (constituição econômica). Finanças, Português e RLM só têm tópicos A.
+- 2026-12-10 (Lote 2): criado `ferramentas/ordenar.py`, que põe em ordem crescente ou decrescente as alternativas numéricas das questões de cálculo de um lote (a ordem é escolhida para equilibrar letras). A revisão de Finanças apontou como pista a correta fora da sequência numérica; no lote 1 as alternativas estão todas embaralhadas, sem esse padrão.
+- 2026-12-10 (Lote 2): verificação nova nas questões de lacunas: a alternativa correta não pode ser a única "combinação modal" (o termo mais frequente em cada lacuna). Cinco casos do lote 2 foram corrigidos.
+- 2026-12-10 (Lote 2): revisão independente de Finanças (11 questões) e Macro (10) sem erro de gabarito; ajustes em FIN-0091, 0105, 0118, 0152 (arredondamento de 1.474.000), 0168 e MAC-0067, 0081, 0132, 0140.
 
 ## Pendências de conferência
 - DIR-0027 a DIR-0039 (Lei 14.133/2021): conferir artigos na redação vigente quando o Planalto ou outro texto compilado atualizado estiver acessível.
