@@ -131,6 +131,60 @@
       "titulo": "Cidades que esperam",
       "texto": "Toda grande cidade brasileira tem sua obra inacabada: um viaduto interrompido, uma escola sem telhado, um hospital cujas paredes envelhecem antes de receber o primeiro paciente. Essas obras paradas custam duas vezes. Custam o que já se gastou sem retorno e custam o serviço que a população deixou de receber.\n\nAs causas costumam se repetir. Projetos mal elaborados subestimam custos; licitações apressadas atraem empresas sem capacidade de execução; e a troca de governo, não raro, leva o novo gestor a abandonar o que o anterior começou. A cada interrupção, a retomada fica mais cara, porque o material se deteriora e os preços mudam.\n\nNão falta, portanto, diagnóstico. Falta continuidade. Planejar melhor antes de começar, escolher com rigor quem executa e tratar a obra pública como compromisso do Estado, e não de um mandato, seria suficiente para evitar boa parte do desperdício.",
       "fonte": "autoral"
+    },
+    {
+      "id": "T023",
+      "titulo": "O rotativo e o fim do mês",
+      "texto": "Quem já pagou apenas o mínimo da fatura do cartão conhece a sensação de alívio que dura poucos dias. O alívio é real, mas o custo também é. O saldo não pago entra no crédito rotativo, uma das modalidades mais caras do mercado, e passa a crescer a cada mês em que fica sem quitação.\n\nO problema não está no cartão, que é um meio de pagamento prático e seguro, mas no uso que se faz dele como fonte de empréstimo. Quando a fatura deixa de caber no orçamento, o rotativo parece uma solução; na verdade, é o começo de uma dívida que se alimenta de si mesma.\n\nHá saídas menos onerosas. Um empréstimo pessoal com taxa menor pode substituir o rotativo, desde que o consumidor não volte a usar o cartão sem controle. Negociar com o banco, por sua vez, costuma render condições melhores do que se imagina. O essencial é agir cedo: quanto mais tempo a dívida permanece no rotativo, mais difícil se torna sair dele.",
+      "fonte": "autoral"
+    },
+    {
+      "id": "T024",
+      "titulo": "A fila invisível",
+      "texto": "Os serviços públicos digitais pouparam a muitos cidadãos horas de espera em repartições. Hoje, emitir um documento ou consultar um benefício leva minutos. Esse avanço, contudo, criou uma fila que poucos enxergam: a das pessoas que não têm acesso à internet, não dominam os aplicativos ou não conseguem validar a própria identidade.\n\nPara elas, a porta digital não abriu caminho; fechou-o. Quando o atendimento presencial é reduzido, quem depende dele passa a recorrer a parentes, vizinhos ou intermediários, às vezes pagando por uma ajuda que deveria ser gratuita.\n\nNão se trata de recusar a tecnologia, mas de lembrar que nenhum serviço é universal se exclui justamente os que mais precisam dele. Manter canais alternativos, simplificar as telas e oferecer suporte humano não é retrocesso. É a condição para que a modernização sirva a todos.",
+      "fonte": "autoral"
+    },
+    {
+      "id": "T025",
+      "titulo": "O relógio da padaria",
+      "texto": "Na padaria do bairro havia um relógio que adiantava dez minutos. Ninguém sabia desde quando, e o dono jurava que era de propósito: assim os clientes chegavam ao trabalho no horário. Seu Antônio, o mais antigo freguês, discordava. Dizia que o relógio só servia para deixar todo mundo apressado sem motivo.\n\nCerta manhã, o relógio parou. Durante uma semana, os ponteiros marcaram seis e quinze, e ninguém se atrasou mais do que antes. Seu Antônio aproveitou para provar sua tese: — Viram? O tempo não mora no relógio.\n\nNa segunda-feira seguinte, o relógio voltou a funcionar, outra vez dez minutos adiantado. O dono não explicou nada. E os fregueses, que tinham passado uma semana tranquilos, voltaram a tomar o café às pressas, como se o atraso fosse uma ameaça que só existia quando alguém a anunciava.",
+      "fonte": "autoral"
+    },
+    {
+      "id": "T026",
+      "titulo": "Quem paga o imposto",
+      "texto": "Diz-se com frequência que determinado imposto é pago pelas empresas. A frase está correta do ponto de vista legal, já que é a empresa que recolhe o tributo, mas pode esconder o essencial. Quem efetivamente suporta o ônus é outra questão, e a resposta depende do mercado.\n\nSe os consumidores têm poucas alternativas ao produto, a empresa consegue repassar boa parte do imposto aos preços. Se, ao contrário, os clientes trocam de fornecedor com facilidade, o repasse é limitado, e o custo recai sobre a margem da empresa, sobre os salários ou sobre os fornecedores.\n\nPor isso, debates sobre quem deve pagar mais impostos precisam ir além de quem preenche a guia. Uma alíquota maior sobre um setor pode, ao fim, pesar mais no bolso de quem nunca ouviu falar dela.",
+      "fonte": "autoral"
+    },
+    {
+      "id": "T027",
+      "titulo": "Pix de madrugada",
+      "texto": "O Pix mudou a relação dos brasileiros com o dinheiro. Transferências que antes dependiam de horário bancário passaram a ocorrer a qualquer momento, inclusive de madrugada, em segundos e sem tarifa para pessoas físicas. A conveniência, porém, trouxe um efeito colateral: golpistas também passaram a operar a qualquer hora.\n\nPor isso foram criados limites noturnos e mecanismos de devolução em caso de fraude. Essas medidas não eliminam o risco, mas reduzem o prejuízo quando o golpe acontece. O ponto mais frágil continua sendo a pressa. Quem recebe uma mensagem urgente, supostamente de um parente, tende a agir antes de pensar.\n\nA melhor defesa é simples e gratuita: desconfiar da urgência. Antes de transferir, vale ligar para a pessoa, confirmar a história e esperar alguns minutos. Nenhum pedido verdadeiro deixa de existir porque alguém decidiu checá-lo.",
+      "fonte": "autoral"
+    },
+    {
+      "id": "T028",
+      "titulo": "O valor de uma média",
+      "texto": "Médias são úteis, mas enganam quem as lê com pressa. Se, numa sala, nove pessoas ganham dois mil reais e uma ganha cem mil, a renda média ultrapassa onze mil reais, valor que não descreve ninguém ali. Nesses casos, a mediana, que separa a metade de baixo da metade de cima, retrata melhor a situação típica.\n\nIsso não significa que a média deva ser abandonada. Ela é indispensável quando se quer saber o total, por exemplo, quanto uma cidade arrecada ou gasta. O erro está em usá-la para tudo, como se um único número bastasse para resumir realidades desiguais.\n\nAntes de aceitar um dado, convém perguntar o que ele mede e o que ele esconde. Números não mentem sozinhos; quem os escolhe é que pode iludir.",
+      "fonte": "autoral"
+    },
+    {
+      "id": "T029",
+      "titulo": "Carta ao leitor",
+      "texto": "Prezado leitor,\n\nTalvez você esteja lendo esta página no celular, entre uma tarefa e outra. Escrevo justamente para você, que tem pouco tempo e muitas contas. Não pretendo ensinar fórmulas, mas lembrar algo que costumamos esquecer: o orçamento doméstico não é uma planilha, é um conjunto de escolhas.\n\nCada compra diz o que valorizamos. Quando cortamos o lazer para pagar juros, escolhemos, sem perceber, o passado em vez do futuro. Quando reservamos uma pequena quantia todo mês, escolhemos a tranquilidade.\n\nNão lhe peço que mude tudo hoje. Peço apenas que, na próxima vez que abrir o aplicativo do banco, se pergunte: esta despesa me aproxima ou me afasta do que eu quero?\n\nCordialmente,\nA redação",
+      "fonte": "autoral"
+    },
+    {
+      "id": "T030",
+      "titulo": "Regras e confiança",
+      "texto": "Uma regra fiscal só funciona se for crível. Não basta escrevê-la em lei; é preciso que os agentes acreditem que será cumprida mesmo quando cumpri-la custar caro. Regras alteradas a cada dificuldade perdem a capacidade de orientar expectativas, e o mercado passa a cobrar juros maiores para financiar o governo.\n\nIsso não quer dizer que regras devam ser imutáveis. Crises graves justificam ajustes, desde que sejam transparentes, temporários e acompanhados de um caminho claro de volta. O que corrói a credibilidade não é a flexibilidade em si, mas a sensação de que a exceção se tornou a regra.",
+      "fonte": "autoral"
+    },
+    {
+      "id": "T031",
+      "titulo": "A agência que fechou",
+      "texto": "A agência da praça fechou numa sexta-feira. Durante trinta anos, ali se pagaram contas, se abriram cadernetas e se ouviram conselhos nem sempre pedidos. Dona Laura, que ia ao banco toda primeira semana do mês, estranhou a porta de vidro coberta de papel.\n\nO gerente, rapaz educado, explicou-lhe que tudo agora se resolvia pelo telefone. Ela agradeceu, guardou o folheto e foi para casa. Lá, pediu ao neto que lhe mostrasse o aplicativo. Aprendeu a ver o saldo, mas não a confiar nele. Sentia falta de alguém que lhe dissesse, olhando nos olhos, que estava tudo bem.",
+      "fonte": "autoral"
     }
   ],
   "questoes": [
@@ -2489,6 +2543,1401 @@
       "tema_atual": false,
       "fonte": "inedita",
       "lote": 2,
+      "conferido": true
+    },
+    {
+      "id": "POR-0076",
+      "materia": "portugues",
+      "topico": "interpretacao/ideia-central",
+      "prioridade": "A",
+      "formato": "correta",
+      "dificuldade": 1,
+      "texto_base_id": "T023",
+      "enunciado": "A ideia central do texto é a de que",
+      "afirmativas": [],
+      "alternativas": {
+        "A": "o cartão de crédito é um meio de pagamento inseguro.",
+        "B": "o rotativo gera dívida cara, a enfrentar cedo.",
+        "C": "pagar o mínimo da fatura é sempre a melhor escolha.",
+        "D": "os bancos recusam negociar as dívidas do cartão.",
+        "E": "o empréstimo pessoal é sempre mais caro que o rotativo."
+      },
+      "gabarito": "B",
+      "comentario": "O texto separa o cartão (meio prático) do uso como crédito, e conclui pela urgência de agir.",
+      "distratores": {
+        "A": "O texto diz que é seguro.",
+        "C": "Contraria o texto.",
+        "D": "O texto diz que negociar rende boas condições.",
+        "E": "O texto afirma o oposto."
+      },
+      "base_legal": [],
+      "tema_atual": false,
+      "fonte": "inedita",
+      "lote": 3,
+      "conferido": true
+    },
+    {
+      "id": "POR-0077",
+      "materia": "portugues",
+      "topico": "coesao/referencia",
+      "prioridade": "A",
+      "formato": "correta",
+      "dificuldade": 2,
+      "texto_base_id": "T023",
+      "enunciado": "No segundo parágrafo, o pronome “dele”, em “no uso que se faz dele”, retoma",
+      "afirmativas": [],
+      "alternativas": {
+        "A": "“o problema”.",
+        "B": "“o cartão”.",
+        "C": "“meio de pagamento”.",
+        "D": "“o orçamento”.",
+        "E": "“o rotativo”."
+      },
+      "gabarito": "B",
+      "comentario": "O uso que se faz do cartão como fonte de empréstimo.",
+      "distratores": {
+        "A": "Não é o referente.",
+        "C": "É aposto de cartão, não o termo retomado.",
+        "D": "Aparece depois.",
+        "E": "Aparece depois."
+      },
+      "base_legal": [],
+      "tema_atual": false,
+      "fonte": "inedita",
+      "lote": 3,
+      "conferido": true
+    },
+    {
+      "id": "POR-0078",
+      "materia": "portugues",
+      "topico": "semantica/conectivo",
+      "prioridade": "A",
+      "formato": "correta",
+      "dificuldade": 2,
+      "texto_base_id": "T023",
+      "enunciado": "No terceiro parágrafo, a expressão “por sua vez” introduz",
+      "afirmativas": [],
+      "alternativas": {
+        "A": "uma oposição à ideia apresentada antes.",
+        "B": "a conclusão de todo o argumento exposto.",
+        "C": "outra alternativa, somada à anterior.",
+        "D": "a causa principal do problema descrito.",
+        "E": "uma condição para a primeira saída citada."
+      },
+      "gabarito": "C",
+      "comentario": "Apresenta outra saída menos onerosa, em paralelo ao empréstimo pessoal.",
+      "distratores": {
+        "A": "Não opõe.",
+        "B": "Não conclui.",
+        "D": "Não explica causa.",
+        "E": "Não condiciona."
+      },
+      "base_legal": [],
+      "tema_atual": false,
+      "fonte": "inedita",
+      "lote": 3,
+      "conferido": true
+    },
+    {
+      "id": "POR-0079",
+      "materia": "portugues",
+      "topico": "pontuacao/ponto-e-virgula",
+      "prioridade": "A",
+      "formato": "correta",
+      "dificuldade": 2,
+      "texto_base_id": "T023",
+      "enunciado": "Em “o rotativo parece uma solução; na verdade, é o começo de uma dívida”, o ponto e vírgula separa orações",
+      "afirmativas": [],
+      "alternativas": {
+        "A": "sendo a segunda um aposto da primeira.",
+        "B": "subordinadas adverbiais de valor causal.",
+        "C": "que integram uma enumeração de fatos.",
+        "D": "coordenadas aditivas de mesmo conteúdo.",
+        "E": "que se opõem, sem conjunção explícita."
+      },
+      "gabarito": "E",
+      "comentario": "“Na verdade” marca o contraste entre aparência e realidade.",
+      "distratores": {
+        "A": "Não é aposto.",
+        "B": "Não há subordinação.",
+        "C": "Não há enumeração.",
+        "D": "Não é adição."
+      },
+      "base_legal": [],
+      "tema_atual": false,
+      "fonte": "inedita",
+      "lote": 3,
+      "conferido": true
+    },
+    {
+      "id": "POR-0080",
+      "materia": "portugues",
+      "topico": "interpretacao/inferencia",
+      "prioridade": "A",
+      "formato": "correta",
+      "dificuldade": 2,
+      "texto_base_id": "T024",
+      "enunciado": "Infere-se do texto que a “fila invisível” é composta por pessoas que",
+      "afirmativas": [],
+      "alternativas": {
+        "A": "esperam em repartições físicas lotadas.",
+        "B": "ficam fora dos serviços digitais.",
+        "C": "preferem o atendimento digital ao presencial.",
+        "D": "atuam como intermediárias nos serviços públicos.",
+        "E": "já foram atendidas pelos aplicativos oficiais."
+      },
+      "gabarito": "B",
+      "comentario": "O texto descreve os que não têm acesso, não dominam aplicativos ou não validam identidade.",
+      "distratores": {
+        "A": "A fila é invisível, não física.",
+        "C": "Contrário.",
+        "D": "Os intermediários são outra figura.",
+        "E": "Contrário."
+      },
+      "base_legal": [],
+      "tema_atual": false,
+      "fonte": "inedita",
+      "lote": 3,
+      "conferido": true
+    },
+    {
+      "id": "POR-0081",
+      "materia": "portugues",
+      "topico": "funcoes-linguagem/conativa",
+      "prioridade": "A",
+      "formato": "correta",
+      "dificuldade": 2,
+      "texto_base_id": "T024",
+      "enunciado": "No último parágrafo, predomina a função da linguagem",
+      "afirmativas": [],
+      "alternativas": {
+        "A": "fática, voltada a testar o canal de contato.",
+        "B": "conativa, que busca convencer o leitor.",
+        "C": "metalinguística, voltada ao próprio código.",
+        "D": "poética, centrada na forma da mensagem.",
+        "E": "emotiva, centrada nas emoções do emissor."
+      },
+      "gabarito": "B",
+      "comentario": "O parágrafo defende uma posição e procura persuadir.",
+      "distratores": {
+        "A": "Não há teste de canal.",
+        "C": "Não explica a língua.",
+        "D": "Não há foco na forma.",
+        "E": "Não há foco subjetivo."
+      },
+      "base_legal": [],
+      "tema_atual": false,
+      "fonte": "inedita",
+      "lote": 3,
+      "conferido": true
+    },
+    {
+      "id": "POR-0082",
+      "materia": "portugues",
+      "topico": "reescrita/mantendo-sentido",
+      "prioridade": "A",
+      "formato": "correta",
+      "dificuldade": 2,
+      "texto_base_id": "T024",
+      "enunciado": "O trecho “Esse avanço, contudo, criou uma fila que poucos enxergam” mantém o sentido e a correção em:",
+      "afirmativas": [],
+      "alternativas": {
+        "A": "Esse avanço, embora poucos enxerguem, criou uma fila.",
+        "B": "Esse avanço, portanto, criou uma fila que poucos enxergam.",
+        "C": "Esse avanço, porque criou uma fila, poucos enxergam.",
+        "D": "Esse avanço criou, assim, uma fila que poucos enxergam.",
+        "E": "Esse avanço, no entanto, criou uma fila que poucos enxergam."
+      },
+      "gabarito": "E",
+      "comentario": "“No entanto” mantém o valor adversativo de “contudo”.",
+      "distratores": {
+        "A": "Altera a relação.",
+        "B": "Conclusivo.",
+        "C": "Muda a estrutura e o sentido.",
+        "D": "Conclusivo."
+      },
+      "base_legal": [],
+      "tema_atual": false,
+      "fonte": "inedita",
+      "lote": 3,
+      "conferido": true
+    },
+    {
+      "id": "POR-0083",
+      "materia": "portugues",
+      "topico": "regencia-crase/crase",
+      "prioridade": "A",
+      "formato": "correta",
+      "dificuldade": 2,
+      "texto_base_id": "T024",
+      "enunciado": "Considerando a regência e o uso do acento grave, está correta a frase:",
+      "afirmativas": [],
+      "alternativas": {
+        "A": "O suporte humano deve ser oferecido à quem não usa aplicativos.",
+        "B": "O suporte humano deve ser oferecido às pessoas que não usam aplicativos.",
+        "C": "A modernização deve servir à todos.",
+        "D": "O cidadão recorreu à parentes para emitir o documento.",
+        "E": "O serviço foi oferecido à partir de segunda-feira."
+      },
+      "gabarito": "B",
+      "comentario": "Oferecer algo a alguém + artigo feminino plural: “às pessoas”.",
+      "distratores": {
+        "A": "Não há crase antes de pronome “quem”.",
+        "C": "Não há crase antes de “todos”.",
+        "D": "Não há crase antes de palavra masculina plural sem artigo.",
+        "E": "Não há crase antes de verbo."
+      },
+      "base_legal": [],
+      "tema_atual": false,
+      "fonte": "inedita",
+      "lote": 3,
+      "conferido": true
+    },
+    {
+      "id": "POR-0084",
+      "materia": "portugues",
+      "topico": "tipologia/narrativo",
+      "prioridade": "A",
+      "formato": "correta",
+      "dificuldade": 1,
+      "texto_base_id": "T025",
+      "enunciado": "Quanto à tipologia, o texto é predominantemente",
+      "afirmativas": [],
+      "alternativas": {
+        "A": "dissertativo-argumentativo, com tese explícita.",
+        "B": "dissertativo-expositivo.",
+        "C": "injuntivo, com instruções ao leitor.",
+        "D": "descritivo, sem progressão temporal.",
+        "E": "narrativo, com personagens, tempo e sequência de fatos."
+      },
+      "gabarito": "E",
+      "comentario": "Há narrador, personagens (dono, Seu Antônio), tempo e conflito.",
+      "distratores": {
+        "A": "Não é texto argumentativo.",
+        "B": "Não expõe conceitos.",
+        "C": "Não dá instruções.",
+        "D": "Há progressão."
+      },
+      "base_legal": [],
+      "tema_atual": false,
+      "fonte": "inedita",
+      "lote": 3,
+      "conferido": true
+    },
+    {
+      "id": "POR-0085",
+      "materia": "portugues",
+      "topico": "interpretacao/ironia",
+      "prioridade": "A",
+      "formato": "correta",
+      "dificuldade": 3,
+      "texto_base_id": "T025",
+      "enunciado": "No último parágrafo, o narrador sugere que",
+      "afirmativas": [],
+      "alternativas": {
+        "A": "Seu Antônio estava errado em sua tese sobre o tempo.",
+        "B": "o relógio adiantado evitava atrasos reais dos fregueses.",
+        "C": "a pressa nasce do aviso, não do tempo real.",
+        "D": "o dono da padaria explicou suas razões aos clientes.",
+        "E": "os fregueses preferiam o relógio parado ao adiantado."
+      },
+      "gabarito": "C",
+      "comentario": "A volta da pressa, sem causa real, confirma a tese de Seu Antônio.",
+      "distratores": {
+        "A": "Ao contrário.",
+        "B": "Na semana do relógio parado ninguém se atrasou mais.",
+        "D": "Ele não explicou.",
+        "E": "Não há essa informação."
+      },
+      "base_legal": [],
+      "tema_atual": false,
+      "fonte": "inedita",
+      "lote": 3,
+      "conferido": true
+    },
+    {
+      "id": "POR-0086",
+      "materia": "portugues",
+      "topico": "pontuacao/travessao",
+      "prioridade": "A",
+      "formato": "correta",
+      "dificuldade": 1,
+      "texto_base_id": "T025",
+      "enunciado": "No segundo parágrafo, o travessão antes de “Viram?” serve para",
+      "afirmativas": [],
+      "alternativas": {
+        "A": "isolar um aposto.",
+        "B": "marcar uma explicação do narrador.",
+        "C": "introduzir a fala do personagem.",
+        "D": "indicar uma enumeração.",
+        "E": "substituir uma vírgula de vocativo."
+      },
+      "gabarito": "C",
+      "comentario": "Discurso direto.",
+      "distratores": {
+        "A": "Não é aposto.",
+        "B": "É fala de personagem.",
+        "D": "Não há enumeração.",
+        "E": "Não é vocativo."
+      },
+      "base_legal": [],
+      "tema_atual": false,
+      "fonte": "inedita",
+      "lote": 3,
+      "conferido": true
+    },
+    {
+      "id": "POR-0087",
+      "materia": "portugues",
+      "topico": "concordancia/verbal",
+      "prioridade": "A",
+      "formato": "correta",
+      "dificuldade": 2,
+      "texto_base_id": "T025",
+      "enunciado": "Está de acordo com a norma-padrão quanto à concordância a frase:",
+      "afirmativas": [],
+      "alternativas": {
+        "A": "Fazia dez minutos que o relógio estava adiantado.",
+        "B": "Faziam dez minutos que o relógio estava adiantado.",
+        "C": "Haviam fregueses apressados na padaria.",
+        "D": "Os ponteiros, durante a semana, marcou seis e quinze.",
+        "E": "Existia, na padaria, dois relógios antigos."
+      },
+      "gabarito": "A",
+      "comentario": "“Fazer” indicando tempo é impessoal.",
+      "distratores": {
+        "B": "“Fazer” impessoal não vai ao plural.",
+        "C": "“Haver” existencial é impessoal.",
+        "D": "Sujeito plural exige “marcaram”.",
+        "E": "“Existir” concorda: “existiam”."
+      },
+      "base_legal": [],
+      "tema_atual": false,
+      "fonte": "inedita",
+      "lote": 3,
+      "conferido": true
+    },
+    {
+      "id": "POR-0088",
+      "materia": "portugues",
+      "topico": "interpretacao/tese",
+      "prioridade": "A",
+      "formato": "correta",
+      "dificuldade": 2,
+      "texto_base_id": "T026",
+      "enunciado": "A tese defendida no texto é a de que",
+      "afirmativas": [],
+      "alternativas": {
+        "A": "impostos sobre empresas não afetam os salários pagos.",
+        "B": "as empresas sempre arcam com todo o imposto devido.",
+        "C": "os consumidores sempre pagam integralmente o imposto.",
+        "D": "o ônus do imposto nem sempre é de quem o recolhe.",
+        "E": "a guia de recolhimento define quem paga o tributo."
+      },
+      "gabarito": "D",
+      "comentario": "A incidência depende do mercado, não da obrigação legal de recolher.",
+      "distratores": {
+        "A": "O texto cita salários.",
+        "B": "O texto relativiza.",
+        "C": "Depende das alternativas do consumidor.",
+        "E": "O texto nega."
+      },
+      "base_legal": [],
+      "tema_atual": false,
+      "fonte": "inedita",
+      "lote": 3,
+      "conferido": true
+    },
+    {
+      "id": "POR-0089",
+      "materia": "portugues",
+      "topico": "semantica/sinonimia",
+      "prioridade": "A",
+      "formato": "correta",
+      "dificuldade": 1,
+      "texto_base_id": "T026",
+      "enunciado": "No segundo parágrafo, a palavra “repassar” pode ser substituída, sem prejuízo do sentido, por",
+      "afirmativas": [],
+      "alternativas": {
+        "A": "recusar.",
+        "B": "transferir.",
+        "C": "reduzir.",
+        "D": "esconder.",
+        "E": "antecipar."
+      },
+      "gabarito": "B",
+      "comentario": "Transferir o imposto aos preços.",
+      "distratores": {
+        "A": "Oposto.",
+        "C": "Outro sentido.",
+        "D": "Outro sentido.",
+        "E": "Outro sentido."
+      },
+      "base_legal": [],
+      "tema_atual": false,
+      "fonte": "inedita",
+      "lote": 3,
+      "conferido": true
+    },
+    {
+      "id": "POR-0090",
+      "materia": "portugues",
+      "topico": "coesao/conectivo-conclusivo",
+      "prioridade": "A",
+      "formato": "correta",
+      "dificuldade": 2,
+      "texto_base_id": "T026",
+      "enunciado": "No último parágrafo, “Por isso” estabelece relação de",
+      "afirmativas": [],
+      "alternativas": {
+        "A": "finalidade da alíquota.",
+        "B": "oposição ao parágrafo anterior.",
+        "C": "condição para o debate.",
+        "D": "conclusão em relação ao que foi exposto.",
+        "E": "concessão ao argumento contrário."
+      },
+      "gabarito": "D",
+      "comentario": "Retoma o raciocínio sobre incidência e conclui.",
+      "distratores": {
+        "A": "Não indica finalidade.",
+        "B": "Não opõe.",
+        "C": "Não condiciona.",
+        "E": "Não concede."
+      },
+      "base_legal": [],
+      "tema_atual": false,
+      "fonte": "inedita",
+      "lote": 3,
+      "conferido": true
+    },
+    {
+      "id": "POR-0091",
+      "materia": "portugues",
+      "topico": "colocacao/proclise",
+      "prioridade": "A",
+      "formato": "correta",
+      "dificuldade": 2,
+      "texto_base_id": "T026",
+      "enunciado": "Assinale a frase em que a colocação do pronome átono está de acordo com a norma-padrão.",
+      "afirmativas": [],
+      "alternativas": {
+        "A": "A empresa não consegue-o repassar.",
+        "B": "Nunca discute-se quem efetivamente paga o imposto.",
+        "C": "Me parece que o repasse é limitado.",
+        "D": "Nunca se discute quem efetivamente paga o imposto.",
+        "E": "Quando discute-se a alíquota, esquece-se o consumidor."
+      },
+      "gabarito": "D",
+      "comentario": "Palavra negativa atrai o pronome (próclise).",
+      "distratores": {
+        "A": "“Não” atrai o pronome: “não o consegue repassar” ou “não consegue repassá-lo”.",
+        "B": "“Nunca” exige próclise.",
+        "C": "Não se inicia frase com pronome átono na norma-padrão.",
+        "E": "Conjunção subordinativa atrai: “quando se discute”."
+      },
+      "base_legal": [],
+      "tema_atual": false,
+      "fonte": "inedita",
+      "lote": 3,
+      "conferido": true
+    },
+    {
+      "id": "POR-0092",
+      "materia": "portugues",
+      "topico": "reescrita/voz-passiva",
+      "prioridade": "A",
+      "formato": "correta",
+      "dificuldade": 3,
+      "texto_base_id": "T026",
+      "enunciado": "A frase “é a empresa que recolhe o tributo” mantém o sentido e a correção, na voz passiva, em:",
+      "afirmativas": [],
+      "alternativas": {
+        "A": "a empresa é recolhida pelo tributo.",
+        "B": "o tributo recolhe-se a empresa.",
+        "C": "o tributo é recolhido pela empresa.",
+        "D": "recolhe-se a empresa pelo tributo.",
+        "E": "o tributo foi recolhendo a empresa."
+      },
+      "gabarito": "C",
+      "comentario": "Objeto vira sujeito paciente; agente da passiva “pela empresa”. Perde-se apenas a ênfase da expressão “é... que”.",
+      "distratores": {
+        "A": "Inverte os papéis.",
+        "B": "Construção incorreta.",
+        "D": "Inverte os papéis.",
+        "E": "Sem sentido."
+      },
+      "base_legal": [],
+      "tema_atual": false,
+      "fonte": "inedita",
+      "lote": 3,
+      "conferido": true
+    },
+    {
+      "id": "POR-0093",
+      "materia": "portugues",
+      "topico": "tipologia/argumentativo",
+      "prioridade": "A",
+      "formato": "correta",
+      "dificuldade": 2,
+      "texto_base_id": "T026",
+      "enunciado": "O texto pode ser classificado como predominantemente",
+      "afirmativas": [],
+      "alternativas": {
+        "A": "descritivo, de caráter estático.",
+        "B": "narrativo, com personagens.",
+        "C": "dissertativo-argumentativo.",
+        "D": "injuntivo, com instruções.",
+        "E": "dialogal, em forma de entrevista."
+      },
+      "gabarito": "C",
+      "comentario": "Apresenta tese, argumentos e conclusão.",
+      "distratores": {
+        "A": "Não descreve.",
+        "B": "Não narra fatos.",
+        "D": "Não instrui.",
+        "E": "Não há diálogo."
+      },
+      "base_legal": [],
+      "tema_atual": false,
+      "fonte": "inedita",
+      "lote": 3,
+      "conferido": true
+    },
+    {
+      "id": "POR-0094",
+      "materia": "portugues",
+      "topico": "funcoes-linguagem/referencial",
+      "prioridade": "A",
+      "formato": "correta",
+      "dificuldade": 1,
+      "texto_base_id": "T024",
+      "enunciado": "No primeiro período do texto, “Os serviços públicos digitais pouparam a muitos cidadãos horas de espera em repartições”, predomina a função",
+      "afirmativas": [],
+      "alternativas": {
+        "A": "metalinguística.",
+        "B": "emotiva.",
+        "C": "poética.",
+        "D": "fática.",
+        "E": "referencial."
+      },
+      "gabarito": "E",
+      "comentario": "Informa um fato de modo objetivo.",
+      "distratores": {
+        "A": "Não trata do código.",
+        "B": "Não há subjetividade.",
+        "C": "Não há foco na forma.",
+        "D": "Não testa canal."
+      },
+      "base_legal": [],
+      "tema_atual": false,
+      "fonte": "inedita",
+      "lote": 3,
+      "conferido": true
+    },
+    {
+      "id": "POR-0095",
+      "materia": "portugues",
+      "topico": "concordancia/nominal",
+      "prioridade": "A",
+      "formato": "correta",
+      "dificuldade": 2,
+      "texto_base_id": "T023",
+      "enunciado": "Está correta, quanto à concordância nominal, a frase:",
+      "afirmativas": [],
+      "alternativas": {
+        "A": "Bastante consumidores pagam o mínimo.",
+        "B": "É necessário a cautela no uso do rotativo.",
+        "C": "Seguem anexo as faturas do mês.",
+        "D": "Os juros e a multa ficaram altíssimas.",
+        "E": "É necessária a cautela no uso do rotativo."
+      },
+      "gabarito": "E",
+      "comentario": "Com o substantivo determinado por artigo, o adjetivo concorda com ele: “é necessária a cautela”.",
+      "distratores": {
+        "A": "“Bastantes” concorda com o substantivo.",
+        "B": "Com artigo, o adjetivo concorda: “é necessária a cautela”.",
+        "C": "“Anexas” concorda com “faturas”.",
+        "D": "Com núcleos de gêneros diferentes, prefere-se o masculino plural: “altíssimos”."
+      },
+      "base_legal": [],
+      "tema_atual": false,
+      "fonte": "inedita",
+      "lote": 3,
+      "conferido": true
+    },
+    {
+      "id": "POR-0096",
+      "materia": "portugues",
+      "topico": "regencia-crase/verbal",
+      "prioridade": "A",
+      "formato": "correta",
+      "dificuldade": 3,
+      "texto_base_id": "T023",
+      "enunciado": "Está de acordo com a norma-padrão quanto à regência verbal a frase:",
+      "afirmativas": [],
+      "alternativas": {
+        "A": "O banco obedece as normas do Conselho Monetário.",
+        "B": "O consumidor prefere mais o empréstimo do que o rotativo.",
+        "C": "O cliente aspirava o cargo de gerente da agência.",
+        "D": "O consumidor visa ao equilíbrio do orçamento.",
+        "E": "O consumidor esqueceu da fatura no fim do mês."
+      },
+      "gabarito": "D",
+      "comentario": "“Visar”, no sentido de pretender, rege a preposição “a”.",
+      "distratores": {
+        "A": "“Obedecer” rege “a”: obedece às normas.",
+        "B": "“Preferir” rege “a”, sem “mais... do que”: prefere o empréstimo ao rotativo.",
+        "C": "“Aspirar”, no sentido de desejar, rege “a”: aspirava ao cargo.",
+        "E": "“Esquecer” sem pronome não rege “de”: esqueceu a fatura."
+      },
+      "base_legal": [],
+      "tema_atual": false,
+      "fonte": "inedita",
+      "lote": 3,
+      "conferido": true
+    },
+    {
+      "id": "POR-0097",
+      "materia": "portugues",
+      "topico": "semantica/expressao",
+      "prioridade": "A",
+      "formato": "correta",
+      "dificuldade": 1,
+      "texto_base_id": "T027",
+      "enunciado": "No primeiro parágrafo, a expressão “efeito colateral” designa",
+      "afirmativas": [],
+      "alternativas": {
+        "A": "o principal objetivo do Pix.",
+        "B": "uma consequência indesejada da conveniência.",
+        "C": "uma vantagem adicional aos usuários.",
+        "D": "a causa da criação do Pix.",
+        "E": "uma tarifa cobrada de madrugada."
+      },
+      "gabarito": "B",
+      "comentario": "Golpistas também passaram a operar a qualquer hora.",
+      "distratores": {
+        "A": "Não é objetivo.",
+        "C": "É desvantagem.",
+        "D": "Não é causa.",
+        "E": "Não há tarifa para pessoas físicas."
+      },
+      "base_legal": [],
+      "tema_atual": false,
+      "fonte": "inedita",
+      "lote": 3,
+      "conferido": true
+    },
+    {
+      "id": "POR-0098",
+      "materia": "portugues",
+      "topico": "coesao/conectivo-causa",
+      "prioridade": "A",
+      "formato": "correta",
+      "dificuldade": 1,
+      "texto_base_id": "T027",
+      "enunciado": "No segundo parágrafo, a expressão “Por isso” relaciona a criação de limites noturnos",
+      "afirmativas": [],
+      "alternativas": {
+        "A": "ao horário bancário tradicional das agências.",
+        "B": "à gratuidade do Pix para pessoas físicas.",
+        "C": "à rapidez das transferências bancárias.",
+        "D": "ao aumento de golpes em qualquer horário.",
+        "E": "à pressa de quem recebe mensagens urgentes."
+      },
+      "gabarito": "D",
+      "comentario": "Retoma o efeito colateral descrito no fim do primeiro parágrafo.",
+      "distratores": {
+        "A": "Não é a causa.",
+        "B": "Não é a causa.",
+        "C": "Não é a causa.",
+        "E": "Vem depois, como ponto frágil."
+      },
+      "base_legal": [],
+      "tema_atual": false,
+      "fonte": "inedita",
+      "lote": 3,
+      "conferido": true
+    },
+    {
+      "id": "POR-0099",
+      "materia": "portugues",
+      "topico": "colocacao/enclise",
+      "prioridade": "A",
+      "formato": "correta",
+      "dificuldade": 2,
+      "texto_base_id": "T027",
+      "enunciado": "Em “porque alguém decidiu checá-lo”, a colocação do pronome",
+      "afirmativas": [],
+      "alternativas": {
+        "A": "seria obrigatória antes de alguém.",
+        "B": "está incorreta, pois exige próclise ao verbo decidir.",
+        "C": "está incorreta, pois exige mesóclise.",
+        "D": "está correta, pois o pronome se liga ao infinitivo.",
+        "E": "está correta somente na linguagem coloquial."
+      },
+      "gabarito": "D",
+      "comentario": "O pronome é complemento de “checar” e pode ligar-se ao infinitivo (ênclise), ainda que haja o atrator “porque” antes do verbo principal; também seria possível “porque alguém o decidiu checar”.",
+      "distratores": {
+        "A": "Não há essa regra.",
+        "B": "A ênclise ao infinitivo é admitida; a próclise a “decidiu” seria facultativa, não obrigatória.",
+        "C": "Mesóclise só com futuro do presente ou do pretérito.",
+        "E": "É correta na norma-padrão."
+      },
+      "base_legal": [],
+      "tema_atual": false,
+      "fonte": "inedita",
+      "lote": 3,
+      "conferido": true
+    },
+    {
+      "id": "POR-0100",
+      "materia": "portugues",
+      "topico": "pontuacao/dois-pontos",
+      "prioridade": "A",
+      "formato": "correta",
+      "dificuldade": 2,
+      "texto_base_id": "T027",
+      "enunciado": "No último parágrafo, os dois-pontos em “simples e gratuita: desconfiar da urgência” introduzem",
+      "afirmativas": [],
+      "alternativas": {
+        "A": "uma oposição ao que se disse antes.",
+        "B": "uma citação literal de outra pessoa.",
+        "C": "uma enumeração de golpes conhecidos.",
+        "D": "uma especificação do que foi anunciado.",
+        "E": "uma pergunta dirigida ao leitor."
+      },
+      "gabarito": "D",
+      "comentario": "Explicitam qual é a defesa simples e gratuita.",
+      "distratores": {
+        "A": "Não há oposição.",
+        "B": "Não há citação.",
+        "C": "Não há enumeração.",
+        "E": "Não há pergunta."
+      },
+      "base_legal": [],
+      "tema_atual": false,
+      "fonte": "inedita",
+      "lote": 3,
+      "conferido": true
+    },
+    {
+      "id": "POR-0101",
+      "materia": "portugues",
+      "topico": "reescrita/conectivo",
+      "prioridade": "A",
+      "formato": "correta",
+      "dificuldade": 3,
+      "texto_base_id": "T027",
+      "enunciado": "O período “Essas medidas não eliminam o risco, mas reduzem o prejuízo quando o golpe acontece” mantém o sentido em:",
+      "afirmativas": [],
+      "alternativas": {
+        "A": "Essas medidas eliminam o risco e reduzem o prejuízo quando o golpe acontece.",
+        "B": "Como não eliminam o risco, essas medidas reduzem o prejuízo quando o golpe acontece.",
+        "C": "Essas medidas não eliminam o risco, portanto reduzem o prejuízo quando o golpe acontece.",
+        "D": "Se não eliminarem o risco, essas medidas reduzem o prejuízo quando o golpe acontecer.",
+        "E": "Embora não eliminem o risco, essas medidas reduzem o prejuízo quando o golpe acontece."
+      },
+      "gabarito": "E",
+      "comentario": "A concessiva preserva o contraste da adversativa.",
+      "distratores": {
+        "A": "Afirma o contrário.",
+        "B": "Causal altera o sentido.",
+        "C": "Conclusivo altera o sentido.",
+        "D": "Condicional altera o sentido."
+      },
+      "base_legal": [],
+      "tema_atual": false,
+      "fonte": "inedita",
+      "lote": 3,
+      "conferido": true
+    },
+    {
+      "id": "POR-0102",
+      "materia": "portugues",
+      "topico": "interpretacao/argumento",
+      "prioridade": "A",
+      "formato": "correta",
+      "dificuldade": 2,
+      "texto_base_id": "T028",
+      "enunciado": "O exemplo da sala com dez pessoas serve, no texto, para",
+      "afirmativas": [],
+      "alternativas": {
+        "A": "criticar quem ganha salários mais altos.",
+        "B": "provar que a mediana é sempre inútil para análises.",
+        "C": "defender o abandono completo do uso da média.",
+        "D": "calcular com exatidão a arrecadação de uma cidade.",
+        "E": "mostrar que a média pode distorcer a situação típica."
+      },
+      "gabarito": "E",
+      "comentario": "A média supera 11 mil e não descreve ninguém.",
+      "distratores": {
+        "A": "Não há crítica.",
+        "B": "O texto valoriza a mediana.",
+        "C": "O texto rejeita o abandono.",
+        "D": "É outro exemplo."
+      },
+      "base_legal": [],
+      "tema_atual": false,
+      "fonte": "inedita",
+      "lote": 3,
+      "conferido": true
+    },
+    {
+      "id": "POR-0103",
+      "materia": "portugues",
+      "topico": "semantica/antonimia",
+      "prioridade": "A",
+      "formato": "correta",
+      "dificuldade": 1,
+      "texto_base_id": "T028",
+      "enunciado": "No segundo parágrafo, o antônimo de “indispensável” é",
+      "afirmativas": [],
+      "alternativas": {
+        "A": "dispensável.",
+        "B": "necessário.",
+        "C": "essencial.",
+        "D": "imprescindível.",
+        "E": "obrigatório."
+      },
+      "gabarito": "A",
+      "comentario": "Prefixo de negação “in-” removido.",
+      "distratores": {
+        "B": "Sinônimo.",
+        "C": "Sinônimo.",
+        "D": "Sinônimo.",
+        "E": "Próximo de sinônimo."
+      },
+      "base_legal": [],
+      "tema_atual": false,
+      "fonte": "inedita",
+      "lote": 3,
+      "conferido": true
+    },
+    {
+      "id": "POR-0104",
+      "materia": "portugues",
+      "topico": "concordancia/verbal-sujeito-posposto",
+      "prioridade": "A",
+      "formato": "correta",
+      "dificuldade": 3,
+      "texto_base_id": "T028",
+      "enunciado": "Assinale a frase em que a concordância verbal está de acordo com a norma-padrão.",
+      "afirmativas": [],
+      "alternativas": {
+        "A": "Mais de um analista confundiu média com mediana.",
+        "B": "Fazem anos que os dados são publicados.",
+        "C": "Houveram erros na leitura das médias.",
+        "D": "Cada um dos números escondem uma realidade.",
+        "E": "Faltou, nos relatórios, as medianas."
+      },
+      "gabarito": "A",
+      "comentario": "Com “mais de um”, o verbo fica no singular.",
+      "distratores": {
+        "B": "“Fazer” (tempo) é impessoal: faz anos.",
+        "C": "“Haver” existencial: houve erros.",
+        "D": "Núcleo “cada um”: esconde.",
+        "E": "Sujeito posposto plural: faltaram as medianas."
+      },
+      "base_legal": [],
+      "tema_atual": false,
+      "fonte": "inedita",
+      "lote": 3,
+      "conferido": true
+    },
+    {
+      "id": "POR-0105",
+      "materia": "portugues",
+      "topico": "coesao/sinonimo-retomada",
+      "prioridade": "A",
+      "formato": "correta",
+      "dificuldade": 1,
+      "texto_base_id": "T028",
+      "enunciado": "No último parágrafo, o pronome “os”, em “quem os escolhe”, retoma",
+      "afirmativas": [],
+      "alternativas": {
+        "A": "“Números”.",
+        "B": "“dado”.",
+        "C": "“realidades”.",
+        "D": "“totais”.",
+        "E": "“leitores”."
+      },
+      "gabarito": "A",
+      "comentario": "Quem escolhe os números.",
+      "distratores": {
+        "B": "Está no singular.",
+        "C": "É feminino.",
+        "D": "Não aparece no trecho.",
+        "E": "Não aparece no texto."
+      },
+      "base_legal": [],
+      "tema_atual": false,
+      "fonte": "inedita",
+      "lote": 3,
+      "conferido": true
+    },
+    {
+      "id": "POR-0106",
+      "materia": "portugues",
+      "topico": "tipologia/expositivo",
+      "prioridade": "A",
+      "formato": "correta",
+      "dificuldade": 1,
+      "texto_base_id": "T028",
+      "enunciado": "O primeiro parágrafo do texto organiza-se predominantemente por meio de",
+      "afirmativas": [],
+      "alternativas": {
+        "A": "exposição com exemplificação.",
+        "B": "narração em primeira pessoa.",
+        "C": "descrição de um ambiente físico.",
+        "D": "instruções passo a passo.",
+        "E": "diálogo entre personagens."
+      },
+      "gabarito": "A",
+      "comentario": "Apresenta um conceito e o ilustra com exemplo.",
+      "distratores": {
+        "B": "Não narra.",
+        "C": "Não descreve ambiente.",
+        "D": "Não instrui.",
+        "E": "Não há diálogo."
+      },
+      "base_legal": [],
+      "tema_atual": false,
+      "fonte": "inedita",
+      "lote": 3,
+      "conferido": true
+    },
+    {
+      "id": "POR-0107",
+      "materia": "portugues",
+      "topico": "funcoes-linguagem/conativa-carta",
+      "prioridade": "A",
+      "formato": "correta",
+      "dificuldade": 1,
+      "texto_base_id": "T029",
+      "enunciado": "Em “Peço apenas que, na próxima vez que abrir o aplicativo do banco, se pergunte”, predomina a função",
+      "afirmativas": [],
+      "alternativas": {
+        "A": "poética.",
+        "B": "referencial.",
+        "C": "metalinguística.",
+        "D": "fática.",
+        "E": "conativa."
+      },
+      "gabarito": "E",
+      "comentario": "O emissor procura influenciar o comportamento do destinatário.",
+      "distratores": {
+        "A": "Não foca a forma.",
+        "B": "Não é informativa neutra.",
+        "C": "Não trata do código.",
+        "D": "Não testa canal."
+      },
+      "base_legal": [],
+      "tema_atual": false,
+      "fonte": "inedita",
+      "lote": 3,
+      "conferido": true
+    },
+    {
+      "id": "POR-0108",
+      "materia": "portugues",
+      "topico": "funcoes-linguagem/fatica",
+      "prioridade": "A",
+      "formato": "correta",
+      "dificuldade": 3,
+      "texto_base_id": "T029",
+      "enunciado": "A saudação “Prezado leitor” e a despedida “Cordialmente” cumprem, sobretudo, a função",
+      "afirmativas": [],
+      "alternativas": {
+        "A": "referencial.",
+        "B": "emotiva.",
+        "C": "fática.",
+        "D": "metalinguística.",
+        "E": "poética."
+      },
+      "gabarito": "C",
+      "comentario": "Abrem e fecham o canal de contato com o interlocutor.",
+      "distratores": {
+        "A": "Não informam.",
+        "B": "Não expressam emoção do emissor.",
+        "D": "Não tratam do código.",
+        "E": "Não exploram a forma."
+      },
+      "base_legal": [],
+      "tema_atual": false,
+      "fonte": "inedita",
+      "lote": 3,
+      "conferido": true
+    },
+    {
+      "id": "POR-0109",
+      "materia": "portugues",
+      "topico": "tipologia/genero-carta",
+      "prioridade": "A",
+      "formato": "correta",
+      "dificuldade": 1,
+      "texto_base_id": "T029",
+      "enunciado": "Quanto ao gênero, o texto é",
+      "afirmativas": [],
+      "alternativas": {
+        "A": "uma notícia de jornal.",
+        "B": "uma carta aberta ao leitor.",
+        "C": "um relatório técnico.",
+        "D": "um conto de ficção.",
+        "E": "uma ata de reunião."
+      },
+      "gabarito": "B",
+      "comentario": "Vocativo, interlocução direta e fecho com assinatura.",
+      "distratores": {
+        "A": "Não relata fato noticioso.",
+        "C": "Não é técnico.",
+        "D": "Não é ficção narrativa.",
+        "E": "Não registra reunião."
+      },
+      "base_legal": [],
+      "tema_atual": false,
+      "fonte": "inedita",
+      "lote": 3,
+      "conferido": true
+    },
+    {
+      "id": "POR-0110",
+      "materia": "portugues",
+      "topico": "colocacao/proclise-facultativa",
+      "prioridade": "A",
+      "formato": "correta",
+      "dificuldade": 3,
+      "texto_base_id": "T029",
+      "enunciado": "Em “esta despesa me aproxima ou me afasta”, a próclise",
+      "afirmativas": [],
+      "alternativas": {
+        "A": "é incorreta, pois exige ênclise.",
+        "B": "é obrigatória, pois há advérbio de negação.",
+        "C": "é aceita, pois há sujeito expresso anteposto.",
+        "D": "é obrigatória, por haver pronome relativo.",
+        "E": "é incorreta, pois exige mesóclise."
+      },
+      "gabarito": "C",
+      "comentario": "Com sujeito expresso anteposto, a próclise é admitida (a ênclise também).",
+      "distratores": {
+        "A": "Ambas são admitidas.",
+        "B": "Não há palavra negativa.",
+        "D": "Não há relativo.",
+        "E": "Não há futuro."
+      },
+      "base_legal": [],
+      "tema_atual": false,
+      "fonte": "inedita",
+      "lote": 3,
+      "conferido": true
+    },
+    {
+      "id": "POR-0111",
+      "materia": "portugues",
+      "topico": "reescrita/pontuacao",
+      "prioridade": "A",
+      "formato": "correta",
+      "dificuldade": 2,
+      "texto_base_id": "T029",
+      "enunciado": "O trecho “Quando cortamos o lazer para pagar juros, escolhemos, sem perceber, o passado em vez do futuro” mantém a correção se for reescrito como:",
+      "afirmativas": [],
+      "alternativas": {
+        "A": "Escolhemos, sem perceber, o passado em vez do futuro quando cortamos o lazer para pagar juros.",
+        "B": "Escolhemos sem perceber, o passado, em vez do futuro quando cortamos o lazer, para pagar juros.",
+        "C": "Quando, cortamos o lazer para pagar juros escolhemos sem perceber o passado.",
+        "D": "Escolhemos, o passado, sem perceber em vez do futuro quando, cortamos o lazer.",
+        "E": "Quando cortamos o lazer, para pagar juros escolhemos, sem perceber o passado."
+      },
+      "gabarito": "A",
+      "comentario": "A oração adverbial posposta dispensa a vírgula; o adjunto “sem perceber” segue isolado.",
+      "distratores": {
+        "B": "Vírgula separa verbo e complemento.",
+        "C": "Vírgula após conjunção.",
+        "D": "Vírgula entre verbo e objeto.",
+        "E": "Pontuação desarticula a oração."
+      },
+      "base_legal": [],
+      "tema_atual": false,
+      "fonte": "inedita",
+      "lote": 3,
+      "conferido": true
+    },
+    {
+      "id": "POR-0112",
+      "materia": "portugues",
+      "topico": "regencia-crase/crase-hora",
+      "prioridade": "A",
+      "formato": "correta",
+      "dificuldade": 2,
+      "texto_base_id": "T029",
+      "enunciado": "Assinale a frase em que o acento grave está empregado corretamente.",
+      "afirmativas": [],
+      "alternativas": {
+        "A": "A redação escreveu à leitores de todo o país.",
+        "B": "O banco atende à partir das 10 horas.",
+        "C": "O cliente referiu-se à esta despesa.",
+        "D": "O banco atende às pessoas idosas até às 16 horas.",
+        "E": "O cliente chegou à um acordo com o banco."
+      },
+      "gabarito": "D",
+      "comentario": "“Atender”, com complemento de pessoa, admite objeto direto ou indireto; com o indireto, ocorre crase em “às pessoas”. Em “até às 16 horas”, a crase é facultativa (até a + as).",
+      "distratores": {
+        "A": "Não há crase antes de masculino plural.",
+        "B": "Não há crase antes de verbo.",
+        "C": "Não há crase antes de “esta”.",
+        "E": "Não há crase antes de artigo indefinido."
+      },
+      "base_legal": [],
+      "tema_atual": false,
+      "fonte": "inedita",
+      "lote": 3,
+      "conferido": true
+    },
+    {
+      "id": "POR-0113",
+      "materia": "portugues",
+      "topico": "interpretacao/relacao",
+      "prioridade": "A",
+      "formato": "correta",
+      "dificuldade": 3,
+      "texto_base_id": "T030",
+      "enunciado": "Segundo o texto, o que corrói a credibilidade de uma regra fiscal é",
+      "afirmativas": [],
+      "alternativas": {
+        "A": "qualquer ajuste feito em situação de crise.",
+        "B": "a percepção de que a exceção se tornou a regra.",
+        "C": "a existência de cláusulas de escape transparentes.",
+        "D": "a inscrição da regra em lei complementar.",
+        "E": "o custo de cumprir a regra em anos difíceis."
+      },
+      "gabarito": "B",
+      "comentario": "O texto admite ajustes transparentes e temporários.",
+      "distratores": {
+        "A": "O texto admite ajustes.",
+        "C": "Transparência é condição.",
+        "D": "Não é o problema.",
+        "E": "O custo não é o problema em si."
+      },
+      "base_legal": [],
+      "tema_atual": false,
+      "fonte": "inedita",
+      "lote": 3,
+      "conferido": true
+    },
+    {
+      "id": "POR-0114",
+      "materia": "portugues",
+      "topico": "semantica/sentido-contextual",
+      "prioridade": "A",
+      "formato": "correta",
+      "dificuldade": 1,
+      "texto_base_id": "T030",
+      "enunciado": "No primeiro parágrafo, “crível” significa",
+      "afirmativas": [],
+      "alternativas": {
+        "A": "aprovada pelo mercado.",
+        "B": "escrita em lei.",
+        "C": "rígida e imutável.",
+        "D": "de fácil cumprimento.",
+        "E": "digna de crédito."
+      },
+      "gabarito": "E",
+      "comentario": "Em que se pode acreditar.",
+      "distratores": {
+        "A": "Não é o sentido.",
+        "B": "O texto diz que não basta.",
+        "C": "O texto rejeita a imutabilidade.",
+        "D": "Não é o sentido."
+      },
+      "base_legal": [],
+      "tema_atual": false,
+      "fonte": "inedita",
+      "lote": 3,
+      "conferido": true
+    },
+    {
+      "id": "POR-0115",
+      "materia": "portugues",
+      "topico": "pontuacao/virgula-oracoes",
+      "prioridade": "A",
+      "formato": "correta",
+      "dificuldade": 2,
+      "texto_base_id": "T030",
+      "enunciado": "Em “Crises graves justificam ajustes, desde que sejam transparentes”, a vírgula separa",
+      "afirmativas": [],
+      "alternativas": {
+        "A": "o verbo do objeto direto.",
+        "B": "o sujeito do predicado.",
+        "C": "oração adverbial condicional.",
+        "D": "um aposto explicativo.",
+        "E": "um vocativo."
+      },
+      "gabarito": "C",
+      "comentario": "“Desde que” introduz condição; a vírgula é facultativa mas usual.",
+      "distratores": {
+        "A": "Não separa objeto.",
+        "B": "Não separa sujeito.",
+        "D": "Não há aposto.",
+        "E": "Não há vocativo."
+      },
+      "base_legal": [],
+      "tema_atual": false,
+      "fonte": "inedita",
+      "lote": 3,
+      "conferido": true
+    },
+    {
+      "id": "POR-0116",
+      "materia": "portugues",
+      "topico": "coesao/elipse",
+      "prioridade": "A",
+      "formato": "correta",
+      "dificuldade": 3,
+      "texto_base_id": "T030",
+      "enunciado": "Em “mesmo quando cumpri-la custar caro”, o pronome “la” retoma",
+      "afirmativas": [],
+      "alternativas": {
+        "A": "“regra fiscal”.",
+        "B": "“lei”.",
+        "C": "“credibilidade”.",
+        "D": "“expectativa”.",
+        "E": "“dificuldade”."
+      },
+      "gabarito": "A",
+      "comentario": "Cumprir a regra.",
+      "distratores": {
+        "B": "Não é o referente.",
+        "C": "Não aparece antes.",
+        "D": "Aparece depois.",
+        "E": "Aparece depois."
+      },
+      "base_legal": [],
+      "tema_atual": false,
+      "fonte": "inedita",
+      "lote": 3,
+      "conferido": true
+    },
+    {
+      "id": "POR-0117",
+      "materia": "portugues",
+      "topico": "concordancia/passiva-sintetica",
+      "prioridade": "A",
+      "formato": "correta",
+      "dificuldade": 3,
+      "texto_base_id": "T031",
+      "enunciado": "Em “ali se pagaram contas”, o verbo está no plural porque",
+      "afirmativas": [],
+      "alternativas": {
+        "A": "concorda com o sujeito paciente “contas”.",
+        "B": "concorda com o advérbio “ali”.",
+        "C": "a oração não tem sujeito.",
+        "D": "o pronome “se” é índice de indeterminação.",
+        "E": "concorda com “trinta anos”."
+      },
+      "gabarito": "A",
+      "comentario": "Voz passiva sintética: contas foram pagas.",
+      "distratores": {
+        "B": "Advérbio não é sujeito.",
+        "C": "Há sujeito paciente.",
+        "D": "É partícula apassivadora.",
+        "E": "Não é o sujeito."
+      },
+      "base_legal": [],
+      "tema_atual": false,
+      "fonte": "inedita",
+      "lote": 3,
+      "conferido": true
+    },
+    {
+      "id": "POR-0118",
+      "materia": "portugues",
+      "topico": "regencia-crase/pronome",
+      "prioridade": "A",
+      "formato": "correta",
+      "dificuldade": 2,
+      "texto_base_id": "T031",
+      "enunciado": "Em “explicou-lhe que tudo agora se resolvia”, o pronome “lhe” exerce função de",
+      "afirmativas": [],
+      "alternativas": {
+        "A": "objeto indireto.",
+        "B": "objeto direto.",
+        "C": "sujeito.",
+        "D": "adjunto adverbial.",
+        "E": "predicativo."
+      },
+      "gabarito": "A",
+      "comentario": "Explicar algo a alguém: a ela.",
+      "distratores": {
+        "B": "O objeto direto é a oração.",
+        "C": "Pronome oblíquo não é sujeito.",
+        "D": "Não é circunstância.",
+        "E": "Não é predicativo."
+      },
+      "base_legal": [],
+      "tema_atual": false,
+      "fonte": "inedita",
+      "lote": 3,
+      "conferido": true
+    },
+    {
+      "id": "POR-0119",
+      "materia": "portugues",
+      "topico": "reescrita/discurso-indireto",
+      "prioridade": "A",
+      "formato": "correta",
+      "dificuldade": 2,
+      "texto_base_id": "T031",
+      "enunciado": "Se a explicação do gerente fosse transposta para o discurso direto, a forma adequada seria:",
+      "afirmativas": [],
+      "alternativas": {
+        "A": "— Agora tudo se resolverá pelo telefone, dissera.",
+        "B": "— Agora tudo se resolvia pelo telefone.",
+        "C": "— Agora tudo se resolve pelo telefone.",
+        "D": "— Tudo se resolveria pelo telefone agora.",
+        "E": "— Agora tudo se resolveu pelo telefone."
+      },
+      "gabarito": "C",
+      "comentario": "O imperfeito do discurso indireto volta ao presente no direto.",
+      "distratores": {
+        "A": "Muda o tempo e insere verbo dicendi indevido.",
+        "B": "Manteve o tempo do indireto.",
+        "D": "Muda para condicional.",
+        "E": "Muda para passado."
+      },
+      "base_legal": [],
+      "tema_atual": false,
+      "fonte": "inedita",
+      "lote": 3,
+      "conferido": true
+    },
+    {
+      "id": "POR-0120",
+      "materia": "portugues",
+      "topico": "colocacao/mesoclise",
+      "prioridade": "A",
+      "formato": "correta",
+      "dificuldade": 2,
+      "texto_base_id": "T031",
+      "enunciado": "Assinale a frase em que a colocação pronominal está de acordo com a norma-padrão.",
+      "afirmativas": [],
+      "alternativas": {
+        "A": "Lhe explicaram as mudanças na sexta-feira.",
+        "B": "O gerente explicará-lhe as mudanças amanhã.",
+        "C": "O gerente não explicou-lhe as mudanças.",
+        "D": "O gerente explicar-lhe-á as mudanças amanhã.",
+        "E": "O neto que mostrou-lhe o aplicativo era paciente."
+      },
+      "gabarito": "D",
+      "comentario": "Com o verbo no futuro do presente, é vedada a ênclise. Não havendo atrator, usa-se a mesóclise (“explicar-lhe-á”); com sujeito expresso anteposto, também se admite a próclise (“O gerente lhe explicará”).",
+      "distratores": {
+        "A": "Não se inicia período com pronome átono.",
+        "B": "Não se faz ênclise a verbo no futuro do presente.",
+        "C": "“Não” atrai o pronome.",
+        "E": "O relativo “que” atrai o pronome."
+      },
+      "base_legal": [],
+      "tema_atual": false,
+      "fonte": "inedita",
+      "lote": 3,
       "conferido": true
     }
   ]
