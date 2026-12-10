@@ -5754,7 +5754,7 @@
     "distratores": {
       "A": "Subtraiu as taxas.",
       "B": "Somou as taxas.",
-      "D": "Errou o produto cruzado.",
+      "D": "Errou o produto cruzado: usou 0,40% em vez de 0,06 × 0,04 = 0,24%.",
       "E": "Multiplicou as taxas."
     },
     "verificacao": "assert round((1.06*1.04-1)*100,2)==10.24",
@@ -6244,7 +6244,7 @@
       "B": "LFT.",
       "C": "NTN-F.",
       "D": "NTN-B.",
-      "E": "LTN de curto prazo."
+      "E": "NTN-B Principal."
     },
     "gabarito": "D",
     "comentario": "A NTN-B paga IPCA mais taxa real, com cupom semestral, protegendo o poder de compra.",
@@ -6252,7 +6252,7 @@
       "A": "É prefixada e sem cupom.",
       "B": "Acompanha a Selic, sem proteção explícita contra a inflação.",
       "C": "É prefixada.",
-      "E": "É prefixada e curta."
+      "E": "Não paga cupons semestrais."
     },
     "base_legal": [],
     "tema_atual": false,
@@ -6623,11 +6623,11 @@
     "comentario": "P2 = 5 × 1,04 ÷ 0,06 ≈ 86,67. P0 = 5 ÷ 1,1 + (5 + 86,67) ÷ 1,21 ≈ 4,55 + 75,76 = 80,30.",
     "distratores": {
       "A": "Tratou o dividendo como perpetuidade sem crescimento.",
-      "B": "Descontou P2 sem somar o dividendo do ano 2.",
+      "B": "Descontou apenas P2, ignorando os dois dividendos (86,67 ÷ 1,21).",
       "D": "Aplicou Gordon direto com D1 = 5.",
       "E": "Informou o preço no ano 2."
     },
-    "verificacao": "p2=5*1.04/0.06\np0=5/1.1+(5+p2)/1.21\nassert round(p2,2)==86.67 and round(p0,2)==80.3 and round(5/1.1+p2/1.21,2)==76.17 and round(5/0.06,2)==83.33",
+    "verificacao": "p2=5*1.04/0.06\np0=5/1.1+(5+p2)/1.21\nassert round(p2,2)==86.67 and round(p0,2)==80.3 and round(p2/1.21,2)==71.63 and round(5/0.06,2)==83.33",
     "base_legal": [],
     "tema_atual": false,
     "fonte": "inedita",
@@ -7278,10 +7278,10 @@
     "gabarito": "D",
     "comentario": "P = 80 ÷ 1,1 + 1.080 ÷ 1,21 ≈ 72,73 + 892,56 = 965,29.",
     "distratores": {
-      "A": "Inverteu o deságio em ágio.",
+      "A": "Espelhou o deságio como ágio (1.000 + 34,71).",
       "B": "Supôs negociação ao par.",
       "C": "Descontou tudo por um único período.",
-      "E": "Subtraiu 4% do valor de face."
+      "E": "Subtraiu um cupom (8%) do valor de face."
     },
     "verificacao": "assert round(80/1.1+1080/1.21,2)==965.29 and round(1080/1.1,2)==981.82",
     "base_legal": [],
@@ -8758,7 +8758,7 @@
     "comentario": "O art. 6º prevê suspensão das obrigações vencidas, suspensão do prazo das vincendas e inexigibilidade dos depósitos. O vencimento antecipado é efeito da liquidação extrajudicial (art. 18).",
     "distratores": {
       "A": "Vencimento antecipado é efeito da liquidação.",
-      "B": "I e III são verdadeiras.",
+      "B": "Inverteu tudo: I e III são verdadeiras e II é falsa.",
       "C": "Aceitou II e rejeitou III.",
       "E": "I é verdadeira."
     },

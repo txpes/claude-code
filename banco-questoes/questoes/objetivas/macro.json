@@ -5024,5 +5024,2987 @@
     "fonte": "inedita",
     "lote": 2,
     "conferido": true
+  },
+  {
+    "id": "MAC-0161",
+    "materia": "macro",
+    "topico": "politica-monetaria/taylor-calculo",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 2,
+    "enunciado": "Considere a regra de Taylor i = r* + π + 0,5(π − π*) + 0,5h, em que r* = 5% é o juro real neutro, π = 5% é a inflação, π* = 3% é a meta e h = −1% é o hiato do produto. A taxa nominal recomendada é de",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "9,0%.",
+      "B": "9,5%.",
+      "C": "10,0%.",
+      "D": "10,5%.",
+      "E": "11,0%."
+    },
+    "gabarito": "D",
+    "comentario": "i = 5 + 5 + 0,5 × 2 + 0,5 × (−1) = 10 + 1 − 0,5 = 10,5%.",
+    "distratores": {
+      "A": "Usou o hiato com peso 1 e ignorou o desvio da inflação.",
+      "B": "Somou o hiato com peso 1.",
+      "C": "Ignorou o hiato e o desvio, com outro ajuste.",
+      "E": "Ignorou o hiato."
+    },
+    "verificacao": "assert 5+5+0.5*2+0.5*(-1)==10.5 and 5+5+0.5*2==11 and 5+5+0.5*2-1==10",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0162",
+    "materia": "macro",
+    "topico": "politica-monetaria/copom-2026",
+    "prioridade": "A",
+    "formato": "caso",
+    "dificuldade": 1,
+    "enunciado": "Em 2026, a Selic começou o ano em 15% e foi reduzida até 13,75%. Em 4 de novembro de 2026, o Copom manteve a taxa por unanimidade, com projeção de IPCA de 3,5% no horizonte relevante e riscos assimétricos para cima. Essa decisão significou",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "o encerramento do chamado ciclo de calibração.",
+      "B": "o início de um novo ciclo de alta de juros.",
+      "C": "a adoção de meta de câmbio.",
+      "D": "a suspensão do regime de metas de inflação.",
+      "E": "a mudança da meta de inflação pelo Copom."
+    },
+    "gabarito": "A",
+    "comentario": "O Copom manteve a Selic e encerrou o ciclo de calibração de cortes, mantendo postura contracionista diante de riscos inflacionários.",
+    "distratores": {
+      "B": "A taxa foi mantida.",
+      "C": "O regime é de metas de inflação.",
+      "D": "O regime segue em vigor.",
+      "E": "A meta é fixada pelo CMN."
+    },
+    "base_legal": [],
+    "tema_atual": true,
+    "data_corte": "2026-12",
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0163",
+    "materia": "macro",
+    "topico": "politica-monetaria/juro-real-ex-ante",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 1,
+    "enunciado": "Com a Selic em 13,75% ao ano e expectativa de inflação de 4,5% para os próximos doze meses, o juro real ex ante é de aproximadamente",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "4,50%.",
+      "B": "8,85%.",
+      "C": "9,25%.",
+      "D": "13,75%.",
+      "E": "18,25%."
+    },
+    "gabarito": "B",
+    "comentario": "1,1375 ÷ 1,045 − 1 ≈ 8,85%.",
+    "distratores": {
+      "A": "Informou a inflação esperada.",
+      "C": "Subtraiu as taxas.",
+      "D": "Informou a taxa nominal.",
+      "E": "Somou as taxas."
+    },
+    "verificacao": "assert round((1.1375/1.045-1)*100,2)==8.85",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0164",
+    "materia": "macro",
+    "topico": "politica-monetaria/postura",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 2,
+    "enunciado": "Sobre a postura da política monetária, assinale a afirmativa correta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "Independe das expectativas de inflação.",
+      "B": "É contracionista sempre que a Selic sobe na reunião.",
+      "C": "Depende apenas do nível da Selic nominal.",
+      "D": "É expansionista quando o juro real supera o neutro.",
+      "E": "É contracionista quando o juro real supera o juro neutro."
+    },
+    "gabarito": "E",
+    "comentario": "A postura compara o juro real com o neutro: acima dele, a política restringe a demanda.",
+    "distratores": {
+      "A": "O juro real depende das expectativas.",
+      "B": "Uma alta pode manter a política abaixo do neutro.",
+      "C": "Importa o juro real.",
+      "D": "Inverteu a relação."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0165",
+    "materia": "macro",
+    "topico": "politica-monetaria/compulsorio-efeitos",
+    "prioridade": "A",
+    "formato": "vf",
+    "dificuldade": 2,
+    "enunciado": "Avalie se as afirmativas a seguir, sobre o recolhimento compulsório, são verdadeiras (V) ou falsas (F).\n\nAs afirmativas são, respectivamente,",
+    "afirmativas": [
+      "A elevação do compulsório reduz o multiplicador monetário.",
+      "O compulsório também pode ser usado como instrumento macroprudencial.",
+      "O compulsório é instrumento de política fiscal do Tesouro."
+    ],
+    "alternativas": {
+      "A": "V – V – V.",
+      "B": "F – V – F.",
+      "C": "V – V – F.",
+      "D": "V – F – V.",
+      "E": "F – F – V."
+    },
+    "gabarito": "C",
+    "comentario": "Mais compulsório reduz a capacidade de criar depósitos e o multiplicador. É usado também para gerir liquidez e ciclos de crédito. É instrumento do Banco Central, não do Tesouro.",
+    "distratores": {
+      "A": "III é falsa.",
+      "B": "I é verdadeira.",
+      "D": "II é verdadeira e III é falsa.",
+      "E": "I e II são verdadeiras."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0166",
+    "materia": "macro",
+    "topico": "politica-monetaria/redesconto",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 1,
+    "enunciado": "O redesconto do Banco Central tem como função principal",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "prover liquidez às instituições financeiras.",
+      "B": "financiar o déficit do Tesouro Nacional.",
+      "C": "fixar a meta de inflação.",
+      "D": "remunerar depósitos de pessoas físicas.",
+      "E": "regular a taxa de câmbio diretamente."
+    },
+    "gabarito": "A",
+    "comentario": "O redesconto fornece liquidez a instituições financeiras, inclusive em situações de estresse.",
+    "distratores": {
+      "B": "É vedado financiar o Tesouro.",
+      "C": "A meta é do CMN.",
+      "D": "Não envolve pessoas físicas.",
+      "E": "Não é instrumento cambial."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0167",
+    "materia": "macro",
+    "topico": "politica-monetaria/compromissadas",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 2,
+    "enunciado": "Em um dia com excesso de reservas bancárias, que tenderia a derrubar a taxa de juros de um dia abaixo da meta, o Banco Central deve",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "vender títulos com compromisso de recompra, enxugando liquidez.",
+      "B": "comprar títulos com compromisso de revenda, injetando liquidez.",
+      "C": "reduzir a meta para a Selic.",
+      "D": "elevar o redesconto pago às instituições.",
+      "E": "emitir papel-moeda adicional."
+    },
+    "gabarito": "A",
+    "comentario": "Com excesso de reservas, as operações compromissadas de venda retiram liquidez e mantêm a taxa de um dia na meta.",
+    "distratores": {
+      "B": "Aumentaria a liquidez.",
+      "C": "A meta é decisão do Copom, não ajuste diário.",
+      "D": "Não retira liquidez.",
+      "E": "Ampliaria a liquidez."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0168",
+    "materia": "macro",
+    "topico": "politica-monetaria/choque-de-oferta",
+    "prioridade": "A",
+    "formato": "caso",
+    "dificuldade": 2,
+    "enunciado": "Uma geada eleva fortemente o preço de alimentos, sem indícios de pressão de demanda. As expectativas de inflação permanecem ancoradas. Pela prática de metas de inflação, o Banco Central deve",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "intervir no mercado de alimentos.",
+      "B": "elevar os juros para anular de imediato todo o efeito do choque.",
+      "C": "reduzir os juros para compensar a perda de renda real.",
+      "D": "abandonar a meta no ano do choque.",
+      "E": "acomodar o efeito primário e reagir a eventuais efeitos secundários."
+    },
+    "gabarito": "E",
+    "comentario": "Choques de oferta transitórios tendem a se dissipar; o banco central reage aos efeitos secundários, como indexação e desancoragem.",
+    "distratores": {
+      "A": "Não é instrumento monetário.",
+      "B": "Geraria custo excessivo em produto.",
+      "C": "Arriscaria desancorar expectativas.",
+      "D": "O regime não prevê isso."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0169",
+    "materia": "macro",
+    "topico": "politica-monetaria/multiplicador-calculo",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 2,
+    "enunciado": "O público retém papel-moeda equivalente a 25% dos depósitos à vista, e os bancos mantêm reservas iguais a 25% desses depósitos. O multiplicador da base monetária é",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "1,25.",
+      "B": "2,00.",
+      "C": "2,50.",
+      "D": "4,00.",
+      "E": "5,00."
+    },
+    "gabarito": "C",
+    "comentario": "m = (1 + c) ÷ (c + r) = 1,25 ÷ 0,50 = 2,5.",
+    "distratores": {
+      "A": "Informou só o numerador.",
+      "B": "Dividiu 1 por 0,5.",
+      "D": "Usou só as reservas.",
+      "E": "Usou 1,25 ÷ 0,25."
+    },
+    "verificacao": "assert 1.25/0.5==2.5 and 1/0.25==4 and 1.25/0.25==5",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0170",
+    "materia": "macro",
+    "topico": "politica-monetaria/cmn-copom",
+    "prioridade": "A",
+    "formato": "colunas",
+    "dificuldade": 2,
+    "enunciado": "Relacione cada atribuição ao órgão responsável no regime de metas de inflação.\n\n1. Conselho Monetário Nacional\n2. Comitê de Política Monetária\n\nA relação correta, de cima para baixo, é",
+    "afirmativas": [
+      "( ) Fixar a meta de inflação.",
+      "( ) Definir a meta para a taxa Selic.",
+      "( ) Fixar o intervalo de tolerância.",
+      "( ) Divulgar comunicado após cada reunião."
+    ],
+    "alternativas": {
+      "A": "1 – 2 – 1 – 2.",
+      "B": "2 – 1 – 1 – 2.",
+      "C": "1 – 2 – 2 – 1.",
+      "D": "1 – 1 – 2 – 2.",
+      "E": "2 – 2 – 1 – 1."
+    },
+    "gabarito": "A",
+    "comentario": "O CMN fixa a meta e o intervalo; o Copom define a Selic e comunica suas decisões.",
+    "distratores": {
+      "B": "Trocou as duas primeiras.",
+      "C": "Trocou as duas últimas.",
+      "D": "Atribuiu a Selic ao CMN.",
+      "E": "Atribuiu a meta ao Copom."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0171",
+    "materia": "macro",
+    "topico": "politica-monetaria/juro-real-expectativas",
+    "prioridade": "A",
+    "formato": "lacunas",
+    "dificuldade": 1,
+    "enunciado": "Mantida a Selic nominal, se as expectativas de inflação sobem, o juro real ex ante _____ e a política monetária fica _____ contracionista.\n\nAs lacunas do texto acima são, correta e respectivamente, preenchidas por",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "permanece, igualmente.",
+      "B": "sobe, mais.",
+      "C": "cai, mais.",
+      "D": "sobe, menos.",
+      "E": "cai, menos."
+    },
+    "gabarito": "E",
+    "comentario": "Juro real ex ante = nominal − inflação esperada. Expectativas maiores reduzem o juro real e a restrição.",
+    "distratores": {
+      "A": "O juro real muda.",
+      "B": "Inverteu as duas lacunas.",
+      "C": "Juro real menor reduz a restrição.",
+      "D": "O juro real cai."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0172",
+    "materia": "macro",
+    "topico": "politica-monetaria/canais-alta-selic",
+    "prioridade": "A",
+    "formato": "afirmativas",
+    "dificuldade": 3,
+    "enunciado": "Analise as afirmativas a seguir, sobre efeitos de uma alta crível da Selic.\n\nEstá correto o que se afirma em",
+    "afirmativas": [
+      "Tende a elevar o preço dos ativos financeiros.",
+      "Tende a apreciar o câmbio.",
+      "Tende a reduzir as expectativas de inflação."
+    ],
+    "alternativas": {
+      "A": "I, apenas.",
+      "B": "I e II, apenas.",
+      "C": "I e III, apenas.",
+      "D": "II e III, apenas.",
+      "E": "I, II e III."
+    },
+    "gabarito": "D",
+    "comentario": "Juros maiores reduzem o valor presente dos ativos, atraem capitais e apreciam o câmbio, e, se críveis, ancoram expectativas.",
+    "distratores": {
+      "A": "I é falsa.",
+      "B": "I é falsa.",
+      "C": "I é falsa.",
+      "E": "I é falsa."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0173",
+    "materia": "macro",
+    "topico": "phillips-expectativas/sacrificio-calculo",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 1,
+    "enunciado": "A taxa de sacrifício de uma economia é 2: cada ponto percentual de redução da inflação custa 2% do PIB de um ano. Para reduzir a inflação em 4 pontos percentuais, a perda acumulada de produto é de",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "2% do PIB.",
+      "B": "4% do PIB.",
+      "C": "6% do PIB.",
+      "D": "8% do PIB.",
+      "E": "16% do PIB."
+    },
+    "gabarito": "D",
+    "comentario": "Perda = 2 × 4 = 8% do PIB-ano.",
+    "distratores": {
+      "A": "Informou a taxa.",
+      "B": "Informou a desinflação.",
+      "C": "Somou as grandezas.",
+      "E": "Elevou ao quadrado."
+    },
+    "verificacao": "assert 2*4==8",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0174",
+    "materia": "macro",
+    "topico": "phillips-expectativas/aceleracionista-calculo",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 1,
+    "enunciado": "Pela curva de Phillips π = π₋₁ − 0,5(u − 6), em que π₋₁ = 6% e a taxa de desemprego é u = 8%, a inflação corrente é de",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "4%.",
+      "B": "5%.",
+      "C": "6%.",
+      "D": "7%.",
+      "E": "8%."
+    },
+    "gabarito": "B",
+    "comentario": "π = 6 − 0,5 × 2 = 5%.",
+    "distratores": {
+      "A": "Usou coeficiente 1.",
+      "C": "Ignorou o desemprego.",
+      "D": "Trocou o sinal.",
+      "E": "Trocou o sinal e usou coeficiente 1."
+    },
+    "verificacao": "assert 6-0.5*(8-6)==5",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0175",
+    "materia": "macro",
+    "topico": "phillips-expectativas/okun-calculo",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 2,
+    "enunciado": "Pela lei de Okun, o hiato do produto é igual a −2 vezes a diferença entre o desemprego efetivo e o natural. Com desemprego de 9% e taxa natural de 7%, o hiato é de",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "−18%.",
+      "B": "−14%.",
+      "C": "−4%.",
+      "D": "−2%.",
+      "E": "−1%."
+    },
+    "gabarito": "C",
+    "comentario": "h = −2 × (9 − 7) = −4%: produto 4% abaixo do potencial.",
+    "distratores": {
+      "A": "Multiplicou pelo desemprego efetivo.",
+      "B": "Multiplicou a taxa natural pelo coeficiente.",
+      "D": "Ignorou o coeficiente.",
+      "E": "Dividiu a diferença pelo coeficiente."
+    },
+    "verificacao": "assert -2*(9-7)==-4 and -2*7==-14 and (9-7)/-2==-1",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0176",
+    "materia": "macro",
+    "topico": "phillips-expectativas/politica-antecipada",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 2,
+    "enunciado": "Em modelo com expectativas racionais e preços plenamente flexíveis, uma expansão monetária totalmente antecipada pelo público",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "eleva o produto apenas no longo prazo.",
+      "B": "eleva o produto de forma permanente.",
+      "C": "reduz os preços e eleva o produto.",
+      "D": "não afeta preços nem produto.",
+      "E": "eleva os preços sem efeito sobre o produto."
+    },
+    "gabarito": "E",
+    "comentario": "É a proposição de ineficácia: com expectativas racionais e flexibilidade, só surpresas afetam o produto.",
+    "distratores": {
+      "A": "Não há efeito real.",
+      "B": "Não há efeito real.",
+      "C": "Preços sobem.",
+      "D": "Preços sobem."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0177",
+    "materia": "macro",
+    "topico": "phillips-expectativas/curto-e-longo-prazo",
+    "prioridade": "A",
+    "formato": "vf",
+    "dificuldade": 1,
+    "enunciado": "Avalie se as afirmativas a seguir, sobre a curva de Phillips com expectativas, são verdadeiras (V) ou falsas (F).\n\nAs afirmativas são, respectivamente,",
+    "afirmativas": [
+      "No curto prazo, pode haver trade-off entre inflação e desemprego.",
+      "Inflação mais alta reduz o desemprego de forma permanente.",
+      "No longo prazo, a curva é vertical na taxa natural de desemprego."
+    ],
+    "alternativas": {
+      "A": "V – V – V.",
+      "B": "F – V – F.",
+      "C": "V – V – F.",
+      "D": "V – F – V.",
+      "E": "F – F – V."
+    },
+    "gabarito": "D",
+    "comentario": "Com expectativas fixas, há trade-off temporário; quando se ajustam, o desemprego volta à taxa natural.",
+    "distratores": {
+      "A": "II é falsa.",
+      "B": "I e III são verdadeiras.",
+      "C": "Aceitou II e rejeitou III.",
+      "E": "I é verdadeira."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0178",
+    "materia": "macro",
+    "topico": "phillips-expectativas/estagflacao",
+    "prioridade": "A",
+    "formato": "caso",
+    "dificuldade": 2,
+    "enunciado": "Um aumento forte e persistente do preço da energia atinge uma economia. No curto prazo, mantida a política monetária, espera-se",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "inflação mais alta com desemprego mais alto.",
+      "B": "inflação mais baixa com desemprego mais baixo.",
+      "C": "inflação mais alta com desemprego mais baixo.",
+      "D": "queda da inflação e do produto potencial nulo.",
+      "E": "nenhum efeito sobre inflação e produto."
+    },
+    "gabarito": "A",
+    "comentario": "O choque de oferta desloca a curva de Phillips para cima: estagflação.",
+    "distratores": {
+      "B": "Contrário ao choque.",
+      "C": "Descreve choque de demanda.",
+      "D": "A inflação sobe.",
+      "E": "Há efeitos."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0179",
+    "materia": "macro",
+    "topico": "phillips-expectativas/credibilidade-sacrificio",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 3,
+    "enunciado": "Duas economias buscam reduzir a inflação no mesmo montante. Na primeira, o banco central é crível; na segunda, não. Assinale a afirmativa correta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "A credibilidade afeta só o câmbio, não o custo da desinflação.",
+      "B": "As duas têm a mesma taxa de sacrifício, pois a desinflação é igual.",
+      "C": "A segunda tem menor taxa de sacrifício.",
+      "D": "A primeira tende a ter menor taxa de sacrifício.",
+      "E": "A primeira precisa de juros mais altos por mais tempo."
+    },
+    "gabarito": "D",
+    "comentario": "Com credibilidade, as expectativas caem junto com o anúncio, reduzindo o hiato necessário.",
+    "distratores": {
+      "A": "Afeta as expectativas.",
+      "B": "O custo depende das expectativas.",
+      "C": "Inverteu a relação.",
+      "E": "Precisa de menos aperto."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0180",
+    "materia": "macro",
+    "topico": "phillips-expectativas/regras-discricao",
+    "prioridade": "A",
+    "formato": "caso",
+    "dificuldade": 3,
+    "enunciado": "Um governo anuncia inflação baixa, mas, depois que salários são negociados, tem incentivo a gerar inflação surpresa para reduzir o desemprego. Antecipando isso, os agentes esperam inflação alta. Segundo Kydland e Prescott, uma solução para esse problema é",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "indexar todos os contratos à taxa de câmbio.",
+      "B": "ampliar a discricionariedade do governo na política monetária.",
+      "C": "adotar regras críveis ou delegar a um banco central autônomo.",
+      "D": "reduzir a frequência de divulgação de dados de inflação.",
+      "E": "fixar por lei a taxa de desemprego da economia."
+    },
+    "gabarito": "C",
+    "comentario": "A inconsistência temporal gera viés inflacionário sob discrição; regras ou delegação (como em Rogoff) reduzem esse viés.",
+    "distratores": {
+      "A": "Não trata o incentivo.",
+      "B": "Agrava o problema.",
+      "D": "Reduz a transparência.",
+      "E": "Não é instrumento viável."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0181",
+    "materia": "macro",
+    "topico": "phillips-expectativas/expectativas-adaptativas",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 1,
+    "enunciado": "As expectativas são adaptativas: πᵉ = πᵉ₋₁ + 0,5(π₋₁ − πᵉ₋₁). Se a expectativa anterior era de 4% e a inflação observada foi de 6%, a nova expectativa é de",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "4%.",
+      "B": "4,5%.",
+      "C": "5%.",
+      "D": "6%.",
+      "E": "7%."
+    },
+    "gabarito": "C",
+    "comentario": "πᵉ = 4 + 0,5 × 2 = 5%.",
+    "distratores": {
+      "A": "Ignorou o erro.",
+      "B": "Usou coeficiente 0,25.",
+      "D": "Usou coeficiente 1.",
+      "E": "Somou o erro e mais um ponto."
+    },
+    "verificacao": "assert 4+0.5*(6-4)==5",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0182",
+    "materia": "macro",
+    "topico": "phillips-expectativas/histerese-desemprego",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 2,
+    "enunciado": "A hipótese de histerese no mercado de trabalho sustenta que",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "a inflação não depende do nível de desemprego.",
+      "B": "a taxa natural é constante e independe da história.",
+      "C": "o desemprego volta sempre de imediato à taxa natural.",
+      "D": "desemprego alto e prolongado pode elevar a taxa natural.",
+      "E": "o desemprego alto reduz a taxa natural ao longo do tempo."
+    },
+    "gabarito": "D",
+    "comentario": "Perda de qualificação e de vínculos com o mercado de trabalho podem tornar o desemprego cíclico em estrutural.",
+    "distratores": {
+      "A": "Não trata disso.",
+      "B": "A histerese nega isso.",
+      "C": "Contrário à hipótese.",
+      "E": "Inverteu o efeito."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0183",
+    "materia": "macro",
+    "topico": "phillips-expectativas/determinantes-nairu",
+    "prioridade": "A",
+    "formato": "afirmativas",
+    "dificuldade": 2,
+    "enunciado": "Analise as afirmativas a seguir, sobre determinantes da taxa natural de desemprego.\n\nEstá correto o que se afirma em",
+    "afirmativas": [
+      "Mecanismos de intermediação mais eficientes entre vagas e trabalhadores tendem a reduzi-la.",
+      "Seguro-desemprego mais generoso pode elevá-la.",
+      "Inflação mais alta a reduz de forma permanente."
+    ],
+    "alternativas": {
+      "A": "I, apenas.",
+      "B": "I e II, apenas.",
+      "C": "I e III, apenas.",
+      "D": "II e III, apenas.",
+      "E": "I, II e III."
+    },
+    "gabarito": "B",
+    "comentario": "Fricções e incentivos do mercado de trabalho determinam a taxa natural; a inflação não a reduz de forma permanente.",
+    "distratores": {
+      "A": "Omitiu o seguro-desemprego.",
+      "C": "Aceitou III.",
+      "D": "Aceitou III e rejeitou I.",
+      "E": "Aceitou III."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0184",
+    "materia": "macro",
+    "topico": "phillips-expectativas/ancoragem-hiato",
+    "prioridade": "A",
+    "formato": "lacunas",
+    "dificuldade": 2,
+    "enunciado": "Com expectativas ancoradas na meta, um hiato do produto negativo reduz a inflação _____. Com expectativas desancoradas acima da meta, o banco central precisa de hiato _____ para obter a mesma desinflação.\n\nAs lacunas do texto acima são, correta e respectivamente, preenchidas por",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "mais rapidamente, menos negativo.",
+      "B": "mais lentamente, menos negativo.",
+      "C": "mais rapidamente, mais negativo.",
+      "D": "mais lentamente, mais negativo.",
+      "E": "mais rapidamente, positivo."
+    },
+    "gabarito": "C",
+    "comentario": "Expectativas ancoradas ajudam a desinflação; desancoradas exigem maior aperto.",
+    "distratores": {
+      "A": "A desancoragem exige mais aperto.",
+      "B": "Inverteu as lacunas.",
+      "D": "Ancoragem acelera a desinflação.",
+      "E": "Hiato positivo pressiona a inflação."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0185",
+    "materia": "macro",
+    "topico": "islm-mundell-fleming/multiplicador-imposto",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 2,
+    "enunciado": "Em uma economia fechada, a propensão marginal a consumir a renda disponível é 0,8 e o imposto é proporcional à renda, com alíquota de 25%. Com investimento fixo, um aumento de 10 nos gastos do governo eleva a renda de equilíbrio em",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "80.",
+      "B": "50.",
+      "C": "40.",
+      "D": "25.",
+      "E": "10."
+    },
+    "gabarito": "D",
+    "comentario": "Multiplicador = 1 ÷ [1 − 0,8 × (1 − 0,25)] = 1 ÷ 0,4 = 2,5. ΔY = 25.",
+    "distratores": {
+      "A": "Multiplicou 10 por 8.",
+      "B": "Ignorou o imposto.",
+      "C": "Usou 1 ÷ (1 − 0,8 + 0,05).",
+      "E": "Usou multiplicador 1."
+    },
+    "verificacao": "assert round(10/(1-0.8*0.75),2)==25 and round(10/(1-0.8),2)==50",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0186",
+    "materia": "macro",
+    "topico": "islm-mundell-fleming/multiplicador-aberta",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 1,
+    "enunciado": "Em uma economia aberta sem impostos, a propensão marginal a consumir é 0,8 e a propensão marginal a importar é 0,3. Um aumento de 4 no investimento eleva a renda de equilíbrio em",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "4.",
+      "B": "8.",
+      "C": "13,3.",
+      "D": "16.",
+      "E": "20."
+    },
+    "gabarito": "B",
+    "comentario": "Multiplicador = 1 ÷ (1 − 0,8 + 0,3) = 2. ΔY = 8.",
+    "distratores": {
+      "A": "Usou multiplicador 1.",
+      "C": "Usou 1 ÷ 0,3.",
+      "D": "Usou 1 ÷ 0,25.",
+      "E": "Ignorou as importações."
+    },
+    "verificacao": "assert round(4/(1-0.8+0.3),2)==8 and round(4/0.2,2)==20",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0187",
+    "materia": "macro",
+    "topico": "islm-mundell-fleming/lm-vertical",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 2,
+    "enunciado": "No modelo IS-LM, se a demanda por moeda não depende da taxa de juros (LM vertical), uma expansão fiscal",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "eleva o produto sem alterar os juros.",
+      "B": "eleva os juros sem alterar o produto, com crowding-out total.",
+      "C": "reduz os juros e eleva o produto.",
+      "D": "não altera juros nem produto.",
+      "E": "eleva o produto pelo multiplicador keynesiano simples."
+    },
+    "gabarito": "B",
+    "comentario": "Com LM vertical, o produto é determinado pela oferta de moeda; a IS desloca-se e só os juros sobem, deslocando investimento.",
+    "distratores": {
+      "A": "Isso ocorreria com LM horizontal.",
+      "C": "Os juros sobem.",
+      "D": "Os juros sobem.",
+      "E": "Exigiria juros constantes."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0188",
+    "materia": "macro",
+    "topico": "islm-mundell-fleming/is-vertical",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 2,
+    "enunciado": "No modelo IS-LM, se o investimento não responde à taxa de juros (IS vertical), uma expansão monetária",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "reduz o produto.",
+      "B": "eleva o produto e reduz os juros.",
+      "C": "eleva os juros e o produto.",
+      "D": "eleva o produto sem alterar os juros.",
+      "E": "reduz os juros sem alterar o produto."
+    },
+    "gabarito": "E",
+    "comentario": "Com IS vertical, a demanda não reage aos juros: a LM desloca-se, os juros caem e o produto fica inalterado.",
+    "distratores": {
+      "A": "O produto não muda.",
+      "B": "O produto não reage aos juros.",
+      "C": "Os juros caem.",
+      "D": "Os juros caem."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0189",
+    "materia": "macro",
+    "topico": "islm-mundell-fleming/mf-flutuante-fiscal",
+    "prioridade": "A",
+    "formato": "afirmativas",
+    "dificuldade": 2,
+    "enunciado": "Considere uma pequena economia aberta, com mobilidade perfeita de capitais e câmbio flutuante (modelo Mundell-Fleming). Analise os efeitos de uma expansão fiscal.\n\nEstá correto o que se afirma em",
+    "afirmativas": [
+      "O câmbio se aprecia.",
+      "O produto não se altera no novo equilíbrio.",
+      "A taxa de juros doméstica fica permanentemente acima da externa."
+    ],
+    "alternativas": {
+      "A": "I, apenas.",
+      "B": "I e II, apenas.",
+      "C": "I e III, apenas.",
+      "D": "II e III, apenas.",
+      "E": "I, II e III."
+    },
+    "gabarito": "B",
+    "comentario": "A pressão sobre os juros atrai capitais e aprecia o câmbio, reduzindo exportações líquidas até anular o efeito no produto; os juros voltam ao nível externo.",
+    "distratores": {
+      "A": "Omitiu a ineficácia sobre o produto.",
+      "C": "Os juros convergem ao externo.",
+      "D": "Aceitou III e rejeitou I.",
+      "E": "Aceitou III."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0190",
+    "materia": "macro",
+    "topico": "islm-mundell-fleming/mf-fixo",
+    "prioridade": "A",
+    "formato": "vf",
+    "dificuldade": 2,
+    "enunciado": "Considere o modelo Mundell-Fleming com mobilidade perfeita de capitais e câmbio fixo. Avalie se as afirmativas a seguir são verdadeiras (V) ou falsas (F).\n\nAs afirmativas são, respectivamente,",
+    "afirmativas": [
+      "A política monetária é ineficaz para alterar o produto.",
+      "A política fiscal é eficaz para alterar o produto.",
+      "Uma desvalorização da paridade cambial eleva o produto."
+    ],
+    "alternativas": {
+      "A": "V – V – V.",
+      "B": "F – V – F.",
+      "C": "V – V – F.",
+      "D": "V – F – V.",
+      "E": "F – F – V."
+    },
+    "gabarito": "A",
+    "comentario": "Sob câmbio fixo, a oferta de moeda fica endógena; a política fiscal é potente, e a desvalorização estimula exportações líquidas.",
+    "distratores": {
+      "B": "I e III são verdadeiras.",
+      "C": "III é verdadeira.",
+      "D": "II é verdadeira.",
+      "E": "I e II são verdadeiras."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0191",
+    "materia": "macro",
+    "topico": "islm-mundell-fleming/is-mp-fiscal",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 3,
+    "enunciado": "No modelo IS-MP, o banco central fixa a taxa de juros real (curva MP horizontal). Se o governo amplia os gastos e o banco central não reage, assinale a afirmativa correta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "Os juros sobem automaticamente pela LM.",
+      "B": "O produto não se altera, pois os juros sobem.",
+      "C": "O produto sobe pelo multiplicador, sem crowding-out.",
+      "D": "O produto cai, pela queda do consumo.",
+      "E": "O câmbio se torna fixo e a política monetária perde eficácia."
+    },
+    "gabarito": "C",
+    "comentario": "Sem reação do banco central, os juros ficam constantes e não há deslocamento do investimento; o efeito no produto é o do multiplicador.",
+    "distratores": {
+      "A": "Não há LM endógena nesse modelo.",
+      "B": "Os juros são fixados pelo banco central.",
+      "D": "O produto sobe.",
+      "E": "Não trata de câmbio."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0192",
+    "materia": "macro",
+    "topico": "islm-mundell-fleming/choque-confianca",
+    "prioridade": "A",
+    "formato": "caso",
+    "dificuldade": 1,
+    "enunciado": "Uma queda na confiança de empresários reduz o investimento planejado em qualquer nível de juros. No modelo IS-LM, a resposta monetária que estabiliza o produto é",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "reduzir a taxa de juros, ampliando a oferta de moeda.",
+      "B": "elevar a taxa de juros, contraindo a oferta de moeda.",
+      "C": "manter a oferta de moeda e elevar impostos.",
+      "D": "elevar o compulsório.",
+      "E": "vender reservas internacionais."
+    },
+    "gabarito": "A",
+    "comentario": "A IS desloca-se para a esquerda; a expansão monetária desloca a LM para a direita e compensa a queda do produto.",
+    "distratores": {
+      "B": "Agravaria a queda.",
+      "C": "Imposto maior reduz a demanda.",
+      "D": "Contrai a oferta de moeda.",
+      "E": "Contrai a liquidez."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0193",
+    "materia": "macro",
+    "topico": "islm-mundell-fleming/efeito-pigou",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 3,
+    "enunciado": "O efeito Pigou (efeito saldos reais) sustenta que, em uma recessão com preços em queda,",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "o aumento do valor real da riqueza monetária eleva o consumo.",
+      "B": "a queda dos preços reduz o consumo por efeito renda.",
+      "C": "a armadilha da liquidez se torna permanente.",
+      "D": "a taxa de juros nominal sobe automaticamente.",
+      "E": "o investimento cai por aumento dos juros reais."
+    },
+    "gabarito": "A",
+    "comentario": "A deflação eleva o valor real dos saldos monetários e da riqueza, estimulando o consumo, mesmo na armadilha da liquidez.",
+    "distratores": {
+      "B": "Inverteu o efeito.",
+      "C": "O efeito é uma saída da armadilha.",
+      "D": "Não decorre do efeito.",
+      "E": "Descreve o efeito Fisher de deflação de dívidas, não o de Pigou."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0194",
+    "materia": "macro",
+    "topico": "islm-mundell-fleming/policy-mix-juros",
+    "prioridade": "A",
+    "formato": "lacunas",
+    "dificuldade": 1,
+    "enunciado": "Para reduzir a taxa de juros sem alterar o nível de produto, o governo deve combinar política fiscal _____ com política monetária _____.\n\nAs lacunas do texto acima são, correta e respectivamente, preenchidas por",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "neutra, contracionista.",
+      "B": "expansionista, contracionista.",
+      "C": "expansionista, expansionista.",
+      "D": "contracionista, contracionista.",
+      "E": "contracionista, expansionista."
+    },
+    "gabarito": "E",
+    "comentario": "A contração fiscal desloca a IS para a esquerda e a expansão monetária desloca a LM para a direita: juros caem e o produto se mantém.",
+    "distratores": {
+      "A": "Elevaria os juros e reduziria o produto.",
+      "B": "Elevaria os juros.",
+      "C": "Elevaria o produto.",
+      "D": "Reduziria o produto."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0195",
+    "materia": "macro",
+    "topico": "islm-mundell-fleming/equilibrio-calculo",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 2,
+    "enunciado": "Em um modelo IS-LM, a curva IS é Y = 1.000 − 50r e a curva LM é Y = 500 + 50r, com r em pontos percentuais. A taxa de juros e o produto de equilíbrio são, respectivamente,",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "5% e 750.",
+      "B": "5% e 500.",
+      "C": "10% e 500.",
+      "D": "2,5% e 875.",
+      "E": "7,5% e 625."
+    },
+    "gabarito": "A",
+    "comentario": "1.000 − 50r = 500 + 50r → r = 5; Y = 750.",
+    "distratores": {
+      "B": "Errou o produto.",
+      "C": "Ignorou a LM.",
+      "D": "Dividiu por 200.",
+      "E": "Errou o coeficiente da LM."
+    },
+    "verificacao": "r=(1000-500)/100\nassert r==5 and 1000-50*r==750",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0196",
+    "materia": "macro",
+    "topico": "divida-fiscal/primario-estabilizador-calc",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 2,
+    "enunciado": "A dívida pública é de 80% do PIB, o juro real implícito é de 6% ao ano e o crescimento real do PIB, de 2% ao ano. O superávit primário que estabiliza a razão dívida/PIB é de aproximadamente",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "6,40% do PIB.",
+      "B": "4,80% do PIB.",
+      "C": "3,20% do PIB.",
+      "D": "3,14% do PIB.",
+      "E": "1,57% do PIB."
+    },
+    "gabarito": "D",
+    "comentario": "s* = (r − g) ÷ (1 + g) × d = 0,04 ÷ 1,02 × 80 ≈ 3,14%.",
+    "distratores": {
+      "A": "Somou juro e crescimento.",
+      "B": "Usou só o juro real.",
+      "C": "Ignorou o fator 1 + g.",
+      "E": "Dividiu por 2."
+    },
+    "verificacao": "assert round(0.04/1.02*80,2)==3.14 and round(0.04*80,2)==3.2",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0197",
+    "materia": "macro",
+    "topico": "divida-fiscal/dinamica-com-primario",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 3,
+    "enunciado": "A dívida é de 60% do PIB, o juro real é de 5%, o crescimento real é de 3% e o superávit primário é de 1% do PIB. Pela equação de dinâmica da dívida, a razão dívida/PIB no ano seguinte será de aproximadamente",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "59,0%.",
+      "B": "60,2%.",
+      "C": "61,2%.",
+      "D": "62,2%.",
+      "E": "63,0%."
+    },
+    "gabarito": "B",
+    "comentario": "d₁ = d₀ × (1 + r) ÷ (1 + g) − s = 60 × 1,05 ÷ 1,03 − 1 ≈ 61,17 − 1 ≈ 60,2%.",
+    "distratores": {
+      "A": "Subtraiu o primário sem a correção por r e g.",
+      "C": "Ignorou o primário.",
+      "D": "Somou o primário.",
+      "E": "Usou só o juro real."
+    },
+    "verificacao": "d=60*1.05/1.03\nassert round(d-1,1)==60.2 and round(d,1)==61.2 and round(d+1,1)==62.2",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0198",
+    "materia": "macro",
+    "topico": "divida-fiscal/senhoriagem-calc",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 1,
+    "enunciado": "A base monetária equivale a 10% do PIB e cresce 8% ao ano, com a razão base/PIB constante. A receita de senhoriagem é de aproximadamente",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "18,0% do PIB.",
+      "B": "10,0% do PIB.",
+      "C": "8,0% do PIB.",
+      "D": "1,8% do PIB.",
+      "E": "0,8% do PIB."
+    },
+    "gabarito": "E",
+    "comentario": "Senhoriagem = ΔB ÷ PIB = 8% × 10% = 0,8% do PIB.",
+    "distratores": {
+      "A": "Somou as grandezas.",
+      "B": "Informou a base.",
+      "C": "Informou o crescimento da base.",
+      "D": "Somou as taxas e dividiu por 10."
+    },
+    "verificacao": "assert round(0.08*10,1)==0.8",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0199",
+    "materia": "macro",
+    "topico": "divida-fiscal/dominancia-sinais",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 2,
+    "enunciado": "Em situação de dominância fiscal, assinale a afirmativa correta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "O banco central fixa a meta fiscal.",
+      "B": "A política monetária torna-se mais potente para reduzir a inflação.",
+      "C": "O prêmio de risco cai quando os juros sobem.",
+      "D": "A dívida se torna irrelevante para a inflação.",
+      "E": "A alta de juros pode piorar a dívida, depreciar o câmbio e elevar a inflação."
+    },
+    "gabarito": "E",
+    "comentario": "Com dívida percebida como insustentável, juros maiores elevam o risco de default e a saída de capitais, depreciando o câmbio e alimentando a inflação.",
+    "distratores": {
+      "A": "A meta fiscal é do governo.",
+      "B": "Perde potência.",
+      "C": "O prêmio sobe.",
+      "D": "A dívida passa a ser central."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0200",
+    "materia": "macro",
+    "topico": "divida-fiscal/ricardiana-pressupostos",
+    "prioridade": "A",
+    "formato": "afirmativas",
+    "dificuldade": 2,
+    "enunciado": "Analise as afirmativas a seguir, sobre a equivalência ricardiana.\n\nEstá correto o que se afirma em",
+    "afirmativas": [
+      "Um corte de impostos financiado por dívida não altera o consumo.",
+      "Ela pressupõe agentes que internalizam a restrição orçamentária do governo.",
+      "Restrições de crédito das famílias reforçam a equivalência."
+    ],
+    "alternativas": {
+      "A": "I, apenas.",
+      "B": "I e II, apenas.",
+      "C": "I e III, apenas.",
+      "D": "II e III, apenas.",
+      "E": "I, II e III."
+    },
+    "gabarito": "B",
+    "comentario": "Com agentes racionais e sem restrições de liquidez, o corte é poupado para pagar impostos futuros. Restrições de crédito quebram a equivalência.",
+    "distratores": {
+      "A": "Omitiu o pressuposto.",
+      "C": "Aceitou III.",
+      "D": "Aceitou III e rejeitou I.",
+      "E": "Aceitou III."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0201",
+    "materia": "macro",
+    "topico": "divida-fiscal/conceitos-resultado",
+    "prioridade": "A",
+    "formato": "colunas",
+    "dificuldade": 2,
+    "enunciado": "Relacione cada conceito de resultado fiscal ao que ele considera.\n\n1. Primário\n2. Nominal\n3. Operacional\n\nA relação correta, de cima para baixo, é",
+    "afirmativas": [
+      "( ) Receitas e despesas, incluindo juros nominais.",
+      "( ) Receitas e despesas, excluindo juros.",
+      "( ) Resultado nominal sem a correção monetária da dívida.",
+      "( ) Indicador do esforço fiscal corrente do governo."
+    ],
+    "alternativas": {
+      "A": "2 – 1 – 3 – 1.",
+      "B": "1 – 2 – 3 – 1.",
+      "C": "2 – 3 – 1 – 1.",
+      "D": "3 – 1 – 2 – 2.",
+      "E": "2 – 1 – 3 – 3."
+    },
+    "gabarito": "A",
+    "comentario": "Nominal inclui todos os juros (2); primário exclui juros e mede o esforço fiscal corrente (1); operacional exclui a correção monetária (3).",
+    "distratores": {
+      "B": "Trocou primário e nominal.",
+      "C": "Trocou primário e operacional.",
+      "D": "Trocou nominal e operacional.",
+      "E": "Classificou o esforço fiscal como operacional."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0202",
+    "materia": "macro",
+    "topico": "divida-fiscal/r-menor-g",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 3,
+    "enunciado": "Se a taxa de juros real implícita da dívida é menor que o crescimento real do PIB, de forma persistente, assinale a afirmativa correta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "A dívida deixa de depender do primário.",
+      "B": "A dívida explode, qualquer que seja o primário.",
+      "C": "O primário estabilizador é sempre positivo.",
+      "D": "A razão dívida/PIB pode estabilizar-se mesmo com pequeno déficit primário.",
+      "E": "A razão dívida/PIB cai mesmo com qualquer déficit primário."
+    },
+    "gabarito": "D",
+    "comentario": "Com r < g, o primário estabilizador é negativo: há espaço para pequeno déficit primário sem elevar a razão.",
+    "distratores": {
+      "A": "Continua dependendo.",
+      "B": "Isso ocorre com r > g e primário insuficiente.",
+      "C": "É negativo.",
+      "E": "Déficits grandes ainda elevam a razão."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0203",
+    "materia": "macro",
+    "topico": "divida-fiscal/ifi",
+    "prioridade": "A",
+    "formato": "caso",
+    "dificuldade": 1,
+    "enunciado": "Em 2026, a Instituição Fiscal Independente (IFI) alertou que o próximo mandato presidencial enfrentará decisões fiscais difíceis. A IFI é",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "comitê do Tribunal de Contas que julga as contas do Presidente.",
+      "B": "departamento do Banco Central responsável pela meta de inflação.",
+      "C": "secretaria do Ministério da Fazenda que executa o orçamento.",
+      "D": "agência de classificação de risco privada.",
+      "E": "órgão vinculado ao Senado Federal que analisa as contas públicas."
+    },
+    "gabarito": "E",
+    "comentario": "A IFI é vinculada ao Senado e publica análises independentes sobre a situação fiscal e a sustentabilidade da dívida.",
+    "distratores": {
+      "A": "Não integra o TCU.",
+      "B": "O Banco Central não tem essa função.",
+      "C": "Não é órgão do Executivo.",
+      "D": "É pública."
+    },
+    "base_legal": [],
+    "tema_atual": true,
+    "data_corte": "2026-12",
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": false
+  },
+  {
+    "id": "MAC-0204",
+    "materia": "macro",
+    "topico": "divida-fiscal/dlsp-dbgg",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 1,
+    "enunciado": "Sobre os indicadores de dívida pública, assinale a afirmativa correta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "A dívida bruta exclui títulos em poder do mercado.",
+      "B": "A dívida bruta desconta as reservas internacionais.",
+      "C": "A dívida líquida é sempre maior que a bruta.",
+      "D": "Os dois indicadores são idênticos em qualquer conjuntura.",
+      "E": "A dívida líquida desconta ativos, como as reservas."
+    },
+    "gabarito": "E",
+    "comentario": "A dívida líquida abate ativos financeiros do setor público; a bruta não, por isso costuma ser maior.",
+    "distratores": {
+      "A": "Inclui esses títulos.",
+      "B": "A bruta não desconta ativos.",
+      "C": "Costuma ser menor.",
+      "D": "Diferem pelos ativos."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0205",
+    "materia": "macro",
+    "topico": "divida-fiscal/cambio-dlsp",
+    "prioridade": "A",
+    "formato": "caso",
+    "dificuldade": 2,
+    "enunciado": "O setor público de um país é credor líquido em moeda estrangeira, porque suas reservas internacionais superam a dívida externa. Uma depreciação da moeda nacional tende a",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "eliminar a dívida interna.",
+      "B": "aumentar a dívida líquida em proporção do PIB.",
+      "C": "não ter efeito sobre a dívida líquida.",
+      "D": "elevar a dívida bruta pela correção das reservas.",
+      "E": "reduzir a dívida líquida em proporção do PIB."
+    },
+    "gabarito": "E",
+    "comentario": "Com posição credora em moeda estrangeira, a depreciação valoriza os ativos em reais mais do que os passivos externos, reduzindo a dívida líquida.",
+    "distratores": {
+      "A": "Não afeta a dívida interna.",
+      "B": "Seria o caso de devedor líquido.",
+      "C": "Há efeito patrimonial.",
+      "D": "Reservas não entram na dívida bruta."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0206",
+    "materia": "macro",
+    "topico": "divida-fiscal/teoria-fiscal-precos",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 3,
+    "enunciado": "Segundo a teoria fiscal do nível de preços,",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "os preços se ajustam para igualar a dívida real aos superávits futuros.",
+      "B": "a inflação é determinada só pela oferta de moeda.",
+      "C": "a política fiscal não afeta a inflação em nenhum horizonte.",
+      "D": "o banco central controla a inflação independentemente do fiscal.",
+      "E": "a dívida pública é irrelevante para a determinação dos preços."
+    },
+    "gabarito": "A",
+    "comentario": "Quando os superávits futuros não se ajustam, o nível de preços varia para equilibrar o valor real da dívida com o valor presente desses superávits.",
+    "distratores": {
+      "B": "Contrário à teoria.",
+      "C": "A política fiscal é central.",
+      "D": "Depende do regime fiscal.",
+      "E": "A dívida é central."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0207",
+    "materia": "macro",
+    "topico": "cambio/ppc-relativa-calc",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 1,
+    "enunciado": "O câmbio é de R$ 5,00 por dólar. Em um ano, a inflação será de 6% no Brasil e de 2% nos Estados Unidos. Pela paridade do poder de compra relativa, o câmbio esperado ao fim do ano é de aproximadamente",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "R$ 4,81.",
+      "B": "R$ 5,00.",
+      "C": "R$ 5,10.",
+      "D": "R$ 5,20.",
+      "E": "R$ 5,40."
+    },
+    "gabarito": "D",
+    "comentario": "E₁ = 5 × 1,06 ÷ 1,02 ≈ 5,20.",
+    "distratores": {
+      "A": "Inverteu as inflações.",
+      "B": "Ignorou as inflações.",
+      "C": "Usou só a inflação americana.",
+      "E": "Somou as inflações."
+    },
+    "verificacao": "assert round(5*1.06/1.02,2)==5.2 and round(5*1.02/1.06,2)==4.81 and round(5*1.08,2)==5.4",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0208",
+    "materia": "macro",
+    "topico": "cambio/paridade-descoberta-premio",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 2,
+    "enunciado": "Pela paridade descoberta da taxa de juros com prêmio de risco, assinale a afirmativa correta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "Juros domésticos maiores implicam apreciação esperada da moeda nacional.",
+      "B": "O câmbio a termo é igual ao câmbio à vista.",
+      "C": "O diferencial de juros iguala a depreciação esperada mais o prêmio de risco.",
+      "D": "O prêmio de risco reduz o juro doméstico.",
+      "E": "A paridade só vale com câmbio fixo."
+    },
+    "gabarito": "C",
+    "comentario": "i − i* = depreciação esperada + prêmio de risco: o investidor exige compensação pela desvalorização esperada e pelo risco.",
+    "distratores": {
+      "A": "Implicam depreciação esperada.",
+      "B": "Ignora o diferencial de juros.",
+      "D": "Eleva o juro exigido.",
+      "E": "Vale sob câmbio flutuante."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0209",
+    "materia": "macro",
+    "topico": "cambio/curva-j",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 2,
+    "enunciado": "Após uma depreciação real da moeda, o saldo comercial de um país piora nos primeiros meses e só depois melhora. Esse padrão é conhecido como",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "curva de Phillips.",
+      "B": "curva de Laffer.",
+      "C": "curva J.",
+      "D": "curva de Beveridge.",
+      "E": "curva de Kuznets."
+    },
+    "gabarito": "C",
+    "comentario": "No curto prazo, quantidades reagem devagar e o efeito preço domina; depois, exportações sobem e importações caem.",
+    "distratores": {
+      "A": "Relaciona inflação e desemprego.",
+      "B": "Relaciona alíquota e arrecadação.",
+      "D": "Relaciona vagas e desemprego.",
+      "E": "Relaciona renda e desigualdade."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0210",
+    "materia": "macro",
+    "topico": "cambio/custo-reservas",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 2,
+    "enunciado": "Um país mantém US$ 300 bilhões em reservas, aplicadas a 4% ao ano, e financia-se domesticamente a 10% ao ano. Ignorando variações cambiais, o custo anual de carregamento das reservas é de",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "US$ 12 bilhões.",
+      "B": "US$ 18 bilhões.",
+      "C": "US$ 30 bilhões.",
+      "D": "US$ 42 bilhões.",
+      "E": "US$ 60 bilhões."
+    },
+    "gabarito": "B",
+    "comentario": "Custo = (10% − 4%) × 300 = 18 bilhões.",
+    "distratores": {
+      "A": "Informou o rendimento das reservas.",
+      "C": "Informou o custo bruto de financiamento.",
+      "D": "Somou os juros.",
+      "E": "Dobrou o custo bruto."
+    },
+    "verificacao": "assert round((0.10-0.04)*300)==18",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0211",
+    "materia": "macro",
+    "topico": "cambio/descasamento-cambial",
+    "prioridade": "A",
+    "formato": "caso",
+    "dificuldade": 2,
+    "enunciado": "Empresas de um país têm receitas em moeda nacional e dívidas em dólar. Uma forte depreciação da moeda nacional tende a",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "reduzir o valor das dívidas em moeda nacional.",
+      "B": "elevar a dívida em reais e reduzir o investimento.",
+      "C": "elevar o patrimônio líquido das empresas.",
+      "D": "não ter efeito sobre os balanços.",
+      "E": "tornar as dívidas indexadas à inflação."
+    },
+    "gabarito": "B",
+    "comentario": "O descasamento cambial faz a dívida crescer em moeda nacional, piorando balanços e o investimento (efeito balanço).",
+    "distratores": {
+      "A": "A dívida em reais aumenta.",
+      "C": "O patrimônio cai.",
+      "D": "Há efeito balanço.",
+      "E": "Não muda o indexador."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0212",
+    "materia": "macro",
+    "topico": "cambio/medo-de-flutuar",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 3,
+    "enunciado": "O chamado “medo de flutuar” (fear of floating) descreve países que",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "adotam câmbio fixo e nunca intervêm.",
+      "B": "declaram flutuação, mas intervêm muito no câmbio.",
+      "C": "proíbem a entrada de capitais.",
+      "D": "não acumulam reservas internacionais.",
+      "E": "usam moeda estrangeira como moeda oficial."
+    },
+    "gabarito": "B",
+    "comentario": "Com passivos em moeda estrangeira e repasse cambial alto, países formalmente flutuantes evitam grandes oscilações por meio de intervenções.",
+    "distratores": {
+      "A": "Câmbio fixo exige intervenção.",
+      "C": "Não é a definição.",
+      "D": "Costumam acumular reservas.",
+      "E": "Isso é dolarização."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0213",
+    "materia": "macro",
+    "topico": "cambio/regimes-colunas",
+    "prioridade": "A",
+    "formato": "colunas",
+    "dificuldade": 2,
+    "enunciado": "Relacione cada regime cambial à sua característica.\n\n1. Currency board\n2. Crawling peg\n3. Flutuação administrada\n\nA relação correta, de cima para baixo, é",
+    "afirmativas": [
+      "( ) Paridade ajustada periodicamente em pequenos passos.",
+      "( ) Base monetária com lastro integral em moeda estrangeira.",
+      "( ) Câmbio de mercado, com intervenções ocasionais.",
+      "( ) Emissão de moeda nacional condicionada à entrada de divisas."
+    ],
+    "alternativas": {
+      "A": "2 – 1 – 3 – 1.",
+      "B": "1 – 2 – 3 – 1.",
+      "C": "2 – 3 – 1 – 1.",
+      "D": "3 – 1 – 2 – 2.",
+      "E": "2 – 1 – 3 – 3."
+    },
+    "gabarito": "A",
+    "comentario": "Crawling peg: ajustes graduais (2). Currency board: lastro integral, com emissão atrelada às divisas (1). Flutuação administrada: mercado com intervenções (3).",
+    "distratores": {
+      "B": "Trocou currency board e crawling peg.",
+      "C": "Trocou currency board e flutuação.",
+      "D": "Trocou crawling peg e flutuação.",
+      "E": "Classificou a emissão lastreada como flutuação."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0214",
+    "materia": "macro",
+    "topico": "cambio/cambio-real-variacao",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 3,
+    "enunciado": "Em um ano, a moeda nacional depreciou-se 10% em termos nominais. A inflação doméstica foi de 6% e a externa, de 2%. A depreciação real foi de aproximadamente",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "14,0%.",
+      "B": "10,0%.",
+      "C": "6,0%.",
+      "D": "5,8%.",
+      "E": "2,0%."
+    },
+    "gabarito": "D",
+    "comentario": "Câmbio real = E × P* ÷ P. Variação = 1,10 × 1,02 ÷ 1,06 − 1 ≈ 5,8%.",
+    "distratores": {
+      "A": "Somou o diferencial de inflação à nominal.",
+      "B": "Ignorou as inflações.",
+      "C": "Usou a aproximação linear 10 − 6 + 2.",
+      "E": "Subtraiu as duas inflações da nominal e somou 2."
+    },
+    "verificacao": "assert round((1.10*1.02/1.06-1)*100,1)==5.8 and 10-6+2==6",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0215",
+    "materia": "macro",
+    "topico": "cambio/tarifas-eua",
+    "prioridade": "A",
+    "formato": "caso",
+    "dificuldade": 2,
+    "enunciado": "Desde 2025, os Estados Unidos aplicam tarifas sobre produtos brasileiros. Em um modelo com câmbio flutuante, o efeito típico de uma queda persistente das exportações é",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "fixação do câmbio pelo Banco Central.",
+      "B": "apreciação do real e queda certa e imediata da inflação.",
+      "C": "nenhum efeito sobre o câmbio, por ser choque comercial.",
+      "D": "aumento automático das reservas internacionais.",
+      "E": "depreciação do real, com efeitos ambíguos na inflação."
+    },
+    "gabarito": "E",
+    "comentario": "Menos exportações reduzem a oferta de divisas e pressionam o câmbio, o que encarece importados; ao mesmo tempo, a demanda agregada cai, o que reduz a inflação.",
+    "distratores": {
+      "A": "O regime é flutuante.",
+      "B": "A pressão é de depreciação.",
+      "C": "Há efeito no mercado de câmbio.",
+      "D": "Não há esse mecanismo."
+    },
+    "base_legal": [],
+    "tema_atual": true,
+    "data_corte": "2026-12",
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0216",
+    "materia": "macro",
+    "topico": "cambio/absorcao",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 3,
+    "enunciado": "Pela abordagem da absorção do balanço de pagamentos, assinale a afirmativa correta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "A depreciação sempre melhora o saldo, qualquer que seja a absorção.",
+      "B": "O saldo externo melhora só se a renda cresce mais que a absorção doméstica.",
+      "C": "A absorção não inclui o gasto do governo.",
+      "D": "O saldo comercial independe da renda doméstica.",
+      "E": "A absorção é igual às exportações líquidas."
+    },
+    "gabarito": "B",
+    "comentario": "Como TC = Y − A, a melhora exige renda maior em relação à absorção (C + I + G); com pleno emprego, a depreciação requer contenção da absorção.",
+    "distratores": {
+      "A": "Depende da relação renda-absorção.",
+      "C": "Inclui C, I e G.",
+      "D": "Depende da renda.",
+      "E": "Exportações líquidas são Y − A."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0217",
+    "materia": "macro",
+    "topico": "cambio/reservas-esterilizacao",
+    "prioridade": "A",
+    "formato": "afirmativas",
+    "dificuldade": 2,
+    "enunciado": "Analise as afirmativas a seguir, sobre acumulação de reservas internacionais.\n\nEstá correto o que se afirma em",
+    "afirmativas": [
+      "A compra de divisas pelo banco central expande a base monetária.",
+      "Operações compromissadas podem esterilizar esse efeito sobre a liquidez.",
+      "A esterilização não tem custo fiscal."
+    ],
+    "alternativas": {
+      "A": "I, apenas.",
+      "B": "I e II, apenas.",
+      "C": "I e III, apenas.",
+      "D": "II e III, apenas.",
+      "E": "I, II e III."
+    },
+    "gabarito": "B",
+    "comentario": "Comprar divisas injeta reais; vender títulos em compromissadas retira a liquidez, mas o diferencial de juros gera custo.",
+    "distratores": {
+      "A": "Omitiu a esterilização.",
+      "C": "Aceitou III.",
+      "D": "Aceitou III e rejeitou I.",
+      "E": "Aceitou III."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0218",
+    "materia": "macro",
+    "topico": "novo-keynesiano/nobel-2026",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 1,
+    "enunciado": "O Prêmio Nobel de Economia de 2026 foi concedido a Robert Hall e Michael Woodford pelos fundamentos microeconômicos da estabilização macroeconômica. Sobre as contribuições associadas aos laureados, assinale a afirmativa correta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "Woodford é associado à orientação futura da política monetária.",
+      "B": "Hall é associado à teoria quantitativa da moeda.",
+      "C": "Woodford defende o câmbio fixo como âncora.",
+      "D": "Hall rejeita as expectativas racionais no consumo.",
+      "E": "Os modelos premiados são de equilíbrio parcial sem política monetária."
+    },
+    "gabarito": "A",
+    "comentario": "Woodford estruturou o modelo novo-keynesiano usado por bancos centrais e destacou a orientação futura; Hall mostrou o consumo com expectativas racionais.",
+    "distratores": {
+      "B": "Hall é ligado ao consumo com expectativas racionais.",
+      "C": "Não é a contribuição premiada.",
+      "D": "Hall usa expectativas racionais.",
+      "E": "Os modelos tratam da política monetária."
+    },
+    "base_legal": [],
+    "tema_atual": true,
+    "data_corte": "2026-12",
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0219",
+    "materia": "macro",
+    "topico": "novo-keynesiano/phillips-nk-calc",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 2,
+    "enunciado": "Pela curva de Phillips novo-keynesiana π = βE(π₊₁) + κx, com β = 0,99, inflação esperada de 2%, κ = 0,1 e hiato x = 1%, a inflação corrente é de",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "1,98%.",
+      "B": "2,00%.",
+      "C": "2,08%.",
+      "D": "2,10%.",
+      "E": "3,00%."
+    },
+    "gabarito": "C",
+    "comentario": "π = 0,99 × 2 + 0,1 × 1 = 1,98 + 0,10 = 2,08%.",
+    "distratores": {
+      "A": "Ignorou o hiato.",
+      "B": "Informou a expectativa.",
+      "D": "Usou β = 1.",
+      "E": "Usou κ = 1."
+    },
+    "verificacao": "assert round(0.99*2+0.1*1,2)==2.08",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0220",
+    "materia": "macro",
+    "topico": "novo-keynesiano/is-dinamica-leitura",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 2,
+    "enunciado": "Na IS dinâmica do modelo novo-keynesiano, o hiato do produto corrente",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "depende do hiato esperado e do juro real ante o natural.",
+      "B": "depende apenas da oferta de moeda corrente na economia.",
+      "C": "independe das expectativas.",
+      "D": "é determinado pela inflação passada.",
+      "E": "é fixado pelo banco central."
+    },
+    "gabarito": "A",
+    "comentario": "x = E(x₊₁) − σ[i − E(π₊₁) − r^n]: o hiato é olhar para frente e responde ao juro real relativo ao natural.",
+    "distratores": {
+      "B": "O modelo usa a taxa de juros como instrumento.",
+      "C": "Depende das expectativas.",
+      "D": "É prospectivo.",
+      "E": "O banco central fixa o juro."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0221",
+    "materia": "macro",
+    "topico": "novo-keynesiano/principio-taylor-vf",
+    "prioridade": "A",
+    "formato": "vf",
+    "dificuldade": 2,
+    "enunciado": "Avalie se as afirmativas a seguir, sobre o princípio de Taylor, são verdadeiras (V) ou falsas (F).\n\nAs afirmativas são, respectivamente,",
+    "afirmativas": [
+      "O juro nominal deve subir mais que um para um com a inflação.",
+      "O princípio exige coeficiente de reação ao hiato maior que 1.",
+      "Violá-lo pode gerar indeterminação do equilíbrio."
+    ],
+    "alternativas": {
+      "A": "V – V – V.",
+      "B": "F – V – F.",
+      "C": "V – V – F.",
+      "D": "V – F – V.",
+      "E": "F – F – V."
+    },
+    "gabarito": "D",
+    "comentario": "O princípio trata da reação à inflação, para que o juro real suba; sua violação pode gerar indeterminação e equilíbrios autorrealizáveis.",
+    "distratores": {
+      "A": "II é falsa.",
+      "B": "I e III são verdadeiras.",
+      "C": "Aceitou II e rejeitou III.",
+      "E": "I é verdadeira."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0222",
+    "materia": "macro",
+    "topico": "novo-keynesiano/orientacao-futura-caso",
+    "prioridade": "A",
+    "formato": "caso",
+    "dificuldade": 2,
+    "enunciado": "Com a taxa básica já baixa, um banco central anuncia que a manterá nesse nível por mais tempo do que o mercado esperava. Pelo modelo novo-keynesiano, esse anúncio",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "reduz a inflação esperada e o produto.",
+      "B": "não tem efeito, pois a taxa corrente não muda.",
+      "C": "eleva os juros longos imediatamente.",
+      "D": "reduz os juros longos e estimula a demanda hoje.",
+      "E": "só afeta o câmbio."
+    },
+    "gabarito": "D",
+    "comentario": "Como o hiato depende dos juros reais esperados ao longo do tempo, a orientação futura reduz taxas longas e estimula a demanda corrente.",
+    "distratores": {
+      "A": "Estimula ambos.",
+      "B": "Expectativas importam.",
+      "C": "Reduz os juros longos.",
+      "E": "Afeta a curva de juros."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0223",
+    "materia": "macro",
+    "topico": "novo-keynesiano/coincidencia-divina-ok",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 3,
+    "enunciado": "No modelo novo-keynesiano básico, sem choques de custo, a chamada “coincidência divina” implica que",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "a inflação é sempre zero.",
+      "B": "há trade-off permanente entre inflação e hiato.",
+      "C": "a política monetária não afeta o produto.",
+      "D": "o banco central deve fixar o câmbio.",
+      "E": "estabilizar a inflação também estabiliza o hiato do produto."
+    },
+    "gabarito": "E",
+    "comentario": "Sem choques de custo, inflação zero implica hiato zero, e não há conflito entre os objetivos.",
+    "distratores": {
+      "A": "Depende da política.",
+      "B": "Não há trade-off nesse caso.",
+      "C": "Afeta no curto prazo.",
+      "D": "Não trata de câmbio."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0224",
+    "materia": "macro",
+    "topico": "novo-keynesiano/calvo-inclinacao",
+    "prioridade": "A",
+    "formato": "lacunas",
+    "dificuldade": 2,
+    "enunciado": "No modelo de Calvo, quanto maior a fração de firmas que não reajustam preços em cada período, _____ é a inclinação da curva de Phillips e _____ é o custo, em produto, de reduzir a inflação.\n\nAs lacunas do texto acima são, correta e respectivamente, preenchidas por",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "nula, nulo.",
+      "B": "maior, menor.",
+      "C": "maior, maior.",
+      "D": "menor, menor.",
+      "E": "menor, maior."
+    },
+    "gabarito": "E",
+    "comentario": "Mais rigidez achata a curva (κ menor): a inflação responde menos ao hiato e a desinflação custa mais.",
+    "distratores": {
+      "A": "A curva não fica horizontal.",
+      "B": "Inverteu as relações.",
+      "C": "Mais rigidez reduz a inclinação.",
+      "D": "O custo aumenta."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0225",
+    "materia": "macro",
+    "topico": "novo-keynesiano/limite-zero",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 2,
+    "enunciado": "Quando a taxa de juros nominal está no limite inferior efetivo, assinale a afirmativa correta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "A política fiscal se torna ineficaz.",
+      "B": "O banco central perde qualquer instrumento.",
+      "C": "Orientação futura e compra de ativos ampliam o estímulo.",
+      "D": "A inflação sobe automaticamente, sem ação do banco central.",
+      "E": "O juro real fica sempre positivo nessa situação."
+    },
+    "gabarito": "C",
+    "comentario": "Sem espaço para cortes, a política atua pelas expectativas e pelos prêmios de prazo, e a política fiscal tende a ganhar potência.",
+    "distratores": {
+      "A": "Tende a ser mais eficaz.",
+      "B": "Há instrumentos não convencionais.",
+      "D": "Pode haver deflação.",
+      "E": "Pode ser negativo com inflação."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0226",
+    "materia": "macro",
+    "topico": "novo-keynesiano/consumo-passeio-aleatorio",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 3,
+    "enunciado": "Segundo o resultado de Robert Hall para o consumo com expectativas racionais e renda permanente,",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "a taxa de juros não afeta o consumo.",
+      "B": "o consumo acompanha a renda corrente com defasagem fixa.",
+      "C": "o consumo é constante ao longo da vida.",
+      "D": "as variações do consumo são imprevisíveis com informação passada.",
+      "E": "o consumo cai sempre que a renda sobe."
+    },
+    "gabarito": "D",
+    "comentario": "O consumo segue passeio aleatório: muda só com novas informações sobre a renda permanente.",
+    "distratores": {
+      "A": "Pode afetar a trajetória.",
+      "B": "Contrário ao resultado.",
+      "C": "Muda com novas informações.",
+      "E": "Sem fundamento."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0227",
+    "materia": "macro",
+    "topico": "novo-keynesiano/compromisso-discricao",
+    "prioridade": "A",
+    "formato": "afirmativas",
+    "dificuldade": 3,
+    "enunciado": "Analise as afirmativas a seguir, sobre compromisso e discrição no modelo novo-keynesiano.\n\nEstá correto o que se afirma em",
+    "afirmativas": [
+      "Sob compromisso, o banco central pode obter melhor trade-off ao influenciar expectativas futuras.",
+      "Sob discrição, pode surgir viés de estabilização.",
+      "O compromisso é crível independentemente do arranjo institucional."
+    ],
+    "alternativas": {
+      "A": "I, apenas.",
+      "B": "I e II, apenas.",
+      "C": "I e III, apenas.",
+      "D": "II e III, apenas.",
+      "E": "I, II e III."
+    },
+    "gabarito": "B",
+    "comentario": "O compromisso explora a dependência da história e as expectativas; a discrição gera viés de estabilização. A credibilidade depende de instituições.",
+    "distratores": {
+      "A": "Omitiu o viés de estabilização.",
+      "C": "Aceitou III.",
+      "D": "Aceitou III e rejeitou I.",
+      "E": "Aceitou III."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0228",
+    "materia": "macro",
+    "topico": "novo-keynesiano/juro-natural-def",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 1,
+    "enunciado": "No modelo novo-keynesiano, a taxa de juros natural é",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "a taxa de juros dos títulos de longo prazo.",
+      "B": "a taxa nominal fixada pelo banco central.",
+      "C": "o juro real com hiato zero e inflação estável.",
+      "D": "a taxa de inflação de equilíbrio da economia no longo prazo.",
+      "E": "o juro pago pelos depósitos de poupança."
+    },
+    "gabarito": "C",
+    "comentario": "É a taxa real que equilibra a economia sem pressões inflacionárias, referência para medir a postura da política.",
+    "distratores": {
+      "A": "Não é taxa de mercado de longo prazo.",
+      "B": "É taxa real e de equilíbrio.",
+      "D": "Não é inflação.",
+      "E": "Não é taxa de produto financeiro."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0229",
+    "materia": "macro",
+    "topico": "contas-nacionais-bp/pib-despesa",
+    "prioridade": "B",
+    "formato": "calculo",
+    "dificuldade": 1,
+    "enunciado": "Em uma economia, o consumo das famílias é 600, o investimento é 200, o consumo do governo é 150, as exportações são 100 e as importações, 120. O PIB pela ótica da despesa é",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "830.",
+      "B": "930.",
+      "C": "1.050.",
+      "D": "1.070.",
+      "E": "1.170."
+    },
+    "gabarito": "B",
+    "comentario": "PIB = C + I + G + X − M = 600 + 200 + 150 + 100 − 120 = 930.",
+    "distratores": {
+      "A": "Subtraiu as exportações.",
+      "C": "Ignorou as exportações e importações.",
+      "D": "Somou as importações e ignorou exportações.",
+      "E": "Somou as importações."
+    },
+    "verificacao": "assert 600+200+150+100-120==930 and 600+200+150+100+120==1170 and 600+200+150+120==1070",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0230",
+    "materia": "macro",
+    "topico": "contas-nacionais-bp/rnb",
+    "prioridade": "B",
+    "formato": "calculo",
+    "dificuldade": 1,
+    "enunciado": "O PIB de um país é 1.000. As rendas primárias enviadas ao exterior somam 60 e as recebidas, 20. A renda nacional bruta é",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "920.",
+      "B": "940.",
+      "C": "960.",
+      "D": "1.040.",
+      "E": "1.080."
+    },
+    "gabarito": "C",
+    "comentario": "RNB = PIB − renda líquida enviada = 1.000 − (60 − 20) = 960.",
+    "distratores": {
+      "A": "Somou as duas rendas e subtraiu.",
+      "B": "Subtraiu só a enviada.",
+      "D": "Inverteu o sinal.",
+      "E": "Somou as duas rendas."
+    },
+    "verificacao": "assert 1000-(60-20)==960 and 1000-60==940 and 1000-80==920",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0231",
+    "materia": "macro",
+    "topico": "contas-nacionais-bp/conta-financeira",
+    "prioridade": "B",
+    "formato": "correta",
+    "dificuldade": 2,
+    "enunciado": "No balanço de pagamentos (BPM6), o aumento das reservas internacionais do banco central é registrado",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "na conta de renda primária, como juros recebidos.",
+      "B": "na conta de bens, como exportação de divisas.",
+      "C": "na conta financeira, como ativo de reserva.",
+      "D": "na conta de capital, como transferência unilateral.",
+      "E": "fora do balanço de pagamentos."
+    },
+    "gabarito": "C",
+    "comentario": "Ativos de reserva compõem a conta financeira; seu aumento é aquisição líquida de ativos.",
+    "distratores": {
+      "A": "Não é renda.",
+      "B": "Não é transação de bens.",
+      "D": "A conta de capital trata de transferências de capital.",
+      "E": "Integra o balanço."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0232",
+    "materia": "macro",
+    "topico": "contas-nacionais-bp/poupanca-externa",
+    "prioridade": "B",
+    "formato": "correta",
+    "dificuldade": 2,
+    "enunciado": "Pelas identidades das contas nacionais, assinale a afirmativa correta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "O investimento é sempre igual à poupança privada.",
+      "B": "Superávit em transações correntes corresponde a poupança externa positiva.",
+      "C": "Déficit em transações correntes corresponde a poupança externa positiva.",
+      "D": "O déficit público não afeta a poupança total.",
+      "E": "A poupança externa é igual às exportações."
+    },
+    "gabarito": "C",
+    "comentario": "I = Sp + Sg + Se, e a poupança externa é o déficit em transações correntes.",
+    "distratores": {
+      "A": "Faltam poupança pública e externa.",
+      "B": "Superávit é poupança externa negativa.",
+      "D": "Reduz a poupança pública.",
+      "E": "É o déficit em TC."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0233",
+    "materia": "macro",
+    "topico": "contas-nacionais-bp/pib-real",
+    "prioridade": "B",
+    "formato": "calculo",
+    "dificuldade": 1,
+    "enunciado": "Em um ano, o PIB nominal cresceu 10% e o deflator implícito do PIB subiu 6%. O crescimento real do PIB foi de aproximadamente",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "16,6%.",
+      "B": "10,0%.",
+      "C": "6,0%.",
+      "D": "4,0%.",
+      "E": "3,8%."
+    },
+    "gabarito": "E",
+    "comentario": "1,10 ÷ 1,06 − 1 ≈ 3,77%.",
+    "distratores": {
+      "A": "Multiplicou os fatores.",
+      "B": "Informou o nominal.",
+      "C": "Informou o deflator.",
+      "D": "Subtraiu as taxas."
+    },
+    "verificacao": "assert round((1.10/1.06-1)*100,1)==3.8",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0234",
+    "materia": "macro",
+    "topico": "contas-nacionais-bp/renda-custo-fatores",
+    "prioridade": "B",
+    "formato": "calculo",
+    "dificuldade": 2,
+    "enunciado": "Uma economia fechada tem PIB a preços de mercado de 1.000, depreciação de 100 e impostos indiretos líquidos de subsídios de 80. O produto interno líquido a custo de fatores é",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "1.180.",
+      "B": "980.",
+      "C": "920.",
+      "D": "900.",
+      "E": "820."
+    },
+    "gabarito": "E",
+    "comentario": "PIL a custo de fatores = 1.000 − 100 − 80 = 820.",
+    "distratores": {
+      "A": "Somou as parcelas.",
+      "B": "Descontou 20.",
+      "C": "Descontou só os impostos.",
+      "D": "Descontou só a depreciação."
+    },
+    "verificacao": "assert 1000-100-80==820",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0235",
+    "materia": "macro",
+    "topico": "contas-nacionais-bp/transacoes-correntes-calc",
+    "prioridade": "B",
+    "formato": "calculo",
+    "dificuldade": 2,
+    "enunciado": "Em um ano, um país teve superávit comercial de bens de 20, déficit de serviços de 30, déficit de renda primária de 40 e superávit de renda secundária de 5. O saldo em transações correntes foi",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "−85.",
+      "B": "−55.",
+      "C": "−45.",
+      "D": "−5.",
+      "E": "−50."
+    },
+    "gabarito": "C",
+    "comentario": "TC = 20 − 30 − 40 + 5 = −45.",
+    "distratores": {
+      "A": "Tratou o superávit comercial como déficit.",
+      "B": "Subtraiu a renda secundária.",
+      "D": "Ignorou a renda primária.",
+      "E": "Ignorou a renda secundária."
+    },
+    "verificacao": "assert 20-30-40+5==-45 and -20-30-40+5==-85 and 20-30-40-5==-55 and 20-30-40==-50",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0236",
+    "materia": "macro",
+    "topico": "contas-nacionais-bp/viagens",
+    "prioridade": "B",
+    "formato": "correta",
+    "dificuldade": 1,
+    "enunciado": "Os gastos de turistas brasileiros no exterior são registrados no balanço de pagamentos do Brasil como",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "débito na conta de capital.",
+      "B": "crédito na conta de bens importados.",
+      "C": "débito na conta financeira do balanço.",
+      "D": "crédito na renda primária.",
+      "E": "débito em serviços (viagens)."
+    },
+    "gabarito": "E",
+    "comentario": "Viagens são serviços; gastos de residentes no exterior são importação de serviços.",
+    "distratores": {
+      "A": "Não é transferência de capital.",
+      "B": "Não são bens e não são crédito.",
+      "C": "É transação corrente.",
+      "D": "Não é renda."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0237",
+    "materia": "macro",
+    "topico": "contas-nacionais-bp/remessa-lucros",
+    "prioridade": "B",
+    "formato": "caso",
+    "dificuldade": 2,
+    "enunciado": "A filial brasileira de uma multinacional envia lucros à matriz no exterior. No balanço de pagamentos do Brasil, essa remessa é registrada como",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "débito na renda primária.",
+      "B": "débito na conta de serviços.",
+      "C": "crédito na conta financeira.",
+      "D": "débito na renda secundária.",
+      "E": "débito na conta de capital."
+    },
+    "gabarito": "A",
+    "comentario": "Lucros e dividendos remetidos são renda de investimento, componente da renda primária.",
+    "distratores": {
+      "B": "Não é serviço.",
+      "C": "É transação corrente.",
+      "D": "Renda secundária trata de transferências.",
+      "E": "Não é transferência de capital."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0238",
+    "materia": "macro",
+    "topico": "contas-nacionais-bp/tipos-investimento",
+    "prioridade": "B",
+    "formato": "colunas",
+    "dificuldade": 2,
+    "enunciado": "Relacione cada operação à categoria da conta financeira.\n\n1. Investimento direto\n2. Investimento em carteira\n3. Outros investimentos\n\nA relação correta, de cima para baixo, é",
+    "afirmativas": [
+      "( ) Compra de 2% das ações de uma empresa listada.",
+      "( ) Aquisição do controle de uma empresa por estrangeiro.",
+      "( ) Empréstimo bancário de longo prazo a empresa residente.",
+      "( ) Aporte de capital de matriz em sua subsidiária."
+    ],
+    "alternativas": {
+      "A": "2 – 1 – 3 – 1.",
+      "B": "1 – 2 – 3 – 1.",
+      "C": "2 – 3 – 1 – 1.",
+      "D": "3 – 1 – 2 – 2.",
+      "E": "2 – 1 – 3 – 3."
+    },
+    "gabarito": "A",
+    "comentario": "Participação pequena é carteira (2); controle e aporte de matriz são investimento direto (1); empréstimos bancários são outros investimentos (3).",
+    "distratores": {
+      "B": "Trocou direto e carteira.",
+      "C": "Trocou direto e outros.",
+      "D": "Trocou carteira e outros.",
+      "E": "Classificou o aporte da matriz como outros investimentos."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0239",
+    "materia": "macro",
+    "topico": "contas-nacionais-bp/renda-secundaria",
+    "prioridade": "B",
+    "formato": "correta",
+    "dificuldade": 2,
+    "enunciado": "Remessas de trabalhadores emigrantes às suas famílias no país de origem são registradas, no país de origem, como",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "crédito na conta de serviços.",
+      "B": "crédito na renda secundária.",
+      "C": "débito na renda primária.",
+      "D": "crédito na conta de capital.",
+      "E": "crédito na conta financeira."
+    },
+    "gabarito": "B",
+    "comentario": "São transferências pessoais sem contrapartida, componentes da renda secundária.",
+    "distratores": {
+      "A": "Não há prestação de serviço.",
+      "C": "É crédito e não é renda de fatores do país.",
+      "D": "Não são transferências de capital.",
+      "E": "É transação corrente."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0240",
+    "materia": "macro",
+    "topico": "contas-nacionais-bp/dupla-contagem",
+    "prioridade": "B",
+    "formato": "vf",
+    "dificuldade": 1,
+    "enunciado": "Avalie se as afirmativas a seguir, sobre a medida do PIB, são verdadeiras (V) ou falsas (F).\n\nAs afirmativas são, respectivamente,",
+    "afirmativas": [
+      "O PIB exclui o valor dos bens intermediários, para evitar dupla contagem.",
+      "A revenda de um imóvel usado entra no PIB do ano da revenda.",
+      "A comissão do corretor que intermediou essa revenda entra no PIB."
+    ],
+    "alternativas": {
+      "A": "V – V – V.",
+      "B": "F – V – F.",
+      "C": "V – V – F.",
+      "D": "V – F – V.",
+      "E": "F – F – V."
+    },
+    "gabarito": "D",
+    "comentario": "Bens usados já foram contados quando produzidos; só o serviço novo de corretagem é produção corrente.",
+    "distratores": {
+      "A": "II é falsa.",
+      "B": "I e III são verdadeiras.",
+      "C": "Aceitou II e rejeitou III.",
+      "E": "I é verdadeira."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0241",
+    "materia": "macro",
+    "topico": "contas-nacionais-bp/erros-omissoes",
+    "prioridade": "B",
+    "formato": "correta",
+    "dificuldade": 3,
+    "enunciado": "No balanço de pagamentos, a rubrica de erros e omissões",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "registra transações ilegais identificadas pelo banco central.",
+      "B": "registra a discrepância estatística entre os lançamentos das contas.",
+      "C": "mede a variação das reservas internacionais.",
+      "D": "corresponde à conta de capital.",
+      "E": "registra multas pagas a governos estrangeiros."
+    },
+    "gabarito": "B",
+    "comentario": "Como o registro é por partidas dobradas, a soma deveria ser zero; diferenças de fontes e momentos aparecem em erros e omissões.",
+    "distratores": {
+      "A": "Não é sua função.",
+      "C": "Reservas estão na conta financeira.",
+      "D": "É rubrica distinta.",
+      "E": "Não é sua função."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0242",
+    "materia": "macro",
+    "topico": "contas-nacionais-bp/conta-capital",
+    "prioridade": "B",
+    "formato": "lacunas",
+    "dificuldade": 2,
+    "enunciado": "A aquisição de ativos não financeiros não produzidos, como _____, é registrada na conta _____ do balanço de pagamentos.\n\nAs lacunas do texto acima são, correta e respectivamente, preenchidas por",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "marcas comerciais, de capital.",
+      "B": "ações, financeira.",
+      "C": "marcas comerciais, financeira.",
+      "D": "ações, de bens.",
+      "E": "petróleo, financeira."
+    },
+    "gabarito": "A",
+    "comentario": "Ativos não produzidos, como marcas e direitos, são registrados na conta de capital; ações vão à conta financeira e petróleo é bem produzido.",
+    "distratores": {
+      "B": "Ações são ativos financeiros.",
+      "C": "Ativos não produzidos vão à conta de capital.",
+      "D": "Ações não são bens.",
+      "E": "Petróleo é bem produzido."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0243",
+    "materia": "macro",
+    "topico": "crescimento-ciclos/solow-estacionario",
+    "prioridade": "B",
+    "formato": "calculo",
+    "dificuldade": 2,
+    "enunciado": "No modelo de Solow sem crescimento populacional nem progresso técnico, y = k^0,5, a taxa de poupança é 20% e a depreciação, 5%. O produto por trabalhador no estado estacionário é",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "20.",
+      "B": "16.",
+      "C": "8.",
+      "D": "4.",
+      "E": "2."
+    },
+    "gabarito": "D",
+    "comentario": "s y = δ k → 0,2 k^0,5 = 0,05 k → k^0,5 = 4 → k* = 16 e y* = 4.",
+    "distratores": {
+      "A": "Usou s ÷ δ × 5.",
+      "B": "Informou o capital.",
+      "C": "Dobrou o produto.",
+      "E": "Tomou a raiz de 4."
+    },
+    "verificacao": "k=(0.2/0.05)**2\nassert k==16 and k**0.5==4",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0244",
+    "materia": "macro",
+    "topico": "crescimento-ciclos/ptf-calculo",
+    "prioridade": "B",
+    "formato": "calculo",
+    "dificuldade": 2,
+    "enunciado": "Em uma economia com função de produção Cobb-Douglas e participação do capital de 0,4, o PIB cresceu 3%, o estoque de capital 4% e o trabalho 1%. O crescimento da produtividade total dos fatores foi de",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "0,2%.",
+      "B": "0,8%.",
+      "C": "1,4%.",
+      "D": "1,8%.",
+      "E": "2,0%."
+    },
+    "gabarito": "B",
+    "comentario": "PTF = 3 − 0,4 × 4 − 0,6 × 1 = 3 − 1,6 − 0,6 = 0,8%.",
+    "distratores": {
+      "A": "Usou peso 0,6 no capital.",
+      "C": "Ignorou o trabalho.",
+      "D": "Ignorou o capital e usou peso 1,2 no trabalho.",
+      "E": "Subtraiu só o trabalho com peso 1."
+    },
+    "verificacao": "assert round(3-0.4*4-0.6*1,1)==0.8 and round(3-0.6*4-0.4*1,1)==0.2 and round(3-0.4*4,1)==1.4",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0245",
+    "materia": "macro",
+    "topico": "crescimento-ciclos/regra-ouro-cobb",
+    "prioridade": "B",
+    "formato": "calculo",
+    "dificuldade": 1,
+    "enunciado": "No modelo de Solow com função Cobb-Douglas em que a participação do capital é 0,3, a taxa de poupança que maximiza o consumo por trabalhador no estado estacionário é",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "100%.",
+      "B": "70%.",
+      "C": "50%.",
+      "D": "30%.",
+      "E": "15%."
+    },
+    "gabarito": "D",
+    "comentario": "Na regra de ouro com Cobb-Douglas, a poupança ótima é igual à participação do capital: 30%.",
+    "distratores": {
+      "A": "Supôs poupar toda a renda.",
+      "B": "Usou 1 − α.",
+      "C": "Supôs 50%.",
+      "E": "Usou metade de α."
+    },
+    "verificacao": "alpha=0.3\nassert alpha*100==30",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0246",
+    "materia": "macro",
+    "topico": "crescimento-ciclos/crescimento-equilibrado",
+    "prioridade": "B",
+    "formato": "correta",
+    "dificuldade": 1,
+    "enunciado": "No modelo de Solow com crescimento populacional n e progresso técnico g, no estado estacionário, o PIB total cresce à taxa",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "n + g.",
+      "B": "n.",
+      "C": "g.",
+      "D": "zero.",
+      "E": "s − δ."
+    },
+    "gabarito": "A",
+    "comentario": "O produto por trabalhador efetivo é constante; o PIB total cresce n + g e o per capita, g.",
+    "distratores": {
+      "B": "Ignorou o progresso técnico.",
+      "C": "É a taxa per capita.",
+      "D": "Essa é a do produto por trabalhador efetivo.",
+      "E": "Não é resultado do modelo."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0247",
+    "materia": "macro",
+    "topico": "crescimento-ciclos/convergencia-condicional",
+    "prioridade": "B",
+    "formato": "correta",
+    "dificuldade": 2,
+    "enunciado": "A hipótese de convergência condicional afirma que",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "o crescimento é igual em todos os países a cada ano.",
+      "B": "todos os países convergem para a mesma renda per capita.",
+      "C": "países ricos crescem mais rápido que os pobres.",
+      "D": "a poupança não afeta a renda per capita de longo prazo.",
+      "E": "países com parâmetros iguais convergem à mesma renda."
+    },
+    "gabarito": "E",
+    "comentario": "A convergência é condicional a poupança, crescimento populacional e tecnologia semelhantes.",
+    "distratores": {
+      "A": "Sem fundamento.",
+      "B": "Isso é convergência absoluta.",
+      "C": "Contrário à hipótese.",
+      "D": "A poupança afeta o nível."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0248",
+    "materia": "macro",
+    "topico": "crescimento-ciclos/modelo-ak",
+    "prioridade": "B",
+    "formato": "correta",
+    "dificuldade": 3,
+    "enunciado": "Em um modelo de crescimento endógeno do tipo AK, com retornos constantes ao capital amplo,",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "a poupança afeta só o nível de renda.",
+      "B": "a economia converge para estado estacionário sem crescimento.",
+      "C": "o progresso técnico é exógeno e determina o crescimento.",
+      "D": "a taxa de poupança afeta a taxa de crescimento de longo prazo.",
+      "E": "os retornos ao capital são decrescentes."
+    },
+    "gabarito": "D",
+    "comentario": "Sem retornos decrescentes, g = sA − δ: a poupança altera o crescimento permanente.",
+    "distratores": {
+      "A": "Afeta o crescimento.",
+      "B": "Há crescimento sustentado.",
+      "C": "O crescimento é endógeno.",
+      "E": "São constantes."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0249",
+    "materia": "macro",
+    "topico": "crescimento-ciclos/ciclos-reais-vf",
+    "prioridade": "B",
+    "formato": "vf",
+    "dificuldade": 2,
+    "enunciado": "Avalie se as afirmativas a seguir, sobre a teoria dos ciclos reais, são verdadeiras (V) ou falsas (F).\n\nAs afirmativas são, respectivamente,",
+    "afirmativas": [
+      "Choques de produtividade são a principal fonte das flutuações.",
+      "A moeda é a principal causa dos ciclos.",
+      "As flutuações podem ser respostas ótimas dos agentes a choques."
+    ],
+    "alternativas": {
+      "A": "V – V – V.",
+      "B": "F – V – F.",
+      "C": "V – V – F.",
+      "D": "V – F – V.",
+      "E": "F – F – V."
+    },
+    "gabarito": "D",
+    "comentario": "Na teoria dos ciclos reais, choques tecnológicos geram flutuações eficientes, e a moeda é neutra.",
+    "distratores": {
+      "A": "II é falsa.",
+      "B": "I e III são verdadeiras.",
+      "C": "Aceitou II e rejeitou III.",
+      "E": "I é verdadeira."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0250",
+    "materia": "macro",
+    "topico": "crescimento-ciclos/fatos-estilizados",
+    "prioridade": "B",
+    "formato": "afirmativas",
+    "dificuldade": 2,
+    "enunciado": "Analise as afirmativas a seguir, sobre fatos estilizados dos ciclos econômicos.\n\nEstá correto o que se afirma em",
+    "afirmativas": [
+      "O investimento é mais volátil que o consumo.",
+      "O emprego é pró-cíclico.",
+      "O consumo é mais volátil que o PIB."
+    ],
+    "alternativas": {
+      "A": "I, apenas.",
+      "B": "I e II, apenas.",
+      "C": "I e III, apenas.",
+      "D": "II e III, apenas.",
+      "E": "I, II e III."
+    },
+    "gabarito": "B",
+    "comentario": "O investimento oscila muito; o emprego acompanha o ciclo; o consumo é mais suave que o PIB.",
+    "distratores": {
+      "A": "Omitiu o emprego.",
+      "C": "Aceitou III.",
+      "D": "Aceitou III e rejeitou I.",
+      "E": "Aceitou III."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0251",
+    "materia": "macro",
+    "topico": "crescimento-ciclos/harrod-domar-calc",
+    "prioridade": "B",
+    "formato": "calculo",
+    "dificuldade": 1,
+    "enunciado": "Pelo modelo de Harrod-Domar, uma economia com taxa de poupança de 20% e relação capital/produto de 4 cresce à taxa garantida de",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "0,8%.",
+      "B": "4%.",
+      "C": "5%.",
+      "D": "16%.",
+      "E": "20%."
+    },
+    "gabarito": "C",
+    "comentario": "g = s ÷ v = 20% ÷ 4 = 5%.",
+    "distratores": {
+      "A": "Dividiu 4 por 5 em percentual.",
+      "B": "Informou a relação capital/produto.",
+      "D": "Subtraiu 4 de 20.",
+      "E": "Informou a poupança."
+    },
+    "verificacao": "assert 20/4==5",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0252",
+    "materia": "macro",
+    "topico": "crescimento-ciclos/instituicoes",
+    "prioridade": "B",
+    "formato": "correta",
+    "dificuldade": 2,
+    "enunciado": "Na literatura sobre instituições e desenvolvimento (por exemplo, Acemoglu e Robinson), assinale a afirmativa correta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "O crescimento independe da proteção à propriedade.",
+      "B": "Instituições extrativas estimulam a inovação de forma sustentada.",
+      "C": "A geografia é o único determinante da renda.",
+      "D": "Instituições não afetam o investimento.",
+      "E": "Instituições inclusivas favorecem o crescimento."
+    },
+    "gabarito": "E",
+    "comentario": "Instituições inclusivas criam incentivos ao investimento e à inovação; as extrativas concentram renda e travam o crescimento.",
+    "distratores": {
+      "A": "A proteção é central.",
+      "B": "Contrário à teoria.",
+      "C": "A teoria enfatiza instituições.",
+      "D": "Afetam os incentivos."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0253",
+    "materia": "macro",
+    "topico": "crescimento-ciclos/solow-ampliado",
+    "prioridade": "B",
+    "formato": "correta",
+    "dificuldade": 3,
+    "enunciado": "Mankiw, Romer e Weil ampliaram o modelo de Solow com capital humano. Assinale a conclusão associada a esse trabalho.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "O modelo prevê crescimento endógeno sem estado estacionário.",
+      "B": "O capital humano não tem papel nas diferenças de renda.",
+      "C": "O modelo ampliado explica grande parte das diferenças de renda entre países.",
+      "D": "A poupança deixa de afetar a renda.",
+      "E": "As diferenças de renda decorrem só da tecnologia."
+    },
+    "gabarito": "C",
+    "comentario": "Incluir capital humano melhora o ajuste empírico do modelo de Solow às diferenças de renda.",
+    "distratores": {
+      "A": "Mantém o estado estacionário.",
+      "B": "É central no modelo.",
+      "D": "Continua afetando.",
+      "E": "Fatores acumuláveis explicam boa parte."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0254",
+    "materia": "macro",
+    "topico": "crescimento-ciclos/hiato-potencial",
+    "prioridade": "B",
+    "formato": "lacunas",
+    "dificuldade": 1,
+    "enunciado": "O produto potencial é o nível de produção compatível com inflação _____. Quando o produto efetivo supera o potencial, o hiato é _____ e há pressão _____.\n\nAs lacunas do texto acima são, correta e respectivamente, preenchidas por",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "estável, negativo, inflacionária.",
+      "B": "crescente, negativo, deflacionária.",
+      "C": "estável, positivo, inflacionária.",
+      "D": "crescente, positivo, deflacionária.",
+      "E": "estável, positivo, deflacionária."
+    },
+    "gabarito": "C",
+    "comentario": "O potencial não pressiona preços; acima dele, o hiato positivo pressiona a inflação.",
+    "distratores": {
+      "A": "O hiato é positivo.",
+      "B": "Errou as três lacunas.",
+      "D": "A inflação deve ser estável e a pressão é inflacionária.",
+      "E": "A pressão é inflacionária."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0255",
+    "materia": "macro",
+    "topico": "crescimento-ciclos/aumento-poupanca",
+    "prioridade": "B",
+    "formato": "caso",
+    "dificuldade": 2,
+    "enunciado": "No modelo de Solow sem progresso técnico, um país eleva de forma permanente sua taxa de poupança. No longo prazo,",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "a renda per capita sobe de nível, sem crescer sempre.",
+      "B": "o produto per capita passa a crescer de forma permanente.",
+      "C": "o produto per capita cai de forma permanente.",
+      "D": "o capital por trabalhador não se altera.",
+      "E": "o crescimento populacional aumenta na mesma proporção."
+    },
+    "gabarito": "A",
+    "comentario": "Há crescimento transitório até o novo estado estacionário, com nível de renda maior; o crescimento de longo prazo depende do progresso técnico.",
+    "distratores": {
+      "B": "Só no modelo endógeno.",
+      "C": "Sobe.",
+      "D": "Aumenta.",
+      "E": "Não é afetado."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MAC-0256",
+    "materia": "macro",
+    "topico": "crescimento-ciclos/dinamica-transicao",
+    "prioridade": "B",
+    "formato": "correta",
+    "dificuldade": 3,
+    "enunciado": "No modelo de Solow, durante a transição para o estado estacionário,",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "quanto mais longe do estado estacionário, maior a taxa de crescimento.",
+      "B": "a taxa de crescimento é constante ao longo da transição.",
+      "C": "economias mais pobres crescem mais devagar, com os mesmos parâmetros.",
+      "D": "o capital por trabalhador diminui quando está abaixo do estado estacionário.",
+      "E": "não há crescimento até o estado estacionário."
+    },
+    "gabarito": "A",
+    "comentario": "Com retornos decrescentes, o produto marginal do capital é alto quando k é baixo, acelerando a acumulação.",
+    "distratores": {
+      "B": "A taxa diminui com a aproximação.",
+      "C": "Crescem mais rápido.",
+      "D": "Aumenta.",
+      "E": "Há crescimento transitório."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
   }
 ]
