@@ -4501,7 +4501,7 @@
     "prioridade": "B",
     "formato": "caso",
     "dificuldade": 2,
-    "enunciado": "Autoridade administrativa estrangeira requisitou diretamente a empresa domiciliada no Brasil documentos de natureza comercial. Pela Constituição, o atendimento",
+    "enunciado": "Autoridade administrativa estrangeira requisitou diretamente à empresa domiciliada no Brasil documentos de natureza comercial. Pela Constituição, o atendimento",
     "afirmativas": [],
     "alternativas": {
       "A": "depende apenas de tradução juramentada.",
@@ -4547,8 +4547,8 @@
     "distratores": {
       "A": "Incentiva.",
       "B": "Regula, não veda.",
-      "D": "Não previsto.",
-      "E": "Não previsto."
+      "D": "Não corresponde ao texto legal.",
+      "E": "Não corresponde ao texto legal."
     },
     "base_legal": [
       "Constituição Federal, art. 172"
@@ -4941,10 +4941,10 @@
     "gabarito": "B",
     "comentario": "Art. 164-A, remetendo ao art. 163, VIII.",
     "distratores": {
-      "A": "Não previsto.",
-      "C": "Não previsto.",
-      "D": "Não previsto.",
-      "E": "Não previsto."
+      "A": "Não corresponde ao texto legal.",
+      "C": "Não corresponde ao texto legal.",
+      "D": "Não corresponde ao texto legal.",
+      "E": "Não corresponde ao texto legal."
     },
     "base_legal": [
       "Constituição Federal, art. 164-A"
@@ -5044,7 +5044,7 @@
       "B": "Vale para benfeitorias.",
       "C": "Regra da política urbana (art. 182).",
       "D": "Não é a forma.",
-      "E": "Não previsto."
+      "E": "Não corresponde ao texto legal."
     },
     "base_legal": [
       "Constituição Federal, art. 184"
@@ -5145,7 +5145,7 @@
       "A": "Não é judicial.",
       "C": "Há restrição.",
       "D": "Os acionistas não decidem.",
-      "E": "Não previsto."
+      "E": "Não corresponde ao texto legal."
     },
     "base_legal": [
       "Lei nº 6.024/1974, art. 5º"
@@ -5174,10 +5174,10 @@
     "gabarito": "D",
     "comentario": "Art. 16, § 1º.",
     "distratores": {
-      "A": "Não previsto.",
-      "B": "Não previsto.",
+      "A": "Não corresponde ao texto legal.",
+      "B": "Não corresponde ao texto legal.",
       "C": "Não é judicial.",
-      "E": "Não previsto."
+      "E": "Não corresponde ao texto legal."
     },
     "base_legal": [
       "Lei nº 6.024/1974, art. 16, § 1º"
@@ -5238,10 +5238,10 @@
     "gabarito": "D",
     "comentario": "Art. 34.",
     "distratores": {
-      "A": "Não previsto.",
+      "A": "Não corresponde ao texto legal.",
       "B": "Inverteu.",
       "C": "Trata-se do liquidante.",
-      "E": "Não previsto."
+      "E": "Não corresponde ao texto legal."
     },
     "base_legal": [
       "Lei nº 6.024/1974, art. 34"
@@ -5376,7 +5376,7 @@
       "E": "I e II verdadeiras."
     },
     "base_legal": [
-      "Lei Complementar nº 105/2001, arts. 5º e 6º"
+      "Lei Complementar nº 105/2001, art. 6º, caput e parágrafo único"
     ],
     "tema_atual": false,
     "fonte": "inedita",
@@ -5403,7 +5403,7 @@
     "comentario": "Art. 3º, caput.",
     "distratores": {
       "A": "Vedado.",
-      "B": "Não previsto.",
+      "B": "Não corresponde ao texto legal.",
       "D": "Não depende.",
       "E": "Também CVM e instituições."
     },
@@ -5759,9 +5759,9 @@
     "gabarito": "D",
     "comentario": "Art. 130; a recusa a inspeção médica gera suspensão de até 15 dias (§ 1º).",
     "distratores": {
-      "A": "Errado.",
-      "B": "Errado.",
-      "C": "Errado.",
+      "A": "Não corresponde ao texto legal.",
+      "B": "Não corresponde ao texto legal.",
+      "C": "Não corresponde ao texto legal.",
       "E": "Caso específico do § 1º."
     },
     "base_legal": [
@@ -5791,10 +5791,10 @@
     "gabarito": "A",
     "comentario": "Art. 130, § 2º: o servidor fica obrigado a permanecer em serviço.",
     "distratores": {
-      "B": "Errado.",
-      "C": "Errado.",
-      "D": "Errado.",
-      "E": "Percentual errado."
+      "B": "Percentual errado, e o servidor permanece em serviço, sem afastamento.",
+      "C": "O percentual é 50%, e não há afastamento.",
+      "D": "A multa é calculada por dia, não em parcela única.",
+      "E": "Percentual errado (é 50%)."
     },
     "base_legal": [
       "Lei nº 8.112/1990, art. 130, § 2º"
@@ -5855,9 +5855,9 @@
     "gabarito": "D",
     "comentario": "Art. 152, contado da publicação do ato que constituir a comissão.",
     "distratores": {
-      "A": "Errado.",
+      "A": "Não corresponde ao texto legal.",
       "B": "Prazo da sindicância, que é prorrogável.",
-      "C": "Errado.",
+      "C": "Não corresponde ao texto legal.",
       "E": "Prazo da sindicância."
     },
     "base_legal": [
@@ -5951,10 +5951,10 @@
     "gabarito": "C",
     "comentario": "Prazo contado do recebimento dos autos pelo órgão competente.",
     "distratores": {
-      "A": "Errado.",
+      "A": "Não corresponde ao texto legal.",
       "B": "Prazo de interposição.",
-      "D": "Errado.",
-      "E": "Errado."
+      "D": "Não corresponde ao texto legal.",
+      "E": "Não corresponde ao texto legal."
     },
     "base_legal": [
       "Lei nº 9.784/1999, art. 59, §§ 1º e 2º"
@@ -5986,7 +5986,7 @@
       "A": "Serviços especiais.",
       "B": "Serviços comuns.",
       "C": "Bens em outros critérios.",
-      "D": "Não previsto."
+      "D": "Não corresponde ao texto legal."
     },
     "base_legal": [
       "Lei nº 14.133/2021, art. 55, I, a"
@@ -6053,8 +6053,8 @@
     "distratores": {
       "B": "Inverteu.",
       "C": "Reforma é 50%.",
-      "D": "Errado.",
-      "E": "Errado."
+      "D": "Não corresponde ao texto legal.",
+      "E": "Não corresponde ao texto legal."
     },
     "base_legal": [
       "Lei nº 14.133/2021, art. 125"
@@ -6084,8 +6084,8 @@
     "comentario": "Art. 84, caput.",
     "distratores": {
       "A": "Admite prorrogação.",
-      "B": "Errado.",
-      "C": "Errado.",
+      "B": "Não corresponde ao texto legal.",
+      "C": "Não corresponde ao texto legal.",
       "E": "Confunde com contratos."
     },
     "base_legal": [
@@ -6115,10 +6115,10 @@
     "gabarito": "E",
     "comentario": "Art. 86, caput; é dispensável quando o gerenciador for o único contratante (§ 1º).",
     "distratores": {
-      "A": "Errado.",
-      "B": "Errado.",
-      "C": "Errado.",
-      "D": "Errado."
+      "A": "Não corresponde ao texto legal.",
+      "B": "Não corresponde ao texto legal.",
+      "C": "Não corresponde ao texto legal.",
+      "D": "Não corresponde ao texto legal."
     },
     "base_legal": [
       "Lei nº 14.133/2021, art. 86"
@@ -6186,7 +6186,7 @@
       "A": "Não se confunde com dispensa.",
       "B": "Vedada para publicidade.",
       "C": "Não supre a vedação.",
-      "E": "Não previsto."
+      "E": "Não corresponde ao texto legal."
     },
     "base_legal": [
       "Lei nº 14.133/2021, art. 74, III"
@@ -6235,7 +6235,7 @@
     "prioridade": "A",
     "formato": "incorreta",
     "dificuldade": 3,
-    "enunciado": "Encerradas julgamento, habilitação e recursos, a autoridade superior pode, pela Lei nº 14.133/2021, adotar as medidas abaixo, à exceção de uma. Assinale-a.",
+    "enunciado": "Encerradas as fases de julgamento e habilitação, e exauridos os recursos administrativos, a autoridade superior pode, nos termos da Lei nº 14.133/2021, adotar as medidas abaixo, à exceção de uma. Assinale-a.",
     "afirmativas": [],
     "alternativas": {
       "A": "Devolver os autos para saneamento de irregularidades.",
@@ -6344,8 +6344,8 @@
     "comentario": "Art. 63, II, salvo quando a fase de habilitação anteceder o julgamento.",
     "distratores": {
       "A": "Não é a regra.",
-      "C": "Não previsto.",
-      "D": "Não previsto.",
+      "C": "Não corresponde ao texto legal.",
+      "D": "Não corresponde ao texto legal.",
       "E": "Regra geral."
     },
     "base_legal": [
@@ -6608,9 +6608,9 @@
     "comentario": "§ 3º; o § 4º admite, excepcionalmente, proibição de contratar além do ente lesado.",
     "distratores": {
       "A": "Não é o critério.",
-      "C": "Não previsto.",
-      "D": "Não previsto.",
-      "E": "Não previsto."
+      "C": "Não corresponde ao texto legal.",
+      "D": "Não corresponde ao texto legal.",
+      "E": "Não corresponde ao texto legal."
     },
     "base_legal": [
       "Lei nº 8.429/1992, art. 12, §§ 3º e 4º"
@@ -6709,8 +6709,8 @@
     "distratores": {
       "B": "Prazo integral.",
       "C": "Um quarto.",
-      "D": "Errado.",
-      "E": "Errado."
+      "D": "Não corresponde ao texto legal.",
+      "E": "Não corresponde ao texto legal."
     },
     "base_legal": [
       "Lei nº 8.429/1992, art. 23, caput e § 5º"
@@ -6742,7 +6742,7 @@
       "A": "Regra revogada.",
       "B": "Regra para as instantâneas.",
       "C": "Regra revogada.",
-      "E": "Não previsto."
+      "E": "Não corresponde ao texto legal."
     },
     "base_legal": [
       "Lei nº 8.429/1992, art. 23"

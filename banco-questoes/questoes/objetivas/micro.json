@@ -3032,5 +3032,1764 @@
     "fonte": "inedita",
     "lote": 2,
     "conferido": true
+  },
+  {
+    "id": "MIC-0096",
+    "materia": "micro",
+    "topico": "consumidor/leontief",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 2,
+    "enunciado": "Um consumidor tem utilidade U = min(x, 2y), renda 120 e preços pₓ = 2 e p_y = 2. A quantidade demandada de x é",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "20.",
+      "B": "24.",
+      "C": "30.",
+      "D": "40.",
+      "E": "60."
+    },
+    "gabarito": "D",
+    "comentario": "Ótimo em x = 2y: 2x + 2(x/2) = 120 ⇒ 3x = 120 ⇒ x = 40, y = 20.",
+    "distratores": {
+      "A": "Informou y.",
+      "B": "Usou 5x = 120.",
+      "C": "Dividiu a renda igualmente entre os bens.",
+      "E": "Gastou toda a renda em x."
+    },
+    "verificacao": "x=120/3\nassert x==40 and x/2==20 and 2*x+2*(x/2)==120",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MIC-0097",
+    "materia": "micro",
+    "topico": "consumidor/substitutos-perfeitos",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 1,
+    "enunciado": "Com U = 2x + y, renda 60, pₓ = 3 e p_y = 2, o consumidor demanda",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "20 unidades de x e nada de y.",
+      "B": "30 unidades de y e nada de x.",
+      "C": "10 unidades de x e 15 de y.",
+      "D": "12 unidades de x e 12 de y.",
+      "E": "15 unidades de x e 7,5 de y."
+    },
+    "gabarito": "A",
+    "comentario": "UMg por real: x dá 2/3 ≈ 0,67; y dá 1/2 = 0,5. Gasta tudo em x: 60 ÷ 3 = 20.",
+    "distratores": {
+      "B": "Escolheu o bem menos eficiente.",
+      "C": "Dividiu a renda.",
+      "D": "Supôs proporções fixas.",
+      "E": "Dividiu em 75% e 25%."
+    },
+    "verificacao": "assert 2/3>1/2 and 60/3==20",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MIC-0098",
+    "materia": "micro",
+    "topico": "consumidor/efeito-renda-calc",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 3,
+    "enunciado": "Com U = x·y e renda 100, o preço de x cai de 2 para 1 (p_y = 1). Pela decomposição de Slutsky (renda compensada para manter o consumo original acessível), o efeito substituição sobre x é de",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "50,0.",
+      "B": "37,5.",
+      "C": "25,0.",
+      "D": "12,5.",
+      "E": "5,0."
+    },
+    "gabarito": "D",
+    "comentario": "Inicial: x = 25, y = 50. Renda compensada: 25 × 1 + 50 = 75 ⇒ x = 37,5. ES = 12,5; ER = 50 − 37,5 = 12,5.",
+    "distratores": {
+      "A": "Informou a nova demanda.",
+      "B": "Informou a demanda compensada.",
+      "C": "Informou o efeito total.",
+      "E": "Errou a renda compensada."
+    },
+    "verificacao": "x0=100/(2*2); y0=100/2; m=x0*1+y0; xc=m/2\nassert x0==25 and xc==37.5 and xc-x0==12.5 and 50-xc==12.5",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MIC-0099",
+    "materia": "micro",
+    "topico": "consumidor/bem-inferior",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 2,
+    "enunciado": "Para um bem inferior que não é bem de Giffen, a queda do seu preço",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "desloca a curva de demanda para a esquerda.",
+      "B": "reduz a quantidade demandada.",
+      "C": "aumenta a quantidade, com efeitos renda e substituição no mesmo sentido.",
+      "D": "não altera a quantidade demandada.",
+      "E": "aumenta a quantidade demandada, com efeito renda contrário ao efeito substituição."
+    },
+    "gabarito": "E",
+    "comentario": "O efeito substituição domina o efeito renda negativo.",
+    "distratores": {
+      "A": "Mudança de preço move ao longo da curva.",
+      "B": "Seria Giffen.",
+      "C": "Seria bem normal.",
+      "D": "Não decorre."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MIC-0100",
+    "materia": "micro",
+    "topico": "consumidor/elasticidade-arco",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 2,
+    "enunciado": "O preço de um serviço subiu de 10 para 12 e a quantidade caiu de 100 para 80. Pelo método do ponto médio, a elasticidade-preço da demanda é, em módulo, de aproximadamente",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "0,82.",
+      "B": "1,00.",
+      "C": "1,22.",
+      "D": "1,25.",
+      "E": "10,00."
+    },
+    "gabarito": "C",
+    "comentario": "ΔQ% = −20 ÷ 90 = −22,2%; ΔP% = 2 ÷ 11 = 18,2%; |ε| ≈ 1,22.",
+    "distratores": {
+      "A": "Inverteu a razão.",
+      "B": "Supôs elasticidade unitária.",
+      "D": "Usou base final na quantidade e inicial no preço (25% ÷ 20%).",
+      "E": "Usou variações absolutas (20 ÷ 2)."
+    },
+    "verificacao": "e=(20/90)/(2/11)\nassert round(e,2)==1.22 and round(1/e,2)==0.82",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MIC-0101",
+    "materia": "micro",
+    "topico": "consumidor/preferencia-revelada",
+    "prioridade": "A",
+    "formato": "caso",
+    "dificuldade": 3,
+    "enunciado": "Com preços (2, 1), um consumidor escolheu a cesta A = (4, 3); com preços (1, 2), escolheu B = (3, 4). Pelo axioma fraco da preferência revelada,",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "não há violação, pois as rendas diferem.",
+      "B": "há violação, pois cada cesta foi revelada preferida à outra.",
+      "C": "há violação apenas do axioma forte.",
+      "D": "nada se conclui sem conhecer a utilidade.",
+      "E": "não há violação, pois as cestas custam o mesmo."
+    },
+    "gabarito": "B",
+    "comentario": "Em (2, 1): A custa 11 e B custa 10, acessível, logo A é revelada preferida a B. Em (1, 2): B custa 11 e A custa 10, acessível, logo B é revelada preferida a A. Viola o axioma fraco.",
+    "distratores": {
+      "A": "A renda gasta não impede a comparação.",
+      "C": "O axioma fraco já é violado.",
+      "D": "A preferência revelada dispensa a utilidade.",
+      "E": "Os custos diferem em cada situação."
+    },
+    "verificacao": "assert 2*4+1*3==11 and 2*3+1*4==10 and 1*3+2*4==11 and 1*4+2*3==10",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MIC-0102",
+    "materia": "micro",
+    "topico": "consumidor/excedente-linear",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 1,
+    "enunciado": "A demanda é Q = 100 − 2P e o preço de mercado é 20. O excedente do consumidor é",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "450.",
+      "B": "600.",
+      "C": "900.",
+      "D": "1.200.",
+      "E": "1.800."
+    },
+    "gabarito": "C",
+    "comentario": "Q = 60; preço máximo 50; EC = (50 − 20) × 60 ÷ 2 = 900.",
+    "distratores": {
+      "A": "Dividiu por 4.",
+      "B": "Usou altura 20.",
+      "D": "Multiplicou 20 por 60.",
+      "E": "Não dividiu por 2."
+    },
+    "verificacao": "assert (50-20)*60/2==900",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MIC-0103",
+    "materia": "micro",
+    "topico": "estruturas-mercado/monopolio-calc",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 1,
+    "enunciado": "Um monopolista enfrenta P = 100 − Q e custo marginal constante de 20. O preço de equilíbrio é",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "20.",
+      "B": "40.",
+      "C": "50.",
+      "D": "60.",
+      "E": "80."
+    },
+    "gabarito": "D",
+    "comentario": "RMg = 100 − 2Q = 20 ⇒ Q = 40; P = 60.",
+    "distratores": {
+      "A": "Preço competitivo.",
+      "B": "Informou a quantidade.",
+      "C": "Usou o ponto médio da demanda.",
+      "E": "Preço em concorrência perfeita é 20, quantidade 80."
+    },
+    "verificacao": "Q=(100-20)/2\nassert Q==40 and 100-Q==60",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MIC-0104",
+    "materia": "micro",
+    "topico": "estruturas-mercado/peso-morto-monopolio",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 2,
+    "enunciado": "No mercado P = 100 − Q com custo marginal 20, a perda de peso morto do monopólio em relação à concorrência perfeita é",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "400.",
+      "B": "800.",
+      "C": "1.200.",
+      "D": "1.600.",
+      "E": "3.200."
+    },
+    "gabarito": "B",
+    "comentario": "Qm = 40, Pm = 60; Qc = 80. PPM = (60 − 20) × (80 − 40) ÷ 2 = 800.",
+    "distratores": {
+      "A": "Dividiu por 4.",
+      "C": "Usou base 60.",
+      "D": "Não dividiu por 2.",
+      "E": "Usou a área do excedente competitivo."
+    },
+    "verificacao": "assert (60-20)*(80-40)/2==800",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MIC-0105",
+    "materia": "micro",
+    "topico": "estruturas-mercado/cournot-simetrico",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 1,
+    "enunciado": "Duas firmas competem à Cournot com demanda P = 120 − Q e custo marginal zero. A quantidade total no equilíbrio é",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "40.",
+      "B": "60.",
+      "C": "80.",
+      "D": "90.",
+      "E": "120."
+    },
+    "gabarito": "C",
+    "comentario": "qᵢ = 120 ÷ 3 = 40 cada; total 80; P = 40.",
+    "distratores": {
+      "A": "Produção de cada firma.",
+      "B": "Monopólio.",
+      "D": "Stackelberg.",
+      "E": "Concorrência perfeita."
+    },
+    "verificacao": "q=120/3\nassert 2*q==80 and 120-2*q==40",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MIC-0106",
+    "materia": "micro",
+    "topico": "estruturas-mercado/stackelberg-lider",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 3,
+    "enunciado": "Com demanda P = 120 − Q e custos nulos, a líder de Stackelberg produz",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "30.",
+      "B": "40.",
+      "C": "60.",
+      "D": "80.",
+      "E": "90."
+    },
+    "gabarito": "C",
+    "comentario": "Seguidora: q₂ = (120 − q₁) ÷ 2. Líder maximiza q₁(120 − q₁)/2 ⇒ q₁ = 60; q₂ = 30.",
+    "distratores": {
+      "A": "Produção da seguidora.",
+      "B": "Cournot.",
+      "D": "Total de Cournot.",
+      "E": "Total de Stackelberg."
+    },
+    "verificacao": "q1=60; q2=(120-q1)/2\nassert q2==30 and q1+q2==90",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MIC-0107",
+    "materia": "micro",
+    "topico": "estruturas-mercado/lerner-elasticidade",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 1,
+    "enunciado": "Um monopolista enfrenta elasticidade-preço da demanda de −4 no ponto ótimo. O índice de Lerner é",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "0,20.",
+      "B": "0,25.",
+      "C": "0,40.",
+      "D": "0,75.",
+      "E": "4,00."
+    },
+    "gabarito": "B",
+    "comentario": "L = (P − CMg) ÷ P = 1 ÷ |ε| = 0,25.",
+    "distratores": {
+      "A": "Usou 1 ÷ 5.",
+      "C": "Usou 1 ÷ 2,5.",
+      "D": "Calculou 1 − 0,25.",
+      "E": "Informou a elasticidade."
+    },
+    "verificacao": "assert 1/4==0.25",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MIC-0108",
+    "materia": "micro",
+    "topico": "estruturas-mercado/segundo-grau",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 1,
+    "enunciado": "Um banco oferece tarifas menores por transação para pacotes com mais transações, deixando o cliente escolher o pacote. Trata-se de discriminação de preços de",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "preço-limite.",
+      "B": "primeiro grau.",
+      "C": "terceiro grau.",
+      "D": "quarto grau.",
+      "E": "segundo grau."
+    },
+    "gabarito": "E",
+    "comentario": "Autosseleção por quantidade: segundo grau.",
+    "distratores": {
+      "A": "É estratégia de entrada.",
+      "B": "Cobraria a disposição individual.",
+      "C": "Separaria grupos observáveis.",
+      "D": "Não existe."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MIC-0109",
+    "materia": "micro",
+    "topico": "estruturas-mercado/bertrand-custos-diferentes",
+    "prioridade": "A",
+    "formato": "caso",
+    "dificuldade": 3,
+    "enunciado": "Duas firmas competem em preços (Bertrand) com produto homogêneo; a firma 1 tem custo marginal 10 e a firma 2, 15. No equilíbrio usual,",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "a firma 1 vende tudo a preço próximo de 15.",
+      "B": "ambas cobram 10 e dividem o mercado.",
+      "C": "ambas cobram 15 e dividem o mercado.",
+      "D": "a firma 2 atende todo o mercado a 10.",
+      "E": "o preço é o de monopólio da firma 1."
+    },
+    "gabarito": "A",
+    "comentario": "A firma eficiente fixa preço igual (ou logo abaixo) ao custo da rival, se for menor que o preço de monopólio.",
+    "distratores": {
+      "B": "A firma 1 não precisa descer até 10.",
+      "C": "A firma 1 ganha o mercado.",
+      "D": "Teria prejuízo.",
+      "E": "Só se o preço de monopólio for menor que 15."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MIC-0110",
+    "materia": "micro",
+    "topico": "jogos/nash-puro",
+    "prioridade": "A",
+    "formato": "caso",
+    "dificuldade": 2,
+    "enunciado": "Dois bancos escolhem expandir (E) ou manter (M) agências. Payoffs (banco 1, banco 2): (E, E) = (2, 2); (E, M) = (5, 1); (M, E) = (1, 5); (M, M) = (4, 4). O equilíbrio de Nash em estratégias puras é",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "inexistente.",
+      "B": "(M, M).",
+      "C": "(E, M) e (M, E).",
+      "D": "(M, M) e (E, E).",
+      "E": "(E, E)."
+    },
+    "gabarito": "E",
+    "comentario": "E é estratégia dominante para ambos (5 > 4 e 2 > 1): dilema dos prisioneiros.",
+    "distratores": {
+      "A": "Existe.",
+      "B": "É Pareto superior, mas não Nash.",
+      "C": "Cada um desviaria.",
+      "D": "(M, M) não é Nash."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MIC-0111",
+    "materia": "micro",
+    "topico": "jogos/misto-calc",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 3,
+    "enunciado": "Em um jogo de soma zero, o jogador 1 recebe 3 em (Cara, Cara), 1 em (Coroa, Coroa) e −1 quando as escolhas diferem. O jogador 2 joga Cara com probabilidade q. O valor de q que torna o jogador 1 indiferente entre suas estratégias é",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "1/3.",
+      "B": "1/2.",
+      "C": "1/4.",
+      "D": "2/3.",
+      "E": "3/4."
+    },
+    "gabarito": "A",
+    "comentario": "Cara: 3q − (1 − q) = 4q − 1; Coroa: −q + (1 − q) = 1 − 2q. Igualando: 6q = 2 ⇒ q = 1/3.",
+    "distratores": {
+      "B": "Jogo simétrico padrão.",
+      "C": "Errou a soma.",
+      "D": "Complementar.",
+      "E": "Errou o sinal."
+    },
+    "verificacao": "q=1/3\nassert abs((3*q-(1-q))-(-q+(1-q)))<1e-9",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MIC-0112",
+    "materia": "micro",
+    "topico": "jogos/subjogo-entrada",
+    "prioridade": "A",
+    "formato": "caso",
+    "dificuldade": 2,
+    "enunciado": "Uma entrante decide entrar ou não. Se entrar, a incumbente escolhe acomodar (payoffs: entrante 3, incumbente 5) ou guerra de preços (entrante −1, incumbente 2). Se não entrar: entrante 0, incumbente 10. O equilíbrio perfeito em subjogos é",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "não entrar.",
+      "B": "entrar e acomodar.",
+      "C": "entrar e guerra de preços.",
+      "D": "não entrar, com ameaça de guerra.",
+      "E": "inexistente."
+    },
+    "gabarito": "B",
+    "comentario": "Após a entrada, acomodar (5) > guerra (2); antecipando, a entrante entra (3 > 0). A ameaça de guerra não é crível.",
+    "distratores": {
+      "A": "A ameaça não é crível.",
+      "C": "Incumbente prefere acomodar.",
+      "D": "É Nash, mas não perfeito em subjogos.",
+      "E": "Existe."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MIC-0113",
+    "materia": "micro",
+    "topico": "jogos/folk",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 2,
+    "enunciado": "No dilema dos prisioneiros repetido infinitamente, a cooperação pode ser sustentada por estratégias de gatilho quando",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "o jogo tem número finito e conhecido de rodadas.",
+      "B": "os jogadores são suficientemente pacientes.",
+      "C": "um jogador tem estratégia dominante de cooperar.",
+      "D": "não há punição ao desvio.",
+      "E": "o fator de desconto é zero."
+    },
+    "gabarito": "B",
+    "comentario": "Fator de desconto alto o bastante torna a punição futura mais custosa que o ganho do desvio.",
+    "distratores": {
+      "A": "Indução retroativa elimina cooperação.",
+      "C": "Desertar é dominante no jogo base.",
+      "D": "Sem punição, não se sustenta.",
+      "E": "Seria impaciência total."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MIC-0114",
+    "materia": "micro",
+    "topico": "jogos/maxmin",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 2,
+    "enunciado": "A estratégia maxmin de um jogador é aquela que",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "é sempre equilíbrio de Nash.",
+      "B": "maximiza o payoff esperado.",
+      "C": "minimiza o payoff do rival.",
+      "D": "maximiza o payoff conjunto.",
+      "E": "maximiza o menor payoff possível."
+    },
+    "gabarito": "E",
+    "comentario": "Escolhe a estratégia com o melhor pior resultado; coincide com Nash em jogos de soma zero com ponto de sela.",
+    "distratores": {
+      "A": "Não necessariamente.",
+      "B": "Exige crenças.",
+      "C": "Não é o critério.",
+      "D": "Não é o critério."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MIC-0115",
+    "materia": "micro",
+    "topico": "jogos/pareto-nash",
+    "prioridade": "A",
+    "formato": "vf",
+    "dificuldade": 2,
+    "enunciado": "Avalie se as afirmativas a seguir sobre equilíbrio de Nash são verdadeiras (V) ou falsas (F).\n\nAs afirmativas são, respectivamente,",
+    "afirmativas": [
+      "Todo equilíbrio em estratégias estritamente dominantes é equilíbrio de Nash.",
+      "Todo jogo finito tem ao menos um equilíbrio de Nash, possivelmente em estratégias mistas.",
+      "Todo equilíbrio de Nash é Pareto eficiente."
+    ],
+    "alternativas": {
+      "A": "V – V – V.",
+      "B": "F – V – F.",
+      "C": "V – V – F.",
+      "D": "V – F – V.",
+      "E": "F – F – V."
+    },
+    "gabarito": "C",
+    "comentario": "I e II são verdadeiras (Nash, 1950); III é falsa, como no dilema dos prisioneiros.",
+    "distratores": {
+      "A": "III é falsa.",
+      "B": "I é verdadeira.",
+      "D": "II é verdadeira.",
+      "E": "I e II verdadeiras."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MIC-0116",
+    "materia": "micro",
+    "topico": "jogos/dominada-fraca",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 2,
+    "enunciado": "Uma estratégia é fracamente dominada quando outra estratégia do mesmo jogador",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "rende mais em todos os casos possíveis.",
+      "B": "nunca rende menos e às vezes rende mais.",
+      "C": "rende mais em média, dadas as crenças.",
+      "D": "é a escolhida pelo rival no equilíbrio.",
+      "E": "é a estratégia de equilíbrio de Nash."
+    },
+    "gabarito": "B",
+    "comentario": "Dominância estrita exige payoff maior em todos os casos.",
+    "distratores": {
+      "A": "Dominância estrita.",
+      "C": "Não é o conceito.",
+      "D": "Não é o conceito.",
+      "E": "Não é o conceito."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MIC-0117",
+    "materia": "micro",
+    "topico": "falhas-regulacao/externalidade-calc",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 2,
+    "enunciado": "Em mercado competitivo, a demanda é P = 100 − Q e o custo marginal privado é 20 + Q. Cada unidade gera dano externo de 10. A quantidade socialmente ótima é",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "50.",
+      "B": "45.",
+      "C": "40.",
+      "D": "35.",
+      "E": "30."
+    },
+    "gabarito": "D",
+    "comentario": "Benefício = custo social: 100 − Q = 30 + Q ⇒ Q = 35. Sem correção, Q = 40.",
+    "distratores": {
+      "A": "Ignorou o custo privado crescente.",
+      "B": "Somou o dano ao benefício.",
+      "C": "Equilíbrio de mercado.",
+      "E": "Usou dano de 20."
+    },
+    "verificacao": "assert (100-30)/2==35 and (100-20)/2==40",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MIC-0118",
+    "materia": "micro",
+    "topico": "falhas-regulacao/pigou-calc",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 1,
+    "enunciado": "No mercado anterior (dano externo constante de 10 por unidade), o imposto pigouviano por unidade que leva ao ótimo social é",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "5.",
+      "B": "10.",
+      "C": "20.",
+      "D": "35.",
+      "E": "40."
+    },
+    "gabarito": "B",
+    "comentario": "O imposto ótimo iguala o dano marginal externo no ótimo: 10.",
+    "distratores": {
+      "A": "Metade do dano.",
+      "C": "Dobro do dano.",
+      "D": "Quantidade ótima.",
+      "E": "Quantidade de mercado."
+    },
+    "verificacao": "assert 100-35==20+35+10",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MIC-0119",
+    "materia": "micro",
+    "topico": "falhas-regulacao/samuelson",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 2,
+    "enunciado": "Três moradores valorizam um bem público com benefícios marginais 30 − G, 20 − G e 10 − G. O custo marginal de provisão é 30. A provisão eficiente é",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "G = 0.",
+      "B": "G = 5.",
+      "C": "G = 10.",
+      "D": "G = 15.",
+      "E": "G = 20."
+    },
+    "gabarito": "C",
+    "comentario": "Condição de Samuelson: soma vertical 60 − 3G = 30 ⇒ G = 10.",
+    "distratores": {
+      "A": "Usou só o maior benefício.",
+      "B": "Usou soma horizontal.",
+      "D": "Dividiu 30 por 2.",
+      "E": "Usou a maior disposição individual."
+    },
+    "verificacao": "assert (60-30)/3==10",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MIC-0120",
+    "materia": "micro",
+    "topico": "falhas-regulacao/coase-condicoes",
+    "prioridade": "A",
+    "formato": "afirmativas",
+    "dificuldade": 2,
+    "enunciado": "Sobre o teorema de Coase, analise as afirmativas a seguir.\n\nEstá correto o que se afirma em",
+    "afirmativas": [
+      "Com direitos de propriedade bem definidos e custos de transação baixos, a negociação privada pode levar à eficiência.",
+      "O resultado eficiente independe de a quem os direitos são atribuídos, mas a distribuição de renda depende.",
+      "O teorema se aplica bem a externalidades que afetam milhões de pessoas dispersas."
+    ],
+    "alternativas": {
+      "A": "I, apenas.",
+      "B": "I e II, apenas.",
+      "C": "I e III, apenas.",
+      "D": "II e III, apenas.",
+      "E": "I, II e III."
+    },
+    "gabarito": "B",
+    "comentario": "III é falsa: muitos afetados elevam custos de transação.",
+    "distratores": {
+      "A": "II também.",
+      "C": "III é falsa.",
+      "D": "I é verdadeira.",
+      "E": "III é falsa."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MIC-0121",
+    "materia": "micro",
+    "topico": "falhas-regulacao/monopolio-natural-subsidio",
+    "prioridade": "A",
+    "formato": "caso",
+    "dificuldade": 3,
+    "enunciado": "Uma distribuidora tem custo médio decrescente em toda a faixa de demanda. O regulador fixa preço igual ao custo marginal. A consequência é",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "preço acima do custo médio de longo prazo.",
+      "B": "lucro extraordinário para a firma regulada.",
+      "C": "excesso de demanda permanente no mercado.",
+      "D": "entrada de novos concorrentes no setor.",
+      "E": "prejuízo da firma, salvo subsídio ou tarifa binômia."
+    },
+    "gabarito": "E",
+    "comentario": "Com CMe decrescente, CMg < CMe: preço igual ao CMg não cobre o custo médio.",
+    "distratores": {
+      "A": "Fica abaixo.",
+      "B": "Há prejuízo.",
+      "C": "Não decorre.",
+      "D": "Monopólio natural desestimula entrada."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MIC-0122",
+    "materia": "micro",
+    "topico": "falhas-regulacao/rent-seeking",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 2,
+    "enunciado": "Gastos de empresas para obter licenças exclusivas ou proteção regulatória, sem criar valor produtivo, configuram",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "busca de renda (rent-seeking).",
+      "B": "economia de escopo.",
+      "C": "externalidade positiva.",
+      "D": "seleção adversa.",
+      "E": "discriminação de preços."
+    },
+    "gabarito": "A",
+    "comentario": "Recursos usados para capturar renda transferida, ampliando o custo social do monopólio.",
+    "distratores": {
+      "B": "Conceito de custos.",
+      "C": "Não há benefício a terceiros.",
+      "D": "Conceito de informação.",
+      "E": "Conceito de preços."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MIC-0123",
+    "materia": "micro",
+    "topico": "falhas-regulacao/bem-clube",
+    "prioridade": "A",
+    "formato": "colunas",
+    "dificuldade": 2,
+    "enunciado": "Relacione o bem à sua classificação.\n\n1. Bem de clube\n2. Recurso comum\n3. Bem público puro\n\nA relação correta, de cima para baixo, é",
+    "afirmativas": [
+      "( ) Estoque pesqueiro em alto-mar.",
+      "( ) Defesa nacional.",
+      "( ) Serviço de streaming por assinatura."
+    ],
+    "alternativas": {
+      "A": "2 – 3 – 1.",
+      "B": "1 – 3 – 2.",
+      "C": "3 – 2 – 1.",
+      "D": "2 – 1 – 3.",
+      "E": "1 – 2 – 3."
+    },
+    "gabarito": "A",
+    "comentario": "Peixes: rival e não excluível; defesa: não rival e não excluível; streaming: não rival e excluível.",
+    "distratores": {
+      "B": "Trocou recursos comuns e clube.",
+      "C": "Trocou peixe e defesa.",
+      "D": "Trocou defesa e streaming.",
+      "E": "Ordem errada."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MIC-0124",
+    "materia": "micro",
+    "topico": "informacao-assimetrica/pooling-credito",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 3,
+    "enunciado": "Metade dos tomadores é segura (pagam com probabilidade 1) e metade arriscada (pagam com probabilidade 0,6). O banco não distingue os tipos, empresta 100 e precisa de retorno esperado de 108. A taxa de juros que equilibra é de",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "8%.",
+      "B": "20%.",
+      "C": "28%.",
+      "D": "35%.",
+      "E": "80%."
+    },
+    "gabarito": "D",
+    "comentario": "Probabilidade média de pagamento = 0,8; 100(1 + i) × 0,8 = 108 ⇒ 1 + i = 1,35 ⇒ i = 35%. A taxa alta afasta os seguros (seleção adversa).",
+    "distratores": {
+      "A": "Informou o retorno exigido.",
+      "B": "Supôs 20% de inadimplência como taxa.",
+      "C": "Somou 8% a 20%.",
+      "E": "Usou a inadimplência média."
+    },
+    "verificacao": "assert round(1.08/0.8-1,2)==0.35 and round(1/0.8-1,2)==0.25",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MIC-0125",
+    "materia": "micro",
+    "topico": "informacao-assimetrica/rothschild-stiglitz",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 3,
+    "enunciado": "No modelo de seleção adversa em seguros de Rothschild-Stiglitz, o equilíbrio separador, quando existe, oferece",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "nenhuma cobertura aos segurados de alto risco.",
+      "B": "cobertura completa a todos os segurados.",
+      "C": "cobertura parcial a todos, ao mesmo preço.",
+      "D": "cobertura completa só aos de baixo risco.",
+      "E": "cobertura total ao alto risco e parcial ao baixo."
+    },
+    "gabarito": "E",
+    "comentario": "A cobertura parcial é o mecanismo de triagem que os de alto risco não preferem.",
+    "distratores": {
+      "A": "Não decorre.",
+      "B": "Seria informação completa.",
+      "C": "Seria equilíbrio agregador, que não existe nesse modelo.",
+      "D": "Invertido."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MIC-0126",
+    "materia": "micro",
+    "topico": "informacao-assimetrica/franquia",
+    "prioridade": "A",
+    "formato": "caso",
+    "dificuldade": 1,
+    "enunciado": "Uma seguradora introduz franquia obrigatória em sinistros de automóveis. O objetivo principal é reduzir",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "a aversão ao risco do segurado.",
+      "B": "a seleção adversa apenas.",
+      "C": "o custo administrativo do contrato.",
+      "D": "a concorrência entre seguradoras.",
+      "E": "o risco moral."
+    },
+    "gabarito": "E",
+    "comentario": "Ao reter parte da perda, o segurado mantém incentivo ao cuidado; franquias também servem de triagem.",
+    "distratores": {
+      "A": "Preferências não mudam.",
+      "B": "Também ajuda, mas o objetivo central é incentivo.",
+      "C": "Não é o objetivo.",
+      "D": "Não decorre."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MIC-0127",
+    "materia": "micro",
+    "topico": "informacao-assimetrica/spence",
+    "prioridade": "A",
+    "formato": "vf",
+    "dificuldade": 3,
+    "enunciado": "Sobre o modelo de sinalização de Spence no mercado de trabalho, avalie se as afirmativas a seguir são verdadeiras (V) ou falsas (F).\n\nAs afirmativas são, respectivamente,",
+    "afirmativas": [
+      "O sinal funciona se seu custo for menor para os trabalhadores mais produtivos.",
+      "A educação pode sinalizar produtividade mesmo sem elevá-la.",
+      "Em equilíbrio separador, todos os tipos escolhem o mesmo nível de educação."
+    ],
+    "alternativas": {
+      "A": "V – V – V.",
+      "B": "F – V – F.",
+      "C": "V – V – F.",
+      "D": "V – F – V.",
+      "E": "F – F – V."
+    },
+    "gabarito": "C",
+    "comentario": "No separador, os tipos escolhem níveis diferentes.",
+    "distratores": {
+      "A": "III é falsa.",
+      "B": "I é verdadeira.",
+      "D": "II é verdadeira.",
+      "E": "I e II verdadeiras."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MIC-0128",
+    "materia": "micro",
+    "topico": "informacao-assimetrica/garantia-colateral",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 1,
+    "enunciado": "A exigência de garantias em contratos de crédito ajuda a mitigar",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "seleção adversa e risco moral.",
+      "B": "apenas o risco de mercado.",
+      "C": "apenas o risco de liquidez.",
+      "D": "o risco cambial.",
+      "E": "a inflação esperada."
+    },
+    "gabarito": "A",
+    "comentario": "Garantias servem de triagem e alinham incentivos do tomador.",
+    "distratores": {
+      "B": "Não é o foco.",
+      "C": "Não é o foco.",
+      "D": "Não é o foco.",
+      "E": "Não é o foco."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MIC-0129",
+    "materia": "micro",
+    "topico": "informacao-assimetrica/contrato-incentivo",
+    "prioridade": "A",
+    "formato": "caso",
+    "dificuldade": 2,
+    "enunciado": "O conselho de um banco liga parte do bônus da diretoria ao lucro dos próximos três anos, com cláusula de devolução em caso de perdas. A medida enfrenta principalmente",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "o problema principal-agente.",
+      "B": "a seleção adversa de clientes.",
+      "C": "o problema do carona em bens públicos.",
+      "D": "a externalidade de rede.",
+      "E": "o efeito Giffen."
+    },
+    "gabarito": "A",
+    "comentario": "Remuneração diferida e clawback alinham incentivos e reduzem tomada excessiva de risco.",
+    "distratores": {
+      "B": "Não trata de clientes.",
+      "C": "Não decorre.",
+      "D": "Não decorre.",
+      "E": "Conceito de demanda."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MIC-0130",
+    "materia": "micro",
+    "topico": "incerteza/equivalente-certo-raiz",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 1,
+    "enunciado": "Com utilidade U(w) = √w, uma loteria paga 100 ou 0 com probabilidades iguais. O equivalente certo é",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "5.",
+      "B": "10.",
+      "C": "25.",
+      "D": "50.",
+      "E": "75."
+    },
+    "gabarito": "C",
+    "comentario": "UE = 0,5 × 10 = 5; EC = 5² = 25.",
+    "distratores": {
+      "A": "Utilidade esperada.",
+      "B": "√100.",
+      "D": "Valor esperado.",
+      "E": "Somou o prêmio ao valor esperado."
+    },
+    "verificacao": "assert (0.5*100**0.5)**2==25",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MIC-0131",
+    "materia": "micro",
+    "topico": "incerteza/premio-risco-raiz",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 1,
+    "enunciado": "Para a loteria anterior (100 ou 0, probabilidades iguais) e utilidade √w, o prêmio de risco é",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "5.",
+      "B": "10.",
+      "C": "25.",
+      "D": "50.",
+      "E": "75."
+    },
+    "gabarito": "C",
+    "comentario": "Prêmio = valor esperado − equivalente certo = 50 − 25 = 25.",
+    "distratores": {
+      "A": "Utilidade esperada.",
+      "B": "√100.",
+      "D": "Valor esperado.",
+      "E": "Somou."
+    },
+    "verificacao": "assert 50-25==25",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MIC-0132",
+    "materia": "micro",
+    "topico": "incerteza/disposicao-seguro",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 3,
+    "enunciado": "Um agente com U(w) = ln w tem riqueza 100 e chance de 50% de perder 75. Considerando ln 25 ≈ 3,22 e ln 100 ≈ 4,61, e que e^3,915 ≈ 50, o valor máximo que pagaria por seguro completo é de aproximadamente",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "25.",
+      "B": "37,5.",
+      "C": "50.",
+      "D": "62,5.",
+      "E": "75."
+    },
+    "gabarito": "C",
+    "comentario": "UE = 0,5(4,61 + 3,22) = 3,915; EC = 50. Paga até 100 − 50 = 50 (prêmio atuarial 37,5).",
+    "distratores": {
+      "A": "Riqueza no estado ruim.",
+      "B": "Prêmio atuarialmente justo.",
+      "D": "Riqueza esperada.",
+      "E": "Perda total."
+    },
+    "verificacao": "import math\nue=0.5*(math.log(100)+math.log(25))\nassert round(math.exp(ue))==50 and 0.5*75==37.5",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MIC-0133",
+    "materia": "micro",
+    "topico": "incerteza/dominancia-estocastica",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 2,
+    "enunciado": "A loteria A domina a B em primeira ordem quando",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "todo agente com utilidade crescente prefere A.",
+      "B": "A tem maior variância.",
+      "C": "apenas os avessos ao risco preferem A.",
+      "D": "A e B têm a mesma média.",
+      "E": "A tem menor valor esperado."
+    },
+    "gabarito": "A",
+    "comentario": "Sua função de distribuição acumulada fica sempre abaixo (ou igual) à de B.",
+    "distratores": {
+      "B": "Não é o critério.",
+      "C": "É segunda ordem.",
+      "D": "Não necessariamente.",
+      "E": "Teria maior média."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MIC-0134",
+    "materia": "micro",
+    "topico": "incerteza/diversificacao-variancia",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 2,
+    "enunciado": "Dois ativos independentes têm variância 0,04 cada. Uma carteira com 50% em cada tem variância de",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "0,01.",
+      "B": "0,02.",
+      "C": "0,03.",
+      "D": "0,04.",
+      "E": "0,08."
+    },
+    "gabarito": "B",
+    "comentario": "0,25 × 0,04 + 0,25 × 0,04 = 0,02.",
+    "distratores": {
+      "A": "Usou só uma parcela.",
+      "C": "Supôs correlação parcial arbitrária.",
+      "D": "Ignorou a diversificação.",
+      "E": "Somou as variâncias."
+    },
+    "verificacao": "assert round(0.25*0.04*2,4)==0.02",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MIC-0135",
+    "materia": "micro",
+    "topico": "incerteza/aversao-relativa",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 2,
+    "enunciado": "A utilidade U(w) = ln w apresenta",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "amor ao risco para riquezas altas.",
+      "B": "ARA constante e ARR crescente.",
+      "C": "neutralidade ao risco em toda a faixa.",
+      "D": "ARA decrescente e ARR constante.",
+      "E": "ARA crescente e ARR decrescente."
+    },
+    "gabarito": "D",
+    "comentario": "Aversão absoluta (ARA) A(w) = 1 ÷ w, decrescente; aversão relativa (ARR) R(w) = w × A(w) = 1, constante.",
+    "distratores": {
+      "A": "É côncava.",
+      "B": "ARA constante é da exponencial.",
+      "C": "Seria linear.",
+      "E": "Inverteu."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MIC-0136",
+    "materia": "micro",
+    "topico": "firma/oferta-curto-prazo",
+    "prioridade": "B",
+    "formato": "calculo",
+    "dificuldade": 2,
+    "enunciado": "Uma firma competitiva tem custo C(q) = 100 + q², com custo fixo afundado. A curva de oferta de curto prazo é",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "q = P ÷ 2, para qualquer P > 0.",
+      "B": "q = P ÷ 2, apenas para P ≥ 20.",
+      "C": "q = P, para P ≥ 10.",
+      "D": "q = 2P, para P > 0.",
+      "E": "q = P ÷ 2, apenas para P ≥ 10."
+    },
+    "gabarito": "A",
+    "comentario": "CMg = 2q; o CVMe = q tem mínimo em zero, logo a firma produz para todo P > 0. P ≥ 20 é a condição de longo prazo (mínimo do CMe).",
+    "distratores": {
+      "B": "Condição de longo prazo.",
+      "C": "Errou a derivada.",
+      "D": "Inverteu.",
+      "E": "Usou um mínimo inexistente."
+    },
+    "verificacao": "import math\nassert 2*math.sqrt(100)==20",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MIC-0137",
+    "materia": "micro",
+    "topico": "firma/cme-minimo",
+    "prioridade": "B",
+    "formato": "calculo",
+    "dificuldade": 1,
+    "enunciado": "Para C(q) = 100 + q², a escala eficiente (mínimo do custo médio) ocorre em",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "q = 100.",
+      "B": "q = 50.",
+      "C": "q = 20.",
+      "D": "q = 10.",
+      "E": "q = 5."
+    },
+    "gabarito": "D",
+    "comentario": "CMe = 100/q + q; mínimo onde CMe = CMg: 100/q + q = 2q ⇒ q = 10, CMe = 20.",
+    "distratores": {
+      "A": "Informou o custo fixo.",
+      "B": "Errou a condição.",
+      "C": "Informou o CMe mínimo.",
+      "E": "Metade."
+    },
+    "verificacao": "assert 100/10+10==2*10",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MIC-0138",
+    "materia": "micro",
+    "topico": "firma/economias-escopo",
+    "prioridade": "B",
+    "formato": "correta",
+    "dificuldade": 2,
+    "enunciado": "Há economias de escopo quando",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "produzir dois bens juntos custa menos.",
+      "B": "o custo médio cai com a escala de um só bem.",
+      "C": "os rendimentos de escala são constantes.",
+      "D": "o custo marginal é constante em toda a faixa.",
+      "E": "a firma opera no mínimo do custo médio."
+    },
+    "gabarito": "A",
+    "comentario": "C(q₁, q₂) < C(q₁, 0) + C(0, q₂); bancos que ofertam crédito e serviços são exemplo usual.",
+    "distratores": {
+      "B": "Economia de escala.",
+      "C": "Não define escopo.",
+      "D": "Não define escopo.",
+      "E": "Não define escopo."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MIC-0139",
+    "materia": "micro",
+    "topico": "firma/tmst-cobb",
+    "prioridade": "B",
+    "formato": "calculo",
+    "dificuldade": 2,
+    "enunciado": "Com função de produção Q = K^0,5 L^0,5, K = 16 e L = 4, a taxa marginal de substituição técnica (PMgL ÷ PMgK) é",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "0,25.",
+      "B": "1.",
+      "C": "2.",
+      "D": "4.",
+      "E": "8."
+    },
+    "gabarito": "D",
+    "comentario": "TMST = (α_L ÷ α_K) × (K ÷ L) = 16 ÷ 4 = 4.",
+    "distratores": {
+      "A": "Inverteu.",
+      "B": "Supôs proporções iguais.",
+      "C": "Tomou a raiz.",
+      "E": "Dobrou."
+    },
+    "verificacao": "K,L=16,4\npl=0.5*K**0.5*L**-0.5; pk=0.5*K**-0.5*L**0.5\nassert round(pl/pk,6)==4",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MIC-0140",
+    "materia": "micro",
+    "topico": "firma/rendimentos-soma",
+    "prioridade": "B",
+    "formato": "vf",
+    "dificuldade": 2,
+    "enunciado": "Avalie se as afirmativas a seguir sobre funções Cobb-Douglas Q = A K^α L^β são verdadeiras (V) ou falsas (F).\n\nAs afirmativas são, respectivamente,",
+    "afirmativas": [
+      "Se α + β > 1, há rendimentos crescentes de escala.",
+      "Com α + β = 1, o produto marginal de cada fator é decrescente.",
+      "Com α + β < 1, o custo médio de longo prazo é decrescente."
+    ],
+    "alternativas": {
+      "A": "V – V – V.",
+      "B": "F – V – F.",
+      "C": "V – V – F.",
+      "D": "V – F – V.",
+      "E": "F – F – V."
+    },
+    "gabarito": "C",
+    "comentario": "III é falsa: rendimentos decrescentes de escala implicam custo médio de longo prazo crescente.",
+    "distratores": {
+      "A": "III é falsa.",
+      "B": "I é verdadeira.",
+      "D": "II é verdadeira.",
+      "E": "I e II verdadeiras."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MIC-0141",
+    "materia": "micro",
+    "topico": "firma/custo-oportunidade",
+    "prioridade": "B",
+    "formato": "caso",
+    "dificuldade": 1,
+    "enunciado": "Um empresário deixa emprego que pagava R$ 120 mil ao ano para abrir negócio que gera receita de R$ 300 mil e custos contábeis de R$ 200 mil. O lucro econômico é",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "R$ 0.",
+      "B": "R$ 100 mil.",
+      "C": "R$ 220 mil.",
+      "D": "−R$ 20 mil.",
+      "E": "−R$ 120 mil."
+    },
+    "gabarito": "D",
+    "comentario": "Lucro contábil de 100 menos custo de oportunidade de 120: −20.",
+    "distratores": {
+      "A": "Supôs equilíbrio de longo prazo.",
+      "B": "Lucro contábil.",
+      "C": "Somou o salário.",
+      "E": "Informou só o custo de oportunidade."
+    },
+    "verificacao": "assert 300-200-120==-20 and 300-200==100 and 100+120==220",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MIC-0142",
+    "materia": "micro",
+    "topico": "firma/curva-envoltoria",
+    "prioridade": "B",
+    "formato": "correta",
+    "dificuldade": 3,
+    "enunciado": "A curva de custo médio de longo prazo é a envoltória das curvas de custo médio de curto prazo. Isso significa que ela",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "fica acima das curvas de curto prazo.",
+      "B": "passa pelo mínimo de todas as curvas de curto prazo.",
+      "C": "coincide com a curva de custo marginal de longo prazo.",
+      "D": "é sempre horizontal.",
+      "E": "nunca fica acima de nenhuma curva de curto prazo."
+    },
+    "gabarito": "E",
+    "comentario": "Em geral, tangencia as de curto prazo fora dos seus mínimos, salvo no mínimo do CMeLP.",
+    "distratores": {
+      "A": "Fica abaixo ou igual.",
+      "B": "Só no mínimo do longo prazo.",
+      "C": "Não coincidem.",
+      "D": "Só com rendimentos constantes."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MIC-0143",
+    "materia": "micro",
+    "topico": "firma/maximo-lucro-condicao",
+    "prioridade": "B",
+    "formato": "correta",
+    "dificuldade": 1,
+    "enunciado": "Uma firma competitiva maximiza lucro produzindo onde",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "o preço iguala o custo fixo médio.",
+      "B": "a receita total é máxima.",
+      "C": "o custo médio é mínimo.",
+      "D": "o custo marginal é mínimo.",
+      "E": "o preço iguala o custo marginal crescente."
+    },
+    "gabarito": "E",
+    "comentario": "P = CMg, com CMg crescente (condição de segunda ordem).",
+    "distratores": {
+      "A": "Não é o critério.",
+      "B": "Não é o critério.",
+      "C": "Só no longo prazo competitivo.",
+      "D": "Condição de segunda ordem violada."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MIC-0144",
+    "materia": "micro",
+    "topico": "firma/tecnologia-isocusto",
+    "prioridade": "B",
+    "formato": "caso",
+    "dificuldade": 2,
+    "enunciado": "O salário sobe e o custo do capital fica constante. Para produzir a mesma quantidade com o menor custo, a firma",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "aumenta o uso de ambos os fatores.",
+      "B": "substitui capital por trabalho.",
+      "C": "mantém a combinação de fatores.",
+      "D": "reduz o uso de ambos os fatores.",
+      "E": "substitui trabalho por capital."
+    },
+    "gabarito": "E",
+    "comentario": "A isocusto fica mais inclinada; a nova tangência usa mais K e menos L.",
+    "distratores": {
+      "A": "Não decorre.",
+      "B": "Invertido.",
+      "C": "Há substituição.",
+      "D": "A produção é mantida."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MIC-0145",
+    "materia": "micro",
+    "topico": "equilibrio-geral/tms-igual",
+    "prioridade": "B",
+    "formato": "correta",
+    "dificuldade": 1,
+    "enunciado": "Na caixa de Edgeworth, uma alocação é Pareto eficiente na troca quando",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "as TMS dos dois consumidores se igualam.",
+      "B": "as dotações iniciais dos dois são iguais.",
+      "C": "os preços relativos dos bens são iguais a 1.",
+      "D": "um só consumidor detém todos os bens.",
+      "E": "as utilidades dos dois consumidores são iguais."
+    },
+    "gabarito": "A",
+    "comentario": "Tangência das curvas de indiferença.",
+    "distratores": {
+      "B": "Não é condição.",
+      "C": "Não é condição.",
+      "D": "Pode ser eficiente, mas não é a condição geral.",
+      "E": "Não é condição."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MIC-0146",
+    "materia": "micro",
+    "topico": "equilibrio-geral/edgeworth-calc",
+    "prioridade": "B",
+    "formato": "calculo",
+    "dificuldade": 3,
+    "enunciado": "Dois consumidores têm U = x·y. A tem dotação (8, 2) e B, (2, 8). Normalizando p_y = 1, o preço de equilíbrio de x é",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "0,25.",
+      "B": "0,5.",
+      "C": "1.",
+      "D": "2.",
+      "E": "4."
+    },
+    "gabarito": "C",
+    "comentario": "Demandas: xA = (8p + 2) ÷ 2p, xB = (2p + 8) ÷ 2p. Somando e igualando a 10: 10p + 10 = 20p ⇒ p = 1.",
+    "distratores": {
+      "A": "Inverteu a razão.",
+      "B": "Inverteu a escassez.",
+      "D": "Dobrou.",
+      "E": "Razão de dotações de A."
+    },
+    "verificacao": "p=1\nassert (8*p+2)/(2*p)+(2*p+8)/(2*p)==10",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MIC-0147",
+    "materia": "micro",
+    "topico": "equilibrio-geral/eficiencia-producao",
+    "prioridade": "B",
+    "formato": "correta",
+    "dificuldade": 2,
+    "enunciado": "A eficiência na combinação de produção e consumo (eficiência global) exige que",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "a fronteira de possibilidades seja linear.",
+      "B": "a TMST de todas as firmas seja igual a 1.",
+      "C": "os preços sejam iguais aos custos médios.",
+      "D": "a TMT iguale a TMS dos consumidores.",
+      "E": "todos os consumidores tenham a mesma renda."
+    },
+    "gabarito": "D",
+    "comentario": "TMT = TMS: a troca técnica entre bens iguala a disposição a trocar dos consumidores.",
+    "distratores": {
+      "A": "Não é condição.",
+      "B": "Não é condição.",
+      "C": "Não é condição.",
+      "E": "Distribuição não é condição de Pareto."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MIC-0148",
+    "materia": "micro",
+    "topico": "equilibrio-geral/walras-mercados",
+    "prioridade": "B",
+    "formato": "caso",
+    "dificuldade": 2,
+    "enunciado": "Em uma economia com cinco mercados, quatro estão em equilíbrio. Pela lei de Walras, o quinto mercado",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "define o numerário.",
+      "B": "tem excesso de demanda.",
+      "C": "tem excesso de oferta.",
+      "D": "pode estar em qualquer situação.",
+      "E": "também está em equilíbrio."
+    },
+    "gabarito": "E",
+    "comentario": "A soma dos valores dos excessos de demanda é zero.",
+    "distratores": {
+      "A": "O numerário é escolha de normalização.",
+      "B": "Contraria a lei.",
+      "C": "Contraria a lei.",
+      "D": "A lei determina."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MIC-0149",
+    "materia": "micro",
+    "topico": "equilibrio-geral/segundo-teorema-transferencias",
+    "prioridade": "B",
+    "formato": "correta",
+    "dificuldade": 2,
+    "enunciado": "Pelo segundo teorema do bem-estar, sob convexidade, qualquer alocação Pareto eficiente pode ser obtida como equilíbrio competitivo mediante",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "transferências lump-sum das dotações iniciais.",
+      "B": "controle direto dos preços relativos.",
+      "C": "impostos seletivos sobre o consumo.",
+      "D": "proibição do comércio entre os agentes.",
+      "E": "subsídios ao produtor de cada bem."
+    },
+    "gabarito": "A",
+    "comentario": "Transferências que não distorcem preços relativos.",
+    "distratores": {
+      "B": "Distorce.",
+      "C": "Distorce.",
+      "D": "Impede trocas.",
+      "E": "Distorce."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MIC-0150",
+    "materia": "micro",
+    "topico": "equilibrio-geral/utilidade-possibilidades",
+    "prioridade": "B",
+    "formato": "correta",
+    "dificuldade": 2,
+    "enunciado": "A fronteira de possibilidades de utilidade reúne",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "as alocações de equilíbrio com preços iguais.",
+      "B": "as cestas que custam o mesmo.",
+      "C": "as dotações iniciais possíveis.",
+      "D": "as combinações de utilidade das alocações Pareto eficientes.",
+      "E": "as utilidades máximas de cada consumidor isoladamente."
+    },
+    "gabarito": "D",
+    "comentario": "Cada ponto corresponde a uma alocação na curva de contrato.",
+    "distratores": {
+      "A": "Não decorre.",
+      "B": "Restrição orçamentária.",
+      "C": "Não decorre.",
+      "E": "Não decorre."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MIC-0151",
+    "materia": "micro",
+    "topico": "equilibrio-geral/bem-estar-social",
+    "prioridade": "B",
+    "formato": "afirmativas",
+    "dificuldade": 3,
+    "enunciado": "Sobre funções de bem-estar social, analise as afirmativas a seguir.\n\nEstá correto o que se afirma em",
+    "afirmativas": [
+      "A função utilitarista soma as utilidades individuais.",
+      "A função rawlsiana maximiza a utilidade do indivíduo em pior situação.",
+      "O critério de Pareto permite ordenar todas as alocações."
+    ],
+    "alternativas": {
+      "A": "I, apenas.",
+      "B": "I e II, apenas.",
+      "C": "I e III, apenas.",
+      "D": "II e III, apenas.",
+      "E": "I, II e III."
+    },
+    "gabarito": "B",
+    "comentario": "III é falsa: Pareto é ordenação incompleta.",
+    "distratores": {
+      "A": "II também.",
+      "C": "III é falsa.",
+      "D": "I é verdadeira.",
+      "E": "III é falsa."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "MIC-0152",
+    "materia": "micro",
+    "topico": "equilibrio-geral/arrow",
+    "prioridade": "B",
+    "formato": "correta",
+    "dificuldade": 3,
+    "enunciado": "O teorema da impossibilidade de Arrow afirma que, com três ou mais alternativas, nenhuma regra de agregação de preferências satisfaz simultaneamente",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "eficiência produtiva e equidade distributiva.",
+      "B": "Pareto, independência e não ditadura, entre outras.",
+      "C": "convexidade e monotonicidade das preferências.",
+      "D": "transitividade e completude individuais.",
+      "E": "os dois teoremas do bem-estar ao mesmo tempo."
+    },
+    "gabarito": "B",
+    "comentario": "Domínio irrestrito, Pareto fraco, independência de alternativas irrelevantes e não ditadura não podem valer juntas.",
+    "distratores": {
+      "A": "Não é o teorema.",
+      "C": "Propriedades de preferências.",
+      "D": "Supostas individualmente.",
+      "E": "Não é o teorema."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
   }
 ]
