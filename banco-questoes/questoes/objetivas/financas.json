@@ -5701,5 +5701,3405 @@
     "fonte": "inedita",
     "lote": 2,
     "conferido": true
+  },
+  {
+    "id": "FIN-0182",
+    "materia": "financas",
+    "topico": "matematica-financeira/taxas-equivalentes",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 1,
+    "enunciado": "Uma aplicação rende 44% em dois anos, em regime de juros compostos. A taxa anual equivalente é",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "12%.",
+      "B": "18%.",
+      "C": "20%.",
+      "D": "22%.",
+      "E": "44%."
+    },
+    "gabarito": "C",
+    "comentario": "(1 + i)² = 1,44, logo 1 + i = 1,2 e i = 20% ao ano.",
+    "distratores": {
+      "A": "Calculou a raiz de 0,44 e errou a casa decimal.",
+      "B": "Subtraiu 2 pontos da taxa por ano sem calcular a raiz.",
+      "D": "Dividiu 44% por 2, como em juros simples.",
+      "E": "Informou a taxa do biênio."
+    },
+    "verificacao": "assert round(1.44**0.5-1,4)==0.2",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "FIN-0183",
+    "materia": "financas",
+    "topico": "matematica-financeira/taxa-aparente",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 1,
+    "enunciado": "Um investidor deseja ganho real de 6% ao ano. Com inflação esperada de 4% ao ano, a taxa nominal (aparente) que ele deve exigir é",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "2,00%.",
+      "B": "10,00%.",
+      "C": "10,24%.",
+      "D": "10,40%.",
+      "E": "24,00%."
+    },
+    "gabarito": "C",
+    "comentario": "(1,06 × 1,04) − 1 = 10,24%.",
+    "distratores": {
+      "A": "Subtraiu as taxas.",
+      "B": "Somou as taxas.",
+      "D": "Errou o produto cruzado.",
+      "E": "Multiplicou as taxas."
+    },
+    "verificacao": "assert round((1.06*1.04-1)*100,2)==10.24",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "FIN-0184",
+    "materia": "financas",
+    "topico": "matematica-financeira/desconto-racional-composto",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 2,
+    "enunciado": "Um título de valor nominal R$ 11.025 vence em dois meses e é descontado à taxa de 5% ao mês, no regime de desconto racional composto. O valor do desconto é",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "R$ 525.",
+      "B": "R$ 1.025.",
+      "C": "R$ 1.050.",
+      "D": "R$ 1.102,50.",
+      "E": "R$ 10.000."
+    },
+    "gabarito": "B",
+    "comentario": "Valor atual = 11.025 ÷ 1,05² = 10.000. Desconto = 11.025 − 10.000 = 1.025.",
+    "distratores": {
+      "A": "Usou só um mês.",
+      "C": "Calculou juros compostos sobre 10.000 de forma simples.",
+      "D": "Aplicou desconto comercial simples de 10%.",
+      "E": "Informou o valor atual."
+    },
+    "verificacao": "assert round(11025/1.05**2,2)==10000 and round(11025*0.1,2)==1102.5",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "FIN-0185",
+    "materia": "financas",
+    "topico": "matematica-financeira/desconto-comercial",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 2,
+    "enunciado": "Um título é descontado dois meses antes do vencimento, com desconto comercial simples à taxa de 5% ao mês. A taxa efetiva de juros da operação, no período de dois meses, é de aproximadamente",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "9,52%.",
+      "B": "10,00%.",
+      "C": "10,25%.",
+      "D": "11,11%.",
+      "E": "12,50%."
+    },
+    "gabarito": "D",
+    "comentario": "O desconto é 10% do valor nominal: recebe-se 90 por 100. Taxa efetiva = 10 ÷ 90 ≈ 11,11%.",
+    "distratores": {
+      "A": "Dividiu 10 por 105.",
+      "B": "Informou a taxa de desconto do período.",
+      "C": "Capitalizou 5% ao mês.",
+      "E": "Dividiu 10 por 80."
+    },
+    "verificacao": "assert round(10/90*100,2)==11.11 and round(10/105*100,2)==9.52",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "FIN-0186",
+    "materia": "financas",
+    "topico": "matematica-financeira/serie-antecipada",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 2,
+    "enunciado": "Um bem é vendido em três parcelas anuais iguais de R$ 1.000, a primeira no ato da compra. À taxa de 10% ao ano, o valor à vista equivalente é de aproximadamente",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "R$ 2.486,85.",
+      "B": "R$ 2.735,54.",
+      "C": "R$ 2.818,18.",
+      "D": "R$ 3.000,00.",
+      "E": "R$ 3.310,00."
+    },
+    "gabarito": "B",
+    "comentario": "PV = 1.000 + 1.000 ÷ 1,1 + 1.000 ÷ 1,21 ≈ 1.000 + 909,09 + 826,45 = 2.735,54.",
+    "distratores": {
+      "A": "Tratou a série como postecipada.",
+      "C": "Descontou só a última parcela.",
+      "D": "Ignorou o desconto.",
+      "E": "Capitalizou em vez de descontar."
+    },
+    "verificacao": "pv=sum(1000/1.1**t for t in range(3))\nassert round(pv,2)==2735.54 and round(sum(1000/1.1**t for t in range(1,4)),2)==2486.85",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "FIN-0187",
+    "materia": "financas",
+    "topico": "matematica-financeira/serie-diferida",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 2,
+    "enunciado": "Um financiamento será pago em duas parcelas de R$ 1.210, nos meses 2 e 3, com carência no mês 1. À taxa de 10% ao mês, o valor financiado é de aproximadamente",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "R$ 2.420,00.",
+      "B": "R$ 2.200,00.",
+      "C": "R$ 2.100,00.",
+      "D": "R$ 2.000,00.",
+      "E": "R$ 1.909,09."
+    },
+    "gabarito": "E",
+    "comentario": "PV = 1.210 ÷ 1,1² + 1.210 ÷ 1,1³ = 1.000 + 909,09 = 1.909,09.",
+    "distratores": {
+      "A": "Somou as parcelas sem descontar.",
+      "B": "Descontou as parcelas um mês só.",
+      "C": "Ignorou a carência.",
+      "D": "Descontou as duas parcelas por 1,21."
+    },
+    "verificacao": "assert round(1210/1.1**2+1210/1.1**3,2)==1909.09 and round(1210/1.1+1210/1.21,2)==2100",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "FIN-0188",
+    "materia": "financas",
+    "topico": "matematica-financeira/perpetuidade-crescente",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 1,
+    "enunciado": "Um ativo pagará R$ 100 daqui a um ano, valor que crescerá 2% ao ano indefinidamente. Com taxa de desconto de 12% ao ano, o valor presente do ativo é",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "R$ 714,29.",
+      "B": "R$ 833,33.",
+      "C": "R$ 1.000,00.",
+      "D": "R$ 1.020,00.",
+      "E": "R$ 5.000,00."
+    },
+    "gabarito": "C",
+    "comentario": "Perpetuidade crescente: 100 ÷ (0,12 − 0,02) = 1.000.",
+    "distratores": {
+      "A": "Somou a taxa de crescimento à de desconto.",
+      "B": "Ignorou o crescimento.",
+      "D": "Usou o fluxo já crescido.",
+      "E": "Dividiu pelo crescimento."
+    },
+    "verificacao": "assert round(100/(0.12-0.02),2)==1000 and round(100/0.12,2)==833.33 and round(100/0.14,2)==714.29",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "FIN-0189",
+    "materia": "financas",
+    "topico": "matematica-financeira/indice-lucratividade",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 1,
+    "enunciado": "Um projeto exige investimento inicial de R$ 1.000 e gera fluxos cujo valor presente, ao custo de capital, é de R$ 1.250. O índice de lucratividade e o VPL são, respectivamente,",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "0,80 e −R$ 250.",
+      "B": "1,25 e R$ 250.",
+      "C": "1,25 e R$ 1.250.",
+      "D": "0,25 e R$ 250.",
+      "E": "2,25 e R$ 2.250."
+    },
+    "gabarito": "B",
+    "comentario": "IL = 1.250 ÷ 1.000 = 1,25; VPL = 1.250 − 1.000 = 250.",
+    "distratores": {
+      "A": "Inverteu a razão.",
+      "C": "Informou o valor presente bruto.",
+      "D": "Informou o VPL relativo.",
+      "E": "Somou investimento e fluxos."
+    },
+    "verificacao": "assert 1250/1000==1.25 and 1250-1000==250",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "FIN-0190",
+    "materia": "financas",
+    "topico": "matematica-financeira/payback-descontado",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 2,
+    "enunciado": "Um projeto exige R$ 1.000 hoje e gera R$ 550, R$ 605 e R$ 665,50 ao fim dos anos 1, 2 e 3. Com custo de capital de 10% ao ano, o payback descontado é de",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "1,0 ano.",
+      "B": "1,7 ano.",
+      "C": "2,0 anos.",
+      "D": "2,5 anos.",
+      "E": "3,0 anos."
+    },
+    "gabarito": "C",
+    "comentario": "Os valores presentes são 500 em cada ano. O investimento é recuperado ao fim do ano 2.",
+    "distratores": {
+      "A": "Considerou só o primeiro fluxo.",
+      "B": "Calculou o payback simples (1 + 450 ÷ 605).",
+      "D": "Interpolou sem necessidade.",
+      "E": "Esperou todos os fluxos."
+    },
+    "verificacao": "pv=[550/1.1,605/1.21,665.5/1.331]\nassert [round(v,2) for v in pv]==[500,500,500] and round(1+450/605,1)==1.7",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "FIN-0191",
+    "materia": "financas",
+    "topico": "matematica-financeira/tir",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 1,
+    "enunciado": "Um investimento de R$ 1.000 gera um único recebimento de R$ 1.210 ao fim de dois anos. A taxa interna de retorno é de",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "21,0% ao ano.",
+      "B": "11,0% ao ano.",
+      "C": "10,5% ao ano.",
+      "D": "10,0% ao ano.",
+      "E": "9,5% ao ano."
+    },
+    "gabarito": "D",
+    "comentario": "1.000 (1 + TIR)² = 1.210, logo TIR = 10% ao ano.",
+    "distratores": {
+      "A": "Informou o retorno do biênio.",
+      "B": "Errou a raiz.",
+      "C": "Dividiu 21% por 2.",
+      "E": "Arredondou para baixo sem calcular."
+    },
+    "verificacao": "assert round((1210/1000)**0.5-1,4)==0.1",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "FIN-0192",
+    "materia": "financas",
+    "topico": "matematica-financeira/vpl-versus-tir",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 3,
+    "enunciado": "Dois projetos mutuamente excludentes têm escalas diferentes. O projeto X tem TIR maior; o projeto Y tem VPL maior ao custo de capital da empresa. Assinale a afirmativa correta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "Deve-se escolher Y, pois o VPL mede a criação de valor em moeda.",
+      "B": "Deve-se escolher X, pois a TIR maior garante maior riqueza.",
+      "C": "Os critérios nunca divergem em projetos excludentes.",
+      "D": "A TIR supõe reinvestimento ao custo de capital, o que a torna superior.",
+      "E": "Deve-se escolher o projeto de menor investimento."
+    },
+    "gabarito": "A",
+    "comentario": "Com escalas diferentes, TIR e VPL podem divergir. O VPL mede o valor criado e supõe reinvestimento ao custo de capital, hipótese mais razoável que a da TIR.",
+    "distratores": {
+      "B": "TIR é taxa, não valor criado.",
+      "C": "Divergem com escalas ou perfis diferentes.",
+      "D": "A TIR supõe reinvestimento à própria TIR.",
+      "E": "O tamanho do investimento não é critério."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "FIN-0193",
+    "materia": "financas",
+    "topico": "matematica-financeira/tir-multipla",
+    "prioridade": "A",
+    "formato": "vf",
+    "dificuldade": 3,
+    "enunciado": "Avalie se as afirmativas a seguir, sobre a taxa interna de retorno, são verdadeiras (V) ou falsas (F).\n\nAs afirmativas são, respectivamente,",
+    "afirmativas": [
+      "Fluxos com mais de uma troca de sinal podem ter mais de uma TIR.",
+      "A TIR de um projeto não depende do custo de capital da empresa.",
+      "Entre dois projetos, o de maior TIR tem sempre o maior VPL."
+    ],
+    "alternativas": {
+      "A": "V – V – V.",
+      "B": "F – V – F.",
+      "C": "V – V – F.",
+      "D": "V – F – V.",
+      "E": "F – F – V."
+    },
+    "gabarito": "C",
+    "comentario": "Pela regra de sinais, fluxos não convencionais podem ter várias TIR. A TIR depende só dos fluxos. A ordem por TIR pode diferir da ordem por VPL.",
+    "distratores": {
+      "A": "III é falsa.",
+      "B": "I é verdadeira.",
+      "D": "II é verdadeira e III é falsa.",
+      "E": "I e II são verdadeiras."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "FIN-0194",
+    "materia": "financas",
+    "topico": "matematica-financeira/sac",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 2,
+    "enunciado": "Um empréstimo de R$ 12.000 é pago pelo Sistema de Amortização Constante em 12 prestações mensais, à taxa de 2% ao mês. O valor da quinta prestação é",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "R$ 1.000.",
+      "B": "R$ 1.080.",
+      "C": "R$ 1.160.",
+      "D": "R$ 1.180.",
+      "E": "R$ 1.240."
+    },
+    "gabarito": "C",
+    "comentario": "Amortização = 1.000. Após quatro prestações, o saldo é 8.000; juros = 160. Prestação = 1.160.",
+    "distratores": {
+      "A": "Informou só a amortização.",
+      "B": "Contou as prestações de trás para frente (saldo de 4.000).",
+      "D": "Usou o saldo após três prestações.",
+      "E": "Informou a primeira prestação."
+    },
+    "verificacao": "assert 1000+0.02*(12000-4*1000)==1160 and 1000+0.02*9000==1180 and 1000+0.02*4000==1080",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "FIN-0195",
+    "materia": "financas",
+    "topico": "matematica-financeira/price",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 3,
+    "enunciado": "Um empréstimo de R$ 10.000 é pago pela Tabela Price em duas prestações anuais, à taxa de 10% ao ano. A amortização contida na primeira prestação é de aproximadamente",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "R$ 4.545,45.",
+      "B": "R$ 4.761,90.",
+      "C": "R$ 5.000,00.",
+      "D": "R$ 5.238,10.",
+      "E": "R$ 5.761,90."
+    },
+    "gabarito": "B",
+    "comentario": "Prestação = 10.000 ÷ (1/1,1 + 1/1,21) ≈ 5.761,90. Juros do ano 1 = 1.000. Amortização = 4.761,90.",
+    "distratores": {
+      "A": "Descontou 5.000 por um ano.",
+      "C": "Usou amortização constante.",
+      "D": "Informou a amortização da segunda prestação.",
+      "E": "Informou a prestação."
+    },
+    "verificacao": "p=10000/(1/1.1+1/1.21)\nassert round(p,2)==5761.9 and round(p-1000,2)==4761.9 and round(10000-(p-1000),2)==5238.1",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "FIN-0196",
+    "materia": "financas",
+    "topico": "matematica-financeira/taxa-nominal",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 2,
+    "enunciado": "Uma operação cobra taxa nominal de 24% ao ano, capitalizada mensalmente. A taxa efetiva anual é de aproximadamente",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "24,00%.",
+      "B": "25,44%.",
+      "C": "26,82%.",
+      "D": "27,50%.",
+      "E": "28,80%."
+    },
+    "gabarito": "C",
+    "comentario": "Taxa mensal = 2%. Efetiva anual = 1,02¹² − 1 ≈ 26,82%.",
+    "distratores": {
+      "A": "Confundiu nominal com efetiva.",
+      "B": "Capitalizou semestralmente.",
+      "D": "Arredondou o fator anual.",
+      "E": "Multiplicou 24% por 1,2."
+    },
+    "verificacao": "assert round((1.02**12-1)*100,2)==26.82 and round((1.12**2-1)*100,2)==25.44",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "FIN-0197",
+    "materia": "financas",
+    "topico": "matematica-financeira/custo-efetivo-total",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 1,
+    "enunciado": "O custo efetivo total (CET) de uma operação de crédito",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "inclui juros, tarifas, tributos e seguros, expressos em taxa percentual.",
+      "B": "corresponde apenas à taxa de juros nominal do contrato.",
+      "C": "exclui tributos incidentes sobre a operação.",
+      "D": "é sempre igual para operações com a mesma taxa de juros.",
+      "E": "só é calculado em operações com garantia real."
+    },
+    "gabarito": "A",
+    "comentario": "O CET reúne todos os encargos e despesas da operação, e não só os juros; por isso duas operações com a mesma taxa podem ter CET diferentes.",
+    "distratores": {
+      "B": "Inclui outros encargos.",
+      "C": "Inclui tributos.",
+      "D": "Tarifas e seguros diferenciam o CET.",
+      "E": "Vale para operações em geral."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "FIN-0198",
+    "materia": "financas",
+    "topico": "renda-fixa/ltn",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 1,
+    "enunciado": "Uma LTN com valor de face de R$ 1.000 vence em exatamente 252 dias úteis. Se a taxa de mercado é de 12,5% ao ano (base 252), o preço do título é de aproximadamente",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "R$ 1.125,00.",
+      "B": "R$ 1.000,00.",
+      "C": "R$ 890,00.",
+      "D": "R$ 888,89.",
+      "E": "R$ 875,00."
+    },
+    "gabarito": "D",
+    "comentario": "PU = 1.000 ÷ 1,125 ≈ 888,89.",
+    "distratores": {
+      "A": "Capitalizou o valor de face.",
+      "B": "Ignorou o desconto.",
+      "C": "Arredondou incorretamente.",
+      "E": "Subtraiu 12,5% do valor de face."
+    },
+    "verificacao": "assert round(1000/1.125,2)==888.89",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "FIN-0199",
+    "materia": "financas",
+    "topico": "renda-fixa/ntn-b",
+    "prioridade": "A",
+    "formato": "caso",
+    "dificuldade": 1,
+    "enunciado": "Um investidor quer proteger o poder de compra de longo prazo e receber fluxos de juros semestrais. Entre os títulos públicos federais, o mais adequado é a",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "LTN.",
+      "B": "LFT.",
+      "C": "NTN-F.",
+      "D": "NTN-B.",
+      "E": "LTN de curto prazo."
+    },
+    "gabarito": "D",
+    "comentario": "A NTN-B paga IPCA mais taxa real, com cupom semestral, protegendo o poder de compra.",
+    "distratores": {
+      "A": "É prefixada e sem cupom.",
+      "B": "Acompanha a Selic, sem proteção explícita contra a inflação.",
+      "C": "É prefixada.",
+      "E": "É prefixada e curta."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "FIN-0200",
+    "materia": "financas",
+    "topico": "renda-fixa/titulos-publicos-federais",
+    "prioridade": "A",
+    "formato": "incorreta",
+    "dificuldade": 1,
+    "enunciado": "Sobre títulos públicos federais, assinale a afirmativa incorreta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "A LTN é prefixada e paga o valor de face no vencimento.",
+      "B": "A NTN-F é prefixada e paga cupons semestrais.",
+      "C": "A LFT é remunerada pela Selic.",
+      "D": "A LTN paga cupons semestrais de juros.",
+      "E": "A NTN-B é indexada ao IPCA."
+    },
+    "gabarito": "D",
+    "comentario": "A LTN não paga cupons: é título de desconto, que paga só o valor de face no vencimento.",
+    "distratores": {
+      "A": "É verdadeira.",
+      "B": "É verdadeira.",
+      "C": "É verdadeira.",
+      "E": "É verdadeira."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "FIN-0201",
+    "materia": "financas",
+    "topico": "renda-fixa/duration-macaulay",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 2,
+    "enunciado": "Um título de dois anos paga cupom anual de 10% sobre o valor de face de R$ 1.000 e é negociado ao par, com taxa de 10% ao ano. A duration de Macaulay é de aproximadamente",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "1,74 ano.",
+      "B": "1,82 ano.",
+      "C": "1,91 ano.",
+      "D": "2,00 anos.",
+      "E": "2,10 anos."
+    },
+    "gabarito": "C",
+    "comentario": "VP dos fluxos: 90,91 e 909,09. D = (1 × 90,91 + 2 × 909,09) ÷ 1.000 ≈ 1,91 ano.",
+    "distratores": {
+      "A": "Dividiu a duration por 1,1 duas vezes.",
+      "B": "Calculou a duration modificada (1,91 ÷ 1,05).",
+      "D": "Confundiu duration com prazo.",
+      "E": "Usou fluxos não descontados."
+    },
+    "verificacao": "d=(1*100/1.1+2*1100/1.21)/1000\nassert round(d,2)==1.91 and round(d/1.05,2)==1.82 and round(d/1.1,2)==1.74",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "FIN-0202",
+    "materia": "financas",
+    "topico": "renda-fixa/duration-modificada",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 1,
+    "enunciado": "Um título tem duration modificada de 5. Se a taxa de mercado sobe 0,5 ponto percentual, a variação aproximada do preço é de",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "−5,0%.",
+      "B": "−2,5%.",
+      "C": "−0,5%.",
+      "D": "+2,5%.",
+      "E": "+5,0%."
+    },
+    "gabarito": "B",
+    "comentario": "ΔP/P ≈ −Dmod × Δy = −5 × 0,005 = −2,5%.",
+    "distratores": {
+      "A": "Usou variação de 1 ponto.",
+      "C": "Informou a variação da taxa.",
+      "D": "Trocou o sinal.",
+      "E": "Trocou o sinal e a variação."
+    },
+    "verificacao": "assert round(-5*0.005*100,1)==-2.5",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "FIN-0203",
+    "materia": "financas",
+    "topico": "renda-fixa/convexidade",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 3,
+    "enunciado": "Um título tem duration modificada de 6 e convexidade de 50. Para alta de 1 ponto percentual na taxa, a variação percentual do preço, considerando duration e convexidade, é de aproximadamente",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "−6,50%.",
+      "B": "−6,25%.",
+      "C": "−6,00%.",
+      "D": "−5,75%.",
+      "E": "−5,50%."
+    },
+    "gabarito": "D",
+    "comentario": "ΔP/P ≈ −6 × 0,01 + ½ × 50 × 0,01² = −6% + 0,25% = −5,75%.",
+    "distratores": {
+      "A": "Somou a convexidade sem o fator ½ e com sinal trocado.",
+      "B": "Subtraiu o ajuste de convexidade.",
+      "C": "Ignorou a convexidade.",
+      "E": "Usou a convexidade sem o fator ½."
+    },
+    "verificacao": "assert round((-6*0.01+0.5*50*0.0001)*100,2)==-5.75 and round((-6*0.01+50*0.0001)*100,2)==-5.5",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "FIN-0204",
+    "materia": "financas",
+    "topico": "renda-fixa/taxa-a-termo",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 2,
+    "enunciado": "A taxa à vista de um ano é de 10% ao ano e a de dois anos é de 11% ao ano. A taxa a termo implícita entre o primeiro e o segundo ano é de aproximadamente",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "10,50%.",
+      "B": "11,00%.",
+      "C": "11,50%.",
+      "D": "12,01%.",
+      "E": "21,00%."
+    },
+    "gabarito": "D",
+    "comentario": "(1,11²) ÷ 1,10 − 1 ≈ 12,01%.",
+    "distratores": {
+      "A": "Fez a média das taxas.",
+      "B": "Repetiu a taxa de dois anos.",
+      "C": "Somou metade da diferença.",
+      "E": "Somou as taxas."
+    },
+    "verificacao": "assert round((1.11**2/1.10-1)*100,2)==12.01",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "FIN-0205",
+    "materia": "financas",
+    "topico": "renda-fixa/teorias-ettj",
+    "prioridade": "A",
+    "formato": "afirmativas",
+    "dificuldade": 2,
+    "enunciado": "Analise as afirmativas a seguir, sobre teorias da estrutura a termo das taxas de juros.\n\nEstá correto o que se afirma em",
+    "afirmativas": [
+      "Pela teoria das expectativas puras, a taxa longa reflete as taxas curtas esperadas.",
+      "Pela teoria da preferência pela liquidez, a curva pode ser positivamente inclinada mesmo com juros curtos esperados constantes.",
+      "A teoria dos mercados segmentados supõe substituição perfeita entre títulos de prazos diferentes."
+    ],
+    "alternativas": {
+      "A": "I, apenas.",
+      "B": "I e II, apenas.",
+      "C": "I e III, apenas.",
+      "D": "II e III, apenas.",
+      "E": "I, II e III."
+    },
+    "gabarito": "B",
+    "comentario": "As expectativas puras ligam a taxa longa às curtas esperadas; a preferência pela liquidez acrescenta prêmio de prazo. Os mercados segmentados supõem justamente que não há substituição entre prazos.",
+    "distratores": {
+      "A": "Omitiu a preferência pela liquidez.",
+      "C": "Aceitou III, que é falsa.",
+      "D": "Aceitou III e rejeitou I.",
+      "E": "Aceitou III, que é falsa."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "FIN-0206",
+    "materia": "financas",
+    "topico": "renda-fixa/imunizacao",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 3,
+    "enunciado": "Um fundo de previdência tem um passivo com duration de 4 anos e quer imunizá-lo com dois títulos, de durations de 2 e de 6 anos. A fração da carteira aplicada no título de 2 anos deve ser de",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "25%.",
+      "B": "33%.",
+      "C": "50%.",
+      "D": "67%.",
+      "E": "100%."
+    },
+    "gabarito": "C",
+    "comentario": "w × 2 + (1 − w) × 6 = 4, logo w = 0,5.",
+    "distratores": {
+      "A": "Dividiu a diferença de durations (2) pela soma (8).",
+      "B": "Dividiu 2 por 6.",
+      "D": "Dividiu 4 por 6.",
+      "E": "Aplicou tudo no título mais curto."
+    },
+    "verificacao": "w=(6-4)/(6-2)\nassert w==0.5",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "FIN-0207",
+    "materia": "financas",
+    "topico": "acoes-avaliacao/crescimento-sustentavel",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 2,
+    "enunciado": "Uma empresa tem ROE de 15% e distribui 60% do lucro como dividendos. O dividendo esperado para o próximo ano é de R$ 3 por ação e o custo de capital próprio é de 12% ao ano. Pelo modelo de Gordon, com crescimento igual ao crescimento sustentável, o preço justo da ação é",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "R$ 25,00.",
+      "B": "R$ 33,33.",
+      "C": "R$ 50,00.",
+      "D": "R$ 75,00.",
+      "E": "R$ 100,00."
+    },
+    "gabarito": "C",
+    "comentario": "g = ROE × retenção = 15% × 0,4 = 6%. P = 3 ÷ (0,12 − 0,06) = 50.",
+    "distratores": {
+      "A": "Ignorou o crescimento.",
+      "B": "Usou g = 3%.",
+      "D": "Usou g = 8%.",
+      "E": "Usou g = 9% (ROE × payout)."
+    },
+    "verificacao": "g=0.15*0.4\nassert round(3/(0.12-g),2)==50 and round(3/0.12,2)==25 and round(3/(0.12-0.09),2)==100",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "FIN-0208",
+    "materia": "financas",
+    "topico": "acoes-avaliacao/pl-justificado",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 2,
+    "enunciado": "Uma empresa distribui 50% do lucro, cresce 5% ao ano indefinidamente e tem custo de capital próprio de 10% ao ano. O índice preço/lucro justificado, calculado sobre o lucro esperado do próximo ano, é",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "5.",
+      "B": "10.",
+      "C": "15.",
+      "D": "20.",
+      "E": "50."
+    },
+    "gabarito": "B",
+    "comentario": "P/L = payout ÷ (k − g) = 0,5 ÷ 0,05 = 10.",
+    "distratores": {
+      "A": "Dividiu payout pelo custo de capital.",
+      "C": "Somou 5 ao P/L correto.",
+      "D": "Usou payout de 100%.",
+      "E": "Dividiu payout pela diferença em pontos (0,5 ÷ 0,01)."
+    },
+    "verificacao": "assert round(0.5/(0.10-0.05),2)==10 and round(1/(0.10-0.05),2)==20 and round(0.5/0.10,2)==5",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "FIN-0209",
+    "materia": "financas",
+    "topico": "acoes-avaliacao/wacc",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 2,
+    "enunciado": "Uma empresa financia-se com 60% de capital próprio, ao custo de 15% ao ano, e 40% de dívida, ao custo de 10% ao ano antes do imposto. A alíquota de imposto de renda é de 34%. O custo médio ponderado de capital (WACC) é de",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "10,64%.",
+      "B": "11,64%.",
+      "C": "12,40%.",
+      "D": "13,00%.",
+      "E": "13,64%."
+    },
+    "gabarito": "B",
+    "comentario": "WACC = 0,6 × 15% + 0,4 × 10% × (1 − 0,34) = 9% + 2,64% = 11,64%.",
+    "distratores": {
+      "A": "Errou o peso do capital próprio.",
+      "C": "Usou peso de 50% em cada fonte.",
+      "D": "Ignorou o benefício fiscal.",
+      "E": "Somou 2 pontos ao resultado correto."
+    },
+    "verificacao": "assert round(0.6*15+0.4*10*0.66,2)==11.64 and round(0.6*15+0.4*10,2)==13",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "FIN-0210",
+    "materia": "financas",
+    "topico": "acoes-avaliacao/beta-alavancado",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 3,
+    "enunciado": "Uma empresa sem dívidas tem beta de 0,8. Ela passará a ter relação dívida/patrimônio de 0,5, com alíquota de imposto de 34%. Pela fórmula de Hamada, o novo beta do capital próprio será de aproximadamente",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "0,80.",
+      "B": "0,94.",
+      "C": "1,06.",
+      "D": "1,20.",
+      "E": "1,33."
+    },
+    "gabarito": "C",
+    "comentario": "βL = βU × [1 + (1 − t) × D/E] = 0,8 × (1 + 0,66 × 0,5) = 0,8 × 1,33 ≈ 1,06.",
+    "distratores": {
+      "A": "Ignorou a alavancagem.",
+      "B": "Usou D/E de 0,25.",
+      "D": "Ignorou o imposto.",
+      "E": "Informou o fator de alavancagem."
+    },
+    "verificacao": "assert round(0.8*(1+0.66*0.5),2)==1.06 and round(0.8*1.5,2)==1.2 and round(0.8*(1+0.66*0.25),2)==0.93",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "FIN-0211",
+    "materia": "financas",
+    "topico": "acoes-avaliacao/ddm-dois-estagios",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 3,
+    "enunciado": "Uma ação pagará dividendos de R$ 5 ao fim de cada um dos próximos dois anos. A partir do terceiro ano, os dividendos crescerão 4% ao ano indefinidamente. Com custo de capital de 10% ao ano, o preço justo hoje é de aproximadamente",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "R$ 50,00.",
+      "B": "R$ 71,63.",
+      "C": "R$ 80,30.",
+      "D": "R$ 83,33.",
+      "E": "R$ 86,67."
+    },
+    "gabarito": "C",
+    "comentario": "P2 = 5 × 1,04 ÷ 0,06 ≈ 86,67. P0 = 5 ÷ 1,1 + (5 + 86,67) ÷ 1,21 ≈ 4,55 + 75,76 = 80,30.",
+    "distratores": {
+      "A": "Tratou o dividendo como perpetuidade sem crescimento.",
+      "B": "Descontou P2 sem somar o dividendo do ano 2.",
+      "D": "Aplicou Gordon direto com D1 = 5.",
+      "E": "Informou o preço no ano 2."
+    },
+    "verificacao": "p2=5*1.04/0.06\np0=5/1.1+(5+p2)/1.21\nassert round(p2,2)==86.67 and round(p0,2)==80.3 and round(5/1.1+p2/1.21,2)==76.17 and round(5/0.06,2)==83.33",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "FIN-0212",
+    "materia": "financas",
+    "topico": "acoes-avaliacao/ev-ebitda",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 2,
+    "enunciado": "Empresas comparáveis são negociadas a 8 vezes o EBITDA. A empresa avaliada tem EBITDA de R$ 100 milhões, dívida líquida de R$ 300 milhões e 50 milhões de ações. Pelo múltiplo, o valor por ação é",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "R$ 30,00.",
+      "B": "R$ 22,00.",
+      "C": "R$ 16,00.",
+      "D": "R$ 10,00.",
+      "E": "R$ 4,00."
+    },
+    "gabarito": "D",
+    "comentario": "EV = 8 × 100 = 800. Patrimônio = 800 − 300 = 500. Por ação: 500 ÷ 50 = 10.",
+    "distratores": {
+      "A": "Multiplicou o EBITDA por 15.",
+      "B": "Somou a dívida líquida.",
+      "C": "Não subtraiu a dívida líquida.",
+      "E": "Subtraiu a dívida líquida duas vezes."
+    },
+    "verificacao": "assert (8*100-300)/50==10 and 8*100/50==16 and (800+300)/50==22 and (800-600)/50==4 and 15*100/50==30",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "FIN-0213",
+    "materia": "financas",
+    "topico": "acoes-avaliacao/fcff-fcfe",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 2,
+    "enunciado": "Na avaliação por fluxo de caixa descontado, assinale a afirmativa correta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "O valor da firma é igual ao valor das ações somado ao caixa.",
+      "B": "O fluxo do acionista deve ser descontado pelo WACC.",
+      "C": "O fluxo da firma, descontado pelo custo do capital próprio, resulta no valor das ações.",
+      "D": "O fluxo do acionista não considera pagamentos de dívida.",
+      "E": "O fluxo da firma, descontado pelo WACC, resulta no valor da empresa."
+    },
+    "gabarito": "E",
+    "comentario": "FCFF ao WACC dá o valor da firma; FCFE, que já desconta o serviço da dívida, vai ao custo do capital próprio.",
+    "distratores": {
+      "A": "Valor da firma = ações + dívida líquida.",
+      "B": "O fluxo do acionista vai ao custo do capital próprio.",
+      "C": "Mistura fluxo da firma com taxa do acionista.",
+      "D": "O FCFE é líquido do serviço da dívida."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "FIN-0214",
+    "materia": "financas",
+    "topico": "acoes-avaliacao/eficiencia-formas",
+    "prioridade": "A",
+    "formato": "colunas",
+    "dificuldade": 1,
+    "enunciado": "Relacione cada forma de eficiência de mercado ao conjunto de informações refletido nos preços.\n\n1. Fraca\n2. Semiforte\n3. Forte\n\nA relação correta, de cima para baixo, é",
+    "afirmativas": [
+      "( ) Toda informação, inclusive a privilegiada.",
+      "( ) Apenas o histórico de preços e volumes.",
+      "( ) Toda informação pública.",
+      "( ) Anúncio de lucro já divulgado ao mercado."
+    ],
+    "alternativas": {
+      "A": "3 – 1 – 2 – 2.",
+      "B": "1 – 3 – 2 – 2.",
+      "C": "3 – 2 – 1 – 2.",
+      "D": "2 – 1 – 3 – 3.",
+      "E": "3 – 1 – 2 – 1."
+    },
+    "gabarito": "A",
+    "comentario": "Forte: tudo, inclusive informação privilegiada (3); fraca: preços passados (1); semiforte: informação pública, como anúncio de lucro divulgado (2).",
+    "distratores": {
+      "B": "Trocou fraca e forte.",
+      "C": "Trocou fraca e semiforte.",
+      "D": "Trocou forte e semiforte.",
+      "E": "Classificou o anúncio público como forma fraca."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "FIN-0215",
+    "materia": "financas",
+    "topico": "acoes-avaliacao/financas-comportamentais",
+    "prioridade": "A",
+    "formato": "caso",
+    "dificuldade": 2,
+    "enunciado": "Um investidor vende rapidamente as ações que se valorizaram e mantém por longo tempo as que caíram, esperando recuperar o preço de compra. Esse comportamento é conhecido como",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "efeito disposição.",
+      "B": "efeito manada.",
+      "C": "excesso de confiança.",
+      "D": "viés de ancoragem no preço justo.",
+      "E": "contabilidade mental de dividendos."
+    },
+    "gabarito": "A",
+    "comentario": "O efeito disposição, ligado à aversão à perda, leva a realizar ganhos cedo e adiar perdas.",
+    "distratores": {
+      "B": "Manada é imitar os outros.",
+      "C": "Excesso de confiança gera giro excessivo.",
+      "D": "A âncora aqui é o preço de compra, mas o padrão descrito tem nome próprio.",
+      "E": "Não envolve dividendos."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "FIN-0216",
+    "materia": "financas",
+    "topico": "acoes-avaliacao/apt",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 2,
+    "enunciado": "Pela APT com dois fatores, um ativo tem sensibilidade 1,2 ao fator 1 (prêmio de 4%) e 0,5 ao fator 2 (prêmio de 2%). Com taxa livre de risco de 5%, o retorno esperado é de",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "9,8%.",
+      "B": "10,8%.",
+      "C": "11,0%.",
+      "D": "11,8%.",
+      "E": "12,0%."
+    },
+    "gabarito": "B",
+    "comentario": "E(R) = 5% + 1,2 × 4% + 0,5 × 2% = 5% + 4,8% + 1% = 10,8%.",
+    "distratores": {
+      "A": "Usou 3,8% como contribuição do primeiro fator.",
+      "C": "Somou os prêmios sem sensibilidades.",
+      "D": "Usou sensibilidade 1 no fator 2.",
+      "E": "Usou sensibilidade 1,5 no primeiro fator."
+    },
+    "verificacao": "assert round(5+1.2*4+0.5*2,1)==10.8 and 5+4+2==11 and round(5+4.8+2,1)==11.8 and round(5+1.5*4+0.5*2,1)==12 and round(5+3.8+1,1)==9.8",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "FIN-0217",
+    "materia": "financas",
+    "topico": "acoes-avaliacao/politica-dividendos",
+    "prioridade": "A",
+    "formato": "vf",
+    "dificuldade": 3,
+    "enunciado": "Avalie se as afirmativas a seguir, sobre política de dividendos, são verdadeiras (V) ou falsas (F).\n\nAs afirmativas são, respectivamente,",
+    "afirmativas": [
+      "Em mercado perfeito, sem impostos e custos de transação, a política de dividendos não altera o valor da empresa.",
+      "Em mercado perfeito, recompra de ações e pagamento de dividendos são equivalentes para o acionista.",
+      "Se dividendos forem mais tributados que ganhos de capital, aumentar o payout eleva o valor da empresa."
+    ],
+    "alternativas": {
+      "A": "V – V – V.",
+      "B": "F – V – F.",
+      "C": "V – V – F.",
+      "D": "V – F – V.",
+      "E": "F – F – V."
+    },
+    "gabarito": "C",
+    "comentario": "Modigliani e Miller mostram a irrelevância dos dividendos em mercado perfeito, e a equivalência com a recompra. Com tributação maior dos dividendos, elevar o payout tende a reduzir o valor para o acionista.",
+    "distratores": {
+      "A": "III é falsa.",
+      "B": "I é verdadeira.",
+      "D": "II é verdadeira e III é falsa.",
+      "E": "I e II são verdadeiras."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "FIN-0218",
+    "materia": "financas",
+    "topico": "acoes-avaliacao/retorno-total",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 1,
+    "enunciado": "Uma ação comprada por R$ 40 pagou dividendo de R$ 2 e foi vendida por R$ 44 um ano depois. O retorno total no período foi de",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "5%.",
+      "B": "10%.",
+      "C": "13,6%.",
+      "D": "15%.",
+      "E": "20%."
+    },
+    "gabarito": "D",
+    "comentario": "(44 − 40 + 2) ÷ 40 = 6 ÷ 40 = 15%.",
+    "distratores": {
+      "A": "Considerou só o dividendo.",
+      "B": "Considerou só o ganho de capital.",
+      "C": "Dividiu pelo preço de venda.",
+      "E": "Somou dividendo e ganho, dobrando o dividendo."
+    },
+    "verificacao": "assert (44-40+2)/40==0.15 and round(6/44*100,1)==13.6",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "FIN-0219",
+    "materia": "financas",
+    "topico": "acoes-avaliacao/alfa-jensen",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 2,
+    "enunciado": "Uma carteira obteve retorno de 14%, com beta de 1,2. A taxa livre de risco foi de 6% e o retorno do mercado, de 12%. O alfa de Jensen da carteira foi de",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "8,0 pontos percentuais.",
+      "B": "6,0 pontos percentuais.",
+      "C": "3,2 pontos percentuais.",
+      "D": "2,0 pontos percentuais.",
+      "E": "0,8 ponto percentual."
+    },
+    "gabarito": "E",
+    "comentario": "Retorno exigido pelo CAPM = 6% + 1,2 × 6% = 13,2%. Alfa = 14% − 13,2% = 0,8 ponto.",
+    "distratores": {
+      "A": "Subtraiu só a taxa livre de risco.",
+      "B": "Informou o prêmio de mercado.",
+      "C": "Usou beta de 0,8 no lugar de 1,2.",
+      "D": "Comparou com o retorno do mercado."
+    },
+    "verificacao": "assert round(14-(6+1.2*6),1)==0.8 and round(14-(6+0.8*6),1)==3.2",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "FIN-0220",
+    "materia": "financas",
+    "topico": "acoes-avaliacao/custo-capital-proprio",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 1,
+    "enunciado": "Uma ação é negociada a R$ 40, o dividendo esperado para o próximo ano é de R$ 2 e a taxa de crescimento perpétuo esperada é de 5%. Pelo modelo de Gordon, o custo de capital próprio implícito é de",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "5%.",
+      "B": "7%.",
+      "C": "10%.",
+      "D": "10,25%.",
+      "E": "20%."
+    },
+    "gabarito": "C",
+    "comentario": "k = D1 ÷ P + g = 2 ÷ 40 + 5% = 10%.",
+    "distratores": {
+      "A": "Informou só o rendimento de dividendos.",
+      "B": "Somou 2 ao crescimento.",
+      "D": "Corrigiu o dividendo pelo crescimento.",
+      "E": "Dividiu o preço pelo dividendo, em percentual."
+    },
+    "verificacao": "assert 2/40+0.05==0.10 and round(2*1.05/40+0.05,4)==0.1025",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "FIN-0221",
+    "materia": "financas",
+    "topico": "acoes-avaliacao/p-vpa",
+    "prioridade": "A",
+    "formato": "lacunas",
+    "dificuldade": 1,
+    "enunciado": "Uma empresa cujo ROE é _____ que o custo de capital próprio cria valor e tende a ser negociada com índice preço/valor patrimonial _____ que 1.\n\nAs lacunas do texto acima são, correta e respectivamente, preenchidas por",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "maior, maior.",
+      "B": "maior, menor.",
+      "C": "menor, maior.",
+      "D": "menor, menor.",
+      "E": "igual, menor."
+    },
+    "gabarito": "A",
+    "comentario": "Se o retorno sobre o patrimônio supera o custo do capital próprio, cada real investido vale mais de um real: P/VPA acima de 1.",
+    "distratores": {
+      "B": "Com criação de valor, o P/VPA fica acima de 1.",
+      "C": "ROE menor destrói valor.",
+      "D": "Descreve destruição de valor, não criação.",
+      "E": "ROE igual não cria valor e leva o P/VPA a 1."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "FIN-0222",
+    "materia": "financas",
+    "topico": "carteiras/beta-carteira",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 1,
+    "enunciado": "Uma carteira aplica 40% em um ativo de beta 1,5 e 60% em um ativo de beta 0,5. O beta da carteira é",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "0,5.",
+      "B": "0,9.",
+      "C": "1,0.",
+      "D": "1,1.",
+      "E": "2,0."
+    },
+    "gabarito": "B",
+    "comentario": "β = 0,4 × 1,5 + 0,6 × 0,5 = 0,6 + 0,3 = 0,9.",
+    "distratores": {
+      "A": "Informou o menor beta.",
+      "C": "Fez média simples.",
+      "D": "Inverteu os pesos.",
+      "E": "Somou os betas."
+    },
+    "verificacao": "assert round(0.4*1.5+0.6*0.5,2)==0.9 and round(0.6*1.5+0.4*0.5,2)==1.1",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "FIN-0223",
+    "materia": "financas",
+    "topico": "carteiras/correlacao-negativa-perfeita",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 3,
+    "enunciado": "Dois ativos têm desvios-padrão de 20% e 30% e correlação igual a −1. Para que a carteira tenha risco nulo, a fração aplicada no ativo de desvio-padrão de 20% deve ser de",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "40%.",
+      "B": "50%.",
+      "C": "60%.",
+      "D": "66,7%.",
+      "E": "100%."
+    },
+    "gabarito": "C",
+    "comentario": "Com ρ = −1, σ = |wA σA − (1 − wA) σB|. Zera-se com wA = σB ÷ (σA + σB) = 30 ÷ 50 = 60%.",
+    "distratores": {
+      "A": "Inverteu os desvios.",
+      "B": "Usou pesos iguais.",
+      "D": "Dividiu 20 por 30.",
+      "E": "Supôs que o ativo menos arriscado sozinho zera o risco."
+    },
+    "verificacao": "w=30/50\nassert round(abs(w*20-(1-w)*30),6)==0",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "FIN-0224",
+    "materia": "financas",
+    "topico": "carteiras/correlacao-nula",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 2,
+    "enunciado": "Uma carteira aplica metade em cada um de dois ativos, ambos com desvio-padrão de 20% e correlação nula entre si. O desvio-padrão da carteira é de aproximadamente",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "0%.",
+      "B": "10,00%.",
+      "C": "14,14%.",
+      "D": "20,00%.",
+      "E": "28,28%."
+    },
+    "gabarito": "C",
+    "comentario": "σ² = 0,25 × 0,04 + 0,25 × 0,04 = 0,02. σ ≈ 14,14%.",
+    "distratores": {
+      "A": "Confundiu correlação nula com −1.",
+      "B": "Somou os desvios ponderados e dividiu por 2.",
+      "D": "Supôs correlação 1.",
+      "E": "Somou as variâncias sem ponderar."
+    },
+    "verificacao": "import math\nassert round(math.sqrt(0.25*0.04*2)*100,2)==14.14 and round(math.sqrt(0.08)*100,2)==28.28",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "FIN-0225",
+    "materia": "financas",
+    "topico": "carteiras/alocacao-livre-de-risco",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 2,
+    "enunciado": "A carteira de risco ótima tem retorno esperado de 12% e desvio-padrão de 20%; a taxa livre de risco é de 4%. Um investidor quer desvio-padrão de 10%. O retorno esperado de sua carteira completa será de",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "16%.",
+      "B": "12%.",
+      "C": "10%.",
+      "D": "8%.",
+      "E": "6%."
+    },
+    "gabarito": "D",
+    "comentario": "Fração na carteira de risco = 10 ÷ 20 = 50%. Retorno = 4% + 0,5 × 8% = 8%.",
+    "distratores": {
+      "A": "Alavancou em 50%.",
+      "B": "Ignorou o ativo livre de risco.",
+      "C": "Aplicou 75% na carteira de risco.",
+      "E": "Aplicou só 25% na carteira de risco."
+    },
+    "verificacao": "assert 4+0.5*8==8 and 4+0.75*8==10",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "FIN-0226",
+    "materia": "financas",
+    "topico": "carteiras/information-ratio",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 1,
+    "enunciado": "Um fundo obteve retorno ativo médio de 2% ao ano sobre o seu índice de referência, com tracking error de 4% ao ano. O índice de informação (information ratio) é",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "0,08.",
+      "B": "0,50.",
+      "C": "2,00.",
+      "D": "4,00.",
+      "E": "8,00."
+    },
+    "gabarito": "B",
+    "comentario": "IR = retorno ativo ÷ tracking error = 2 ÷ 4 = 0,5.",
+    "distratores": {
+      "A": "Multiplicou as taxas.",
+      "C": "Inverteu a razão.",
+      "D": "Informou o tracking error.",
+      "E": "Multiplicou os números."
+    },
+    "verificacao": "assert 2/4==0.5",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "FIN-0227",
+    "materia": "financas",
+    "topico": "carteiras/risco-sistematico",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 1,
+    "enunciado": "Sobre os componentes do risco de um ativo, assinale a afirmativa correta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "O desvio-padrão mede apenas o risco sistemático.",
+      "B": "O risco específico é remunerado pelo CAPM.",
+      "C": "A diversificação elimina o risco de mercado.",
+      "D": "O beta mede o risco específico do ativo.",
+      "E": "O risco sistemático não é eliminado pela diversificação."
+    },
+    "gabarito": "E",
+    "comentario": "A diversificação elimina o risco específico, mas não o sistemático, que é medido pelo beta e remunerado pelo CAPM.",
+    "distratores": {
+      "A": "O desvio-padrão mede o risco total.",
+      "B": "O CAPM remunera só o risco sistemático.",
+      "C": "O risco de mercado permanece.",
+      "D": "O beta mede o risco sistemático."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "FIN-0228",
+    "materia": "financas",
+    "topico": "carteiras/sharpe-comparacao",
+    "prioridade": "A",
+    "formato": "caso",
+    "dificuldade": 2,
+    "enunciado": "O fundo A rendeu 14% com desvio-padrão de 20%; o fundo B rendeu 11% com desvio-padrão de 10%. A taxa livre de risco foi de 6%. Pelo índice de Sharpe,",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "A é superior, com índice 0,7 contra 1,1.",
+      "B": "B é superior, com índice 0,5 contra 0,4.",
+      "C": "A é superior, com índice 0,4 contra 0,5.",
+      "D": "os fundos são equivalentes, com índice 0,5.",
+      "E": "B é superior, com índice 1,1 contra 0,7."
+    },
+    "gabarito": "B",
+    "comentario": "Sharpe A = (14 − 6) ÷ 20 = 0,4. Sharpe B = (11 − 6) ÷ 10 = 0,5. B entrega mais retorno excedente por unidade de risco.",
+    "distratores": {
+      "A": "Dividiu o retorno total pelo risco, sem subtrair a taxa livre.",
+      "C": "Inverteu a conclusão.",
+      "D": "Errou o cálculo de A.",
+      "E": "Dividiu o retorno total pelo risco e inverteu a ordem."
+    },
+    "verificacao": "assert (14-6)/20==0.4 and (11-6)/10==0.5 and round(14/20,1)==0.7 and round(11/10,1)==1.1",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "FIN-0229",
+    "materia": "financas",
+    "topico": "carteiras/sml-avaliacao",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 2,
+    "enunciado": "Um analista estima que o retorno esperado de uma ação é superior ao retorno exigido pelo CAPM para o seu beta, de modo que a ação se situa acima da linha do mercado de títulos (SML). Conclui-se que a ação está",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "com beta negativo.",
+      "B": "sobreavaliada, o que indica venda.",
+      "C": "corretamente precificada.",
+      "D": "com risco específico elevado, o que indica venda.",
+      "E": "subavaliada, o que indica compra."
+    },
+    "gabarito": "E",
+    "comentario": "Retorno esperado acima do exigido implica preço baixo em relação ao risco sistemático: a ação está subavaliada.",
+    "distratores": {
+      "A": "Não há informação sobre o sinal do beta.",
+      "B": "Seria o caso abaixo da SML.",
+      "C": "Precificação correta é sobre a SML.",
+      "D": "A SML trata do risco sistemático."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "FIN-0230",
+    "materia": "financas",
+    "topico": "carteiras/fronteira-eficiente",
+    "prioridade": "A",
+    "formato": "afirmativas",
+    "dificuldade": 3,
+    "enunciado": "Analise as afirmativas a seguir, sobre a teoria de carteiras de Markowitz.\n\nEstá correto o que se afirma em",
+    "afirmativas": [
+      "Carteiras da fronteira situadas abaixo da carteira de variância mínima são ineficientes.",
+      "Com ativo livre de risco, todos os investidores combinam a mesma carteira de risco tangente.",
+      "Permitida a venda a descoberto, a fronteira pode alcançar retornos superiores ao maior retorno individual."
+    ],
+    "alternativas": {
+      "A": "I, apenas.",
+      "B": "I e II, apenas.",
+      "C": "I e III, apenas.",
+      "D": "II e III, apenas.",
+      "E": "I, II e III."
+    },
+    "gabarito": "E",
+    "comentario": "Abaixo da variância mínima há carteiras com o mesmo risco e retorno maior. O teorema da separação leva todos à carteira tangente. A venda a descoberto permite alavancar o ativo de maior retorno.",
+    "distratores": {
+      "A": "Omitiu a separação e a venda a descoberto.",
+      "B": "Omitiu a venda a descoberto.",
+      "C": "Omitiu o teorema da separação.",
+      "D": "Rejeitou a ineficiência abaixo da variância mínima."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "FIN-0231",
+    "materia": "financas",
+    "topico": "carteiras/diversificacao-n-ativos",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 3,
+    "enunciado": "Uma carteira com pesos iguais reúne N ativos, todos com variância de 0,04 e covariância de 0,01 entre cada par. Com N = 10, a variância da carteira é",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "0,0040.",
+      "B": "0,0100.",
+      "C": "0,0130.",
+      "D": "0,0136.",
+      "E": "0,0400."
+    },
+    "gabarito": "C",
+    "comentario": "σ²p = cov + (σ² − cov) ÷ N = 0,01 + 0,03 ÷ 10 = 0,013.",
+    "distratores": {
+      "A": "Dividiu a variância por N, ignorando covariâncias.",
+      "B": "Informou o limite com N infinito.",
+      "D": "Usou N = 11 com a variância total (0,01 + 0,04 ÷ 11).",
+      "E": "Informou a variância individual."
+    },
+    "verificacao": "n=10\nassert round(0.01+(0.04-0.01)/n,4)==0.013 and round(0.04/n,4)==0.004",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "FIN-0232",
+    "materia": "financas",
+    "topico": "renda-fixa/preco-com-cupom",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 2,
+    "enunciado": "Um título de dois anos, com valor de face de R$ 1.000, paga cupom anual de 8%. Com taxa de mercado de 10% ao ano, o preço do título é de aproximadamente",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "R$ 1.034,71.",
+      "B": "R$ 1.000,00.",
+      "C": "R$ 981,82.",
+      "D": "R$ 965,29.",
+      "E": "R$ 920,00."
+    },
+    "gabarito": "D",
+    "comentario": "P = 80 ÷ 1,1 + 1.080 ÷ 1,21 ≈ 72,73 + 892,56 = 965,29.",
+    "distratores": {
+      "A": "Inverteu o deságio em ágio.",
+      "B": "Supôs negociação ao par.",
+      "C": "Descontou tudo por um único período.",
+      "E": "Subtraiu 4% do valor de face."
+    },
+    "verificacao": "assert round(80/1.1+1080/1.21,2)==965.29 and round(1080/1.1,2)==981.82",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "FIN-0233",
+    "materia": "financas",
+    "topico": "renda-fixa/preco-taxa",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 1,
+    "enunciado": "Sobre a relação entre preço e taxa de títulos prefixados com cupom, assinale a afirmativa correta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "Quanto menor a taxa de mercado, menor o preço.",
+      "B": "Se a taxa de mercado supera o cupom, o título é negociado acima do par.",
+      "C": "O preço não depende da taxa de mercado.",
+      "D": "Taxa de mercado igual ao cupom implica preço abaixo do par.",
+      "E": "Se a taxa de mercado supera o cupom, o título é negociado abaixo do par."
+    },
+    "gabarito": "E",
+    "comentario": "Preço e taxa movem-se em sentidos opostos: taxa acima do cupom exige preço com deságio.",
+    "distratores": {
+      "A": "Taxa menor eleva o preço.",
+      "B": "Inverteu a relação.",
+      "C": "O preço é o valor presente à taxa de mercado.",
+      "D": "Nesse caso o título sai ao par."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "FIN-0234",
+    "materia": "financas",
+    "topico": "renda-fixa/ntn-b-cotacao",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 1,
+    "enunciado": "Uma NTN-B tem valor nominal atualizado (VNA) de R$ 4.000 e cotação de 95%. O preço unitário do título é",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "R$ 3.600.",
+      "B": "R$ 3.800.",
+      "C": "R$ 3.950.",
+      "D": "R$ 4.000.",
+      "E": "R$ 4.210."
+    },
+    "gabarito": "B",
+    "comentario": "PU = VNA × cotação = 4.000 × 0,95 = 3.800.",
+    "distratores": {
+      "A": "Usou cotação de 90%.",
+      "C": "Subtraiu 50 reais.",
+      "D": "Ignorou a cotação.",
+      "E": "Dividiu o VNA pela cotação."
+    },
+    "verificacao": "assert 4000*0.95==3800 and round(4000/0.95)==4211",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "FIN-0235",
+    "materia": "financas",
+    "topico": "renda-fixa/riscos-de-taxa",
+    "prioridade": "A",
+    "formato": "vf",
+    "dificuldade": 2,
+    "enunciado": "Avalie se as afirmativas a seguir, sobre riscos de títulos de renda fixa, são verdadeiras (V) ou falsas (F).\n\nAs afirmativas são, respectivamente,",
+    "afirmativas": [
+      "A alta de juros reduz o preço do título e eleva o rendimento do reinvestimento dos cupons.",
+      "Um título sem cupom mantido até o vencimento não tem risco de reinvestimento.",
+      "A duration de um título sem cupom é igual ao seu prazo."
+    ],
+    "alternativas": {
+      "A": "V – V – V.",
+      "B": "F – V – F.",
+      "C": "V – V – F.",
+      "D": "V – F – V.",
+      "E": "F – F – V."
+    },
+    "gabarito": "A",
+    "comentario": "Os riscos de preço e de reinvestimento se compensam em parte. Sem cupons, não há fluxos intermediários a reinvestir, e a duration coincide com o prazo.",
+    "distratores": {
+      "B": "I e III são verdadeiras.",
+      "C": "III é verdadeira.",
+      "D": "II é verdadeira.",
+      "E": "I e II são verdadeiras."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "FIN-0236",
+    "materia": "financas",
+    "topico": "renda-fixa/spread-de-credito",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 3,
+    "enunciado": "Um título corporativo rende 13% ao ano e um título público de mesmo prazo rende 11% ao ano. Supondo que todo o spread compense a perda esperada e que a perda dado o inadimplemento seja de 50%, a probabilidade anual de inadimplemento implícita é de aproximadamente",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "1%.",
+      "B": "2%.",
+      "C": "4%.",
+      "D": "11%.",
+      "E": "13%."
+    },
+    "gabarito": "C",
+    "comentario": "Spread ≈ PD × LGD. 2% = PD × 0,5, logo PD ≈ 4%.",
+    "distratores": {
+      "A": "Multiplicou o spread pela LGD.",
+      "B": "Igualou a PD ao spread.",
+      "D": "Usou a taxa do título público.",
+      "E": "Usou a taxa do título corporativo."
+    },
+    "verificacao": "assert round((13-11)/0.5,1)==4 and (13-11)*0.5==1",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "FIN-0237",
+    "materia": "financas",
+    "topico": "renda-fixa/curva-invertida",
+    "prioridade": "A",
+    "formato": "caso",
+    "dificuldade": 2,
+    "enunciado": "Após um ciclo de alta da taxa básica, as taxas de juros de prazos longos passam a ficar abaixo das de prazos curtos. Essa curva invertida costuma indicar",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "expectativa de queda futura dos juros.",
+      "B": "expectativa de alta futura dos juros.",
+      "C": "prêmio de prazo crescente.",
+      "D": "aceleração esperada da atividade econômica.",
+      "E": "ausência de política monetária ativa."
+    },
+    "gabarito": "A",
+    "comentario": "Pela teoria das expectativas, taxas longas abaixo das curtas refletem cortes esperados dos juros, comuns no auge do aperto e associados a desaceleração.",
+    "distratores": {
+      "B": "Isso inclinaria a curva para cima.",
+      "C": "Prêmio crescente inclina a curva para cima.",
+      "D": "Costuma antecipar desaceleração.",
+      "E": "Reflete política monetária ativa."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "FIN-0238",
+    "materia": "financas",
+    "topico": "renda-fixa/lft",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 2,
+    "enunciado": "Sobre a LFT, assinale a afirmativa correta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "Não sofre nenhuma variação de preço antes do vencimento.",
+      "B": "Perde muito valor quando a Selic sobe, por ser prefixada.",
+      "C": "Paga cupons semestrais indexados ao IPCA.",
+      "D": "Tem duration elevada em relação à taxa básica.",
+      "E": "Tem preço pouco sensível à Selic, que é seu indexador."
+    },
+    "gabarito": "E",
+    "comentario": "A LFT é pós-fixada na Selic: o indexador recompõe o rendimento e o risco de preço fica restrito a variações de ágio ou deságio.",
+    "distratores": {
+      "A": "Pode haver ágio ou deságio.",
+      "B": "É pós-fixada.",
+      "C": "Isso descreve a NTN-B.",
+      "D": "Sua duration em relação à Selic é próxima de zero."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "FIN-0239",
+    "materia": "financas",
+    "topico": "carteiras/treynor",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 1,
+    "enunciado": "Uma carteira rendeu 12% com beta de 0,8. A taxa livre de risco foi de 4%. O índice de Treynor é",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "0,08.",
+      "B": "0,10.",
+      "C": "0,15.",
+      "D": "8,00.",
+      "E": "10,00."
+    },
+    "gabarito": "E",
+    "comentario": "Treynor = (12 − 4) ÷ 0,8 = 10 (em pontos percentuais por unidade de beta).",
+    "distratores": {
+      "A": "Usou a fração 0,08 sem dividir pelo beta.",
+      "B": "Converteu em fração.",
+      "C": "Dividiu o retorno total pelo beta, em fração.",
+      "D": "Não dividiu pelo beta."
+    },
+    "verificacao": "assert (12-4)/0.8==10",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "FIN-0240",
+    "materia": "financas",
+    "topico": "carteiras/variancia-com-correlacao",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 3,
+    "enunciado": "Uma carteira aplica 60% no ativo A (desvio-padrão de 10%) e 40% no ativo B (desvio-padrão de 20%). A correlação entre os ativos é 0,5. O desvio-padrão da carteira é de aproximadamente",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "16,00%.",
+      "B": "14,80%.",
+      "C": "14,00%.",
+      "D": "12,17%.",
+      "E": "10,00%."
+    },
+    "gabarito": "D",
+    "comentario": "σ² = 0,36 × 0,01 + 0,16 × 0,04 + 2 × 0,6 × 0,4 × 0,5 × 0,1 × 0,2 = 0,0148. σ ≈ 12,17%.",
+    "distratores": {
+      "A": "Inverteu os pesos na média.",
+      "B": "Informou a variância em percentual.",
+      "C": "Fez média ponderada dos desvios.",
+      "E": "Informou o desvio de A."
+    },
+    "verificacao": "import math\nv=0.36*0.01+0.16*0.04+2*0.6*0.4*0.5*0.1*0.2\nassert round(v,4)==0.0148 and round(math.sqrt(v)*100,2)==12.17 and round(0.6*10+0.4*20,1)==14",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "FIN-0241",
+    "materia": "financas",
+    "topico": "carteiras/covariancia",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 1,
+    "enunciado": "Dois ativos têm desvios-padrão de 15% e 25% e correlação de 0,4. A covariância entre eles é",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "0,0060.",
+      "B": "0,0150.",
+      "C": "0,0375.",
+      "D": "0,1000.",
+      "E": "0,4000."
+    },
+    "gabarito": "B",
+    "comentario": "Cov = ρ × σA × σB = 0,4 × 0,15 × 0,25 = 0,015.",
+    "distratores": {
+      "A": "Multiplicou por 0,4 duas vezes.",
+      "C": "Ignorou a correlação.",
+      "D": "Multiplicou a correlação pela soma dos desvios.",
+      "E": "Informou a correlação."
+    },
+    "verificacao": "assert round(0.4*0.15*0.25,4)==0.015 and round(0.15*0.25,4)==0.0375",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "FIN-0242",
+    "materia": "financas",
+    "topico": "carteiras/cml-sml",
+    "prioridade": "A",
+    "formato": "afirmativas",
+    "dificuldade": 2,
+    "enunciado": "Analise as afirmativas a seguir, sobre a linha do mercado de capitais (CML) e a linha do mercado de títulos (SML).\n\nEstá correto o que se afirma em",
+    "afirmativas": [
+      "A CML relaciona retorno esperado e desvio-padrão de carteiras eficientes.",
+      "A SML relaciona retorno esperado e beta de qualquer ativo ou carteira.",
+      "Em equilíbrio, os ativos individuais situam-se sobre a CML."
+    ],
+    "alternativas": {
+      "A": "I, apenas.",
+      "B": "I e II, apenas.",
+      "C": "I e III, apenas.",
+      "D": "II e III, apenas.",
+      "E": "I, II e III."
+    },
+    "gabarito": "B",
+    "comentario": "A CML vale para carteiras eficientes; a SML, para qualquer ativo. Ativos individuais têm risco específico e ficam abaixo da CML.",
+    "distratores": {
+      "A": "Omitiu a SML.",
+      "C": "Aceitou III, que é falsa.",
+      "D": "Aceitou III e rejeitou I.",
+      "E": "Aceitou III, que é falsa."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "FIN-0243",
+    "materia": "financas",
+    "topico": "carteiras/utilidade-media-variancia",
+    "prioridade": "A",
+    "formato": "caso",
+    "dificuldade": 3,
+    "enunciado": "Um investidor tem utilidade U = E(R) − 0,5 × A × σ², com coeficiente de aversão ao risco A = 4. Ele escolhe entre: X, com retorno esperado de 10% e desvio-padrão de 20%; Y, com 8% e 10%; e Z, sem risco, com 5%. A escolha que maximiza a utilidade é",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "Y, com utilidade de 0,08.",
+      "B": "X, com utilidade de 0,10.",
+      "C": "Z, com utilidade de 0,05.",
+      "D": "X, com utilidade de 0,02.",
+      "E": "Y, com utilidade de 0,06."
+    },
+    "gabarito": "E",
+    "comentario": "U(X) = 0,10 − 2 × 0,04 = 0,02; U(Y) = 0,08 − 2 × 0,01 = 0,06; U(Z) = 0,05. Y é a melhor.",
+    "distratores": {
+      "A": "Ignorou o risco de Y.",
+      "B": "Ignorou o risco.",
+      "C": "Supôs que o ativo sem risco é sempre preferido.",
+      "D": "Calculou certo para X, mas a utilidade é menor."
+    },
+    "verificacao": "u=lambda e,s:e-0.5*4*s**2\nassert round(u(0.10,0.2),2)==0.02 and round(u(0.08,0.1),2)==0.06 and u(0.05,0)==0.05",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "FIN-0244",
+    "materia": "financas",
+    "topico": "derivativos/termo-com-dividendo",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 2,
+    "enunciado": "Uma ação vale R$ 100 hoje e pagará dividendo de R$ 5 daqui a um ano. A taxa livre de risco é de 10% ao ano (capitalização anual). Pelo modelo de custo de carregamento, o preço a termo de um ano é",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "R$ 95,00.",
+      "B": "R$ 104,50.",
+      "C": "R$ 105,00.",
+      "D": "R$ 110,00.",
+      "E": "R$ 115,00."
+    },
+    "gabarito": "C",
+    "comentario": "F = S × 1,1 − valor do dividendo na data do termo = 110 − 5 = 105.",
+    "distratores": {
+      "A": "Subtraiu o dividendo do preço à vista sem capitalizar.",
+      "B": "Subtraiu só a metade do dividendo.",
+      "D": "Ignorou o dividendo.",
+      "E": "Somou o dividendo."
+    },
+    "verificacao": "assert round(100*1.1-5,2)==105 and round(100*1.1,2)==110 and round(100-5,2)==95",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "FIN-0245",
+    "materia": "financas",
+    "topico": "derivativos/paridade-coberta",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 2,
+    "enunciado": "A taxa de câmbio à vista é de R$ 5,00 por dólar. As taxas de juros de um ano são de 12% no Brasil e 4% nos Estados Unidos. Pela paridade coberta de juros, o câmbio a termo de um ano é de aproximadamente",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "R$ 4,64.",
+      "B": "R$ 5,00.",
+      "C": "R$ 5,38.",
+      "D": "R$ 5,40.",
+      "E": "R$ 5,60."
+    },
+    "gabarito": "C",
+    "comentario": "F = 5 × 1,12 ÷ 1,04 ≈ 5,38.",
+    "distratores": {
+      "A": "Inverteu as taxas.",
+      "B": "Ignorou o diferencial de juros.",
+      "D": "Usou a aproximação 5 × (1 + 0,08).",
+      "E": "Usou só a taxa brasileira."
+    },
+    "verificacao": "assert round(5*1.12/1.04,2)==5.38 and round(5*1.04/1.12,2)==4.64 and round(5*1.08,2)==5.4",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "FIN-0246",
+    "materia": "financas",
+    "topico": "derivativos/straddle",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 2,
+    "enunciado": "Um investidor compra uma call e uma put europeias sobre a mesma ação, com preço de exercício de R$ 50 e mesmo vencimento, pagando prêmios de R$ 3 e R$ 2. Os preços da ação no vencimento que zeram o resultado são",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "R$ 47 e R$ 53.",
+      "B": "R$ 45 e R$ 55.",
+      "C": "R$ 48 e R$ 52.",
+      "D": "R$ 50 e R$ 55.",
+      "E": "R$ 45 e R$ 50."
+    },
+    "gabarito": "B",
+    "comentario": "O custo total é 5. O resultado zera em 50 − 5 = 45 e 50 + 5 = 55.",
+    "distratores": {
+      "A": "Usou só o prêmio da call.",
+      "C": "Usou só o prêmio da put.",
+      "D": "Considerou só a alta.",
+      "E": "Considerou só a baixa."
+    },
+    "verificacao": "assert 50-(3+2)==45 and 50+(3+2)==55",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "FIN-0247",
+    "materia": "financas",
+    "topico": "derivativos/collar",
+    "prioridade": "A",
+    "formato": "caso",
+    "dificuldade": 3,
+    "enunciado": "Um investidor tem ações cotadas a R$ 100. Ele compra uma put com preço de exercício de R$ 90 e vende uma call com preço de exercício de R$ 110, ambas com o mesmo vencimento e prêmios iguais. No vencimento, o valor de sua posição",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "fica fixo em R$ 100.",
+      "B": "fica limitado a no mínimo R$ 110.",
+      "C": "acompanha integralmente a ação, sem limites.",
+      "D": "fica limitado a no máximo R$ 90.",
+      "E": "fica limitado entre R$ 90 e R$ 110."
+    },
+    "gabarito": "E",
+    "comentario": "A put garante piso de 90 e a call vendida limita o ganho a 110: é um collar, que troca o potencial de alta pela proteção contra a baixa sem custo líquido.",
+    "distratores": {
+      "A": "O valor varia entre o piso e o teto.",
+      "B": "Inverteu piso e teto.",
+      "C": "As opções impõem limites.",
+      "D": "90 é o piso, não o teto."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "FIN-0248",
+    "materia": "financas",
+    "topico": "derivativos/delta-hedge",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 1,
+    "enunciado": "Um banco vendeu 1.000 calls sobre uma ação, cada uma referente a uma ação, com delta de 0,6. Para neutralizar o delta da posição, ele deve",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "comprar 400 ações.",
+      "B": "comprar 600 ações.",
+      "C": "vender 600 ações.",
+      "D": "comprar 1.000 ações.",
+      "E": "vender 400 ações."
+    },
+    "gabarito": "B",
+    "comentario": "A posição vendida tem delta −600; comprar 600 ações zera o delta.",
+    "distratores": {
+      "A": "Usou 1 − delta.",
+      "C": "Inverteu o sentido.",
+      "D": "Fez hedge completo, ignorando o delta.",
+      "E": "Usou 1 − delta e inverteu o sentido."
+    },
+    "verificacao": "assert -1000*0.6+600==0",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "FIN-0249",
+    "materia": "financas",
+    "topico": "derivativos/opcoes-americanas",
+    "prioridade": "A",
+    "formato": "vf",
+    "dificuldade": 3,
+    "enunciado": "Avalie se as afirmativas a seguir, sobre opções americanas, são verdadeiras (V) ou falsas (F).\n\nAs afirmativas são, respectivamente,",
+    "afirmativas": [
+      "Não é ótimo exercer antecipadamente uma call americana sobre ação que não paga dividendos.",
+      "O exercício antecipado de uma put americana pode ser ótimo.",
+      "Uma opção americana vale pelo menos tanto quanto a europeia equivalente."
+    ],
+    "alternativas": {
+      "A": "V – V – V.",
+      "B": "F – V – F.",
+      "C": "V – V – F.",
+      "D": "V – F – V.",
+      "E": "F – F – V."
+    },
+    "gabarito": "A",
+    "comentario": "Na call sem dividendos, vender a opção vale mais que exercê-la. Na put muito dentro do dinheiro, receber o exercício antes pode ser vantajoso. O direito extra de exercer antes não pode valer negativo.",
+    "distratores": {
+      "B": "I e III são verdadeiras.",
+      "C": "III é verdadeira.",
+      "D": "II é verdadeira.",
+      "E": "I e II são verdadeiras."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "FIN-0250",
+    "materia": "financas",
+    "topico": "derivativos/gregas",
+    "prioridade": "A",
+    "formato": "colunas",
+    "dificuldade": 2,
+    "enunciado": "Relacione cada grega à sensibilidade que ela mede.\n\n1. Delta\n2. Gama\n3. Vega\n4. Theta\n\nA relação correta, de cima para baixo, é",
+    "afirmativas": [
+      "( ) Variação do prêmio com a passagem do tempo.",
+      "( ) Variação do prêmio com a volatilidade.",
+      "( ) Variação do prêmio com o preço do ativo-objeto.",
+      "( ) Variação do delta com o preço do ativo-objeto."
+    ],
+    "alternativas": {
+      "A": "4 – 3 – 1 – 2.",
+      "B": "3 – 4 – 1 – 2.",
+      "C": "4 – 3 – 2 – 1.",
+      "D": "2 – 3 – 1 – 4.",
+      "E": "4 – 1 – 3 – 2."
+    },
+    "gabarito": "A",
+    "comentario": "Theta: tempo (4); vega: volatilidade (3); delta: preço do ativo (1); gama: variação do delta (2).",
+    "distratores": {
+      "B": "Trocou vega e theta.",
+      "C": "Trocou delta e gama.",
+      "D": "Trocou theta e gama.",
+      "E": "Trocou vega e delta."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "FIN-0251",
+    "materia": "financas",
+    "topico": "derivativos/base-convergencia",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 2,
+    "enunciado": "Sobre a base de um contrato futuro, definida como preço à vista menos preço futuro, assinale a afirmativa correta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "Permanece constante durante a vida do contrato.",
+      "B": "Converge para zero no vencimento do contrato.",
+      "C": "Elimina o risco de base de qualquer hedge.",
+      "D": "É sempre positiva em mercados de juros positivos.",
+      "E": "Só existe em contratos de commodities."
+    },
+    "gabarito": "B",
+    "comentario": "No vencimento, à vista e futuro coincidem, e a base converge a zero. Antes disso ela varia, o que gera risco de base em hedges encerrados antes do vencimento.",
+    "distratores": {
+      "A": "A base varia.",
+      "C": "O risco de base persiste.",
+      "D": "Com custo de carregamento positivo, a base tende a ser negativa.",
+      "E": "Existe em qualquer contrato futuro."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "FIN-0252",
+    "materia": "financas",
+    "topico": "derivativos/ajuste-futuro",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 1,
+    "enunciado": "Um investidor está comprado em 5 contratos futuros cujo ponto vale R$ 10. O preço de ajuste passa de 5.000 para 5.020 pontos. O ajuste diário creditado ao investidor é de",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "R$ 100.",
+      "B": "R$ 200.",
+      "C": "R$ 500.",
+      "D": "R$ 1.000.",
+      "E": "R$ 2.000."
+    },
+    "gabarito": "D",
+    "comentario": "Ajuste = 5 × 20 × 10 = R$ 1.000, a crédito, pois a posição é comprada e o preço subiu.",
+    "distratores": {
+      "A": "Considerou um contrato e 10 pontos.",
+      "B": "Considerou um contrato.",
+      "C": "Considerou 10 pontos.",
+      "E": "Dobrou a variação."
+    },
+    "verificacao": "assert 5*20*10==1000",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "FIN-0253",
+    "materia": "financas",
+    "topico": "derivativos/put-protetora",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 2,
+    "enunciado": "Um investidor compra uma ação por R$ 100 e uma put sobre ela com preço de exercício de R$ 95, pagando prêmio de R$ 3. A perda máxima da estratégia no vencimento é de",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "R$ 3.",
+      "B": "R$ 5.",
+      "C": "R$ 8.",
+      "D": "R$ 95.",
+      "E": "R$ 103."
+    },
+    "gabarito": "C",
+    "comentario": "Pior caso: vende a ação a 95 pela put. Perda = (100 − 95) + 3 = 8.",
+    "distratores": {
+      "A": "Considerou só o prêmio.",
+      "B": "Esqueceu o prêmio.",
+      "D": "Informou o preço de exercício.",
+      "E": "Somou o prêmio ao custo da ação."
+    },
+    "verificacao": "assert (100-95)+3==8",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "FIN-0254",
+    "materia": "financas",
+    "topico": "derivativos/swap-pre-di",
+    "prioridade": "A",
+    "formato": "caso",
+    "dificuldade": 2,
+    "enunciado": "Uma empresa tem dívida corrigida pelo CDI e teme alta de juros. Para transformar o custo da dívida em taxa prefixada, ela deve contratar swap em que",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "paga e recebe CDI em prazos diferentes.",
+      "B": "paga CDI e recebe taxa prefixada.",
+      "C": "recebe CDI e paga variação cambial.",
+      "D": "paga taxa prefixada e recebe variação cambial.",
+      "E": "recebe CDI e paga taxa prefixada."
+    },
+    "gabarito": "E",
+    "comentario": "Recebendo CDI, a empresa neutraliza o indexador da dívida; pagando pré, fixa o custo.",
+    "distratores": {
+      "A": "Não fixa o custo.",
+      "B": "Aumentaria a exposição ao CDI.",
+      "C": "Cria exposição cambial.",
+      "D": "Não neutraliza o CDI."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "FIN-0255",
+    "materia": "financas",
+    "topico": "derivativos/call-coberta",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 1,
+    "enunciado": "A estratégia de lançamento coberto (comprar a ação e vender uma call sobre ela)",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "exige comprar uma put para ser montada.",
+      "B": "elimina o risco de queda da ação.",
+      "C": "tem ganho ilimitado em caso de alta.",
+      "D": "gera prêmio e limita o ganho na alta.",
+      "E": "só gera resultado se a ação cair muito."
+    },
+    "gabarito": "D",
+    "comentario": "O prêmio recebido amortece pequenas quedas, mas o ganho fica limitado ao preço de exercício.",
+    "distratores": {
+      "A": "Não envolve put.",
+      "B": "O risco de queda persiste.",
+      "C": "A call vendida limita o ganho.",
+      "E": "Ganha com estabilidade ou alta moderada."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "FIN-0256",
+    "materia": "financas",
+    "topico": "derivativos/determinantes-premio",
+    "prioridade": "A",
+    "formato": "afirmativas",
+    "dificuldade": 2,
+    "enunciado": "Considere uma call europeia sobre ação que não paga dividendos. Analise as afirmativas a seguir, sobre fatores que elevam o prêmio da opção.\n\nEstá correto o que se afirma em",
+    "afirmativas": [
+      "Aumento da volatilidade do ativo-objeto.",
+      "Aumento do prazo até o vencimento.",
+      "Aumento da taxa de juros livre de risco."
+    ],
+    "alternativas": {
+      "A": "I, apenas.",
+      "B": "I e II, apenas.",
+      "C": "I e III, apenas.",
+      "D": "II e III, apenas.",
+      "E": "I, II e III."
+    },
+    "gabarito": "E",
+    "comentario": "Volatilidade e prazo aumentam o valor da opção; juros maiores reduzem o valor presente do preço de exercício e elevam a call.",
+    "distratores": {
+      "A": "Omitiu prazo e juros.",
+      "B": "Omitiu os juros.",
+      "C": "Omitiu o prazo.",
+      "D": "Omitiu a volatilidade."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "FIN-0257",
+    "materia": "financas",
+    "topico": "derivativos/hedge-minima-variancia",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 3,
+    "enunciado": "Uma empresa quer proteger uma exposição de R$ 10 milhões com contratos futuros. A correlação entre as variações do preço à vista e do futuro é 0,9; o desvio-padrão das variações à vista é de 2% e o do futuro, de 2,5%. O valor nocional ótimo em futuros, pela razão de hedge de mínima variância, é de",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "R$ 11,25 milhões.",
+      "B": "R$ 10,0 milhões.",
+      "C": "R$ 9,0 milhões.",
+      "D": "R$ 8,0 milhões.",
+      "E": "R$ 7,2 milhões."
+    },
+    "gabarito": "E",
+    "comentario": "h* = ρ × σS ÷ σF = 0,9 × 2 ÷ 2,5 = 0,72. Nocional = 0,72 × 10 = 7,2 milhões.",
+    "distratores": {
+      "A": "Inverteu a razão dos desvios.",
+      "B": "Fez hedge de um para um.",
+      "C": "Usou só a correlação.",
+      "D": "Ignorou a correlação."
+    },
+    "verificacao": "assert round(0.9*2/2.5*10,2)==7.2 and round(2/2.5*10,2)==8 and round(0.9*2.5/2*10,2)==11.25",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "FIN-0258",
+    "materia": "financas",
+    "topico": "derivativos/ndf",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 2,
+    "enunciado": "Uma exportadora vendeu US$ 1 milhão a termo, sem entrega física (NDF), à taxa de R$ 5,30 por dólar. No vencimento, a taxa de referência é de R$ 5,50. Na liquidação por diferença, a exportadora",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "paga R$ 200 mil.",
+      "B": "recebe R$ 200 mil.",
+      "C": "paga R$ 5,5 milhões.",
+      "D": "recebe R$ 5,3 milhões.",
+      "E": "não paga nem recebe."
+    },
+    "gabarito": "A",
+    "comentario": "Vendida a 5,30 com referência a 5,50, a exportadora paga a diferença: (5,50 − 5,30) × 1 milhão = R$ 200 mil. Na venda dos dólares da exportação, ela recebe 5,50, travando 5,30 no total.",
+    "distratores": {
+      "B": "Inverteu o sentido da liquidação.",
+      "C": "Confundiu com liquidação física.",
+      "D": "Confundiu com liquidação física.",
+      "E": "Ignorou a diferença de taxas."
+    },
+    "verificacao": "assert round((5.50-5.30)*1e6)==200000",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "FIN-0259",
+    "materia": "financas",
+    "topico": "derivativos/contraparte-central",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 1,
+    "enunciado": "Em mercados de derivativos com contraparte central, assinale a afirmativa correta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "A câmara assume risco de mercado das posições dos clientes.",
+      "B": "O risco de contraparte é transferido integralmente ao investidor.",
+      "C": "Não há exigência de garantias dos participantes.",
+      "D": "Os contratos são liquidados apenas no vencimento, sem ajustes.",
+      "E": "Margens e ajustes diários reduzem o risco de contraparte."
+    },
+    "gabarito": "E",
+    "comentario": "A contraparte central interpõe-se entre as partes, exige margens e liquida ajustes diários, reduzindo o risco de inadimplência.",
+    "distratores": {
+      "A": "Assume risco de contraparte, não de mercado.",
+      "B": "A câmara mitiga esse risco.",
+      "C": "Exige garantias.",
+      "D": "Há ajuste diário."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "FIN-0260",
+    "materia": "financas",
+    "topico": "risco/var-parametrico",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 1,
+    "enunciado": "Uma posição de R$ 10 milhões tem volatilidade diária de 2%. Com nível de confiança de 99% (z = 2,33) e retorno esperado nulo, o VaR paramétrico de um dia é de",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "R$ 2,33 milhões.",
+      "B": "R$ 200 mil.",
+      "C": "R$ 330 mil.",
+      "D": "R$ 466 mil.",
+      "E": "R$ 932 mil."
+    },
+    "gabarito": "D",
+    "comentario": "VaR = 2,33 × 2% × 10 milhões = 466 mil.",
+    "distratores": {
+      "A": "Ignorou a volatilidade.",
+      "B": "Ignorou o z.",
+      "C": "Usou z = 1,65.",
+      "E": "Dobrou o resultado."
+    },
+    "verificacao": "assert round(2.33*0.02*10e6)==466000 and round(1.65*0.02*10e6)==330000",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "FIN-0261",
+    "materia": "financas",
+    "topico": "risco/var-horizonte",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 1,
+    "enunciado": "O VaR de um dia de uma carteira é de R$ 1 milhão. Supondo retornos independentes e identicamente distribuídos, o VaR de 10 dias é de aproximadamente",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "R$ 1,0 milhão.",
+      "B": "R$ 2,0 milhões.",
+      "C": "R$ 3,16 milhões.",
+      "D": "R$ 5,0 milhões.",
+      "E": "R$ 10,0 milhões."
+    },
+    "gabarito": "C",
+    "comentario": "VaR(10) = VaR(1) × √10 ≈ 3,16 milhões.",
+    "distratores": {
+      "A": "Ignorou o horizonte.",
+      "B": "Usou raiz de 4.",
+      "D": "Usou metade do prazo.",
+      "E": "Multiplicou pelo prazo."
+    },
+    "verificacao": "import math\nassert round(math.sqrt(10),2)==3.16",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "FIN-0262",
+    "materia": "financas",
+    "topico": "risco/var-dois-ativos",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 2,
+    "enunciado": "Duas posições têm VaR individual de R$ 3 milhões e R$ 4 milhões. Com correlação nula entre elas, o VaR conjunto, pela abordagem paramétrica, é de",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "R$ 1 milhão.",
+      "B": "R$ 3,5 milhões.",
+      "C": "R$ 5 milhões.",
+      "D": "R$ 7 milhões.",
+      "E": "R$ 12 milhões."
+    },
+    "gabarito": "C",
+    "comentario": "VaR = √(3² + 4²) = 5 milhões; o benefício de diversificação é de 2 milhões.",
+    "distratores": {
+      "A": "Subtraiu os VaRs.",
+      "B": "Fez a média.",
+      "D": "Somou os VaRs (correlação 1).",
+      "E": "Multiplicou os VaRs."
+    },
+    "verificacao": "assert (3**2+4**2)**0.5==5",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "FIN-0263",
+    "materia": "financas",
+    "topico": "risco/backtesting-excecoes",
+    "prioridade": "A",
+    "formato": "caso",
+    "dificuldade": 2,
+    "enunciado": "Um banco usa VaR de um dia a 99% de confiança. Em 250 dias de teste, as perdas superaram o VaR em 10 dias. A conclusão mais adequada é que",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "o modelo subestima o risco, pois eram esperadas cerca de 2,5 exceções.",
+      "B": "o modelo superestima o risco, pois as exceções foram poucas.",
+      "C": "o resultado é o esperado para o nível de confiança.",
+      "D": "o VaR deve ser substituído por medida de retorno.",
+      "E": "as exceções não dizem nada sobre o modelo."
+    },
+    "gabarito": "A",
+    "comentario": "A 99%, espera-se 1% × 250 = 2,5 exceções. Dez exceções indicam subestimação do risco.",
+    "distratores": {
+      "B": "Houve exceções demais.",
+      "C": "O esperado era cerca de 2,5.",
+      "D": "Não se trata de medir retorno.",
+      "E": "A contagem é a base do backtesting."
+    },
+    "verificacao": "assert 0.01*250==2.5",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "FIN-0264",
+    "materia": "financas",
+    "topico": "risco/expected-shortfall",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 2,
+    "enunciado": "Comparando o expected shortfall (ES) com o VaR, assinale a afirmativa correta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "O VaR é sempre subaditivo, em qualquer carteira.",
+      "B": "O ES ignora as perdas que ficam além do VaR.",
+      "C": "O VaR mede a perda média na cauda da distribuição.",
+      "D": "O ES é sempre menor que o VaR de mesmo nível.",
+      "E": "O ES é subaditivo e é medida coerente de risco."
+    },
+    "gabarito": "E",
+    "comentario": "O ES mede a perda média além do VaR e é subaditivo; o VaR pode violar a subaditividade e ignora o tamanho das perdas na cauda.",
+    "distratores": {
+      "A": "O VaR pode não ser subaditivo.",
+      "B": "O ES considera justamente essas perdas.",
+      "C": "Isso descreve o ES.",
+      "D": "O ES é maior ou igual ao VaR."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "FIN-0265",
+    "materia": "financas",
+    "topico": "risco/exposicao-ccf",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 2,
+    "enunciado": "Um cliente tem limite de crédito rotativo de R$ 1.000, dos quais R$ 600 estão utilizados. O fator de conversão de crédito para a parcela não utilizada é de 50%, a PD é de 2% e a LGD, de 45%. A perda esperada é de",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "R$ 5,40.",
+      "B": "R$ 7,20.",
+      "C": "R$ 9,00.",
+      "D": "R$ 16,00.",
+      "E": "R$ 360,00."
+    },
+    "gabarito": "B",
+    "comentario": "EAD = 600 + 50% × 400 = 800. PE = 0,02 × 0,45 × 800 = 7,20.",
+    "distratores": {
+      "A": "Usou só o valor utilizado.",
+      "C": "Usou o limite total.",
+      "D": "Ignorou a LGD.",
+      "E": "Ignorou a PD."
+    },
+    "verificacao": "assert round(0.02*0.45*800,2)==7.2 and round(0.02*0.45*600,2)==5.4 and round(0.02*0.45*1000,2)==9",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "FIN-0266",
+    "materia": "financas",
+    "topico": "risco/perda-inesperada",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 2,
+    "enunciado": "Na gestão do risco de crédito, assinale a afirmativa correta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "O capital econômico cobre apenas a perda esperada.",
+      "B": "A perda esperada é coberta por capital, e a inesperada, por provisões.",
+      "C": "A perda inesperada é igual à perda esperada.",
+      "D": "A perda esperada é coberta por provisões, e a inesperada, por capital.",
+      "E": "A perda inesperada independe da concentração da carteira."
+    },
+    "gabarito": "D",
+    "comentario": "A perda esperada é custo do negócio e entra no preço e na provisão; a inesperada, desvio em relação à média, exige capital.",
+    "distratores": {
+      "A": "Cobre a perda inesperada.",
+      "B": "Inverteu as coberturas.",
+      "C": "São conceitos distintos.",
+      "E": "Concentração eleva a perda inesperada."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "FIN-0267",
+    "materia": "financas",
+    "topico": "risco/lcr",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 1,
+    "enunciado": "Um banco tem ativos líquidos de alta qualidade de R$ 120 milhões. Em cenário de estresse de 30 dias, as saídas de caixa são de R$ 200 milhões e as entradas, de R$ 100 milhões. O índice de liquidez de curto prazo (LCR) é de",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "40%.",
+      "B": "60%.",
+      "C": "100%.",
+      "D": "120%.",
+      "E": "200%."
+    },
+    "gabarito": "D",
+    "comentario": "LCR = ativos líquidos ÷ saídas líquidas = 120 ÷ (200 − 100) = 120%.",
+    "distratores": {
+      "A": "Dividiu as entradas pelas saídas e subtraiu.",
+      "B": "Dividiu pelas saídas brutas.",
+      "C": "Supôs o mínimo exato.",
+      "E": "Dividiu saídas por entradas."
+    },
+    "verificacao": "assert 120/(200-100)==1.2 and 120/200==0.6",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "FIN-0268",
+    "materia": "financas",
+    "topico": "risco/nsfr",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 2,
+    "enunciado": "Sobre o índice de liquidez de longo prazo (NSFR), assinale a afirmativa correta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "Aplica-se apenas a operações em moeda estrangeira.",
+      "B": "Mede ativos líquidos contra saídas em 30 dias.",
+      "C": "Exige que todo o passivo tenha prazo superior a um ano.",
+      "D": "Substitui a exigência de capital mínimo do banco.",
+      "E": "Compara funding estável disponível e requerido em um ano."
+    },
+    "gabarito": "E",
+    "comentario": "O NSFR exige que o financiamento estável disponível cubra o financiamento estável requerido pelos ativos, em horizonte de um ano.",
+    "distratores": {
+      "A": "Abrange o balanço como um todo.",
+      "B": "Isso descreve o LCR.",
+      "C": "Pondera fontes por estabilidade, sem exigir prazos.",
+      "D": "É requisito de liquidez, não de capital."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "FIN-0269",
+    "materia": "financas",
+    "topico": "risco/wrong-way-risk",
+    "prioridade": "A",
+    "formato": "caso",
+    "dificuldade": 3,
+    "enunciado": "Um banco vende proteção cambial a uma empresa importadora endividada em dólar. Se o real se desvalorizar, a exposição do banco à empresa aumenta e, ao mesmo tempo, a capacidade de pagamento da empresa piora. Esse fenômeno é chamado de",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "risco de reinvestimento.",
+      "B": "risco de liquidez de financiamento.",
+      "C": "risco de base.",
+      "D": "risco de modelo.",
+      "E": "risco de correlação adversa (wrong-way risk)."
+    },
+    "gabarito": "E",
+    "comentario": "Quando exposição e probabilidade de inadimplência da contraparte crescem juntas, há risco de correlação adversa.",
+    "distratores": {
+      "A": "Não envolve reinvestimento de fluxos.",
+      "B": "Não envolve captação.",
+      "C": "Base é a diferença entre à vista e futuro.",
+      "D": "Não se trata de erro de modelo."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "FIN-0270",
+    "materia": "financas",
+    "topico": "risco/estresse-reverso",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 3,
+    "enunciado": "O teste de estresse reverso",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "parte da inviabilidade e busca os cenários que a causam.",
+      "B": "aplica cenários históricos para medir a perda resultante.",
+      "C": "mede a perda média que ocorre além do VaR.",
+      "D": "substitui o backtesting do modelo de VaR.",
+      "E": "considera apenas choques de pequena magnitude e alta frequência."
+    },
+    "gabarito": "A",
+    "comentario": "Em vez de partir do cenário para a perda, o estresse reverso parte da perda que inviabiliza o negócio e identifica os cenários que a produzem.",
+    "distratores": {
+      "B": "Isso é teste de estresse histórico.",
+      "C": "Isso é o expected shortfall.",
+      "D": "São ferramentas complementares.",
+      "E": "Trata de choques extremos."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "FIN-0271",
+    "materia": "financas",
+    "topico": "risco/risco-operacional-eventos",
+    "prioridade": "A",
+    "formato": "colunas",
+    "dificuldade": 1,
+    "enunciado": "Relacione cada evento à categoria de risco operacional correspondente.\n\n1. Fraude externa\n2. Falhas em sistemas\n3. Falhas na execução de processos\n\nA relação correta, de cima para baixo, é",
+    "afirmativas": [
+      "( ) Queda do servidor que processa pagamentos.",
+      "( ) Clonagem de cartões de clientes por terceiros.",
+      "( ) Erro de digitação no valor de uma ordem.",
+      "( ) Invasão de conta de cliente por criminosos."
+    ],
+    "alternativas": {
+      "A": "2 – 1 – 3 – 1.",
+      "B": "1 – 2 – 3 – 1.",
+      "C": "2 – 3 – 1 – 1.",
+      "D": "3 – 1 – 2 – 1.",
+      "E": "2 – 1 – 3 – 3."
+    },
+    "gabarito": "A",
+    "comentario": "Queda de servidor é falha de sistema (2); clonagem e invasão por terceiros são fraude externa (1); erro de digitação é falha de execução (3).",
+    "distratores": {
+      "B": "Trocou sistemas e fraude externa.",
+      "C": "Trocou fraude externa e execução.",
+      "D": "Trocou sistemas e execução.",
+      "E": "Classificou a invasão como erro de processo."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "FIN-0272",
+    "materia": "financas",
+    "topico": "risco/concentracao",
+    "prioridade": "A",
+    "formato": "vf",
+    "dificuldade": 2,
+    "enunciado": "Avalie se as afirmativas a seguir, sobre risco de concentração em carteiras de crédito, são verdadeiras (V) ou falsas (F).\n\nAs afirmativas são, respectivamente,",
+    "afirmativas": [
+      "A concentração setorial eleva a perda inesperada da carteira.",
+      "O índice de Herfindahl-Hirschman pode medir a concentração de exposições.",
+      "Exposições a empresas de um mesmo grupo econômico devem ser avaliadas em conjunto."
+    ],
+    "alternativas": {
+      "A": "V – V – V.",
+      "B": "F – V – F.",
+      "C": "V – V – F.",
+      "D": "V – F – V.",
+      "E": "F – F – V."
+    },
+    "gabarito": "A",
+    "comentario": "Concentração aumenta a correlação dos inadimplementos e a perda inesperada; o HHI mede concentração; o grupo econômico concentra risco comum.",
+    "distratores": {
+      "B": "I e III são verdadeiras.",
+      "C": "III é verdadeira.",
+      "D": "II é verdadeira.",
+      "E": "I e II são verdadeiras."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "FIN-0273",
+    "materia": "financas",
+    "topico": "risco/liquidez-tipos",
+    "prioridade": "A",
+    "formato": "lacunas",
+    "dificuldade": 1,
+    "enunciado": "O risco de liquidez de _____ é a possibilidade de a instituição não honrar suas obrigações por falta de recursos; o risco de liquidez de _____ é a dificuldade de vender um ativo sem perda relevante de preço.\n\nAs lacunas do texto acima são, correta e respectivamente, preenchidas por",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "financiamento, mercado.",
+      "B": "mercado, financiamento.",
+      "C": "mercado, crédito.",
+      "D": "crédito, mercado.",
+      "E": "mercado, operacional."
+    },
+    "gabarito": "A",
+    "comentario": "Liquidez de financiamento refere-se ao caixa para honrar obrigações; liquidez de mercado, à capacidade de vender ativos sem deságio relevante.",
+    "distratores": {
+      "B": "Inverteu os conceitos.",
+      "C": "Crédito não é tipo de liquidez.",
+      "D": "Crédito não é tipo de liquidez.",
+      "E": "Operacional não é tipo de liquidez."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "FIN-0274",
+    "materia": "financas",
+    "topico": "risco/var-com-media",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 3,
+    "enunciado": "Uma carteira de R$ 100 milhões tem retorno esperado de 4% ao ano e desvio-padrão de 10% ao ano. Com nível de confiança de 95% (z = 1,65), o VaR anual absoluto (em relação a zero) e o VaR relativo (em relação à média) são, respectivamente,",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "R$ 12,5 milhões e R$ 16,5 milhões.",
+      "B": "R$ 16,5 milhões e R$ 12,5 milhões.",
+      "C": "R$ 16,5 milhões e R$ 20,5 milhões.",
+      "D": "R$ 20,5 milhões e R$ 16,5 milhões.",
+      "E": "R$ 10,0 milhões e R$ 14,0 milhões."
+    },
+    "gabarito": "A",
+    "comentario": "VaR relativo = 1,65 × 10% × 100 = 16,5. VaR absoluto = 16,5 − 4 = 12,5, pois a perda é medida a partir de zero, e a média positiva reduz a perda.",
+    "distratores": {
+      "B": "Inverteu os conceitos.",
+      "C": "Somou a média ao VaR relativo.",
+      "D": "Somou a média e inverteu.",
+      "E": "Ignorou o z."
+    },
+    "verificacao": "assert round(1.65*10,1)==16.5 and round(16.5-4,1)==12.5",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "FIN-0275",
+    "materia": "financas",
+    "topico": "regulacao-prudencial-sfn/ajustes-prudenciais",
+    "prioridade": "A",
+    "formato": "incorreta",
+    "dificuldade": 2,
+    "enunciado": "Na apuração do Capital Principal, certos elementos patrimoniais são deduzidos como ajustes prudenciais. Assinale a opção que não corresponde a um ajuste prudencial.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "Ativos intangíveis.",
+      "B": "Ágio pago com fundamento em rentabilidade futura.",
+      "C": "Investimento em seguradora não consolidada.",
+      "D": "Títulos públicos federais mantidos em carteira.",
+      "E": "Ativos atuariais de fundos de benefício definido sem acesso irrestrito."
+    },
+    "gabarito": "D",
+    "comentario": "A Resolução CMN 4.955/2021 deduz intangíveis, ágios, ativos atuariais sem acesso irrestrito e certos investimentos em entidades não consolidadas. Títulos públicos são ativos de alta qualidade e não são deduzidos.",
+    "distratores": {
+      "A": "É ajuste prudencial.",
+      "B": "É ajuste prudencial.",
+      "C": "É ajuste prudencial.",
+      "E": "É ajuste prudencial."
+    },
+    "base_legal": [
+      "Resolução CMN nº 4.955/2021, art. 5º"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "FIN-0276",
+    "materia": "financas",
+    "topico": "regulacao-prudencial-sfn/nivel-ii",
+    "prioridade": "A",
+    "formato": "vf",
+    "dificuldade": 3,
+    "enunciado": "Avalie se as afirmativas a seguir, sobre requisitos de instrumentos elegíveis ao Nível II do patrimônio de referência, são verdadeiras (V) ou falsas (F).\n\nAs afirmativas são, respectivamente,",
+    "afirmativas": [
+      "Devem prever intervalo mínimo de cinco anos entre a emissão e o vencimento.",
+      "Têm pagamento prioritário em relação aos depósitos, em caso de dissolução.",
+      "Devem ser integralizados em espécie."
+    ],
+    "alternativas": {
+      "A": "V – V – V.",
+      "B": "F – V – F.",
+      "C": "V – V – F.",
+      "D": "V – F – V.",
+      "E": "F – F – V."
+    },
+    "gabarito": "D",
+    "comentario": "Os instrumentos de Nível II exigem prazo mínimo de cinco anos, integralização em espécie e subordinação aos demais passivos, exceto ao Capital Principal e ao Complementar.",
+    "distratores": {
+      "A": "O pagamento é subordinado.",
+      "B": "O prazo mínimo é requisito.",
+      "C": "Não há prioridade sobre depósitos; há subordinação.",
+      "E": "O prazo mínimo é requisito."
+    },
+    "base_legal": [
+      "Resolução CMN nº 4.955/2021"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "FIN-0277",
+    "materia": "financas",
+    "topico": "regulacao-prudencial-sfn/insuficiencia-acp",
+    "prioridade": "A",
+    "formato": "caso",
+    "dificuldade": 3,
+    "enunciado": "Um banco tem RWA de R$ 1.000 milhões e Capital Principal de R$ 65 milhões. O Adicional de Capital Principal exigido é apenas a parcela de conservação, de 2,5% do RWA. Considerando o requerimento mínimo de Capital Principal de 4,5%, o banco",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "cumpre o mínimo, mas sofre restrições a dividendos e recompras.",
+      "B": "descumpre o requerimento mínimo de Capital Principal de 4,5%.",
+      "C": "cumpre integralmente os requerimentos, sem nenhuma restrição.",
+      "D": "fica impedido apenas de captar novos depósitos a prazo.",
+      "E": "deve ser liquidado extrajudicialmente."
+    },
+    "gabarito": "A",
+    "comentario": "Mínimo de CP: 45. Com o ACP de conservação, o total é 70. O banco cumpre o mínimo, mas não o ACP, o que restringe dividendos, juros sobre capital próprio, remuneração variável e recompra de ações.",
+    "distratores": {
+      "B": "65 supera 45.",
+      "C": "Falta ACP.",
+      "D": "A consequência são restrições de distribuição.",
+      "E": "Não há base para liquidação."
+    },
+    "verificacao": "assert 0.045*1000==45 and 0.045*1000+0.025*1000==70 and 45<65<70",
+    "base_legal": [
+      "Resolução CMN nº 4.958/2021, arts. 4º a 9º"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "FIN-0278",
+    "materia": "financas",
+    "topico": "regulacao-prudencial-sfn/intervencao-prazo",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 1,
+    "enunciado": "Segundo a Lei nº 6.024/1974, o período de intervenção em instituição financeira",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "dura até a decretação da falência.",
+      "B": "não excede um ano, prorrogável indefinidamente.",
+      "C": "é fixado livremente pelo interventor nomeado.",
+      "D": "não excede noventa dias, sem possibilidade de prorrogação.",
+      "E": "é de até seis meses, prorrogável uma vez por até seis meses."
+    },
+    "gabarito": "E",
+    "comentario": "O art. 4º limita a intervenção a seis meses, com uma prorrogação por até mais seis, por decisão do Banco Central.",
+    "distratores": {
+      "A": "Não depende de falência.",
+      "B": "O prazo é de seis meses, com uma prorrogação.",
+      "C": "O prazo está na lei.",
+      "D": "Errou o prazo."
+    },
+    "base_legal": [
+      "Lei nº 6.024/1974, art. 4º"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "FIN-0279",
+    "materia": "financas",
+    "topico": "regulacao-prudencial-sfn/efeitos-intervencao",
+    "prioridade": "A",
+    "formato": "vf",
+    "dificuldade": 2,
+    "enunciado": "Avalie se as afirmativas a seguir, sobre os efeitos da decretação de intervenção, segundo a Lei nº 6.024/1974, são verdadeiras (V) ou falsas (F).\n\nAs afirmativas são, respectivamente,",
+    "afirmativas": [
+      "Suspende-se a exigibilidade das obrigações vencidas.",
+      "Ocorre o vencimento antecipado das obrigações da instituição.",
+      "Os depósitos já existentes tornam-se inexigíveis."
+    ],
+    "alternativas": {
+      "A": "V – V – V.",
+      "B": "F – V – F.",
+      "C": "V – V – F.",
+      "D": "V – F – V.",
+      "E": "F – F – V."
+    },
+    "gabarito": "D",
+    "comentario": "O art. 6º prevê suspensão das obrigações vencidas, suspensão do prazo das vincendas e inexigibilidade dos depósitos. O vencimento antecipado é efeito da liquidação extrajudicial (art. 18).",
+    "distratores": {
+      "A": "Vencimento antecipado é efeito da liquidação.",
+      "B": "I e III são verdadeiras.",
+      "C": "Aceitou II e rejeitou III.",
+      "E": "I é verdadeira."
+    },
+    "base_legal": [
+      "Lei nº 6.024/1974, arts. 6º e 18"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "FIN-0280",
+    "materia": "financas",
+    "topico": "regulacao-prudencial-sfn/efeitos-liquidacao",
+    "prioridade": "A",
+    "formato": "incorreta",
+    "dificuldade": 2,
+    "enunciado": "Segundo a Lei nº 6.024/1974, assinale a opção que não é efeito imediato da decretação da liquidação extrajudicial.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "Suspensão das ações e execuções sobre o acervo da liquidanda.",
+      "B": "Vencimento antecipado das obrigações da liquidanda.",
+      "C": "Interrupção da prescrição relativa às obrigações da instituição.",
+      "D": "Fluência normal dos juros contra a massa.",
+      "E": "Não atendimento de cláusulas penais de contratos unilaterais vencidos pela decretação."
+    },
+    "gabarito": "D",
+    "comentario": "O art. 18 prevê a não fluência de juros contra a massa enquanto não pago integralmente o passivo; as demais opções são efeitos previstos.",
+    "distratores": {
+      "A": "É efeito previsto.",
+      "B": "É efeito previsto.",
+      "C": "É efeito previsto.",
+      "E": "É efeito previsto."
+    },
+    "base_legal": [
+      "Lei nº 6.024/1974, art. 18"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "FIN-0281",
+    "materia": "financas",
+    "topico": "regulacao-prudencial-sfn/indisponibilidade-bens",
+    "prioridade": "A",
+    "formato": "caso",
+    "dificuldade": 2,
+    "enunciado": "O Banco Central decretou a liquidação extrajudicial de uma instituição financeira. Um dos seus administradores pretende vender um imóvel pessoal na semana seguinte. Segundo a Lei nº 6.024/1974,",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "a venda é livre, pois o bem é pessoal.",
+      "B": "os bens do administrador ficam indisponíveis, e ele não pode aliená-los.",
+      "C": "a venda depende apenas de aviso ao liquidante.",
+      "D": "a indisponibilidade atinge só bens adquiridos após a liquidação.",
+      "E": "a indisponibilidade só alcança administradores condenados criminalmente."
+    },
+    "gabarito": "B",
+    "comentario": "O art. 36 torna indisponíveis todos os bens dos administradores, que não podem aliená-los nem onerá-los até a apuração das responsabilidades.",
+    "distratores": {
+      "A": "A lei alcança bens pessoais.",
+      "C": "Não basta aviso.",
+      "D": "Alcança todos os bens.",
+      "E": "Independe de condenação."
+    },
+    "base_legal": [
+      "Lei nº 6.024/1974, arts. 36 e 37"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "FIN-0282",
+    "materia": "financas",
+    "topico": "regulacao-prudencial-sfn/fgc-mudancas-2026",
+    "prioridade": "A",
+    "formato": "afirmativas",
+    "dificuldade": 2,
+    "enunciado": "Após as liquidações extrajudiciais de 2025 e 2026, que consumiram parte relevante da liquidez do Fundo Garantidor de Créditos (FGC), o Conselho Monetário Nacional aprovou, em janeiro de 2026, mudanças no estatuto e no regulamento do fundo.\n\nAnalise as afirmativas a seguir, sobre essas mudanças.\n\nEstá correto o que se afirma em",
+    "afirmativas": [
+      "O FGC pode apoiar a transferência de controle ou de ativos e passivos de associada antes da liquidação.",
+      "Foi fixado prazo formal de 3 dias para os pagamentos da garantia.",
+      "Foi extinta a cobertura de depósitos a prazo, como os CDBs."
+    ],
+    "alternativas": {
+      "A": "I, apenas.",
+      "B": "I e II, apenas.",
+      "C": "I e III, apenas.",
+      "D": "II e III, apenas.",
+      "E": "I, II e III."
+    },
+    "gabarito": "B",
+    "comentario": "As mudanças incluíram apoio à transferência de controle ou de ativos e passivos antes da liquidação, prazo formal de 3 dias para pagamentos, transparência do saldo coberto e possibilidade de exigir aportes maiores. A cobertura de CDBs não foi extinta.",
+    "distratores": {
+      "A": "Omitiu o prazo de 3 dias.",
+      "C": "Aceitou III, que é falsa.",
+      "D": "Aceitou III e rejeitou I.",
+      "E": "Aceitou III, que é falsa."
+    },
+    "base_legal": [],
+    "tema_atual": true,
+    "data_corte": "2026-12",
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "FIN-0283",
+    "materia": "financas",
+    "topico": "regulacao-prudencial-sfn/objetivos-lc-179",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 1,
+    "enunciado": "Segundo a LC nº 179/2021, o objetivo fundamental do Banco Central do Brasil é",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "maximizar o crescimento do PIB.",
+      "B": "fomentar o pleno emprego.",
+      "C": "financiar o Tesouro Nacional.",
+      "D": "fixar a meta de inflação.",
+      "E": "assegurar a estabilidade de preços."
+    },
+    "gabarito": "E",
+    "comentario": "O art. 1º fixa a estabilidade de preços como objetivo fundamental; zelar pelo sistema financeiro, suavizar flutuações da atividade e fomentar o pleno emprego são objetivos secundários.",
+    "distratores": {
+      "A": "Não é objetivo legal.",
+      "B": "É objetivo secundário.",
+      "C": "É vedado ao Banco Central financiar o Tesouro.",
+      "D": "A meta é fixada pelo CMN."
+    },
+    "base_legal": [
+      "LC nº 179/2021, art. 1º"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "FIN-0284",
+    "materia": "financas",
+    "topico": "regulacao-prudencial-sfn/mandatos-lc-179",
+    "prioridade": "A",
+    "formato": "lacunas",
+    "dificuldade": 2,
+    "enunciado": "Pela LC nº 179/2021, o Presidente do Banco Central é nomeado pelo Presidente da República após aprovação do _____, para mandato de _____ anos, iniciado em 1º de janeiro do _____ ano de mandato do Presidente da República.\n\nAs lacunas do texto acima são, correta e respectivamente, preenchidas por",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "Senado Federal, quatro, terceiro.",
+      "B": "Senado Federal, cinco, primeiro.",
+      "C": "Congresso Nacional, quatro, terceiro.",
+      "D": "Senado Federal, quatro, primeiro.",
+      "E": "Congresso Nacional, cinco, segundo."
+    },
+    "gabarito": "A",
+    "comentario": "O art. 4º prevê aprovação pelo Senado e mandato de quatro anos iniciado no terceiro ano do mandato presidencial, o que torna os mandatos não coincidentes.",
+    "distratores": {
+      "B": "O mandato é de quatro anos, iniciado no terceiro ano.",
+      "C": "A aprovação é do Senado.",
+      "D": "O início é no terceiro ano.",
+      "E": "Errou as três lacunas."
+    },
+    "base_legal": [
+      "LC nº 179/2021, art. 4º"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "FIN-0285",
+    "materia": "financas",
+    "topico": "regulacao-prudencial-sfn/competencias-cmn-bc",
+    "prioridade": "A",
+    "formato": "colunas",
+    "dificuldade": 2,
+    "enunciado": "Relacione cada competência ao órgão que a detém, segundo a Lei nº 4.595/1964.\n\n1. Conselho Monetário Nacional\n2. Banco Central do Brasil\n\nA relação correta, de cima para baixo, é",
+    "afirmativas": [
+      "( ) Fixar as diretrizes e normas da política cambial.",
+      "( ) Executar os serviços do meio circulante.",
+      "( ) Realizar operações de redesconto com instituições financeiras.",
+      "( ) Disciplinar o crédito em todas as suas modalidades."
+    ],
+    "alternativas": {
+      "A": "1 – 2 – 2 – 1.",
+      "B": "2 – 1 – 2 – 1.",
+      "C": "1 – 2 – 1 – 2.",
+      "D": "1 – 1 – 2 – 2.",
+      "E": "2 – 2 – 1 – 1."
+    },
+    "gabarito": "A",
+    "comentario": "Ao CMN cabem as diretrizes da política cambial e a disciplina do crédito (art. 4º, V e VI). Ao Banco Central cabem o meio circulante e o redesconto (art. 10, II e V).",
+    "distratores": {
+      "B": "Trocou as duas primeiras.",
+      "C": "Trocou as duas últimas.",
+      "D": "Atribuiu o meio circulante ao CMN.",
+      "E": "Inverteu todas as atribuições."
+    },
+    "base_legal": [
+      "Lei nº 4.595/1964, arts. 4º e 10"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "FIN-0286",
+    "materia": "financas",
+    "topico": "regulacao-prudencial-sfn/capital-complementar",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 3,
+    "enunciado": "Sobre instrumentos elegíveis ao Capital Complementar, segundo a Resolução CMN nº 4.955/2021, assinale a afirmativa correta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "São perpétuos, com absorção de perdas se o Capital Principal cair abaixo de 5,125%.",
+      "B": "Devem ter prazo de vencimento mínimo de dez anos, sem amortização.",
+      "C": "Podem ser resgatados por iniciativa do investidor a qualquer tempo, sem autorização.",
+      "D": "Têm pagamento prioritário em relação aos depósitos.",
+      "E": "Integram automaticamente o Capital Principal após cinco anos de emissão."
+    },
+    "gabarito": "A",
+    "comentario": "O Capital Complementar exige instrumentos perpétuos, com absorção de perdas por conversão ou extinção quando o Capital Principal fica abaixo de 5,125% do RWA; recompra ou resgate só após cinco anos e com autorização do Banco Central.",
+    "distratores": {
+      "B": "São perpétuos.",
+      "C": "O resgate depende de autorização e prazo.",
+      "D": "São subordinados.",
+      "E": "Não migram para o Capital Principal."
+    },
+    "base_legal": [
+      "Resolução CMN nº 4.955/2021"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "FIN-0287",
+    "materia": "financas",
+    "topico": "regulacao-prudencial-sfn/liquidacao-hipoteses",
+    "prioridade": "A",
+    "formato": "afirmativas",
+    "dificuldade": 2,
+    "enunciado": "Segundo a Lei nº 6.024/1974, a liquidação extrajudicial pode ser decretada de ofício nas hipóteses a seguir.\n\nEstá correto o que se afirma em",
+    "afirmativas": [
+      "A instituição deixar de satisfazer, com pontualidade, seus compromissos.",
+      "A administração violar gravemente as normas legais e as determinações do CMN ou do Banco Central.",
+      "A instituição sofrer prejuízo que sujeite a risco anormal seus credores quirografários."
+    ],
+    "alternativas": {
+      "A": "I, apenas.",
+      "B": "I e II, apenas.",
+      "C": "I e III, apenas.",
+      "D": "II e III, apenas.",
+      "E": "I, II e III."
+    },
+    "gabarito": "E",
+    "comentario": "O art. 15, I, alíneas a, b e c, prevê as três hipóteses.",
+    "distratores": {
+      "A": "Omitiu II e III.",
+      "B": "Omitiu III.",
+      "C": "Omitiu II.",
+      "D": "Omitiu I."
+    },
+    "base_legal": [
+      "Lei nº 6.024/1974, art. 15"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "FIN-0288",
+    "materia": "financas",
+    "topico": "regulacao-prudencial-sfn/cessacao-intervencao",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 3,
+    "enunciado": "Segundo a Lei nº 6.024/1974, a intervenção em instituição financeira cessa",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "quando, a critério do Banco Central, a situação da entidade se normalizar.",
+      "B": "automaticamente após noventa dias.",
+      "C": "por decisão do interventor, sem participação do Banco Central.",
+      "D": "apenas por decisão judicial.",
+      "E": "com o pagamento integral dos depósitos pelo FGC."
+    },
+    "gabarito": "A",
+    "comentario": "O art. 7º prevê a cessação quando interessados assumem as atividades com garantias aceitas pelo Banco Central, quando a situação se normaliza a critério do Banco Central, ou com a decretação de liquidação ou falência.",
+    "distratores": {
+      "B": "O prazo é de seis meses, prorrogável.",
+      "C": "A decisão é do Banco Central.",
+      "D": "A intervenção é administrativa.",
+      "E": "Não é hipótese legal de cessação."
+    },
+    "base_legal": [
+      "Lei nº 6.024/1974, art. 7º"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "FIN-0289",
+    "materia": "financas",
+    "topico": "regulacao-prudencial-sfn/termo-legal",
+    "prioridade": "A",
+    "formato": "caso",
+    "dificuldade": 3,
+    "enunciado": "Ao decretar a liquidação extrajudicial de uma instituição, o Banco Central fixa o termo legal da liquidação. Segundo a Lei nº 6.024/1974, esse termo",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "não excede 60 dias contados do primeiro protesto por falta de pagamento.",
+      "B": "coincide sempre com a data da decretação da liquidação pelo Banco Central.",
+      "C": "pode retroagir sem limite temporal, a critério exclusivo do liquidante.",
+      "D": "é fixado pelo juiz que seria competente para a falência.",
+      "E": "não pode ser superior a 180 dias contados da decretação da intervenção."
+    },
+    "gabarito": "A",
+    "comentario": "O art. 15, § 2º, limita o termo legal a 60 dias contados do primeiro protesto por falta de pagamento ou, na falta dele, do ato que decretou a intervenção ou a liquidação.",
+    "distratores": {
+      "B": "O termo pode retroagir.",
+      "C": "Há limite legal.",
+      "D": "É fixado pelo Banco Central.",
+      "E": "O limite é de 60 dias."
+    },
+    "base_legal": [
+      "Lei nº 6.024/1974, art. 15, § 2º"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
   }
 ]
