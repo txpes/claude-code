@@ -2418,17 +2418,17 @@
     "prioridade": "B",
     "formato": "correta",
     "dificuldade": 2,
-    "enunciado": "A PEC 65/2023 foi aprovada na Comissão de Constituição e Justiça do Senado em junho de 2026 e aguardava votação em plenário. Sobre o conteúdo e a situação da proposta naquela data, assinale a afirmativa correta.",
+    "enunciado": "Sobre a PEC 65/2023, que trata do Banco Central do Brasil, e sua situação de tramitação em junho de 2026, assinale a afirmativa correta.",
     "afirmativas": [],
     "alternativas": {
       "A": "Já foi promulgada e transformou o Banco Central em sociedade de economia mista, com capital aberto.",
-      "B": "Propõe inserir na Constituição a autonomia orçamentária e financeira do Banco Central e não fora votada em plenário.",
+      "B": "Propõe inserir na Constituição a autonomia orçamentária e financeira do Banco Central e ainda não havia sido votada pelo Plenário.",
       "C": "Revoga a autonomia técnica e operacional prevista na LC 179/2021 e restabelece mandatos coincidentes.",
       "D": "Transfere ao Tesouro Nacional a competência de emitir moeda, hoje exercida pelo Banco Central.",
       "E": "Dispensa a aprovação do Senado Federal para a escolha do presidente e dos diretores do Banco Central."
     },
     "gabarito": "B",
-    "comentario": "A proposta insere na Constituição a autonomia técnica, operacional, administrativa, orçamentária e financeira do Banco Central, como instituição de natureza especial. Em junho de 2026, aguardava o plenário do Senado.",
+    "comentario": "A proposta insere na Constituição a autonomia técnica, operacional, administrativa, orçamentária e financeira do Banco Central, como instituição de natureza especial. Em junho de 2026, aguardava o plenário do Senado. A proposta foi aprovada pela CCJ do Senado em 10/6/2026.",
     "distratores": {
       "A": "A proposta não havia sido promulgada.",
       "C": "A proposta amplia a autonomia, sem revogá-la.",
@@ -2487,7 +2487,7 @@
     "prioridade": "B",
     "formato": "afirmativas",
     "dificuldade": 2,
-    "enunciado": "Cabe ao Congresso Nacional, com a sanção do Presidente da República, dispor sobre as matérias de competência da União. Analise as afirmativas a seguir.\n\nEstá correto o que se afirma em",
+    "enunciado": "Cabe ao Congresso Nacional, com a sanção do Presidente da República, dispor sobre as matérias de competência da União. Analise as afirmativas a seguir, que indicam matérias que estariam inseridas nessa competência.\n\nEstá correto o que se afirma em",
     "afirmativas": [
       "Matéria financeira, cambial e monetária, instituições financeiras e suas operações.",
       "Moeda, seus limites de emissão e montante da dívida mobiliária federal.",
@@ -4146,15 +4146,15 @@
     "alternativas": {
       "A": "três, três, hierárquico.",
       "B": "cinco, cinco, hierárquico.",
-      "C": "três, cinco, judicial.",
-      "D": "cinco, três, judicial.",
+      "C": "três, cinco, administrativo.",
+      "D": "cinco, três, administrativo.",
       "E": "cinco, três, hierárquico."
     },
     "gabarito": "A",
     "comentario": "O art. 165 prevê três dias úteis para o recurso e três dias úteis para o pedido de reconsideração contra ato sem recurso hierárquico.",
     "distratores": {
       "B": "Os prazos são de três dias úteis.",
-      "C": "A reconsideração tem três dias e trata de recurso hierárquico.",
+      "C": "A reconsideração tem três dias e se refere a ato do qual não caiba recurso hierárquico.",
       "D": "Errou os prazos e a natureza do recurso.",
       "E": "O recurso tem três dias úteis."
     },
