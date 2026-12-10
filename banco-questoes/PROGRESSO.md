@@ -1,7 +1,7 @@
 # Progresso do banco de questões
 
 Última sessão: 2026-12-09
-Próximo passo: Lote 2 em andamento — Finanças e Macro prontas; Estatística com 25 de 78; depois COSIF, Direito, Micro, Setor Público, Português, RLM e D09 a D16.
+Próximo passo: Lote 2 em andamento — Finanças, Macro e Estatística prontas; depois COSIF, Direito, Micro, Setor Público, Português, RLM e D09 a D16.
 
 ## Etapas
 - [x] Etapa 0 — preparação
@@ -78,3 +78,4 @@ Validador (`validar.py --calc --estrito`): 0 erros, 400 objetivas do lote 1 e 8 
 
 ## Pendências de conferência
 - DIR-0027 a DIR-0039 (Lei 14.133/2021): conferir artigos na redação vigente quando o Planalto ou outro texto compilado atualizado estiver acessível.
+- 2026-12-10: Estatística do lote 2 com 78 questões (46 A, 32 B), 31 de cálculo (40%), letras 15 a 16 cada. Revisão independente de 8: nenhum gabarito errado; corrigidos distratores (EST-0056, EST-0097, EST-0110) e pistas (EST-0063, EST-0068, EST-0076).
