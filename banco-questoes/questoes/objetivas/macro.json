@@ -6046,7 +6046,7 @@
       "B": "Inverteu o efeito.",
       "C": "O efeito é uma saída da armadilha.",
       "D": "Não decorre do efeito.",
-      "E": "Descreve o efeito Fisher de deflação de dívidas, não o de Pigou."
+      "E": "Descreve o efeito da deflação esperada sobre o juro real ex ante, não o efeito Pigou."
     },
     "base_legal": [],
     "tema_atual": false,
@@ -6438,7 +6438,7 @@
     "enunciado": "Segundo a teoria fiscal do nível de preços,",
     "afirmativas": [],
     "alternativas": {
-      "A": "os preços se ajustam para igualar a dívida real aos superávits futuros.",
+      "A": "os preços se ajustam para igualar a dívida real ao valor presente dos superávits.",
       "B": "a inflação é determinada só pela oferta de moeda.",
       "C": "a política fiscal não afeta a inflação em nenhum horizonte.",
       "D": "o banco central controla a inflação independentemente do fiscal.",
@@ -6449,7 +6449,7 @@
     "distratores": {
       "B": "Contrário à teoria.",
       "C": "A política fiscal é central.",
-      "D": "Depende do regime fiscal.",
+      "D": "Na teoria fiscal, sob dominância fiscal, o banco central não controla a inflação sozinho.",
       "E": "A dívida é central."
     },
     "base_legal": [],
@@ -7627,10 +7627,10 @@
     "distratores": {
       "A": "Usou peso 0,6 no capital.",
       "C": "Ignorou o trabalho.",
-      "D": "Ignorou o capital e usou peso 1,2 no trabalho.",
-      "E": "Subtraiu só o trabalho com peso 1."
+      "D": "Usou a forma por trabalhador sem descontar o trabalho: 3 − 0,4 × (4 − 1) = 1,8.",
+      "E": "Descontou apenas o crescimento do trabalho: 3 − 1 = 2,0."
     },
-    "verificacao": "assert round(3-0.4*4-0.6*1,1)==0.8 and round(3-0.6*4-0.4*1,1)==0.2 and round(3-0.4*4,1)==1.4",
+    "verificacao": "assert round(3-0.4*4-0.6*1,1)==0.8 and round(3-0.6*4-0.4*1,1)==0.2 and round(3-0.4*4,1)==1.4 and round(3-0.4*(4-1),1)==1.8 and round(3-1*1,1)==2.0",
     "base_legal": [],
     "tema_atual": false,
     "fonte": "inedita",

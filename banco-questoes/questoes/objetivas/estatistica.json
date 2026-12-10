@@ -4225,5 +4225,2408 @@
     "fonte": "inedita",
     "lote": 2,
     "conferido": true
+  },
+  {
+    "id": "EST-0131",
+    "materia": "estatistica",
+    "topico": "probabilidade/variancia-discreta",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 2,
+    "enunciado": "A variável X assume os valores 0, 1 e 2 com probabilidades 0,5, 0,3 e 0,2. A variância de X é",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "1,41.",
+      "B": "1,10.",
+      "C": "0,70.",
+      "D": "0,61.",
+      "E": "0,49."
+    },
+    "gabarito": "D",
+    "comentario": "E(X) = 0,3 + 0,4 = 0,7; E(X²) = 0,3 + 0,8 = 1,1; Var = 1,1 − 0,49 = 0,61.",
+    "distratores": {
+      "A": "Tomou a raiz de 2 como desvio e informou-a.",
+      "B": "Informou E(X²).",
+      "C": "Informou a média.",
+      "E": "Informou o quadrado da média."
+    },
+    "verificacao": "e=0*0.5+1*0.3+2*0.2; e2=0*0.5+1*0.3+4*0.2\nassert round(e2-e**2,2)==0.61 and round(e2,2)==1.1",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "EST-0132",
+    "materia": "estatistica",
+    "topico": "probabilidade/transformacao-linear",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 1,
+    "enunciado": "A variável X tem variância 4. A variância de Y = 3X − 5 é",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "7.",
+      "B": "12.",
+      "C": "31.",
+      "D": "36.",
+      "E": "41."
+    },
+    "gabarito": "D",
+    "comentario": "Var(aX + b) = a² Var(X) = 9 × 4 = 36.",
+    "distratores": {
+      "A": "Somou 3 ao valor.",
+      "B": "Multiplicou por 3, sem elevar ao quadrado.",
+      "C": "Subtraiu 5 de 36.",
+      "E": "Somou 5 a 36."
+    },
+    "verificacao": "assert 3**2*4==36",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "EST-0133",
+    "materia": "estatistica",
+    "topico": "probabilidade/variancia-diferenca",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 2,
+    "enunciado": "As variáveis X e Y têm variâncias 4 e 9 e covariância 2. A variância de X − Y é",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "5.",
+      "B": "9.",
+      "C": "13.",
+      "D": "15.",
+      "E": "17."
+    },
+    "gabarito": "B",
+    "comentario": "Var(X − Y) = 4 + 9 − 2 × 2 = 9.",
+    "distratores": {
+      "A": "Subtraiu as variâncias.",
+      "C": "Ignorou a covariância.",
+      "D": "Subtraiu a covariância uma vez e somou outra.",
+      "E": "Somou a covariância duas vezes."
+    },
+    "verificacao": "assert 4+9-2*2==9 and 4+9+2*2==17",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "EST-0134",
+    "materia": "estatistica",
+    "topico": "probabilidade/normal-cauda",
+    "prioridade": "A",
+    "formato": "caso",
+    "dificuldade": 1,
+    "enunciado": "Os gastos mensais dos clientes seguem distribuição normal com média 100 e desvio-padrão 15. Sabendo que P(Z < 2) = 0,9772, a proporção de clientes com gasto acima de 130 é de",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "97,72%.",
+      "B": "47,72%.",
+      "C": "15,87%.",
+      "D": "4,56%.",
+      "E": "2,28%."
+    },
+    "gabarito": "E",
+    "comentario": "Z = (130 − 100) ÷ 15 = 2. P(Z > 2) = 1 − 0,9772 = 2,28%.",
+    "distratores": {
+      "A": "Informou P(Z < 2).",
+      "B": "Informou a área entre a média e Z = 2.",
+      "C": "Usou um desvio-padrão.",
+      "D": "Considerou as duas caudas."
+    },
+    "verificacao": "assert (130-100)/15==2 and round((1-0.9772)*100,2)==2.28",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "EST-0135",
+    "materia": "estatistica",
+    "topico": "probabilidade/binomial-calc",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 1,
+    "enunciado": "Uma moeda honesta é lançada 4 vezes. A probabilidade de obter exatamente 2 caras é",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "0,2500.",
+      "B": "0,3125.",
+      "C": "0,3750.",
+      "D": "0,5000.",
+      "E": "0,6250."
+    },
+    "gabarito": "C",
+    "comentario": "C(4, 2) × 0,5⁴ = 6 ÷ 16 = 0,375.",
+    "distratores": {
+      "A": "Usou 4 combinações.",
+      "B": "Usou 5 combinações.",
+      "D": "Supôs metade dos casos.",
+      "E": "Calculou a probabilidade de 2 ou 3 caras."
+    },
+    "verificacao": "import math\nassert math.comb(4,2)/16==0.375 and 5/16==0.3125 and 10/16==0.625 and (6+4)/16==0.625",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "EST-0136",
+    "materia": "estatistica",
+    "topico": "probabilidade/poisson-zero",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 2,
+    "enunciado": "O número de fraudes detectadas por dia segue distribuição de Poisson com média 2. Sabendo que e⁻² ≈ 0,135, a probabilidade de um dia sem fraudes é de aproximadamente",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "0,865.",
+      "B": "0,500.",
+      "C": "0,406.",
+      "D": "0,270.",
+      "E": "0,135."
+    },
+    "gabarito": "E",
+    "comentario": "P(X = 0) = e⁻² × 2⁰ ÷ 0! ≈ 0,135.",
+    "distratores": {
+      "A": "Calculou o complementar.",
+      "B": "Supôs 50%.",
+      "C": "Calculou P(X ≤ 1).",
+      "D": "Calculou P(X = 1)."
+    },
+    "verificacao": "import math\nassert round(math.exp(-2),3)==0.135 and round(2*math.exp(-2),3)==0.271",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "EST-0137",
+    "materia": "estatistica",
+    "topico": "probabilidade/geometrica",
+    "prioridade": "A",
+    "formato": "caso",
+    "dificuldade": 2,
+    "enunciado": "Cada ligação de cobrança tem probabilidade 0,2 de resultar em acordo, independentemente das demais. A probabilidade de o primeiro acordo ocorrer na terceira ligação é",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "0,008.",
+      "B": "0,032.",
+      "C": "0,128.",
+      "D": "0,200.",
+      "E": "0,488."
+    },
+    "gabarito": "C",
+    "comentario": "Duas falhas e um sucesso: 0,8² × 0,2 = 0,128.",
+    "distratores": {
+      "A": "Elevou 0,2 ao cubo.",
+      "B": "Usou 0,2² × 0,8.",
+      "D": "Informou a probabilidade de uma ligação.",
+      "E": "Calculou a probabilidade de ao menos um acordo em três."
+    },
+    "verificacao": "assert round(0.8**2*0.2,3)==0.128 and round(1-0.8**3,3)==0.488 and round(0.2**2*0.8,3)==0.032",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "EST-0138",
+    "materia": "estatistica",
+    "topico": "probabilidade/uniforme",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 2,
+    "enunciado": "O tempo de espera X, em minutos, tem distribuição uniforme entre 0 e 10. A variância de X é de aproximadamente",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "5,00.",
+      "B": "8,33.",
+      "C": "10,00.",
+      "D": "25,00.",
+      "E": "33,33."
+    },
+    "gabarito": "B",
+    "comentario": "Var = (b − a)² ÷ 12 = 100 ÷ 12 ≈ 8,33.",
+    "distratores": {
+      "A": "Informou a média.",
+      "C": "Informou a amplitude.",
+      "D": "Elevou a média ao quadrado.",
+      "E": "Dividiu por 3."
+    },
+    "verificacao": "assert round(100/12,2)==8.33 and round(100/3,2)==33.33",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "EST-0139",
+    "materia": "estatistica",
+    "topico": "probabilidade/chebyshev",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 3,
+    "enunciado": "Para qualquer variável aleatória com média μ e desvio-padrão σ finitos, a desigualdade de Chebyshev garante que a probabilidade de X distar de μ pelo menos 2σ é",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "exatamente 25%.",
+      "B": "exatamente 5%.",
+      "C": "no mínimo 75%.",
+      "D": "no máximo 5%.",
+      "E": "no máximo 25%."
+    },
+    "gabarito": "E",
+    "comentario": "P(|X − μ| ≥ kσ) ≤ 1 ÷ k² = 1 ÷ 4 = 25%, sem supor distribuição.",
+    "distratores": {
+      "A": "A desigualdade dá limite, não valor exato.",
+      "B": "Valor aproximado só para a normal.",
+      "C": "É o mínimo dentro do intervalo.",
+      "D": "Supõe normalidade."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "EST-0140",
+    "materia": "estatistica",
+    "topico": "probabilidade/independencia-covariancia",
+    "prioridade": "A",
+    "formato": "vf",
+    "dificuldade": 3,
+    "enunciado": "Avalie se as afirmativas a seguir são verdadeiras (V) ou falsas (F).\n\nAs afirmativas são, respectivamente,",
+    "afirmativas": [
+      "Se X e Y são independentes, a covariância entre elas é nula.",
+      "Se a covariância entre X e Y é nula, elas são independentes.",
+      "Se X e Y têm distribuição normal conjunta e covariância nula, são independentes."
+    ],
+    "alternativas": {
+      "A": "V – V – V.",
+      "B": "F – V – F.",
+      "C": "V – V – F.",
+      "D": "V – F – V.",
+      "E": "F – F – V."
+    },
+    "gabarito": "D",
+    "comentario": "Independência implica covariância nula, mas não o contrário, exceto em casos como a normal bivariada.",
+    "distratores": {
+      "A": "II é falsa.",
+      "B": "I e III são verdadeiras.",
+      "C": "Aceitou II e rejeitou III.",
+      "E": "I é verdadeira."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "EST-0141",
+    "materia": "estatistica",
+    "topico": "probabilidade/probabilidade-total",
+    "prioridade": "A",
+    "formato": "caso",
+    "dificuldade": 1,
+    "enunciado": "Um banco compra cartões de três fornecedores: 50% do primeiro, 30% do segundo e 20% do terceiro. As taxas de defeito são 1%, 2% e 5%. A probabilidade de um cartão escolhido ao acaso ter defeito é de",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "8,0%.",
+      "B": "5,0%.",
+      "C": "2,7%.",
+      "D": "2,1%.",
+      "E": "1,8%."
+    },
+    "gabarito": "D",
+    "comentario": "P = 0,5 × 1% + 0,3 × 2% + 0,2 × 5% = 0,5 + 0,6 + 1,0 = 2,1%.",
+    "distratores": {
+      "A": "Somou as taxas.",
+      "B": "Informou a maior taxa.",
+      "C": "Fez média simples das taxas.",
+      "E": "Errou a parcela do terceiro fornecedor."
+    },
+    "verificacao": "assert round(0.5*1+0.3*2+0.2*5,1)==2.1 and round((1+2+5)/3,1)==2.7",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "EST-0142",
+    "materia": "estatistica",
+    "topico": "inferencia/ic-media",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 1,
+    "enunciado": "Uma amostra de 100 clientes tem média de 50, e o desvio-padrão populacional é conhecido e igual a 10. O intervalo de 95% de confiança para a média (z = 1,96) é",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "[48,04; 51,96].",
+      "B": "[49,02; 50,98].",
+      "C": "[30,40; 69,60].",
+      "D": "[48,36; 51,64].",
+      "E": "[40,00; 60,00]."
+    },
+    "gabarito": "A",
+    "comentario": "Erro = 1,96 × 10 ÷ √100 = 1,96. IC = 50 ± 1,96.",
+    "distratores": {
+      "B": "Dividiu o erro por 2.",
+      "C": "Não dividiu por √n.",
+      "D": "Usou z = 1,64.",
+      "E": "Usou um desvio-padrão."
+    },
+    "verificacao": "assert round(50-1.96*10/10,2)==48.04 and round(50+1.64*10/10,2)==51.64",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "EST-0143",
+    "materia": "estatistica",
+    "topico": "inferencia/tamanho-amostra-media",
+    "prioridade": "A",
+    "formato": "caso",
+    "dificuldade": 2,
+    "enunciado": "Deseja-se estimar a média de uma população com desvio-padrão 10, com erro máximo de 2 e 95% de confiança (z = 1,96). O tamanho mínimo da amostra é",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "10.",
+      "B": "50.",
+      "C": "96.",
+      "D": "97.",
+      "E": "100."
+    },
+    "gabarito": "D",
+    "comentario": "n = (1,96 × 10 ÷ 2)² = 96,04, arredondado para cima: 97.",
+    "distratores": {
+      "A": "Usou z × σ ÷ e sem elevar ao quadrado.",
+      "B": "Dividiu 100 por 2.",
+      "C": "Arredondou para baixo.",
+      "E": "Usou z = 2."
+    },
+    "verificacao": "import math\nassert math.ceil((1.96*10/2)**2)==97",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "EST-0144",
+    "materia": "estatistica",
+    "topico": "inferencia/estatistica-t",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 1,
+    "enunciado": "Uma amostra de 16 observações tem média 52 e desvio-padrão 8. Para testar H₀: μ = 50, a estatística t é",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "0,25.",
+      "B": "0,50.",
+      "C": "1,00.",
+      "D": "2,00.",
+      "E": "4,00."
+    },
+    "gabarito": "C",
+    "comentario": "t = (52 − 50) ÷ (8 ÷ √16) = 2 ÷ 2 = 1.",
+    "distratores": {
+      "A": "Dividiu 2 por 8.",
+      "B": "Dividiu 2 por 4.",
+      "D": "Não dividiu pelo erro-padrão.",
+      "E": "Multiplicou por √n."
+    },
+    "verificacao": "assert (52-50)/(8/16**0.5)==1",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "EST-0145",
+    "materia": "estatistica",
+    "topico": "inferencia/ic-proporcao-margem",
+    "prioridade": "A",
+    "formato": "caso",
+    "dificuldade": 2,
+    "enunciado": "Em pesquisa com 96 clientes, 40% aprovaram um serviço. A margem de erro do intervalo de 95% de confiança para a proporção (z = 1,96) é de aproximadamente",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "2,5 pontos percentuais.",
+      "B": "5,0 pontos percentuais.",
+      "C": "9,8 pontos percentuais.",
+      "D": "19,6 pontos percentuais.",
+      "E": "24,0 pontos percentuais."
+    },
+    "gabarito": "C",
+    "comentario": "Erro-padrão = √(0,4 × 0,6 ÷ 96) = 0,05. Margem = 1,96 × 0,05 ≈ 9,8 pontos.",
+    "distratores": {
+      "A": "Dividiu o erro-padrão por 2.",
+      "B": "Informou o erro-padrão.",
+      "D": "Dobrou a margem.",
+      "E": "Informou p(1 − p)."
+    },
+    "verificacao": "import math\nse=math.sqrt(0.4*0.6/96)\nassert round(se,2)==0.05 and round(1.96*se*100,1)==9.8",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "EST-0146",
+    "materia": "estatistica",
+    "topico": "inferencia/poder-n",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 2,
+    "enunciado": "Mantidos o nível de significância e o verdadeiro valor do parâmetro, o aumento do tamanho da amostra",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "aumenta a probabilidade de erro tipo I.",
+      "B": "aumenta o poder do teste.",
+      "C": "reduz o poder do teste.",
+      "D": "não altera a probabilidade de erro tipo II.",
+      "E": "torna o teste unilateral."
+    },
+    "gabarito": "B",
+    "comentario": "Mais observações reduzem o erro-padrão e a probabilidade de erro tipo II, elevando o poder (1 − β).",
+    "distratores": {
+      "A": "α é fixado.",
+      "C": "Aumenta.",
+      "D": "Reduz β.",
+      "E": "Não muda a forma do teste."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "EST-0147",
+    "materia": "estatistica",
+    "topico": "inferencia/p-valor-erros",
+    "prioridade": "A",
+    "formato": "incorreta",
+    "dificuldade": 2,
+    "enunciado": "Sobre o p-valor de um teste de hipóteses, assinale a afirmativa incorreta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "É calculado supondo H₀ verdadeira.",
+      "B": "É a probabilidade de H₀ ser verdadeira.",
+      "C": "Quanto menor, maior a evidência contra H₀.",
+      "D": "Rejeita-se H₀ se for menor que o nível de significância.",
+      "E": "Depende da estatística observada."
+    },
+    "gabarito": "B",
+    "comentario": "O p-valor é a probabilidade, sob H₀, de observar resultado tão ou mais extremo; não é a probabilidade de H₀ ser verdadeira.",
+    "distratores": {
+      "A": "É verdadeira.",
+      "C": "É verdadeira.",
+      "D": "É verdadeira.",
+      "E": "É verdadeira."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "EST-0148",
+    "materia": "estatistica",
+    "topico": "inferencia/propriedades-colunas",
+    "prioridade": "A",
+    "formato": "colunas",
+    "dificuldade": 3,
+    "enunciado": "Relacione cada propriedade de estimadores à sua definição.\n\n1. Não viesado\n2. Consistente\n3. Eficiente\n\nA relação correta, de cima para baixo, é",
+    "afirmativas": [
+      "( ) Converge em probabilidade para o parâmetro quando n cresce.",
+      "( ) Tem esperança igual ao parâmetro.",
+      "( ) Tem a menor variância entre os não viesados.",
+      "( ) A média amostral como estimador da média populacional, em qualquer n."
+    ],
+    "alternativas": {
+      "A": "2 – 1 – 3 – 1.",
+      "B": "1 – 2 – 3 – 1.",
+      "C": "2 – 3 – 1 – 1.",
+      "D": "3 – 1 – 2 – 2.",
+      "E": "2 – 1 – 3 – 3."
+    },
+    "gabarito": "A",
+    "comentario": "Consistência é convergência (2); ausência de viés é esperança igual ao parâmetro (1), como a média amostral; eficiência é variância mínima (3).",
+    "distratores": {
+      "B": "Trocou não viesado e consistente.",
+      "C": "Trocou não viesado e eficiente.",
+      "D": "Trocou consistente e eficiente.",
+      "E": "Classificou a média amostral apenas como eficiente."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "EST-0149",
+    "materia": "estatistica",
+    "topico": "inferencia/qui-quadrado-gl",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 1,
+    "enunciado": "Em um teste qui-quadrado de independência com tabela de contingência de 3 linhas e 4 colunas, o número de graus de liberdade é",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "5.",
+      "B": "6.",
+      "C": "7.",
+      "D": "11.",
+      "E": "12."
+    },
+    "gabarito": "B",
+    "comentario": "gl = (3 − 1) × (4 − 1) = 6.",
+    "distratores": {
+      "A": "Somou 2 e 3.",
+      "C": "Somou 3 e 4.",
+      "D": "Subtraiu 1 do total de células.",
+      "E": "Informou o número de células."
+    },
+    "verificacao": "assert (3-1)*(4-1)==6",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "EST-0150",
+    "materia": "estatistica",
+    "topico": "inferencia/teste-pareado",
+    "prioridade": "A",
+    "formato": "caso",
+    "dificuldade": 2,
+    "enunciado": "Um banco mede o tempo de atendimento dos mesmos 30 funcionários antes e depois de um treinamento e quer testar se houve redução média. O procedimento adequado é o",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "teste t para amostras independentes.",
+      "B": "teste t pareado, sobre as diferenças.",
+      "C": "teste qui-quadrado de independência.",
+      "D": "teste F de igualdade de variâncias.",
+      "E": "teste de proporção."
+    },
+    "gabarito": "B",
+    "comentario": "As medidas são dependentes (mesmos funcionários): analisa-se a média das diferenças.",
+    "distratores": {
+      "A": "As amostras não são independentes.",
+      "C": "Variáveis são quantitativas.",
+      "D": "Não testa médias.",
+      "E": "Não trata de proporções."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "EST-0151",
+    "materia": "estatistica",
+    "topico": "inferencia/unilateral-bilateral",
+    "prioridade": "A",
+    "formato": "lacunas",
+    "dificuldade": 2,
+    "enunciado": "Um teste bilateral resultou em p-valor de 0,08, com a estatística no sentido da hipótese alternativa unilateral. No teste unilateral correspondente, o p-valor é _____, e H₀ é _____ ao nível de 5%.\n\nAs lacunas do texto acima são, correta e respectivamente, preenchidas por",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "0,04, rejeitada.",
+      "B": "0,16, não rejeitada.",
+      "C": "0,08, não rejeitada.",
+      "D": "0,04, não rejeitada.",
+      "E": "0,16, rejeitada."
+    },
+    "gabarito": "A",
+    "comentario": "O p-valor unilateral é metade do bilateral: 0,04 < 0,05, logo rejeita-se H₀.",
+    "distratores": {
+      "B": "Dobrou o p-valor.",
+      "C": "Manteve o p-valor.",
+      "D": "0,04 leva à rejeição.",
+      "E": "Dobrou o p-valor e rejeitou."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "EST-0152",
+    "materia": "estatistica",
+    "topico": "inferencia/nivel-significancia",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 1,
+    "enunciado": "O nível de significância de um teste é",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "a probabilidade de rejeitar H₀ quando H₀ é verdadeira.",
+      "B": "a probabilidade de não rejeitar H₀ quando é falsa.",
+      "C": "o poder do teste.",
+      "D": "a probabilidade de H₀ ser falsa.",
+      "E": "o valor observado da estatística."
+    },
+    "gabarito": "A",
+    "comentario": "α é a probabilidade máxima de erro tipo I, fixada antes do teste.",
+    "distratores": {
+      "B": "É o erro tipo II.",
+      "C": "Poder é 1 − β.",
+      "D": "Não é probabilidade sobre a hipótese.",
+      "E": "Não é estatística."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "EST-0153",
+    "materia": "estatistica",
+    "topico": "regressao/inclinacao-cov",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 1,
+    "enunciado": "Em uma amostra, a covariância entre X e Y é 12 e a variância de X é 4. Na regressão simples de Y em X por MQO, o coeficiente angular estimado é",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "0,33.",
+      "B": "3,00.",
+      "C": "4,00.",
+      "D": "8,00.",
+      "E": "48,00."
+    },
+    "gabarito": "B",
+    "comentario": "β̂ = Cov(X, Y) ÷ Var(X) = 12 ÷ 4 = 3.",
+    "distratores": {
+      "A": "Inverteu a razão.",
+      "C": "Informou a variância de X.",
+      "D": "Subtraiu as medidas.",
+      "E": "Multiplicou as medidas."
+    },
+    "verificacao": "assert 12/4==3 and round(4/12,2)==0.33",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "EST-0154",
+    "materia": "estatistica",
+    "topico": "regressao/intercepto-medias",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 1,
+    "enunciado": "Na regressão simples de Y em X, as médias amostrais são X̄ = 10 e Ȳ = 25, e o coeficiente angular estimado é 2. O intercepto estimado é",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "45.",
+      "B": "35.",
+      "C": "15.",
+      "D": "5.",
+      "E": "2."
+    },
+    "gabarito": "D",
+    "comentario": "α̂ = Ȳ − β̂X̄ = 25 − 20 = 5.",
+    "distratores": {
+      "A": "Somou 20 a 25.",
+      "B": "Somou as médias.",
+      "C": "Subtraiu as médias.",
+      "E": "Informou a inclinação."
+    },
+    "verificacao": "assert 25-2*10==5 and 25+20==45",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "EST-0155",
+    "materia": "estatistica",
+    "topico": "regressao/r2-calc",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 1,
+    "enunciado": "Em uma regressão, a soma dos quadrados total é 500 e a soma dos quadrados dos resíduos é 125. O coeficiente de determinação R² é",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "0,25.",
+      "B": "0,50.",
+      "C": "0,75.",
+      "D": "0,80.",
+      "E": "4,00."
+    },
+    "gabarito": "C",
+    "comentario": "R² = 1 − SQR ÷ SQT = 1 − 0,25 = 0,75.",
+    "distratores": {
+      "A": "Informou SQR ÷ SQT.",
+      "B": "Supôs metade.",
+      "D": "Dividiu 4 por 5.",
+      "E": "Dividiu SQT por SQR."
+    },
+    "verificacao": "assert 1-125/500==0.75",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "EST-0156",
+    "materia": "estatistica",
+    "topico": "regressao/r2-ajustado-calc",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 2,
+    "enunciado": "Uma regressão com intercepto e 4 regressores foi estimada com 25 observações e R² = 0,80. O R² ajustado é",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "0,74.",
+      "B": "0,76.",
+      "C": "0,78.",
+      "D": "0,80.",
+      "E": "0,84."
+    },
+    "gabarito": "B",
+    "comentario": "R̄² = 1 − (1 − 0,80) × (25 − 1) ÷ (25 − 4 − 1) = 1 − 0,2 × 24 ÷ 20 = 0,76.",
+    "distratores": {
+      "A": "Usou 25 − 5 − 1 no denominador.",
+      "C": "Usou 24 ÷ 22.",
+      "D": "Manteve o R².",
+      "E": "Somou a penalização."
+    },
+    "verificacao": "assert round(1-0.2*24/20,2)==0.76 and round(1-0.2*24/19,2)==0.75",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "EST-0157",
+    "materia": "estatistica",
+    "topico": "regressao/semi-log",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 2,
+    "enunciado": "No modelo ln(salário) = 1,5 + 0,08 × educação + u, estimado por MQO, um ano adicional de educação está associado a uma variação aproximada no salário de",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "0,08%.",
+      "B": "1,5%.",
+      "C": "8%.",
+      "D": "80%.",
+      "E": "0,08 unidade monetária."
+    },
+    "gabarito": "C",
+    "comentario": "No modelo log-nível, 100 × β ≈ variação percentual: 8%.",
+    "distratores": {
+      "A": "Não multiplicou por 100.",
+      "B": "Usou o intercepto.",
+      "D": "Multiplicou por 1.000.",
+      "E": "Interpretou como nível-nível."
+    },
+    "verificacao": "assert round(100*0.08)==8",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "EST-0158",
+    "materia": "estatistica",
+    "topico": "regressao/nivel-log",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 2,
+    "enunciado": "No modelo Y = β₀ + β₁ ln(X) + u, com β₁ = 50, um aumento de 1% em X está associado a variação aproximada de Y de",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "0,5%.",
+      "B": "50 unidades.",
+      "C": "5 unidades.",
+      "D": "50%.",
+      "E": "0,5 unidade."
+    },
+    "gabarito": "E",
+    "comentario": "No modelo nível-log, ΔY ≈ (β₁ ÷ 100) × %ΔX = 0,5 unidade.",
+    "distratores": {
+      "A": "Tratou como elasticidade.",
+      "B": "Supôs variação unitária de ln X.",
+      "C": "Dividiu por 10.",
+      "D": "Tratou como log-nível."
+    },
+    "verificacao": "assert 50/100==0.5",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "EST-0159",
+    "materia": "estatistica",
+    "topico": "regressao/quadratico",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 2,
+    "enunciado": "Estimou-se salário = 10 + 0,8 × experiência − 0,02 × experiência². O efeito marginal da experiência se anula quando a experiência é de",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "8 anos.",
+      "B": "10 anos.",
+      "C": "20 anos.",
+      "D": "40 anos.",
+      "E": "80 anos."
+    },
+    "gabarito": "C",
+    "comentario": "Derivada 0,8 − 0,04 × exp = 0 ⇒ exp = 20.",
+    "distratores": {
+      "A": "Usou 0,8 ÷ 0,1.",
+      "B": "Tomou o intercepto.",
+      "D": "Esqueceu o fator 2 da derivada.",
+      "E": "Dividiu 0,8 por 0,01."
+    },
+    "verificacao": "assert round(0.8/(2*0.02))==20 and round(0.8/0.02)==40",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "EST-0160",
+    "materia": "estatistica",
+    "topico": "regressao/interacao",
+    "prioridade": "A",
+    "formato": "caso",
+    "dificuldade": 3,
+    "enunciado": "Estimou-se salário = 20 + 5 × educação + 3 × mulher − 1,5 × (educação × mulher), em que mulher é dummy. O retorno de um ano de educação para mulheres é",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "5,0.",
+      "B": "3,5.",
+      "C": "1,5.",
+      "D": "6,5.",
+      "E": "3,0."
+    },
+    "gabarito": "B",
+    "comentario": "Para mulher = 1, ∂salário ÷ ∂educação = 5 − 1,5 = 3,5.",
+    "distratores": {
+      "A": "É o retorno dos homens.",
+      "C": "Informou só a interação.",
+      "D": "Somou a interação.",
+      "E": "Informou o coeficiente da dummy."
+    },
+    "verificacao": "assert 5-1.5==3.5",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "EST-0161",
+    "materia": "estatistica",
+    "topico": "regressao/armadilha-dummies",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 2,
+    "enunciado": "Em regressão com intercepto e uma variável categórica de quatro regiões, a inclusão de quatro dummies, uma para cada região,",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "melhora a eficiência do MQO.",
+      "B": "gera multicolinearidade perfeita.",
+      "C": "é necessária para evitar viés de omissão.",
+      "D": "torna o R² igual a 1.",
+      "E": "gera heterocedasticidade nos resíduos."
+    },
+    "gabarito": "B",
+    "comentario": "A soma das quatro dummies iguala a constante: inclui-se uma a menos (categoria de referência).",
+    "distratores": {
+      "A": "Impede a estimação.",
+      "C": "Três dummies bastam.",
+      "D": "Não decorre.",
+      "E": "O problema é colinearidade perfeita."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "EST-0162",
+    "materia": "estatistica",
+    "topico": "regressao/teste-t-coef",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 1,
+    "enunciado": "Um coeficiente estimado de 0,6 tem erro-padrão de 0,2. A estatística t para H₀: β = 0 é",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "0,12.",
+      "B": "0,33.",
+      "C": "0,80.",
+      "D": "1,20.",
+      "E": "3,00."
+    },
+    "gabarito": "E",
+    "comentario": "t = 0,6 ÷ 0,2 = 3.",
+    "distratores": {
+      "A": "Multiplicou os valores.",
+      "B": "Inverteu a razão.",
+      "C": "Somou os valores.",
+      "D": "Dobrou o coeficiente."
+    },
+    "verificacao": "assert round(0.6/0.2,2)==3",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "EST-0163",
+    "materia": "estatistica",
+    "topico": "regressao/elasticidade-media",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 3,
+    "enunciado": "No modelo linear Y = 2 + 0,5X, estimado por MQO, as médias amostrais são X̄ = 40 e Ȳ = 22. A elasticidade de Y em relação a X avaliada nas médias é de aproximadamente",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "0,50.",
+      "B": "0,55.",
+      "C": "0,91.",
+      "D": "1,10.",
+      "E": "20,00."
+    },
+    "gabarito": "C",
+    "comentario": "ε = β × X̄ ÷ Ȳ = 0,5 × 40 ÷ 22 ≈ 0,91.",
+    "distratores": {
+      "A": "Informou a inclinação.",
+      "B": "Usou Ȳ ÷ X̄.",
+      "D": "Inverteu a razão das médias.",
+      "E": "Multiplicou β por X̄."
+    },
+    "verificacao": "assert round(0.5*40/22,2)==0.91 and round(22/40,2)==0.55 and round(0.5*44/20,2)==1.1",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "EST-0164",
+    "materia": "estatistica",
+    "topico": "problemas-regressao/vif-calc",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 1,
+    "enunciado": "Na regressão auxiliar de um regressor sobre os demais, obteve-se R² = 0,90. O fator de inflação da variância (VIF) desse regressor é",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "0,10.",
+      "B": "0,90.",
+      "C": "1,11.",
+      "D": "9,00.",
+      "E": "10,00."
+    },
+    "gabarito": "E",
+    "comentario": "VIF = 1 ÷ (1 − 0,90) = 10.",
+    "distratores": {
+      "A": "Informou 1 − R².",
+      "B": "Informou o R².",
+      "C": "Dividiu 1 por 0,9.",
+      "D": "Dividiu 0,9 por 0,1."
+    },
+    "verificacao": "assert round(1/(1-0.9),6)==10",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "EST-0165",
+    "materia": "estatistica",
+    "topico": "problemas-regressao/dw-calc",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 2,
+    "enunciado": "A autocorrelação de primeira ordem estimada dos resíduos de uma regressão é 0,6. A estatística de Durbin-Watson é aproximadamente",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "2,6.",
+      "B": "1,6.",
+      "C": "1,2.",
+      "D": "0,8.",
+      "E": "0,4."
+    },
+    "gabarito": "D",
+    "comentario": "DW ≈ 2(1 − ρ̂) = 2 × 0,4 = 0,8, sinal de autocorrelação positiva.",
+    "distratores": {
+      "A": "Somou ρ a 2.",
+      "B": "Usou 2 − 0,4.",
+      "C": "Multiplicou ρ por 2.",
+      "E": "Não multiplicou por 2."
+    },
+    "verificacao": "assert round(2*(1-0.6),1)==0.8",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "EST-0166",
+    "materia": "estatistica",
+    "topico": "problemas-regressao/vies-omissao-sinal",
+    "prioridade": "A",
+    "formato": "caso",
+    "dificuldade": 3,
+    "enunciado": "Na regressão de salário sobre educação, omitiu-se a habilidade, que tem efeito positivo sobre o salário e correlação positiva com a educação. O estimador do retorno da educação é",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "viesado para zero.",
+      "B": "viesado para baixo.",
+      "C": "não viesado, mas ineficiente.",
+      "D": "não viesado e consistente.",
+      "E": "viesado para cima."
+    },
+    "gabarito": "E",
+    "comentario": "Viés = β_habilidade × δ, com δ o coeficiente de habilidade em educação: positivo × positivo > 0.",
+    "distratores": {
+      "A": "Atenuação é típica de erro de medida.",
+      "B": "Exigiria sinais opostos.",
+      "C": "A omissão de variável correlacionada gera viés.",
+      "D": "É inconsistente."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "EST-0167",
+    "materia": "estatistica",
+    "topico": "problemas-regressao/erro-medida-y",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 2,
+    "enunciado": "Erro de medida clássico na variável dependente, não correlacionado com os regressores,",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "inverte o sinal dos coeficientes.",
+      "B": "gera viés de atenuação.",
+      "C": "torna os estimadores inconsistentes.",
+      "D": "gera multicolinearidade entre regressores.",
+      "E": "eleva a variância, sem viés."
+    },
+    "gabarito": "E",
+    "comentario": "O erro se incorpora ao termo de perturbação: MQO segue não viesado, com maior variância.",
+    "distratores": {
+      "A": "Não ocorre.",
+      "B": "Atenuação é efeito de erro no regressor.",
+      "C": "Segue consistente.",
+      "D": "Não afeta os regressores."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "EST-0168",
+    "materia": "estatistica",
+    "topico": "problemas-regressao/atenuacao-calc",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 3,
+    "enunciado": "O regressor verdadeiro tem variância 8, e é observado com erro de medida clássico de variância 2. Se o coeficiente verdadeiro é 1,0, o limite em probabilidade do estimador de MQO é",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "0,25.",
+      "B": "0,75.",
+      "C": "0,80.",
+      "D": "1,00.",
+      "E": "1,25."
+    },
+    "gabarito": "C",
+    "comentario": "plim = β × σ²x ÷ (σ²x + σ²e) = 8 ÷ 10 = 0,8.",
+    "distratores": {
+      "A": "Dividiu 2 por 8.",
+      "B": "Subtraiu 0,25 de 1.",
+      "D": "Ignorou a atenuação.",
+      "E": "Dividiu 10 por 8."
+    },
+    "verificacao": "assert 8/(8+2)==0.8 and 10/8==1.25",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "EST-0169",
+    "materia": "estatistica",
+    "topico": "problemas-regressao/bp-calc",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 2,
+    "enunciado": "No teste de Breusch-Pagan, a regressão dos resíduos ao quadrado sobre 3 regressores, com 200 observações, teve R² = 0,05. A estatística LM = n × R² e seus graus de liberdade são",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "10 e 3.",
+      "B": "10 e 200.",
+      "C": "0,05 e 3.",
+      "D": "4 e 3.",
+      "E": "20 e 197."
+    },
+    "gabarito": "A",
+    "comentario": "LM = 200 × 0,05 = 10, com distribuição qui-quadrado de 3 graus.",
+    "distratores": {
+      "B": "Usou n como graus.",
+      "C": "Informou o R².",
+      "D": "Usou n − 1 ÷ 50.",
+      "E": "Dobrou a estatística e usou n − k."
+    },
+    "verificacao": "assert round(200*0.05)==10",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "EST-0170",
+    "materia": "estatistica",
+    "topico": "problemas-regressao/iv-condicoes",
+    "prioridade": "A",
+    "formato": "afirmativas",
+    "dificuldade": 2,
+    "enunciado": "Sobre a validade de uma variável instrumental Z para um regressor endógeno X, analise as afirmativas a seguir.\n\nEstá correto o que se afirma em",
+    "afirmativas": [
+      "Z deve ser correlacionada com X.",
+      "Z não pode ser correlacionada com o erro da equação estrutural.",
+      "Z deve ter efeito direto sobre a variável dependente, além do efeito via X."
+    ],
+    "alternativas": {
+      "A": "I, apenas.",
+      "B": "I e II, apenas.",
+      "C": "I e III, apenas.",
+      "D": "II e III, apenas.",
+      "E": "I, II e III."
+    },
+    "gabarito": "B",
+    "comentario": "Relevância (I) e exogeneidade (II); efeito direto violaria a restrição de exclusão (III falsa).",
+    "distratores": {
+      "A": "II também é condição.",
+      "C": "III viola a exclusão.",
+      "D": "I é condição.",
+      "E": "III é falsa."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "EST-0171",
+    "materia": "estatistica",
+    "topico": "problemas-regressao/instrumento-fraco",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 3,
+    "enunciado": "No primeiro estágio de MQ2E, a estatística F de significância dos instrumentos excluídos é 3. Esse resultado indica",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "instrumentos fortes e válidos.",
+      "B": "instrumentos fracos, com risco de viés em MQ2E.",
+      "C": "ausência de endogeneidade.",
+      "D": "heterocedasticidade no segundo estágio.",
+      "E": "sobreidentificação rejeitada."
+    },
+    "gabarito": "B",
+    "comentario": "F abaixo de cerca de 10 é a regra prática de instrumento fraco: MQ2E fica viesado na direção de MQO e a inferência é pouco confiável.",
+    "distratores": {
+      "A": "F baixo indica fraqueza.",
+      "C": "Não testa endogeneidade.",
+      "D": "Não testa variância.",
+      "E": "É outro teste."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "EST-0172",
+    "materia": "estatistica",
+    "topico": "problemas-regressao/cluster",
+    "prioridade": "A",
+    "formato": "caso",
+    "dificuldade": 2,
+    "enunciado": "Em uma regressão com dados de alunos de 50 escolas, os erros de alunos da mesma escola são correlacionados. Ignorar essa correlação tende a",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "eliminar a heterocedasticidade.",
+      "B": "gerar viés nos coeficientes de MQO.",
+      "C": "superestimar os erros-padrão.",
+      "D": "tornar o R² ajustado negativo.",
+      "E": "subestimar os erros-padrão."
+    },
+    "gabarito": "E",
+    "comentario": "Com correlação intragrupo positiva, erros-padrão convencionais são subestimados; usam-se erros agrupados por escola.",
+    "distratores": {
+      "A": "Não decorre.",
+      "B": "O problema é de inferência.",
+      "C": "Subestima.",
+      "D": "Não decorre."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "EST-0173",
+    "materia": "estatistica",
+    "topico": "problemas-regressao/chow",
+    "prioridade": "A",
+    "formato": "lacunas",
+    "dificuldade": 2,
+    "enunciado": "Para testar se os coeficientes de uma regressão mudaram após uma mudança de regime em data conhecida, usa-se o teste de _____, que compara a soma dos quadrados dos resíduos do modelo _____ com a dos modelos separados.\n\nAs lacunas do texto acima são, correta e respectivamente, preenchidas por",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "Hausman, irrestrito.",
+      "B": "Durbin-Watson, irrestrito.",
+      "C": "Breusch-Pagan, restrito.",
+      "D": "Chow, restrito.",
+      "E": "Chow, irrestrito."
+    },
+    "gabarito": "D",
+    "comentario": "O teste de Chow é um teste F que compara o modelo agrupado (restrito) com as regressões por subperíodo.",
+    "distratores": {
+      "A": "Compara estimadores.",
+      "B": "Testa autocorrelação.",
+      "C": "Testa heterocedasticidade.",
+      "E": "O agrupado é o restrito."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "EST-0174",
+    "materia": "estatistica",
+    "topico": "problemas-regressao/heterocedasticidade-mqp",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 2,
+    "enunciado": "Se Var(u | X) = σ² X², a transformação que torna o erro homocedástico consiste em",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "dividir toda a equação pelo quadrado de X.",
+      "B": "dividir toda a equação por X.",
+      "C": "multiplicar toda a equação por X.",
+      "D": "tirar a primeira diferença.",
+      "E": "dividir toda a equação pela raiz de X."
+    },
+    "gabarito": "B",
+    "comentario": "Var(u ÷ X | X) = σ²: é o MQP com pesos 1 ÷ X².",
+    "distratores": {
+      "A": "Exageraria a correção.",
+      "C": "Pioraria.",
+      "D": "Serve a autocorrelação.",
+      "E": "Corrige Var proporcional a X."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "EST-0175",
+    "materia": "estatistica",
+    "topico": "series-temporais/media-ar1",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 1,
+    "enunciado": "O processo estacionário yₜ = 2 + 0,6 yₜ₋₁ + εₜ, com ε ruído branco, tem média incondicional igual a",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "1,2.",
+      "B": "2,0.",
+      "C": "3,3.",
+      "D": "5,0.",
+      "E": "8,0."
+    },
+    "gabarito": "D",
+    "comentario": "μ = c ÷ (1 − φ) = 2 ÷ 0,4 = 5.",
+    "distratores": {
+      "A": "Multiplicou 2 por 0,6.",
+      "B": "Informou a constante.",
+      "C": "Dividiu 2 por 0,6.",
+      "E": "Dividiu 2 por 0,25."
+    },
+    "verificacao": "assert round(2/(1-0.6),6)==5 and round(2/0.6,1)==3.3",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "EST-0176",
+    "materia": "estatistica",
+    "topico": "series-temporais/variancia-ar1",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 2,
+    "enunciado": "No processo AR(1) estacionário yₜ = 0,8 yₜ₋₁ + εₜ, com variância do ruído igual a 9, a variância incondicional de yₜ é",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "45,0.",
+      "B": "25,0.",
+      "C": "11,3.",
+      "D": "9,0.",
+      "E": "5,0."
+    },
+    "gabarito": "B",
+    "comentario": "Var = σ² ÷ (1 − φ²) = 9 ÷ 0,36 = 25.",
+    "distratores": {
+      "A": "Dividiu 9 por 0,2.",
+      "C": "Dividiu 9 por 0,8.",
+      "D": "Ignorou a persistência.",
+      "E": "Dividiu 9 por 1,8."
+    },
+    "verificacao": "assert round(9/(1-0.64),6)==25 and round(9/0.2)==45",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "EST-0177",
+    "materia": "estatistica",
+    "topico": "series-temporais/meia-vida",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 3,
+    "enunciado": "Em um AR(1) com coeficiente 0,5, o número de períodos até que o efeito de um choque se reduza a menos de 10% do impacto inicial é",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "2.",
+      "B": "3.",
+      "C": "4.",
+      "D": "5.",
+      "E": "10."
+    },
+    "gabarito": "C",
+    "comentario": "0,5³ = 12,5% e 0,5⁴ = 6,25%: no quarto período fica abaixo de 10%.",
+    "distratores": {
+      "A": "0,5² = 25%.",
+      "B": "0,5³ = 12,5% ainda supera 10%.",
+      "D": "Já ficou abaixo em 4.",
+      "E": "Usou 1 ÷ 10%."
+    },
+    "verificacao": "assert 0.5**3>0.1 and 0.5**4<0.1",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "EST-0178",
+    "materia": "estatistica",
+    "topico": "series-temporais/ma1-fac",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 3,
+    "enunciado": "No processo MA(1) yₜ = εₜ + 0,5 εₜ₋₁, a autocorrelação de primeira ordem é",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "0,25.",
+      "B": "0,40.",
+      "C": "0,50.",
+      "D": "0,67.",
+      "E": "1,00."
+    },
+    "gabarito": "B",
+    "comentario": "ρ₁ = θ ÷ (1 + θ²) = 0,5 ÷ 1,25 = 0,4; ρₖ = 0 para k > 1.",
+    "distratores": {
+      "A": "Elevou θ ao quadrado.",
+      "C": "Informou θ.",
+      "D": "Dividiu 0,5 por 0,75.",
+      "E": "Supôs persistência total."
+    },
+    "verificacao": "assert round(0.5/1.25,2)==0.4",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "EST-0179",
+    "materia": "estatistica",
+    "topico": "series-temporais/previsao-dois-passos",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 2,
+    "enunciado": "No AR(1) yₜ = 1 + 0,5 yₜ₋₁ + εₜ, o último valor observado é y_T = 6. A previsão para T + 2 é",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "2,0.",
+      "B": "2,5.",
+      "C": "3,0.",
+      "D": "4,0.",
+      "E": "6,0."
+    },
+    "gabarito": "C",
+    "comentario": "T + 1: 1 + 0,5 × 6 = 4; T + 2: 1 + 0,5 × 4 = 3, convergindo à média 2.",
+    "distratores": {
+      "A": "Informou a média incondicional.",
+      "B": "Aplicou 0,5 duas vezes sobre 6 e somou 1.",
+      "D": "Informou a previsão de T + 1.",
+      "E": "Repetiu o último valor."
+    },
+    "verificacao": "f1=1+0.5*6; f2=1+0.5*f1\nassert f2==3 and f1==4 and 1+0.25*6==2.5",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "EST-0180",
+    "materia": "estatistica",
+    "topico": "series-temporais/raiz-unitaria-calc",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 2,
+    "enunciado": "Na regressão de Dickey-Fuller Δyₜ = 0,3 − 0,05 yₜ₋₁ + εₜ, o erro-padrão do coeficiente de yₜ₋₁ é 0,025, e o valor crítico a 5% é −2,86. A conclusão é",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "não rejeitar a raiz unitária, pois t = −2,0.",
+      "B": "rejeitar a raiz unitária, pois t = −2,0.",
+      "C": "rejeitar a raiz unitária, pois t = −12,0.",
+      "D": "não rejeitar a raiz unitária, pois t = −0,5.",
+      "E": "rejeitar a estacionariedade, pois t = −20,0."
+    },
+    "gabarito": "A",
+    "comentario": "t = −0,05 ÷ 0,025 = −2,0 > −2,86: não se rejeita H₀ de raiz unitária.",
+    "distratores": {
+      "B": "−2,0 não é menor que o crítico.",
+      "C": "Dividiu a constante pelo erro.",
+      "D": "Errou a divisão.",
+      "E": "H₀ do ADF é a raiz unitária."
+    },
+    "verificacao": "assert -0.05/0.025==-2.0 and -2.0>-2.86",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "EST-0181",
+    "materia": "estatistica",
+    "topico": "series-temporais/diferenciacao",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 1,
+    "enunciado": "Uma série cuja primeira diferença é estacionária, mas que não é estacionária em nível, é",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "integrada de ordem 1.",
+      "B": "integrada de ordem 0.",
+      "C": "integrada de ordem 2.",
+      "D": "cointegrada.",
+      "E": "ruído branco."
+    },
+    "gabarito": "A",
+    "comentario": "I(1): precisa de uma diferenciação para tornar-se estacionária.",
+    "distratores": {
+      "B": "I(0) é estacionária em nível.",
+      "C": "Exigiria duas diferenças.",
+      "D": "Cointegração envolve duas séries.",
+      "E": "Ruído branco é estacionário."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "EST-0182",
+    "materia": "estatistica",
+    "topico": "series-temporais/tendencia-deterministica",
+    "prioridade": "A",
+    "formato": "caso",
+    "dificuldade": 3,
+    "enunciado": "Uma série é estacionária em torno de uma tendência linear determinística. O tratamento adequado para modelá-la é",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "remover a tendência por regressão no tempo.",
+      "B": "tirar a segunda diferença.",
+      "C": "estimar um modelo de cointegração.",
+      "D": "aplicar o filtro sazonal.",
+      "E": "modelá-la como passeio aleatório."
+    },
+    "gabarito": "A",
+    "comentario": "Série tendência-estacionária: choques são transitórios; a remoção da tendência basta, e diferenciar introduz MA não inversível.",
+    "distratores": {
+      "B": "Sobrediferencia.",
+      "C": "Exige duas séries I(1).",
+      "D": "Não há sazonalidade.",
+      "E": "Choques não são permanentes."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "EST-0183",
+    "materia": "estatistica",
+    "topico": "series-temporais/ecm",
+    "prioridade": "A",
+    "formato": "caso",
+    "dificuldade": 3,
+    "enunciado": "Duas séries I(1) são cointegradas. No modelo de correção de erros, o coeficiente do termo de desequilíbrio defasado deve ser",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "maior que 1 em módulo.",
+      "B": "positivo, indicando retorno ao equilíbrio.",
+      "C": "nulo, por definição.",
+      "D": "negativo, indicando retorno ao equilíbrio.",
+      "E": "igual ao vetor de cointegração."
+    },
+    "gabarito": "D",
+    "comentario": "Coeficiente de ajuste negativo: desvios acima do equilíbrio reduzem a variação seguinte.",
+    "distratores": {
+      "A": "Geraria sobreajuste instável.",
+      "B": "Positivo afastaria do equilíbrio.",
+      "C": "Nulo nega a correção.",
+      "E": "São parâmetros distintos."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "EST-0184",
+    "materia": "estatistica",
+    "topico": "series-temporais/arch",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 2,
+    "enunciado": "Retornos financeiros com períodos de alta volatilidade seguidos de alta volatilidade, e baixa seguida de baixa, caracterizam",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "multicolinearidade nos retornos.",
+      "B": "raiz unitária na média dos retornos.",
+      "C": "cointegração entre retornos.",
+      "D": "sazonalidade determinística.",
+      "E": "agrupamento de volatilidade."
+    },
+    "gabarito": "E",
+    "comentario": "Modelado por ARCH/GARCH: a variância condicional depende de choques e variâncias passadas.",
+    "distratores": {
+      "A": "É conceito de regressão.",
+      "B": "Retornos costumam ser estacionários.",
+      "C": "Não envolve duas séries.",
+      "D": "Não é padrão de calendário."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "EST-0185",
+    "materia": "estatistica",
+    "topico": "series-temporais/aic",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 1,
+    "enunciado": "Na escolha da ordem de um modelo ARMA por critérios de informação, como AIC e BIC, prefere-se o modelo com",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "menor número de observações.",
+      "B": "maior valor do critério.",
+      "C": "maior número de parâmetros.",
+      "D": "maior R².",
+      "E": "menor valor do critério."
+    },
+    "gabarito": "E",
+    "comentario": "Os critérios penalizam parâmetros adicionais; escolhe-se o mínimo.",
+    "distratores": {
+      "A": "A amostra é dada.",
+      "B": "É o menor.",
+      "C": "Há penalização.",
+      "D": "R² não penaliza."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "EST-0186",
+    "materia": "estatistica",
+    "topico": "amostragem-indices/sistematica",
+    "prioridade": "B",
+    "formato": "caso",
+    "dificuldade": 1,
+    "enunciado": "De um cadastro de 2.000 contratos, deseja-se uma amostra de 100. Sorteia-se um número entre 1 e 20 e, a partir dele, seleciona-se um contrato a cada 20. Trata-se de amostragem",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "sistemática.",
+      "B": "estratificada.",
+      "C": "por conglomerados.",
+      "D": "por cotas.",
+      "E": "por conveniência."
+    },
+    "gabarito": "A",
+    "comentario": "Intervalo fixo k = N ÷ n = 20 com início aleatório.",
+    "distratores": {
+      "B": "Não há estratos.",
+      "C": "Não se sorteiam grupos.",
+      "D": "Não é não probabilística.",
+      "E": "Há sorteio."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "EST-0187",
+    "materia": "estatistica",
+    "topico": "amostragem-indices/alocacao-proporcional",
+    "prioridade": "B",
+    "formato": "caso",
+    "dificuldade": 1,
+    "enunciado": "Uma população de 10.000 clientes tem 6.000 pessoas físicas e 4.000 jurídicas. Em amostra estratificada de 500 com alocação proporcional, o número de pessoas jurídicas na amostra é",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "400.",
+      "B": "300.",
+      "C": "250.",
+      "D": "200.",
+      "E": "40."
+    },
+    "gabarito": "D",
+    "comentario": "500 × 4.000 ÷ 10.000 = 200.",
+    "distratores": {
+      "A": "Usou a proporção sobre 1.000.",
+      "B": "Usou a fração das físicas.",
+      "C": "Dividiu igualmente.",
+      "E": "Dividiu 4.000 por 100."
+    },
+    "verificacao": "assert 500*4000/10000==200",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "EST-0188",
+    "materia": "estatistica",
+    "topico": "amostragem-indices/neyman",
+    "prioridade": "B",
+    "formato": "correta",
+    "dificuldade": 3,
+    "enunciado": "Na alocação ótima de Neyman em amostragem estratificada, com custo igual por unidade, o tamanho da amostra em cada estrato é proporcional",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "ao tamanho vezes o desvio-padrão do estrato.",
+      "B": "apenas ao tamanho do estrato.",
+      "C": "apenas ao desvio-padrão do estrato.",
+      "D": "ao inverso da variância do estrato.",
+      "E": "ao tamanho dividido pelo desvio-padrão."
+    },
+    "gabarito": "A",
+    "comentario": "nₕ ∝ Nₕσₕ: estratos maiores e mais heterogêneos recebem mais observações.",
+    "distratores": {
+      "B": "É a alocação proporcional.",
+      "C": "Ignora o tamanho.",
+      "D": "Estratos mais variáveis recebem mais.",
+      "E": "Inverte o papel da variabilidade."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "EST-0189",
+    "materia": "estatistica",
+    "topico": "amostragem-indices/efeito-desenho",
+    "prioridade": "B",
+    "formato": "correta",
+    "dificuldade": 2,
+    "enunciado": "Em relação à amostragem aleatória simples de mesmo tamanho, a amostragem por conglomerados com elevada homogeneidade interna dos conglomerados tende a",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "aumentar a variância dos estimadores.",
+      "B": "reduzir a variância dos estimadores.",
+      "C": "eliminar o erro amostral.",
+      "D": "gerar viés de seleção necessariamente.",
+      "E": "dispensar o cadastro de unidades."
+    },
+    "gabarito": "A",
+    "comentario": "Conglomerados homogêneos trazem informação redundante: efeito do desenho maior que 1.",
+    "distratores": {
+      "B": "É o efeito da estratificação.",
+      "C": "Não elimina.",
+      "D": "Não necessariamente.",
+      "E": "Exige cadastro de conglomerados."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "EST-0190",
+    "materia": "estatistica",
+    "topico": "amostragem-indices/nao-resposta",
+    "prioridade": "B",
+    "formato": "caso",
+    "dificuldade": 2,
+    "enunciado": "Em pesquisa de satisfação, clientes insatisfeitos respondem com menor frequência que os satisfeitos. Ampliar o tamanho da amostra, mantido o protocolo,",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "não corrige o viés de não resposta.",
+      "B": "elimina o viés de não resposta.",
+      "C": "transforma o viés em erro aleatório.",
+      "D": "reduz o viés à metade.",
+      "E": "torna a amostra estratificada."
+    },
+    "gabarito": "A",
+    "comentario": "Viés sistemático não cai com n; exige reponderação, acompanhamento de não respondentes ou outro desenho.",
+    "distratores": {
+      "B": "Não elimina.",
+      "C": "Permanece sistemático.",
+      "D": "Não há tal regra.",
+      "E": "Não decorre."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "EST-0191",
+    "materia": "estatistica",
+    "topico": "amostragem-indices/fpc",
+    "prioridade": "B",
+    "formato": "calculo",
+    "dificuldade": 2,
+    "enunciado": "Retira-se, sem reposição, uma amostra de 100 unidades de população de 400. O fator de correção para população finita aplicado à variância da média, (N − n) ÷ (N − 1), é de aproximadamente",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "0,25.",
+      "B": "0,50.",
+      "C": "0,75.",
+      "D": "0,87.",
+      "E": "1,00."
+    },
+    "gabarito": "C",
+    "comentario": "(400 − 100) ÷ 399 ≈ 0,75.",
+    "distratores": {
+      "A": "Informou a fração amostral.",
+      "B": "Supôs metade.",
+      "D": "Tomou a raiz do fator.",
+      "E": "Ignorou a correção."
+    },
+    "verificacao": "assert round(300/399,2)==0.75 and round((300/399)**0.5,2)==0.87",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "EST-0192",
+    "materia": "estatistica",
+    "topico": "amostragem-indices/paasche-calc",
+    "prioridade": "B",
+    "formato": "calculo",
+    "dificuldade": 2,
+    "enunciado": "Dois bens têm, na base, preços 10 e 20 e, no período atual, preços 12 e 20 e quantidades 10 e 5. O índice de preços de Paasche do período atual é",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "100.",
+      "B": "105.",
+      "C": "110.",
+      "D": "112.",
+      "E": "120."
+    },
+    "gabarito": "C",
+    "comentario": "Paasche = Σp₁q₁ ÷ Σp₀q₁ = (120 + 100) ÷ (100 + 100) = 1,10.",
+    "distratores": {
+      "A": "Ignorou a alta do primeiro bem.",
+      "B": "Fez média simples dos relativos.",
+      "D": "Usou o relativo do primeiro bem com peso excessivo.",
+      "E": "Usou só o primeiro bem."
+    },
+    "verificacao": "assert (12*10+20*5)/(10*10+20*5)==1.1",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "EST-0193",
+    "materia": "estatistica",
+    "topico": "amostragem-indices/indice-quantidade",
+    "prioridade": "B",
+    "formato": "correta",
+    "dificuldade": 2,
+    "enunciado": "A razão entre o valor das vendas no período atual e no período-base é igual ao produto do",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "índice de Fisher pelo índice de Laspeyres.",
+      "B": "índice de preços de Laspeyres pelo de quantidade de Laspeyres.",
+      "C": "índice de preços de Paasche pelo de quantidade de Paasche.",
+      "D": "índice de preços de Laspeyres pelo índice de quantidade de Paasche.",
+      "E": "índice de preços de Paasche pelo de preços de Laspeyres."
+    },
+    "gabarito": "D",
+    "comentario": "V₁ ÷ V₀ = Lp × Pq = Pp × Lq: decomposição cruzada do valor.",
+    "distratores": {
+      "A": "Não decompõe o valor.",
+      "B": "Mistura indevida.",
+      "C": "Mistura indevida.",
+      "E": "Ambos são de preços."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "EST-0194",
+    "materia": "estatistica",
+    "topico": "amostragem-indices/inflacao-acumulada",
+    "prioridade": "B",
+    "formato": "caso",
+    "dificuldade": 1,
+    "enunciado": "Em três meses consecutivos, a inflação foi de 1%, 2% e 3%. A inflação acumulada no trimestre é de aproximadamente",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "2,00%.",
+      "B": "6,00%.",
+      "C": "6,11%.",
+      "D": "6,18%.",
+      "E": "6,30%."
+    },
+    "gabarito": "C",
+    "comentario": "1,01 × 1,02 × 1,03 = 1,0611.",
+    "distratores": {
+      "A": "Fez a média.",
+      "B": "Somou as taxas.",
+      "D": "Multiplicou com erro de arredondamento.",
+      "E": "Somou 0,3 de capitalização sem base."
+    },
+    "verificacao": "assert round((1.01*1.02*1.03-1)*100,2)==6.11",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "EST-0195",
+    "materia": "estatistica",
+    "topico": "amostragem-indices/salario-real",
+    "prioridade": "B",
+    "formato": "caso",
+    "dificuldade": 1,
+    "enunciado": "O salário nominal subiu 10% em um ano, e a inflação do período foi de 4%. O ganho real foi de aproximadamente",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "4,00%.",
+      "B": "5,77%.",
+      "C": "6,00%.",
+      "D": "6,24%.",
+      "E": "14,40%."
+    },
+    "gabarito": "B",
+    "comentario": "1,10 ÷ 1,04 − 1 ≈ 5,77%.",
+    "distratores": {
+      "A": "Informou a inflação.",
+      "C": "Subtraiu as taxas.",
+      "D": "Aplicou o ganho de 6% sobre 1,04.",
+      "E": "Somou e capitalizou."
+    },
+    "verificacao": "assert round((1.10/1.04-1)*100,2)==5.77",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "EST-0196",
+    "materia": "estatistica",
+    "topico": "amostragem-indices/propriedades-indices",
+    "prioridade": "B",
+    "formato": "vf",
+    "dificuldade": 3,
+    "enunciado": "Avalie se as afirmativas a seguir sobre números-índices são verdadeiras (V) ou falsas (F).\n\nAs afirmativas são, respectivamente,",
+    "afirmativas": [
+      "O índice de Fisher satisfaz o critério da reversão no tempo.",
+      "O índice de Laspeyres satisfaz o critério da reversão dos fatores.",
+      "Com preços e quantidades correlacionados negativamente, Laspeyres tende a superar Paasche."
+    ],
+    "alternativas": {
+      "A": "V – V – V.",
+      "B": "F – V – F.",
+      "C": "V – V – F.",
+      "D": "V – F – V.",
+      "E": "F – F – V."
+    },
+    "gabarito": "D",
+    "comentario": "Fisher atende reversão no tempo e dos fatores; Laspeyres não atende a reversão dos fatores; com substituição, Laspeyres > Paasche.",
+    "distratores": {
+      "A": "II é falsa.",
+      "B": "I e III são verdadeiras.",
+      "C": "Aceitou II.",
+      "E": "I é verdadeira."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "EST-0197",
+    "materia": "estatistica",
+    "topico": "amostragem-indices/vies-sobrevivencia",
+    "prioridade": "B",
+    "formato": "caso",
+    "dificuldade": 2,
+    "enunciado": "Um estudo calcula a rentabilidade média de fundos usando apenas os fundos ativos hoje, excluindo os encerrados no período. A estimativa tende a",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "refletir viés de não resposta.",
+      "B": "subestimar o desempenho.",
+      "C": "ser não viesada, embora imprecisa.",
+      "D": "superestimar o desempenho.",
+      "E": "eliminar o erro amostral."
+    },
+    "gabarito": "D",
+    "comentario": "Fundos encerrados costumam ter pior desempenho: excluí-los infla a média.",
+    "distratores": {
+      "A": "É viés de seleção por sobrevivência.",
+      "B": "O viés é para cima.",
+      "C": "Há viés.",
+      "E": "Não decorre."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "EST-0198",
+    "materia": "estatistica",
+    "topico": "painel-mle-escolha/within",
+    "prioridade": "B",
+    "formato": "correta",
+    "dificuldade": 2,
+    "enunciado": "No estimador de efeitos fixos (within) em painel, os coeficientes de variáveis que não variam no tempo para cada indivíduo, como o sexo,",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "são sempre nulos na população.",
+      "B": "são estimados com maior precisão.",
+      "C": "são iguais aos de MQO agrupado.",
+      "D": "dependem do teste de Hausman.",
+      "E": "não são identificados."
+    },
+    "gabarito": "E",
+    "comentario": "A transformação within elimina tudo o que é constante no tempo, inclusive essas variáveis.",
+    "distratores": {
+      "A": "O efeito populacional pode existir.",
+      "B": "São eliminados.",
+      "C": "Não decorre.",
+      "D": "Hausman compara estimadores."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "EST-0199",
+    "materia": "estatistica",
+    "topico": "painel-mle-escolha/hausman-caso",
+    "prioridade": "B",
+    "formato": "caso",
+    "dificuldade": 2,
+    "enunciado": "O teste de Hausman entre efeitos fixos e aleatórios resultou em p-valor de 0,002. A conclusão usual é",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "preferir efeitos fixos.",
+      "B": "preferir efeitos aleatórios.",
+      "C": "preferir MQO agrupado.",
+      "D": "aceitar a exogeneidade dos efeitos individuais.",
+      "E": "usar primeira diferença em vez de painel."
+    },
+    "gabarito": "A",
+    "comentario": "Rejeita-se H₀ de que os efeitos não se correlacionam com os regressores: EA seria inconsistente.",
+    "distratores": {
+      "B": "Seria inconsistente.",
+      "C": "Também inconsistente.",
+      "D": "Foi rejeitada.",
+      "E": "Não decorre."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "EST-0200",
+    "materia": "estatistica",
+    "topico": "painel-mle-escolha/did-calc",
+    "prioridade": "B",
+    "formato": "caso",
+    "dificuldade": 2,
+    "enunciado": "A inadimplência média de agências tratadas por um programa passou de 8% para 5%; nas não tratadas, de 7% para 6%. O efeito estimado por diferenças em diferenças é de",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "−4 pontos percentuais.",
+      "B": "−3 pontos percentuais.",
+      "C": "−2 pontos percentuais.",
+      "D": "−1 ponto percentual.",
+      "E": "+1 ponto percentual."
+    },
+    "gabarito": "C",
+    "comentario": "(5 − 8) − (6 − 7) = −3 + 1 = −2 pontos.",
+    "distratores": {
+      "A": "Somou as variações.",
+      "B": "Ignorou o controle.",
+      "D": "Informou a variação do controle.",
+      "E": "Comparou os níveis iniciais."
+    },
+    "verificacao": "assert (5-8)-(6-7)==-2",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "EST-0201",
+    "materia": "estatistica",
+    "topico": "painel-mle-escolha/tendencias-paralelas",
+    "prioridade": "B",
+    "formato": "correta",
+    "dificuldade": 2,
+    "enunciado": "A hipótese de identificação central do estimador de diferenças em diferenças é a de que",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "sem tratamento, as trajetórias seriam paralelas.",
+      "B": "os grupos têm o mesmo nível inicial.",
+      "C": "o tratamento é aleatório entre indivíduos.",
+      "D": "não há heterocedasticidade.",
+      "E": "o efeito do tratamento é constante no tempo."
+    },
+    "gabarito": "A",
+    "comentario": "Níveis podem diferir; exige-se que a evolução contrafactual seja a mesma.",
+    "distratores": {
+      "B": "Diferenças de nível são removidas.",
+      "C": "Não é exigido.",
+      "D": "Afeta inferência, não identificação.",
+      "E": "Não é a hipótese central."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "EST-0202",
+    "materia": "estatistica",
+    "topico": "painel-mle-escolha/logit-odds",
+    "prioridade": "B",
+    "formato": "calculo",
+    "dificuldade": 3,
+    "enunciado": "Em um logit de inadimplência, o coeficiente da dummy de atraso anterior é ln(2). Para quem tem atraso anterior, a razão de chances de inadimplência em relação a quem não tem é",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "0,50.",
+      "B": "0,69.",
+      "C": "1,50.",
+      "D": "2,00.",
+      "E": "4,00."
+    },
+    "gabarito": "D",
+    "comentario": "Razão de chances = e^β = e^ln 2 = 2.",
+    "distratores": {
+      "A": "Inverteu.",
+      "B": "Informou o coeficiente.",
+      "C": "Supôs 50% a mais.",
+      "E": "Elevou ao quadrado."
+    },
+    "verificacao": "import math\nassert round(math.exp(math.log(2)),6)==2 and round(math.log(2),2)==0.69",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "EST-0203",
+    "materia": "estatistica",
+    "topico": "painel-mle-escolha/mpl",
+    "prioridade": "B",
+    "formato": "afirmativas",
+    "dificuldade": 2,
+    "enunciado": "Sobre o modelo de probabilidade linear (MQO com variável dependente binária), analise as afirmativas a seguir.\n\nEstá correto o que se afirma em",
+    "afirmativas": [
+      "Pode gerar probabilidades previstas fora do intervalo [0, 1].",
+      "O erro é necessariamente heterocedástico.",
+      "O coeficiente mede o efeito marginal constante sobre a probabilidade."
+    ],
+    "alternativas": {
+      "A": "I, apenas.",
+      "B": "I e II, apenas.",
+      "C": "I e III, apenas.",
+      "D": "II e III, apenas.",
+      "E": "I, II e III."
+    },
+    "gabarito": "E",
+    "comentario": "As três são características conhecidas do MPL.",
+    "distratores": {
+      "A": "II e III também.",
+      "B": "III também.",
+      "C": "II também.",
+      "D": "I também."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "EST-0204",
+    "materia": "estatistica",
+    "topico": "painel-mle-escolha/lr-calc",
+    "prioridade": "B",
+    "formato": "calculo",
+    "dificuldade": 2,
+    "enunciado": "Os logaritmos da verossimilhança são −520 no modelo irrestrito e −530 no modelo com duas restrições. A estatística da razão de verossimilhança é",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "5.",
+      "B": "10.",
+      "C": "20.",
+      "D": "40.",
+      "E": "1.050."
+    },
+    "gabarito": "C",
+    "comentario": "LR = 2 × (−520 − (−530)) = 20, qui-quadrado com 2 graus.",
+    "distratores": {
+      "A": "Dividiu a diferença por 2.",
+      "B": "Não multiplicou por 2.",
+      "D": "Multiplicou por 4.",
+      "E": "Somou os módulos."
+    },
+    "verificacao": "assert 2*(-520+530)==20",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "EST-0205",
+    "materia": "estatistica",
+    "topico": "painel-mle-escolha/probit-efeito",
+    "prioridade": "B",
+    "formato": "correta",
+    "dificuldade": 3,
+    "enunciado": "No modelo probit, o efeito marginal de um regressor contínuo sobre a probabilidade",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "não tem o sinal do coeficiente.",
+      "B": "é igual ao coeficiente estimado.",
+      "C": "é constante para toda a amostra.",
+      "D": "é sempre maior que o coeficiente.",
+      "E": "varia com os valores dos regressores."
+    },
+    "gabarito": "E",
+    "comentario": "∂P ÷ ∂x = φ(xβ) × β: depende do ponto, mas tem o sinal de β.",
+    "distratores": {
+      "A": "Tem o mesmo sinal.",
+      "B": "É escalado pela densidade.",
+      "C": "Varia.",
+      "D": "φ ≤ 0,4: é menor."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "EST-0206",
+    "materia": "estatistica",
+    "topico": "painel-mle-escolha/tobit-caso",
+    "prioridade": "B",
+    "formato": "caso",
+    "dificuldade": 2,
+    "enunciado": "Um pesquisador estuda o valor aplicado em previdência privada, que é zero para grande parte das famílias e positivo e contínuo para as demais. O modelo mais adequado é o",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "MQO apenas com os positivos.",
+      "B": "logit multinomial.",
+      "C": "probit ordenado.",
+      "D": "Poisson.",
+      "E": "tobit."
+    },
+    "gabarito": "E",
+    "comentario": "Variável censurada em zero com massa de probabilidade: tobit.",
+    "distratores": {
+      "A": "Gera viés de seleção.",
+      "B": "Para escolhas discretas não ordenadas.",
+      "C": "Para categorias ordenadas.",
+      "D": "Para contagens."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "EST-0207",
+    "materia": "estatistica",
+    "topico": "painel-mle-escolha/mle-propriedades",
+    "prioridade": "B",
+    "formato": "correta",
+    "dificuldade": 2,
+    "enunciado": "Sob condições de regularidade, os estimadores de máxima verossimilhança são",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "consistentes e assintoticamente normais.",
+      "B": "não viesados em amostras pequenas.",
+      "C": "sempre iguais aos de MQO.",
+      "D": "inconsistentes sob normalidade.",
+      "E": "livres de hipóteses distribucionais."
+    },
+    "gabarito": "A",
+    "comentario": "Também são assintoticamente eficientes; propriedades de amostra finita não são garantidas.",
+    "distratores": {
+      "B": "Só assintóticas.",
+      "C": "Coincidem só no modelo linear normal.",
+      "D": "São consistentes.",
+      "E": "Exigem a distribuição."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "EST-0208",
+    "materia": "estatistica",
+    "topico": "painel-mle-escolha/sistema-gmm",
+    "prioridade": "B",
+    "formato": "lacunas",
+    "dificuldade": 3,
+    "enunciado": "Em painel dinâmico com efeito fixo e variável dependente defasada, o estimador within é _____ quando T é pequeno, e o estimador de Arellano-Bond usa defasagens em _____ como instrumentos da equação em primeira diferença.\n\nAs lacunas do texto acima são, correta e respectivamente, preenchidas por",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "viesado, nível.",
+      "B": "não viesado, nível.",
+      "C": "viesado, diferença.",
+      "D": "consistente, diferença.",
+      "E": "não viesado, diferença."
+    },
+    "gabarito": "A",
+    "comentario": "Viés de Nickell quando T é pequeno; Arellano-Bond instrumenta Δyₜ₋₁ com yₜ₋₂ e anteriores em nível.",
+    "distratores": {
+      "B": "Há viés de Nickell.",
+      "C": "Os instrumentos são em nível.",
+      "D": "É inconsistente com T fixo.",
+      "E": "Há viés e os instrumentos são em nível."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
   }
 ]
