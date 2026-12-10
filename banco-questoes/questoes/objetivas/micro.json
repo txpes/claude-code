@@ -3383,21 +3383,21 @@
     "enunciado": "Um monopolista enfrenta elasticidade-preço da demanda de −4 no ponto ótimo. O índice de Lerner é",
     "afirmativas": [],
     "alternativas": {
-      "A": "0,20.",
-      "B": "0,25.",
-      "C": "0,40.",
-      "D": "0,75.",
-      "E": "4,00."
+      "A": "4,00.",
+      "B": "1,33.",
+      "C": "0,33.",
+      "D": "0,25.",
+      "E": "0,20."
     },
-    "gabarito": "B",
+    "gabarito": "D",
     "comentario": "L = (P − CMg) ÷ P = 1 ÷ |ε| = 0,25.",
     "distratores": {
-      "A": "Usou 1 ÷ 5.",
-      "C": "Usou 1 ÷ 2,5.",
-      "D": "Calculou 1 − 0,25.",
-      "E": "Informou a elasticidade."
+      "A": "Informou a elasticidade.",
+      "B": "Calculou o markup P ÷ CMg = |ε| ÷ (|ε| − 1).",
+      "C": "Usou 1 ÷ (|ε| − 1).",
+      "E": "Usou 1 ÷ (|ε| + 1)."
     },
-    "verificacao": "assert 1/4==0.25",
+    "verificacao": "assert 1/4==0.25 and round(1/3,2)==0.33 and round(4/3,2)==1.33 and 1/5==0.2",
     "base_legal": [],
     "tema_atual": false,
     "fonte": "inedita",
@@ -3689,19 +3689,19 @@
     "enunciado": "Em mercado competitivo, a demanda é P = 100 − Q e o custo marginal privado é 20 + Q. Cada unidade gera dano externo de 10. A quantidade socialmente ótima é",
     "afirmativas": [],
     "alternativas": {
-      "A": "50.",
-      "B": "45.",
+      "A": "30.",
+      "B": "35.",
       "C": "40.",
-      "D": "35.",
-      "E": "30."
+      "D": "45.",
+      "E": "50."
     },
-    "gabarito": "D",
+    "gabarito": "B",
     "comentario": "Benefício = custo social: 100 − Q = 30 + Q ⇒ Q = 35. Sem correção, Q = 40.",
     "distratores": {
-      "A": "Ignorou o custo privado crescente.",
-      "B": "Somou o dano ao benefício.",
+      "A": "Usou dano de 20.",
       "C": "Equilíbrio de mercado.",
-      "E": "Usou dano de 20."
+      "D": "Somou o dano ao benefício.",
+      "E": "Ignorou o custo privado crescente."
     },
     "verificacao": "assert (100-30)/2==35 and (100-20)/2==40",
     "base_legal": [],
@@ -3720,19 +3720,19 @@
     "enunciado": "No mercado anterior (dano externo constante de 10 por unidade), o imposto pigouviano por unidade que leva ao ótimo social é",
     "afirmativas": [],
     "alternativas": {
-      "A": "5.",
-      "B": "10.",
+      "A": "40.",
+      "B": "35.",
       "C": "20.",
-      "D": "35.",
-      "E": "40."
+      "D": "10.",
+      "E": "5."
     },
-    "gabarito": "B",
+    "gabarito": "D",
     "comentario": "O imposto ótimo iguala o dano marginal externo no ótimo: 10.",
     "distratores": {
-      "A": "Metade do dano.",
+      "A": "Quantidade de mercado.",
+      "B": "Quantidade ótima.",
       "C": "Dobro do dano.",
-      "D": "Quantidade ótima.",
-      "E": "Quantidade de mercado."
+      "E": "Metade do dano."
     },
     "verificacao": "assert 100-35==20+35+10",
     "base_legal": [],
@@ -3760,10 +3760,10 @@
     "gabarito": "C",
     "comentario": "Condição de Samuelson: soma vertical 60 − 3G = 30 ⇒ G = 10.",
     "distratores": {
-      "A": "Usou só o maior benefício.",
-      "B": "Usou soma horizontal.",
-      "D": "Dividiu 30 por 2.",
-      "E": "Usou a maior disposição individual."
+      "A": "Igualou só o maior benefício marginal ao custo: 30 − G = 30.",
+      "B": "Dividiu (60 − 30) por 6.",
+      "D": "Usou inclinação −2G na soma: 60 − 2G = 30.",
+      "E": "Igualou o maior benefício ao custo per capita: 30 − G = 10."
     },
     "verificacao": "assert (60-30)/3==10",
     "base_legal": [],
@@ -3951,7 +3951,7 @@
     "comentario": "A cobertura parcial é o mecanismo de triagem que os de alto risco não preferem.",
     "distratores": {
       "A": "Não decorre.",
-      "B": "Seria informação completa.",
+      "B": "Ambos os tipos teriam cobertura total só com informação completa.",
       "C": "Seria equilíbrio agregador, que não existe nesse modelo.",
       "D": "Invertido."
     },
@@ -4310,19 +4310,19 @@
     "enunciado": "Para C(q) = 100 + q², a escala eficiente (mínimo do custo médio) ocorre em",
     "afirmativas": [],
     "alternativas": {
-      "A": "q = 100.",
-      "B": "q = 50.",
+      "A": "q = 5.",
+      "B": "q = 10.",
       "C": "q = 20.",
-      "D": "q = 10.",
-      "E": "q = 5."
+      "D": "q = 50.",
+      "E": "q = 100."
     },
-    "gabarito": "D",
+    "gabarito": "B",
     "comentario": "CMe = 100/q + q; mínimo onde CMe = CMg: 100/q + q = 2q ⇒ q = 10, CMe = 20.",
     "distratores": {
-      "A": "Informou o custo fixo.",
-      "B": "Errou a condição.",
+      "A": "Metade.",
       "C": "Informou o CMe mínimo.",
-      "E": "Metade."
+      "D": "Errou a condição.",
+      "E": "Informou o custo fixo."
     },
     "verificacao": "assert 100/10+10==2*10",
     "base_legal": [],

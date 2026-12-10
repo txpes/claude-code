@@ -2115,5 +2115,1237 @@
     "fonte": "inedita",
     "lote": 2,
     "conferido": false
+  },
+  {
+    "id": "SPU-0066",
+    "materia": "setor-publico",
+    "topico": "tributacao-reforma/incidencia-elasticidades",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 2,
+    "enunciado": "Um imposto específico de R$ 10 por unidade incide sobre um mercado em que a elasticidade-preço da oferta é 2 e a da demanda, em módulo, é 0,5. A parcela do imposto suportada pelos consumidores é de",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "R$ 2.",
+      "B": "R$ 5.",
+      "C": "R$ 6.",
+      "D": "R$ 8.",
+      "E": "R$ 10."
+    },
+    "gabarito": "D",
+    "comentario": "Parcela do consumidor = εₛ ÷ (εₛ + |ε_d|) = 2 ÷ 2,5 = 80%: R$ 8.",
+    "distratores": {
+      "A": "Parcela do produtor.",
+      "B": "Dividiu igualmente.",
+      "C": "Errou a fórmula.",
+      "E": "Supôs demanda perfeitamente inelástica."
+    },
+    "verificacao": "assert round(10*2/2.5,6)==8",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "SPU-0067",
+    "materia": "setor-publico",
+    "topico": "tributacao-reforma/peso-morto-calc",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 2,
+    "enunciado": "Um imposto de R$ 4 por unidade reduz a quantidade transacionada de 100 para 90 unidades. A perda de peso morto aproximada é de",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "R$ 10.",
+      "B": "R$ 20.",
+      "C": "R$ 40.",
+      "D": "R$ 360.",
+      "E": "R$ 400."
+    },
+    "gabarito": "B",
+    "comentario": "Triângulo: 4 × 10 ÷ 2 = 20.",
+    "distratores": {
+      "A": "Dividiu por 4.",
+      "C": "Não dividiu por 2.",
+      "D": "Calculou a arrecadação.",
+      "E": "Usou a quantidade inicial."
+    },
+    "verificacao": "assert 4*10/2==20 and 4*90==360",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "SPU-0068",
+    "materia": "setor-publico",
+    "topico": "tributacao-reforma/cbs-teste-2026",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 2,
+    "enunciado": "Pela Lei Complementar nº 214/2025, em 2026, ano de teste da reforma do consumo, CBS e IBS são cobrados, respectivamente, às alíquotas de",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "0,9% e 0,1%.",
+      "B": "0,1% e 0,9%.",
+      "C": "1,0% e 1,0%.",
+      "D": "0,5% e 0,5%.",
+      "E": "8,8% e 17,7%."
+    },
+    "gabarito": "A",
+    "comentario": "Arts. 346 (CBS) e 343 (IBS estadual de 0,1%); os valores são compensáveis com PIS/Cofins (art. 348).",
+    "distratores": {
+      "B": "Inverteu.",
+      "C": "Não previsto.",
+      "D": "Não previsto.",
+      "E": "Confunde com estimativas de alíquotas cheias."
+    },
+    "base_legal": [
+      "Lei Complementar nº 214/2025, arts. 343 e 346"
+    ],
+    "tema_atual": true,
+    "data_corte": "2026-06",
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "SPU-0069",
+    "materia": "setor-publico",
+    "topico": "tributacao-reforma/compensacao-2026",
+    "prioridade": "A",
+    "formato": "caso",
+    "dificuldade": 3,
+    "enunciado": "Uma empresa recolheu CBS e IBS em 2026, mas não tem débitos de PIS/Cofins suficientes para compensar. Pela Lei Complementar nº 214/2025, o valor recolhido pode ser",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "compensado com tributo federal ou ressarcido.",
+      "B": "devolvido apenas em 2033, sem correção.",
+      "C": "perdido, por se tratar de ano de teste.",
+      "D": "compensado só com o ICMS do mesmo período.",
+      "E": "convertido em crédito presumido de IPI."
+    },
+    "gabarito": "A",
+    "comentario": "Art. 348, II, a e b: compensação com qualquer outro tributo federal ou ressarcimento em até 60 dias, mediante requerimento.",
+    "distratores": {
+      "B": "Não previsto.",
+      "C": "Há compensação.",
+      "D": "Não previsto.",
+      "E": "Não previsto."
+    },
+    "base_legal": [
+      "Lei Complementar nº 214/2025, art. 348"
+    ],
+    "tema_atual": true,
+    "data_corte": "2026-06",
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "SPU-0070",
+    "materia": "setor-publico",
+    "topico": "tributacao-reforma/ibs-2027-2028",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 3,
+    "enunciado": "Pela Lei Complementar nº 214/2025, em 2027 e 2028 o IBS é cobrado às alíquotas",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "estadual de 0,1% e municipal de 0,1%.",
+      "B": "estadual de 0,05% e municipal de 0,05%.",
+      "C": "estadual de 0,9%.",
+      "D": "municipal de 0,1%, apenas.",
+      "E": "integrais, já sem ICMS e ISS."
+    },
+    "gabarito": "B",
+    "comentario": "Art. 344, caput.",
+    "distratores": {
+      "A": "Dobrou.",
+      "C": "É a alíquota da CBS em 2026.",
+      "D": "Não previsto.",
+      "E": "A extinção é gradual até 2033."
+    },
+    "base_legal": [
+      "Lei Complementar nº 214/2025, art. 344"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "SPU-0071",
+    "materia": "setor-publico",
+    "topico": "tributacao-reforma/split-payment",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 1,
+    "enunciado": "No split payment previsto na Lei Complementar nº 214/2025, a segregação e o recolhimento do IBS e da CBS ocorrem",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "após o vencimento da fatura do cartão.",
+      "B": "na entrega da declaração anual de ajuste.",
+      "C": "no fim de cada trimestre civil de apuração.",
+      "D": "apenas nas importações de bens e serviços.",
+      "E": "na liquidação financeira da transação."
+    },
+    "gabarito": "E",
+    "comentario": "Prestadores de pagamento eletrônico segregam e recolhem os tributos na liquidação.",
+    "distratores": {
+      "A": "Não é o mecanismo.",
+      "B": "Não é o mecanismo.",
+      "C": "Não é o mecanismo.",
+      "D": "Aplica-se às operações em geral."
+    },
+    "base_legal": [
+      "Lei Complementar nº 214/2025, art. 31"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "SPU-0072",
+    "materia": "setor-publico",
+    "topico": "tributacao-reforma/credito-amplo",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 1,
+    "enunciado": "Na não cumulatividade do IBS e da CBS, o contribuinte do regime regular apropria créditos nas aquisições, exceto as consideradas de",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "serviços de terceiros.",
+      "B": "insumos industriais.",
+      "C": "bens do ativo imobilizado.",
+      "D": "uso ou consumo pessoal.",
+      "E": "energia elétrica."
+    },
+    "gabarito": "D",
+    "comentario": "Art. 47, caput: crédito amplo, condicionado à extinção do débito na operação de aquisição.",
+    "distratores": {
+      "A": "Geram crédito.",
+      "B": "Geram crédito.",
+      "C": "Geram crédito.",
+      "E": "Geram crédito."
+    },
+    "base_legal": [
+      "Lei Complementar nº 214/2025, art. 47"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "SPU-0073",
+    "materia": "setor-publico",
+    "topico": "tributacao-reforma/progressividade",
+    "prioridade": "A",
+    "formato": "vf",
+    "dificuldade": 1,
+    "enunciado": "Avalie se as afirmativas a seguir sobre tributação são verdadeiras (V) ou falsas (F).\n\nAs afirmativas são, respectivamente,",
+    "afirmativas": [
+      "Um imposto é progressivo quando a alíquota média cresce com a renda.",
+      "Tributos sobre consumo tendem a ser regressivos em relação à renda.",
+      "Alíquota marginal constante implica imposto regressivo."
+    ],
+    "alternativas": {
+      "A": "V – V – V.",
+      "B": "F – V – F.",
+      "C": "V – V – F.",
+      "D": "V – F – V.",
+      "E": "F – F – V."
+    },
+    "gabarito": "C",
+    "comentario": "Alíquota marginal constante sem isenção gera imposto proporcional; com faixa isenta, progressivo.",
+    "distratores": {
+      "A": "III é falsa.",
+      "B": "I é verdadeira.",
+      "D": "II é verdadeira.",
+      "E": "I e II verdadeiras."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "SPU-0074",
+    "materia": "setor-publico",
+    "topico": "tributacao-reforma/aliquota-marginal-media",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 1,
+    "enunciado": "Um imposto isenta os primeiros R$ 2.000 de renda e tributa o excedente a 20%. Para renda de R$ 6.000, a alíquota média é de aproximadamente",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "6,7%.",
+      "B": "10,0%.",
+      "C": "13,3%.",
+      "D": "20,0%.",
+      "E": "26,7%."
+    },
+    "gabarito": "C",
+    "comentario": "Imposto = 0,2 × 4.000 = 800; média = 800 ÷ 6.000 ≈ 13,3%.",
+    "distratores": {
+      "A": "Usou base de 2.000.",
+      "B": "Metade da marginal.",
+      "D": "Alíquota marginal.",
+      "E": "Dividiu por 3.000."
+    },
+    "verificacao": "assert round(800/6000*100,1)==13.3",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "SPU-0075",
+    "materia": "setor-publico",
+    "topico": "tributacao-reforma/tributacao-otima-renda",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 3,
+    "enunciado": "Pela regra da elasticidade inversa (Ramsey), para minimizar o peso morto na arrecadação de dada receita, as alíquotas devem ser",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "nulas para bens essenciais.",
+      "B": "iguais para todos os bens.",
+      "C": "maiores para bens de demanda mais elástica.",
+      "D": "maiores para bens de demanda mais inelástica.",
+      "E": "proporcionais ao preço."
+    },
+    "gabarito": "D",
+    "comentario": "O conflito com a equidade é que bens inelásticos costumam ser essenciais.",
+    "distratores": {
+      "A": "Critério distributivo, não de eficiência.",
+      "B": "Só se as elasticidades fossem iguais.",
+      "C": "Invertido.",
+      "E": "Não decorre."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "SPU-0076",
+    "materia": "setor-publico",
+    "topico": "tributacao-reforma/guerra-fiscal",
+    "prioridade": "A",
+    "formato": "caso",
+    "dificuldade": 2,
+    "enunciado": "Com a cobrança do IBS no destino, a concessão de benefícios fiscais pelo estado de origem para atrair indústrias",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "passa a ser obrigatória.",
+      "B": "ganha eficácia.",
+      "C": "perde eficácia, reduzindo a guerra fiscal.",
+      "D": "não é afetada.",
+      "E": "transfere a arrecadação à origem."
+    },
+    "gabarito": "C",
+    "comentario": "A receita pertence ao destino; benefícios na origem deixam de atrair investimentos via tributo.",
+    "distratores": {
+      "A": "Não previsto.",
+      "B": "Perde eficácia.",
+      "D": "É afetada.",
+      "E": "Invertido."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": false
+  },
+  {
+    "id": "SPU-0077",
+    "materia": "setor-publico",
+    "topico": "tributacao-reforma/fundo-compensacao",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 2,
+    "enunciado": "Em 2026, a arrecadação do IBS, pela Lei Complementar nº 214/2025, destina-se integral e sucessivamente a",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "a repartição entre estados e municípios.",
+      "B": "as ações de saúde e de educação dos estados.",
+      "C": "o Comitê Gestor e o fundo de compensação do ICMS.",
+      "D": "o pagamento da dívida pública federal.",
+      "E": "o custeio do cashback às famílias de baixa renda."
+    },
+    "gabarito": "C",
+    "comentario": "Art. 343, parágrafo único, sem as vinculações constitucionais.",
+    "distratores": {
+      "A": "Não se aplicam as repartições.",
+      "B": "Não se aplicam as vinculações.",
+      "D": "Não previsto.",
+      "E": "Não previsto."
+    },
+    "base_legal": [
+      "Lei Complementar nº 214/2025, art. 343, parágrafo único"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "SPU-0078",
+    "materia": "setor-publico",
+    "topico": "tributacao-reforma/imposto-unitario-advalorem",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 2,
+    "enunciado": "Em mercado de monopólio, para a mesma arrecadação, um imposto ad valorem, comparado a um imposto específico,",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "gera maior perda de bem-estar.",
+      "B": "gera menor perda de bem-estar.",
+      "C": "é equivalente.",
+      "D": "não altera o preço.",
+      "E": "não arrecada."
+    },
+    "gabarito": "B",
+    "comentario": "Sob monopólio, o ad valorem é preferível em bem-estar; em concorrência perfeita, são equivalentes.",
+    "distratores": {
+      "A": "Invertido.",
+      "C": "Só em concorrência perfeita.",
+      "D": "Altera.",
+      "E": "Arrecada."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "SPU-0079",
+    "materia": "setor-publico",
+    "topico": "tributacao-reforma/tributo-inflacao-imposto",
+    "prioridade": "A",
+    "formato": "caso",
+    "dificuldade": 1,
+    "enunciado": "A arrecadação de senhoriagem obtida pela perda de poder de compra da moeda em poder do público é chamada de",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "efeito Olivera-Tanzi reverso.",
+      "B": "efeito Tanzi.",
+      "C": "imposto seletivo.",
+      "D": "imposto inflacionário.",
+      "E": "contribuição de intervenção."
+    },
+    "gabarito": "D",
+    "comentario": "Base monetária × taxa de inflação; o efeito Olivera-Tanzi é a perda real da arrecadação tributária com a inflação.",
+    "distratores": {
+      "A": "Não é o conceito.",
+      "B": "Perda de arrecadação com atraso.",
+      "C": "Tributo sobre bens prejudiciais.",
+      "E": "Outro tributo."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "SPU-0080",
+    "materia": "setor-publico",
+    "topico": "orcamento-lrf-arcabouco/limite-arcabouco-calc",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 2,
+    "enunciado": "A receita primária real cresceu 3% no período de apuração e a meta de primário do ano anterior foi cumprida. Pela Lei Complementar nº 200/2023, o crescimento real do limite de despesa é de",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "0,6%.",
+      "B": "1,5%.",
+      "C": "2,1%.",
+      "D": "2,5%.",
+      "E": "3,0%."
+    },
+    "gabarito": "C",
+    "comentario": "70% de 3% = 2,1%, dentro do intervalo de 0,6% a 2,5%.",
+    "distratores": {
+      "A": "Usou o piso.",
+      "B": "Usou 50% (meta descumprida).",
+      "D": "Usou o teto.",
+      "E": "Usou 100%."
+    },
+    "verificacao": "assert round(min(max(0.7*3,0.6),2.5),1)==2.1",
+    "base_legal": [
+      "Lei Complementar nº 200/2023, art. 5º"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "SPU-0081",
+    "materia": "setor-publico",
+    "topico": "orcamento-lrf-arcabouco/limite-teto-calc",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 2,
+    "enunciado": "Se a receita primária real crescer 5% e a meta do ano anterior tiver sido descumprida, o crescimento real do limite de despesa, pela Lei Complementar nº 200/2023, será de",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "0,6%.",
+      "B": "2,0%.",
+      "C": "2,5%.",
+      "D": "3,5%.",
+      "E": "5,0%."
+    },
+    "gabarito": "C",
+    "comentario": "50% de 5% = 2,5%, que coincide com o teto de 2,5%.",
+    "distratores": {
+      "A": "Usou o piso.",
+      "B": "Usou 40%.",
+      "D": "Usou 70%.",
+      "E": "Usou 100%."
+    },
+    "verificacao": "assert round(min(max(0.5*5,0.6),2.5),1)==2.5",
+    "base_legal": [
+      "Lei Complementar nº 200/2023, art. 5º"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "SPU-0082",
+    "materia": "setor-publico",
+    "topico": "orcamento-lrf-arcabouco/prudencial-pessoal",
+    "prioridade": "A",
+    "formato": "caso",
+    "dificuldade": 2,
+    "enunciado": "Um órgão atingiu 96% do seu limite de despesa com pessoal ao fim do quadrimestre. Pela Lei de Responsabilidade Fiscal, fica vedado, entre outros,",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "pagar vantagem decorrente de sentença judicial.",
+      "B": "pagar a revisão geral anual.",
+      "C": "repor servidores da saúde aposentados.",
+      "D": "criar cargo, emprego ou função.",
+      "E": "manter o pagamento dos servidores ativos."
+    },
+    "gabarito": "D",
+    "comentario": "Acima de 95% do limite (prudencial), aplicam-se as vedações do art. 22, parágrafo único.",
+    "distratores": {
+      "A": "Ressalvada.",
+      "B": "Ressalvada.",
+      "C": "Ressalvada.",
+      "E": "Não vedado."
+    },
+    "base_legal": [
+      "Lei Complementar nº 101/2000, art. 22, parágrafo único"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "SPU-0083",
+    "materia": "setor-publico",
+    "topico": "orcamento-lrf-arcabouco/reconducao-pessoal",
+    "prioridade": "A",
+    "formato": "lacunas",
+    "dificuldade": 2,
+    "enunciado": "Ultrapassado o limite de despesa com pessoal, o excedente deve ser eliminado nos _____ quadrimestres seguintes, sendo pelo menos _____ no primeiro.\n\nAs lacunas do texto acima são, correta e respectivamente, preenchidas por",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "dois, um terço.",
+      "B": "três, um quarto.",
+      "C": "dois, metade.",
+      "D": "três, um terço.",
+      "E": "quatro, um quarto."
+    },
+    "gabarito": "A",
+    "comentario": "Art. 23, caput.",
+    "distratores": {
+      "B": "Regra da dívida consolidada (art. 31).",
+      "C": "Fração errada.",
+      "D": "Prazo errado.",
+      "E": "Prazo e fração errados."
+    },
+    "base_legal": [
+      "Lei Complementar nº 101/2000, art. 23"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "SPU-0084",
+    "materia": "setor-publico",
+    "topico": "orcamento-lrf-arcabouco/reconducao-divida",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 2,
+    "enunciado": "Pela LRF, se a dívida consolidada de um ente exceder o limite ao fim de um quadrimestre, deve ser reconduzida até o término dos",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "dois exercícios seguintes.",
+      "B": "dois quadrimestres seguintes, com um terço no primeiro.",
+      "C": "doze meses seguintes, sem meta intermediária.",
+      "D": "quatro quadrimestres seguintes.",
+      "E": "três quadrimestres seguintes, com redução de 25% no primeiro."
+    },
+    "gabarito": "E",
+    "comentario": "Art. 31, caput; enquanto durar o excesso, ficam vedadas novas operações de crédito.",
+    "distratores": {
+      "A": "Não previsto.",
+      "B": "Regra de pessoal.",
+      "C": "Não previsto.",
+      "D": "Não previsto."
+    },
+    "base_legal": [
+      "Lei Complementar nº 101/2000, art. 31"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "SPU-0085",
+    "materia": "setor-publico",
+    "topico": "orcamento-lrf-arcabouco/aro",
+    "prioridade": "A",
+    "formato": "afirmativas",
+    "dificuldade": 3,
+    "enunciado": "Sobre a operação de crédito por antecipação de receita orçamentária (ARO) na LRF, analise as afirmativas a seguir.\n\nEstá correto o que se afirma em",
+    "afirmativas": [
+      "Só pode ser realizada a partir do décimo dia do início do exercício.",
+      "Deve ser liquidada até 10 de dezembro de cada ano.",
+      "É permitida no último ano de mandato do chefe do Executivo."
+    ],
+    "alternativas": {
+      "A": "I, apenas.",
+      "B": "I e II, apenas.",
+      "C": "I e III, apenas.",
+      "D": "II e III, apenas.",
+      "E": "I, II e III."
+    },
+    "gabarito": "B",
+    "comentario": "Art. 38, I, II e IV, b, que proíbe a ARO no último ano de mandato.",
+    "distratores": {
+      "A": "II também.",
+      "C": "III é falsa.",
+      "D": "I é verdadeira.",
+      "E": "III é falsa."
+    },
+    "base_legal": [
+      "Lei Complementar nº 101/2000, art. 38"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "SPU-0086",
+    "materia": "setor-publico",
+    "topico": "orcamento-lrf-arcabouco/resultado-nominal-calc",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 1,
+    "enunciado": "Um governo teve receitas primárias de 1.900, despesas primárias de 1.950 e juros nominais de 150. O resultado nominal é",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "déficit de 200.",
+      "B": "déficit de 50.",
+      "C": "superávit de 100.",
+      "D": "déficit de 150.",
+      "E": "superávit de 50."
+    },
+    "gabarito": "A",
+    "comentario": "Primário = −50; nominal = −50 − 150 = −200.",
+    "distratores": {
+      "B": "Resultado primário.",
+      "C": "Somou juros como receita.",
+      "D": "Informou só os juros.",
+      "E": "Sinal invertido do primário."
+    },
+    "verificacao": "assert (1900-1950)-150==-200",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "SPU-0087",
+    "materia": "setor-publico",
+    "topico": "orcamento-lrf-arcabouco/divida-estabiliza",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 3,
+    "enunciado": "A dívida pública é de 80% do PIB, o juro real é de 6% ao ano e o crescimento real do PIB é de 2%. O superávit primário que estabiliza a razão dívida/PIB é de aproximadamente",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "6,4% do PIB.",
+      "B": "4,8% do PIB.",
+      "C": "3,2% do PIB.",
+      "D": "3,1% do PIB.",
+      "E": "1,6% do PIB."
+    },
+    "gabarito": "D",
+    "comentario": "s = d(r − g) ÷ (1 + g) = 0,8 × 0,04 ÷ 1,02 ≈ 3,1%; aproximação simples dá 3,2%.",
+    "distratores": {
+      "A": "Somou r e g.",
+      "B": "Usou só o juro.",
+      "C": "Ignorou o fator 1 + g.",
+      "E": "Usou só o crescimento."
+    },
+    "verificacao": "assert round(0.8*0.04/1.02*100,1)==3.1 and round(0.8*0.06*100,1)==4.8",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "SPU-0088",
+    "materia": "setor-publico",
+    "topico": "orcamento-lrf-arcabouco/limitacao-prazo",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 1,
+    "enunciado": "Pela LRF, verificado ao fim de um bimestre que a receita pode não comportar as metas fiscais, a limitação de empenho deve ser promovida",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "após autorização do Senado.",
+      "B": "nos sessenta dias subsequentes.",
+      "C": "até o fim do exercício.",
+      "D": "no bimestre seguinte, apenas.",
+      "E": "nos trinta dias subsequentes."
+    },
+    "gabarito": "E",
+    "comentario": "Art. 9º, caput, por ato próprio de cada Poder e do Ministério Público.",
+    "distratores": {
+      "A": "Não exige.",
+      "B": "Prazo errado.",
+      "C": "Prazo errado.",
+      "D": "Prazo errado."
+    },
+    "base_legal": [
+      "Lei Complementar nº 101/2000, art. 9º"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "SPU-0089",
+    "materia": "setor-publico",
+    "topico": "orcamento-lrf-arcabouco/fim-mandato-caso",
+    "prioridade": "A",
+    "formato": "caso",
+    "dificuldade": 2,
+    "enunciado": "Em setembro do último ano de mandato, um prefeito contrata obra com parcelas no ano seguinte, sem disponibilidade de caixa para elas. Pela LRF, a conduta",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "é permitida para obras.",
+      "B": "é permitida, se houver empenho.",
+      "C": "só é vedada em dezembro.",
+      "D": "é vedada nos últimos dois quadrimestres.",
+      "E": "depende de autorização da Câmara."
+    },
+    "gabarito": "D",
+    "comentario": "Art. 42: vedação nos últimos dois quadrimestres do mandato.",
+    "distratores": {
+      "A": "Não há exceção.",
+      "B": "Exige caixa.",
+      "C": "Prazo errado.",
+      "E": "Não afasta a vedação."
+    },
+    "base_legal": [
+      "Lei Complementar nº 101/2000, art. 42"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "SPU-0090",
+    "materia": "setor-publico",
+    "topico": "orcamento-lrf-arcabouco/gatilhos-primeiro-ano",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 3,
+    "enunciado": "Pela Lei Complementar nº 200/2023, se o primário do Governo Central ficar abaixo do limite inferior da tolerância da meta, além da redução do crescimento do limite de despesa,",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "aplicam-se vedações do art. 167-A da Constituição.",
+      "B": "o arcabouço fiscal é suspenso por um exercício.",
+      "C": "a meta é revista automaticamente pelo Executivo.",
+      "D": "o Tesouro emite títulos para cobrir a diferença.",
+      "E": "o Banco Central financia diretamente o déficit."
+    },
+    "gabarito": "A",
+    "comentario": "Art. 6º, caput: vedações dos incisos II, III e VI a X do art. 167-A; ampliam-se no segundo ano (§ 1º).",
+    "distratores": {
+      "B": "Não previsto.",
+      "C": "Não previsto.",
+      "D": "Não é sanção.",
+      "E": "Vedado (CF, art. 164)."
+    },
+    "base_legal": [
+      "Lei Complementar nº 200/2023, art. 6º"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "SPU-0091",
+    "materia": "setor-publico",
+    "topico": "orcamento-lrf-arcabouco/limites-individualizados",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 2,
+    "enunciado": "A Lei Complementar nº 200/2023 estabelece limites para as despesas primárias",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "para estados, Distrito Federal e municípios.",
+      "B": "globais, para todos os entes da Federação.",
+      "C": "apenas para o Poder Executivo federal.",
+      "D": "apenas para as despesas de investimento.",
+      "E": "individualizados por Poder e órgão autônomo."
+    },
+    "gabarito": "E",
+    "comentario": "Art. 3º: Executivo, órgãos do Judiciário, do Legislativo, MPU e Defensoria.",
+    "distratores": {
+      "A": "Âmbito federal.",
+      "B": "Só União.",
+      "C": "Todos os Poderes.",
+      "D": "Despesas primárias em geral."
+    },
+    "base_legal": [
+      "Lei Complementar nº 200/2023, art. 3º"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "SPU-0092",
+    "materia": "setor-publico",
+    "topico": "orcamento-lrf-arcabouco/nfsp-conceitos",
+    "prioridade": "A",
+    "formato": "vf",
+    "dificuldade": 2,
+    "enunciado": "Sobre as necessidades de financiamento do setor público (NFSP), avalie se as afirmativas a seguir são verdadeiras (V) ou falsas (F).\n\nAs afirmativas são, respectivamente,",
+    "afirmativas": [
+      "O conceito nominal inclui os juros nominais da dívida.",
+      "O resultado primário exclui os juros.",
+      "A apuração 'abaixo da linha' parte da variação da dívida líquida."
+    ],
+    "alternativas": {
+      "A": "V – V – V.",
+      "B": "F – V – F.",
+      "C": "V – V – F.",
+      "D": "V – F – V.",
+      "E": "F – F – V."
+    },
+    "gabarito": "A",
+    "comentario": "As três estão corretas; o Banco Central apura as NFSP pelo critério abaixo da linha.",
+    "distratores": {
+      "B": "I e III são verdadeiras.",
+      "C": "III é verdadeira.",
+      "D": "II é verdadeira.",
+      "E": "I e II são verdadeiras."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "SPU-0093",
+    "materia": "setor-publico",
+    "topico": "economia-brasileira/paeg",
+    "prioridade": "B",
+    "formato": "correta",
+    "dificuldade": 2,
+    "enunciado": "O Programa de Ação Econômica do Governo (PAEG), de 1964-1967, notabilizou-se por",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "criação da URV e da nova moeda, o real.",
+      "B": "congelamento geral de preços e salários.",
+      "C": "bloqueio e confisco de ativos financeiros.",
+      "D": "adoção do regime de câmbio flutuante.",
+      "E": "ajuste gradual da inflação e reformas institucionais."
+    },
+    "gabarito": "E",
+    "comentario": "O PAEG combinou ajuste gradual e reformas tributária e financeira (Lei 4.595/1964, correção monetária).",
+    "distratores": {
+      "A": "1994.",
+      "B": "Plano Cruzado.",
+      "C": "Plano Collor.",
+      "D": "1999."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": false
+  },
+  {
+    "id": "SPU-0094",
+    "materia": "setor-publico",
+    "topico": "economia-brasileira/plano-metas",
+    "prioridade": "B",
+    "formato": "correta",
+    "dificuldade": 1,
+    "enunciado": "O Plano de Metas, do governo Juscelino Kubitschek, priorizou",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "estabilização com âncora cambial rígida.",
+      "B": "abertura comercial e privatizações amplas.",
+      "C": "ajuste fiscal e regime de metas de inflação.",
+      "D": "agricultura de exportação e mineração.",
+      "E": "energia, transportes e indústria de base."
+    },
+    "gabarito": "E",
+    "comentario": "Industrialização por substituição de importações com investimento público e estrangeiro.",
+    "distratores": {
+      "A": "Plano Real.",
+      "B": "Anos 1990.",
+      "C": "1999 em diante.",
+      "D": "Não foi a prioridade."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": false
+  },
+  {
+    "id": "SPU-0095",
+    "materia": "setor-publico",
+    "topico": "economia-brasileira/decada-perdida",
+    "prioridade": "B",
+    "formato": "caso",
+    "dificuldade": 2,
+    "enunciado": "A expressão 'década perdida', aplicada ao Brasil nos anos 1980, refere-se a",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "forte crescimento com inflação baixa e estável.",
+      "B": "estagnação, alta inflação e crise da dívida.",
+      "C": "os efeitos da crise financeira internacional de 2008.",
+      "D": "a recessão doméstica de 2015 e 2016.",
+      "E": "apenas o choque do petróleo de 1973."
+    },
+    "gabarito": "B",
+    "comentario": "A crise da dívida após o choque de juros de 1979 levou a ajuste externo, estagnação e aceleração inflacionária.",
+    "distratores": {
+      "A": "Contrário.",
+      "C": "Período diferente.",
+      "D": "Período diferente.",
+      "E": "Parcial e anterior."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": false
+  },
+  {
+    "id": "SPU-0096",
+    "materia": "setor-publico",
+    "topico": "economia-brasileira/ancora-cambial",
+    "prioridade": "B",
+    "formato": "afirmativas",
+    "dificuldade": 2,
+    "enunciado": "Sobre o período de âncora cambial do Plano Real (1994-1998), analise as afirmativas a seguir.\n\nEstá correto o que se afirma em",
+    "afirmativas": [
+      "A valorização do real contribuiu para a queda da inflação.",
+      "Houve deterioração das contas externas.",
+      "Os juros elevados ajudaram a atrair capitais para sustentar o câmbio."
+    ],
+    "alternativas": {
+      "A": "I, apenas.",
+      "B": "I e II, apenas.",
+      "C": "I e III, apenas.",
+      "D": "II e III, apenas.",
+      "E": "I, II e III."
+    },
+    "gabarito": "E",
+    "comentario": "As três características marcaram o período, que terminou com a flutuação de 1999.",
+    "distratores": {
+      "A": "II e III também.",
+      "B": "III também.",
+      "C": "II também.",
+      "D": "I também."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": false
+  },
+  {
+    "id": "SPU-0097",
+    "materia": "setor-publico",
+    "topico": "economia-brasileira/crise-2008-resposta",
+    "prioridade": "B",
+    "formato": "correta",
+    "dificuldade": 1,
+    "enunciado": "Diante da crise financeira de 2008, a política econômica brasileira caracterizou-se por",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "forte e contínua elevação da taxa Selic.",
+      "B": "medidas anticíclicas de liquidez e crédito.",
+      "C": "congelamento de preços e de tarifas públicas.",
+      "D": "adoção de câmbio fixo para conter a fuga.",
+      "E": "corte drástico do crédito dos bancos públicos."
+    },
+    "gabarito": "B",
+    "comentario": "Liberação de compulsórios, linhas de liquidez, crédito de bancos públicos e desonerações.",
+    "distratores": {
+      "A": "A Selic caiu em 2009.",
+      "C": "Não houve.",
+      "D": "Não houve.",
+      "E": "Invertido."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": false
+  },
+  {
+    "id": "SPU-0098",
+    "materia": "setor-publico",
+    "topico": "economia-brasileira/recessao-2015",
+    "prioridade": "B",
+    "formato": "caso",
+    "dificuldade": 2,
+    "enunciado": "A recessão brasileira de 2015-2016 combinou",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "superávits primários crescentes e dívida em queda.",
+      "B": "crescimento acelerado com deflação de preços.",
+      "C": "queda do PIB, inflação alta e piora fiscal.",
+      "D": "choque positivo e duradouro de termos de troca.",
+      "E": "juros reais negativos e câmbio valorizado."
+    },
+    "gabarito": "C",
+    "comentario": "Houve contração forte do PIB, inflação de dois dígitos em 2015 e déficits primários.",
+    "distratores": {
+      "A": "Houve déficits.",
+      "B": "Contrário.",
+      "D": "Os termos de troca pioraram.",
+      "E": "Os juros reais subiram."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": false
+  },
+  {
+    "id": "SPU-0099",
+    "materia": "setor-publico",
+    "topico": "economia-brasileira/privatizacoes",
+    "prioridade": "B",
+    "formato": "correta",
+    "dificuldade": 1,
+    "enunciado": "Nos anos 1990, o Programa Nacional de Desestatização transferiu ao setor privado empresas de setores como",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "segurança pública e sistema prisional.",
+      "B": "defesa nacional e controle das fronteiras.",
+      "C": "emissão de moeda e gestão das reservas.",
+      "D": "siderurgia, telecomunicações e mineração.",
+      "E": "previdência social do regime geral."
+    },
+    "gabarito": "D",
+    "comentario": "Exemplos: siderúrgicas, Sistema Telebrás e Vale.",
+    "distratores": {
+      "A": "Função de Estado.",
+      "B": "Função de Estado.",
+      "C": "Monopólio do Banco Central.",
+      "E": "Regime público."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": false
+  },
+  {
+    "id": "SPU-0100",
+    "materia": "setor-publico",
+    "topico": "economia-brasileira/bresser-verao",
+    "prioridade": "B",
+    "formato": "colunas",
+    "dificuldade": 3,
+    "enunciado": "Relacione o plano de estabilização ao seu traço marcante.\n\n1. Cruzado (1986)\n2. Collor (1990)\n3. Real (1994)\n\nA relação correta, de cima para baixo, é",
+    "afirmativas": [
+      "( ) Bloqueio de ativos financeiros.",
+      "( ) Indexador de transição (URV) antes da nova moeda.",
+      "( ) Congelamento de preços com gatilho salarial."
+    ],
+    "alternativas": {
+      "A": "2 – 3 – 1.",
+      "B": "1 – 3 – 2.",
+      "C": "3 – 2 – 1.",
+      "D": "2 – 1 – 3.",
+      "E": "1 – 2 – 3."
+    },
+    "gabarito": "A",
+    "comentario": "Collor bloqueou ativos; o Real usou a URV; o Cruzado congelou preços com gatilho de 20%.",
+    "distratores": {
+      "B": "Trocou Cruzado e Collor.",
+      "C": "Trocou Real e Collor.",
+      "D": "Trocou Real e Cruzado.",
+      "E": "Ordem errada."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": false
+  },
+  {
+    "id": "SPU-0101",
+    "materia": "setor-publico",
+    "topico": "economia-brasileira/fhc-ajuste-1999",
+    "prioridade": "B",
+    "formato": "correta",
+    "dificuldade": 1,
+    "enunciado": "O tripé macroeconômico adotado a partir de 1999 compreende",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "câmbio fixo, controle de capitais e indexação.",
+      "B": "metas de inflação, câmbio flutuante e metas de superávit primário.",
+      "C": "congelamento de preços, câmbio fixo e déficit.",
+      "D": "metas de agregados monetários e câmbio administrado.",
+      "E": "teto de gastos, câmbio fixo e juros fixos."
+    },
+    "gabarito": "B",
+    "comentario": "Mudança após a crise cambial de janeiro de 1999.",
+    "distratores": {
+      "A": "Não é o tripé.",
+      "C": "Não é o tripé.",
+      "D": "Não é o tripé.",
+      "E": "Não é o tripé."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": false
+  },
+  {
+    "id": "SPU-0102",
+    "materia": "setor-publico",
+    "topico": "economia-brasileira/bonus-demografico",
+    "prioridade": "B",
+    "formato": "caso",
+    "dificuldade": 2,
+    "enunciado": "O envelhecimento da população brasileira, com redução da razão entre população em idade ativa e total, tende a",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "reduzir de forma duradoura os gastos previdenciários.",
+      "B": "pressionar a previdência e o crescimento.",
+      "C": "elevar automaticamente a produtividade do trabalho.",
+      "D": "prolongar e ampliar o bônus demográfico.",
+      "E": "reduzir a razão de dependência da população."
+    },
+    "gabarito": "B",
+    "comentario": "O fim do bônus demográfico eleva a dependência e exige ganhos de produtividade.",
+    "distratores": {
+      "A": "Invertido.",
+      "C": "Não automaticamente.",
+      "D": "O bônus se encerra.",
+      "E": "Invertido."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": false
+  },
+  {
+    "id": "SPU-0103",
+    "materia": "setor-publico",
+    "topico": "economia-brasileira/juros-altos-credito",
+    "prioridade": "B",
+    "formato": "caso",
+    "dificuldade": 1,
+    "enunciado": "Com juros básicos elevados em 2025-2026 e famílias endividadas, um efeito esperado sobre o sistema financeiro é",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "expansão acelerada do crédito livre às famílias.",
+      "B": "queda das provisões para perdas esperadas.",
+      "C": "mais inadimplência e mais provisões.",
+      "D": "redução persistente do spread bancário médio.",
+      "E": "queda do comprometimento de renda das famílias."
+    },
+    "gabarito": "C",
+    "comentario": "Juros altos elevam o serviço da dívida, a inadimplência e a perda esperada sob a Resolução CMN 4.966/2021.",
+    "distratores": {
+      "A": "Invertido.",
+      "B": "Invertido.",
+      "D": "O spread tende a subir.",
+      "E": "Invertido."
+    },
+    "base_legal": [],
+    "tema_atual": true,
+    "data_corte": "2026-06",
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": false
+  },
+  {
+    "id": "SPU-0104",
+    "materia": "setor-publico",
+    "topico": "economia-brasileira/choques-petroleo",
+    "prioridade": "B",
+    "formato": "correta",
+    "dificuldade": 2,
+    "enunciado": "Diante do primeiro choque do petróleo (1973), o Brasil optou, no II PND, por",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "crescer com dívida externa e investimento.",
+      "B": "promover ajuste recessivo imediato da demanda.",
+      "C": "fazer ampla abertura comercial e financeira.",
+      "D": "adotar o regime de câmbio flutuante.",
+      "E": "privatizar as principais empresas estatais."
+    },
+    "gabarito": "A",
+    "comentario": "Estratégia de crescimento com dívida, ajustando a estrutura produtiva.",
+    "distratores": {
+      "B": "Não foi a opção.",
+      "C": "Anos 1990.",
+      "D": "1999.",
+      "E": "Anos 1990."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": false
   }
 ]
