@@ -1,0 +1,83 @@
+{
+  "id": "D21",
+  "materia": "macro",
+  "formato": "subitens",
+  "enunciado": "A Lei nº 14.478/2022 estabeleceu diretrizes para a prestação de serviços de ativos virtuais, e o Banco Central foi designado regulador do setor. Com base nesse tema:\n\n(a) explique os principais riscos dos criptoativos e das stablecoins para usuários e para o sistema financeiro;\n\n(b) descreva os pilares da regulamentação das prestadoras de serviços de ativos virtuais;\n\n(c) explique o que é tokenização de ativos e o papel do Drex nesse contexto.",
+  "tabela": [],
+  "linhas_max": 30,
+  "pontos": 20,
+  "espelho": [
+    {
+      "item": "a1",
+      "descricao": "Riscos ao usuário: volatilidade, fraudes, perda de custódia, falência da prestadora e mistura de patrimônio",
+      "pontos": 3.0,
+      "palavras_chave": [
+        "volatilidade",
+        "fraude",
+        "custódia",
+        "segregação patrimonial"
+      ],
+      "parcial": "proporcional"
+    },
+    {
+      "item": "a2",
+      "descricao": "Stablecoins: risco de lastro e de corrida, uso para evasão de controles cambiais e lavagem de dinheiro, substituição de moeda e transmissão ao sistema",
+      "pontos": 4.0,
+      "palavras_chave": [
+        "lastro",
+        "corrida",
+        "lavagem de dinheiro",
+        "câmbio"
+      ],
+      "parcial": "proporcional"
+    },
+    {
+      "item": "b",
+      "descricao": "Pilares, 1,0 cada, até seis: autorização prévia do BC, governança e controles, segregação dos ativos dos clientes, prevenção à lavagem de dinheiro, segurança cibernética, transparência e tratamento de operações com stablecoins no mercado de câmbio",
+      "pontos": 6.0,
+      "palavras_chave": [
+        "autorização",
+        "segregação",
+        "prevenção à lavagem",
+        "câmbio",
+        "governança"
+      ],
+      "parcial": "por_elemento"
+    },
+    {
+      "item": "c1",
+      "descricao": "Tokenização: representação digital de ativos reais ou financeiros em registros distribuídos, com fracionamento, liquidação programável e menor custo",
+      "pontos": 3.0,
+      "palavras_chave": [
+        "tokenização",
+        "registro distribuído",
+        "contratos inteligentes"
+      ],
+      "parcial": "proporcional"
+    },
+    {
+      "item": "c2",
+      "descricao": "Drex: iniciativa do BC para infraestrutura de ativos tokenizados e liquidação; os testes revelaram desafios de privacidade e escalabilidade, e o projeto foi redirecionado para entregas graduais",
+      "pontos": 4.0,
+      "palavras_chave": [
+        "Drex",
+        "privacidade",
+        "escalabilidade",
+        "liquidação"
+      ],
+      "parcial": "proporcional"
+    }
+  ],
+  "resposta_modelo": "(a) Para o usuário, os criptoativos combinam alta volatilidade, fraudes frequentes e risco de perda da custódia, seja por ataque, seja por quebra da prestadora quando os ativos dos clientes não estão segregados. As stablecoins acrescentam o risco de lastro: se os ativos que as sustentam forem insuficientes ou ilíquidos, pode haver corrida semelhante à bancária. Seu uso crescente em pagamentos internacionais permite contornar o mercado de câmbio e dificulta o controle da lavagem de dinheiro. Em escala, poderiam substituir parcialmente a moeda nacional e transmitir choques ao sistema financeiro.\n\n(b) A regulamentação apoia-se em autorização prévia do Banco Central para funcionar, com requisitos de capital, governança e controles internos; na segregação dos ativos dos clientes em relação ao patrimônio da prestadora; em regras de prevenção à lavagem de dinheiro e ao financiamento do terrorismo; em segurança cibernética; e em transparência de informações aos clientes. Operações com stablecoins e transferências internacionais passaram a ser tratadas no âmbito do mercado de câmbio, com limites e deveres de identificação.\n\n(c) Tokenizar é representar digitalmente um ativo, como título, imóvel ou recebível, em registro distribuído. Isso permite fracionar ativos, programar a liquidação por contratos inteligentes e reduzir intermediários e custos. O Drex foi concebido pelo Banco Central como infraestrutura para liquidar operações com ativos tokenizados usando moeda de banco central e depósitos tokenizados. Os testes mostraram desafios de privacidade, exigida pelo sigilo bancário, e de escalabilidade, e o projeto foi redirecionado para entregas graduais, começando por casos de uso que não dependem da tecnologia de registro distribuído.",
+  "erros_comuns": [
+    "Tratar o Drex como criptoativo privado ou como stablecoin.",
+    "Dizer que stablecoins não têm risco por serem lastreadas.",
+    "Omitir a segregação patrimonial entre prestadora e clientes.",
+    "Confundir tokenização com criação de nova moeda."
+  ],
+  "tema_atual": true,
+  "data_corte": "2026-12",
+  "fonte": "inedita",
+  "lote": 3,
+  "conferido": false
+}

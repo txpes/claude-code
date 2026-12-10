@@ -1,0 +1,82 @@
+{
+  "id": "D18",
+  "materia": "financas",
+  "formato": "caso",
+  "enunciado": "Um banco médio financiou crédito de longo prazo com depósitos a prazo curto, captados com taxas elevadas e concentrados em poucos investidores institucionais. Seus dados são: ativos líquidos de alta qualidade de R$ 900 milhões; saídas líquidas projetadas para 30 dias de estresse de R$ 1.200 milhões; recursos estáveis disponíveis de R$ 4.000 milhões; recursos estáveis requeridos de R$ 4.400 milhões. Com base nesse caso:\n\n(a) calcule e interprete o LCR e o NSFR;\n\n(b) diagnostique as fragilidades da estrutura de captação;\n\n(c) proponha medidas de correção e explique as lições de episódios internacionais recentes de corridas bancárias.",
+  "tabela": [],
+  "linhas_max": 30,
+  "pontos": 20,
+  "espelho": [
+    {
+      "item": "a1",
+      "descricao": "LCR = 900 / 1.200 = 75%, abaixo do mínimo de 100%: ativos líquidos não cobrem 30 dias de estresse",
+      "pontos": 3.0,
+      "palavras_chave": [
+        "LCR",
+        "75%",
+        "100%",
+        "30 dias"
+      ],
+      "parcial": "proporcional"
+    },
+    {
+      "item": "a2",
+      "descricao": "NSFR = 4.000 / 4.400 ≈ 90,9%, abaixo de 100%: financiamento estável insuficiente para o horizonte de um ano",
+      "pontos": 3.0,
+      "palavras_chave": [
+        "NSFR",
+        "90,9%",
+        "um ano"
+      ],
+      "parcial": "proporcional"
+    },
+    {
+      "item": "b",
+      "descricao": "Descasamento de prazos, concentração de depositantes, custo alto indicando percepção de risco e dependência de renovação (risco de rolagem)",
+      "pontos": 5.0,
+      "palavras_chave": [
+        "descasamento",
+        "concentração",
+        "rolagem",
+        "custo de captação"
+      ],
+      "parcial": "proporcional"
+    },
+    {
+      "item": "c1",
+      "descricao": "Medidas, 1,0 cada, até cinco: alongar e diversificar a captação, ampliar estoque de ativos líquidos, reduzir crescimento do crédito longo, plano de contingência de liquidez, testes de estresse e limites internos de concentração",
+      "pontos": 5.0,
+      "palavras_chave": [
+        "alongar captação",
+        "diversificar",
+        "plano de contingência",
+        "teste de estresse"
+      ],
+      "parcial": "por_elemento"
+    },
+    {
+      "item": "c2",
+      "descricao": "Lições de 2023 (bancos regionais nos Estados Unidos e Credit Suisse): depósitos não segurados e concentrados fogem rápido em meios digitais; perdas não realizadas em títulos agravam a crise",
+      "pontos": 4.0,
+      "palavras_chave": [
+        "2023",
+        "depósitos não segurados",
+        "corrida digital",
+        "perdas não realizadas"
+      ],
+      "parcial": "proporcional"
+    }
+  ],
+  "resposta_modelo": "(a) O LCR é 900 / 1.200 = 75%, abaixo do mínimo de 100%: o estoque de ativos líquidos de alta qualidade não cobre as saídas líquidas de 30 dias de estresse. O NSFR é 4.000 / 4.400 ≈ 90,9%, também abaixo de 100%: o banco não dispõe de recursos estáveis suficientes para financiar seus ativos no horizonte de um ano. O primeiro indicador revela fragilidade de curto prazo; o segundo, desequilíbrio estrutural.\n\n(b) O banco transforma prazos de forma excessiva: empresta a longo prazo com recursos curtos, depende de renovação contínua e fica exposto ao risco de rolagem. A concentração em poucos investidores institucionais agrava o quadro, pois a saída de um só deles retira parcela relevante da captação. O custo elevado indica que o mercado já cobra prêmio pelo risco; se a percepção piorar, a renovação pode parar de uma vez.\n\n(c) O banco deve alongar e diversificar a captação, por exemplo com letras financeiras e depósitos de varejo pulverizados; ampliar o estoque de títulos públicos; desacelerar a concessão de crédito longo até recompor os indicadores; e manter plano de contingência de liquidez testado, com testes de estresse e limites internos de concentração. As corridas de 2023, em bancos regionais dos Estados Unidos e no Credit Suisse, mostraram que depósitos não segurados e concentrados saem em horas quando a informação circula por redes sociais e aplicativos, e que perdas não realizadas em títulos tornam a venda de ativos para cobrir saques muito custosa. A liquidez precisa ser avaliada sob cenários mais rápidos do que os supostos no passado.",
+  "erros_comuns": [
+    "Inverter numerador e denominador dos indicadores.",
+    "Confundir o horizonte do LCR (30 dias) com o do NSFR (um ano).",
+    "Propor apenas captar mais caro, sem alongar prazos.",
+    "Tratar liquidez como sinônimo de solvência."
+  ],
+  "verificacao": "assert 900/1200==0.75 and round(4000/4400*100,1)==90.9",
+  "tema_atual": false,
+  "fonte": "inedita",
+  "lote": 3,
+  "conferido": true
+}

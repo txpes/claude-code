@@ -1,0 +1,82 @@
+{
+  "id": "D28",
+  "materia": "cosif",
+  "formato": "caso",
+  "enunciado": "Um banco aplica a Resolução CMN nº 4.966/2021 à sua carteira. Uma operação de crédito pessoal, classificada no primeiro estágio na concessão, passou a apresentar atraso de 40 dias; outra, de crédito a empresa, tem atraso de 100 dias. O banco também detém debêntures que pretende manter tanto para receber fluxos quanto para vender conforme a necessidade de liquidez. Com base nesse caso:\n\n(a) explique os critérios de classificação dos ativos financeiros e classifique as debêntures;\n\n(b) aloque as duas operações de crédito nos estágios de perda esperada, justificando;\n\n(c) explique os efeitos das mudanças sobre o resultado, o patrimônio líquido e o capital regulatório.",
+  "tabela": [],
+  "linhas_max": 30,
+  "pontos": 20,
+  "espelho": [
+    {
+      "item": "a1",
+      "descricao": "Classificação por modelo de negócios e pelo teste de fluxos que sejam somente pagamento de principal e juros: custo amortizado, valor justo em outros resultados abrangentes (VORA) ou valor justo no resultado (VJR)",
+      "pontos": 4.0,
+      "palavras_chave": [
+        "modelo de negócios",
+        "principal e juros",
+        "custo amortizado",
+        "VORA",
+        "VJR"
+      ],
+      "parcial": "proporcional"
+    },
+    {
+      "item": "a2",
+      "descricao": "Debêntures mantidas para receber fluxos e vender, com fluxos de principal e juros: VORA",
+      "pontos": 2.0,
+      "palavras_chave": [
+        "VORA",
+        "receber e vender"
+      ],
+      "parcial": "proporcional"
+    },
+    {
+      "item": "b1",
+      "descricao": "Atraso superior a 30 dias: aumento significativo do risco de crédito caracterizado independentemente de outros fatores (art. 38, § 7º); crédito pessoal vai ao segundo estágio, com perda esperada para a vida inteira",
+      "pontos": 4.0,
+      "palavras_chave": [
+        "30 dias",
+        "aumento significativo",
+        "segundo estágio",
+        "vida inteira"
+      ],
+      "parcial": "proporcional"
+    },
+    {
+      "item": "b2",
+      "descricao": "Atraso superior a 90 dias: ativo com problema de recuperação de crédito; terceiro estágio, provisão considerando o ativo já caracterizado como problemático e suspensão do reconhecimento de receita não recebida",
+      "pontos": 4.0,
+      "palavras_chave": [
+        "90 dias",
+        "problema de recuperação",
+        "terceiro estágio",
+        "receita"
+      ],
+      "parcial": "proporcional"
+    },
+    {
+      "item": "c",
+      "descricao": "Provisão maior reduz o resultado e o PL e, portanto, o capital principal; ajustes de VORA vão ao PL; possível crédito tributário; antecipação das perdas melhora a prudência",
+      "pontos": 6.0,
+      "palavras_chave": [
+        "resultado",
+        "patrimônio líquido",
+        "capital principal",
+        "crédito tributário"
+      ],
+      "parcial": "proporcional"
+    }
+  ],
+  "resposta_modelo": "(a) A Resolução 4.966 classifica os ativos financeiros conforme o modelo de negócios e as características dos fluxos contratuais. Se os fluxos são somente pagamento de principal e juros, o ativo vai ao custo amortizado quando mantido para receber fluxos, ou ao valor justo em outros resultados abrangentes (VORA) quando mantido para receber fluxos e vender. Nos demais casos, vai ao valor justo no resultado (VJR). As debêntures, mantidas no modelo de negócios de receber e vender, conforme a liquidez, e com fluxos de principal e juros, classificam-se em VORA: os juros e a provisão para perdas esperadas vão ao resultado, e a variação de valor justo vai a outros resultados abrangentes, no patrimônio líquido.\n\n(b) Pelo art. 38, § 7º, para instrumento no primeiro estágio, considera-se haver aumento significativo do risco de crédito, independentemente de outros fatores, quando o atraso supera 30 dias. O crédito pessoal, com 40 dias, passa do primeiro ao segundo estágio, e a provisão deixa de cobrir a perda esperada em 12 meses para cobrir a perda esperada durante toda a vida da operação. O crédito à empresa, com mais de 90 dias, caracteriza ativo com problema de recuperação de crédito e vai ao terceiro estágio, com provisão apurada considerando que o instrumento já é ativo com problema de recuperação de crédito; além disso, a instituição deixa de reconhecer no resultado receitas ainda não recebidas dessa operação.\n\n(c) O aumento da provisão é despesa: reduz o resultado do período e, por consequência, o patrimônio líquido e o capital principal, o que pode pressionar os índices de capital. Os ajustes de valor justo das debêntures afetam o patrimônio pelo VORA, sem passar pelo resultado. Parte das despesas com provisão pode gerar crédito tributário, que tem tratamento prudencial próprio. O modelo de perda esperada antecipa o reconhecimento das perdas, em vez de esperar o evento de perda, o que torna o balanço mais prudente e reduz surpresas.",
+  "erros_comuns": [
+    "Classificar a debênture pelo tipo de título, e não pelo modelo de negócios.",
+    "Manter no primeiro estágio a operação com mais de 30 dias de atraso.",
+    "Tratar o atraso superior a 30 dias como presunção refutável, como no IFRS 9.",
+    "Continuar reconhecendo juros sobre o ativo com problema de recuperação.",
+    "Dizer que a provisão não afeta o capital regulatório."
+  ],
+  "tema_atual": false,
+  "fonte": "inedita",
+  "lote": 3,
+  "conferido": true
+}

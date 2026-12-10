@@ -1,0 +1,73 @@
+{
+  "id": "D22",
+  "materia": "cosif",
+  "formato": "caso",
+  "enunciado": "Uma instituição de pagamento contratou um prestador de serviços de tecnologia para conectá-la às infraestruturas do sistema de pagamentos. Credenciais de acesso do prestador foram usadas indevidamente por criminosos, que ordenaram transferências fraudulentas a partir das contas da instituição. Com base nesse caso:\n\n(a) identifique as falhas de gestão do risco cibernético e de terceiros;\n\n(b) explique as exigências regulatórias sobre política de segurança cibernética e contratação de serviços relevantes;\n\n(c) proponha medidas para aumentar a resiliência operacional da instituição.",
+  "tabela": [],
+  "linhas_max": 30,
+  "pontos": 20,
+  "espelho": [
+    {
+      "item": "a",
+      "descricao": "Falhas, 1,0 cada, até cinco: dependência de terceiro sem diligência adequada, credenciais sem segregação e sem múltiplo fator, ausência de monitoramento de transações atípicas, limites operacionais inexistentes, plano de resposta a incidentes falho",
+      "pontos": 5.0,
+      "palavras_chave": [
+        "risco de terceiros",
+        "credenciais",
+        "monitoramento",
+        "limites",
+        "resposta a incidentes"
+      ],
+      "parcial": "por_elemento"
+    },
+    {
+      "item": "b1",
+      "descricao": "Política de segurança cibernética aprovada pela alta administração, com controles, registro e análise de incidentes, plano de ação e de resposta, e relatório anual",
+      "pontos": 4.0,
+      "palavras_chave": [
+        "política de segurança cibernética",
+        "incidentes",
+        "plano de resposta",
+        "relatório anual"
+      ],
+      "parcial": "proporcional"
+    },
+    {
+      "item": "b2",
+      "descricao": "Contratação de serviços relevantes de processamento e nuvem: diligência prévia, comunicação ao BC, cláusulas de acesso, continuidade e responsabilidade da contratante, que não se transfere ao prestador",
+      "pontos": 4.0,
+      "palavras_chave": [
+        "diligência",
+        "comunicação ao Banco Central",
+        "continuidade",
+        "responsabilidade"
+      ],
+      "parcial": "proporcional"
+    },
+    {
+      "item": "c",
+      "descricao": "Medidas: autenticação forte, segregação de credenciais, monitoramento em tempo real, limites por transação, testes de intrusão, plano de continuidade, compartilhamento de informações sobre incidentes",
+      "pontos": 7.0,
+      "palavras_chave": [
+        "autenticação",
+        "tempo real",
+        "testes",
+        "continuidade",
+        "compartilhamento"
+      ],
+      "parcial": "proporcional"
+    }
+  ],
+  "resposta_modelo": "(a) A instituição terceirizou uma função crítica sem gerir adequadamente o risco do prestador. As credenciais de acesso às infraestruturas não tinham segregação nem autenticação forte, de modo que, uma vez obtidas, permitiram ordens em nome da instituição. Faltaram monitoramento de transações atípicas e limites operacionais que interrompessem saídas fora do padrão, e o plano de resposta a incidentes não conteve o dano a tempo. O episódio mostra que o risco cibernético de um terceiro é risco da contratante.\n\n(b) A regulação exige política de segurança cibernética aprovada pela alta administração, com objetivos, procedimentos e controles proporcionais ao porte e ao perfil de risco; registro, análise de causa e impacto dos incidentes; plano de ação e de resposta; e relatório anual sobre a implementação. Na contratação de serviços relevantes de processamento, armazenamento de dados e computação em nuvem, a instituição deve fazer diligência prévia sobre a capacidade do prestador, comunicar a contratação ao Banco Central e prever em contrato acesso a informações, continuidade dos serviços e saída ordenada. A responsabilidade pelo cumprimento das normas continua da instituição, ainda que a atividade seja terceirizada.\n\n(c) A instituição deve adotar autenticação forte e segregação de credenciais por função; monitorar transações em tempo real, com bloqueio automático de padrões anômalos; fixar limites por transação e por período; realizar testes periódicos de intrusão, inclusive no prestador; manter plano de continuidade testado; e participar do compartilhamento de informações sobre incidentes com outras instituições. Depois de episódios desse tipo em 2025, o Banco Central endureceu os requisitos para prestadores de tecnologia que se conectam às infraestruturas, o que reforça a necessidade de auditar esses parceiros.",
+  "erros_comuns": [
+    "Atribuir toda a responsabilidade ao prestador terceirizado.",
+    "Tratar segurança cibernética apenas como problema de TI, sem governança.",
+    "Propor só seguro, sem controles preventivos.",
+    "Esquecer o monitoramento e os limites de transações."
+  ],
+  "tema_atual": true,
+  "data_corte": "2026-12",
+  "fonte": "inedita",
+  "lote": 3,
+  "conferido": false
+}

@@ -1,0 +1,80 @@
+{
+  "id": "D20",
+  "materia": "direito",
+  "formato": "subitens",
+  "enunciado": "A Lei nº 6.024/1974 disciplina a intervenção e a liquidação extrajudicial de instituições financeiras, e o Decreto-Lei nº 2.321/1987 instituiu o Regime de Administração Especial Temporária (RAET). Com base nesse tema:\n\n(a) compare intervenção, RAET e liquidação extrajudicial quanto à finalidade e aos efeitos sobre a instituição;\n\n(b) explique a indisponibilidade de bens dos administradores e sua extensão;\n\n(c) explique o papel do Fundo Garantidor de Créditos e seus limites;\n\n(d) discuta por que se defende um regime moderno de resolução, com instrumentos como o bail-in.",
+  "tabela": [],
+  "linhas_max": 30,
+  "pontos": 20,
+  "espelho": [
+    {
+      "item": "a1",
+      "descricao": "Intervenção: suspende a exigibilidade das obrigações vencidas e a fluência das vincendas, por até 6 meses prorrogáveis uma vez por igual período; busca sanear",
+      "pontos": 3.0,
+      "palavras_chave": [
+        "intervenção",
+        "seis meses",
+        "suspensão"
+      ],
+      "parcial": "proporcional"
+    },
+    {
+      "item": "a2",
+      "descricao": "RAET: a instituição continua operando, com conselho diretor nomeado pelo BC substituindo a administração; liquidação extrajudicial: extingue a instituição, com vencimento antecipado e apuração de haveres",
+      "pontos": 4.0,
+      "palavras_chave": [
+        "RAET",
+        "conselho diretor",
+        "liquidação extrajudicial",
+        "vencimento antecipado"
+      ],
+      "parcial": "proporcional"
+    },
+    {
+      "item": "b",
+      "descricao": "Art. 36: indisponibilidade de todos os bens dos administradores desde o ato de decretação, alcançando os que exerceram funções nos 12 meses anteriores",
+      "pontos": 4.0,
+      "palavras_chave": [
+        "indisponibilidade",
+        "administradores",
+        "doze meses"
+      ],
+      "parcial": "proporcional"
+    },
+    {
+      "item": "c",
+      "descricao": "FGC: entidade privada mantida pelas associadas; garante depositantes e investidores até R$ 250 mil por CPF ou CNPJ e por conglomerado, reduzindo corridas; não cobre todos os credores",
+      "pontos": 4.0,
+      "palavras_chave": [
+        "FGC",
+        "R$ 250 mil",
+        "corridas",
+        "entidade privada"
+      ],
+      "parcial": "proporcional"
+    },
+    {
+      "item": "d",
+      "descricao": "Regime moderno: permite manter funções críticas sem uso de recursos públicos, com bail-in (conversão ou redução de dívidas), banco-ponte e planos de resolução, evitando o dilema entre socorro e quebra desordenada",
+      "pontos": 5.0,
+      "palavras_chave": [
+        "bail-in",
+        "banco-ponte",
+        "funções críticas",
+        "recursos públicos"
+      ],
+      "parcial": "proporcional"
+    }
+  ],
+  "resposta_modelo": "(a) Os três regimes são decretados pelo Banco Central, mas têm finalidades diferentes. A intervenção busca sanear a instituição: suspende a exigibilidade das obrigações vencidas e a fluência das vincendas e dura até seis meses, prorrogáveis uma única vez por igual período. No RAET, a instituição continua operando normalmente, mas a administração é substituída por um conselho diretor nomeado pelo Banco Central, o que preserva a atividade enquanto se busca solução. A liquidação extrajudicial destina-se a encerrar a instituição: provoca o vencimento antecipado das obrigações, a apuração do ativo e do passivo e o pagamento dos credores na ordem legal.\n\n(b) Pelo art. 36 da Lei 6.024/1974, os administradores ficam com todos os bens indisponíveis desde o ato que decreta o regime, até a apuração final de suas responsabilidades. A medida alcança todos os que exerceram funções nos doze meses anteriores ao ato e pode ser estendida a outras pessoas, como controladores, por proposta do Banco Central aprovada pelo CMN.\n\n(c) O FGC é entidade privada, mantida por contribuições das instituições associadas, que garante depósitos e certos investimentos até R$ 250 mil por titular e por conglomerado. Ao proteger o pequeno investidor, reduz o incentivo a corridas, mas não cobre grandes credores nem instrumentos fora da garantia.\n\n(d) Os regimes atuais foram desenhados para encerrar ou sanear instituições, mas não oferecem instrumentos para resolver um banco grande sem interromper funções críticas, como pagamentos e crédito. Um regime moderno, inspirado nos padrões internacionais, prevê planos de resolução, banco-ponte e bail-in, isto é, a absorção de perdas por acionistas e credores por meio de redução ou conversão de dívidas. Assim, evita-se o dilema entre socorro com recursos públicos e quebra desordenada.",
+  "erros_comuns": [
+    "Dizer que a intervenção extingue a instituição.",
+    "Afirmar que o FGC é fundo público ou garante qualquer valor.",
+    "Limitar a indisponibilidade aos administradores em exercício na data do ato.",
+    "Confundir bail-in com socorro do Tesouro (bail-out)."
+  ],
+  "tema_atual": false,
+  "fonte": "inedita",
+  "lote": 3,
+  "conferido": true
+}

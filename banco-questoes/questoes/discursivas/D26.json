@@ -1,0 +1,71 @@
+{
+  "id": "D26",
+  "materia": "estatistica",
+  "formato": "calculo",
+  "enunciado": "Um banco estimou um modelo logit para a probabilidade de default: ln[p/(1 − p)] = −2,0 + 0,7 × R + 0,04 × C, em que R = 1 se o cliente tem restrição cadastral (0, caso contrário) e C é o comprometimento de renda em pontos percentuais. Na amostra de validação, com 1.000 clientes, o modelo classificou corretamente 80 dos 100 inadimplentes e 780 dos 900 adimplentes. Com base nesses dados:\n\n(a) calcule a probabilidade de default de um cliente com restrição e comprometimento de 25%;\n\n(b) calcule e interprete a razão de chances associada à restrição e o efeito marginal do comprometimento para esse cliente;\n\n(c) calcule a sensibilidade, a especificidade, a acurácia e a precisão e comente o resultado;\n\n(d) calcule a perda esperada de uma operação de R$ 10.000 com esse cliente, admitindo LGD de 45%.",
+  "tabela": [],
+  "linhas_max": 30,
+  "pontos": 20,
+  "espelho": [
+    {
+      "item": "a",
+      "descricao": "z = −2 + 0,7 + 1,0 = −0,3; p = 1/(1 + e^0,3) ≈ 42,6%",
+      "pontos": 4.0,
+      "palavras_chave": [
+        "−0,3",
+        "42,6%",
+        "função logística"
+      ],
+      "parcial": "proporcional"
+    },
+    {
+      "item": "b",
+      "descricao": "Razão de chances e^0,7 ≈ 2,01: restrição dobra as chances de default; efeito marginal 0,04 × p(1 − p) ≈ 0,98 p.p. por ponto de comprometimento, que varia com p",
+      "pontos": 5.0,
+      "palavras_chave": [
+        "razão de chances",
+        "2,01",
+        "efeito marginal",
+        "0,98"
+      ],
+      "parcial": "proporcional"
+    },
+    {
+      "item": "c",
+      "descricao": "Sensibilidade 80%, especificidade 86,7%, acurácia 86%, precisão 40%; acurácia engana com classes desbalanceadas; trade-off do ponto de corte",
+      "pontos": 6.0,
+      "palavras_chave": [
+        "sensibilidade",
+        "especificidade",
+        "precisão",
+        "desbalanceadas",
+        "ponto de corte"
+      ],
+      "parcial": "proporcional"
+    },
+    {
+      "item": "d",
+      "descricao": "PE = PD × LGD × EAD = 0,426 × 0,45 × 10.000 ≈ R$ 1.915; ligação com a perda esperada da Resolução 4.966",
+      "pontos": 5.0,
+      "palavras_chave": [
+        "PD",
+        "LGD",
+        "EAD",
+        "1.915"
+      ],
+      "parcial": "proporcional"
+    }
+  ],
+  "resposta_modelo": "(a) Para o cliente com restrição e comprometimento de 25%, o logito é −2,0 + 0,7 + 0,04 × 25 = −0,3. Pela função logística, a probabilidade é p = 1/(1 + e^0,3) ≈ 0,426, ou seja, 42,6% de chance de default.\n\n(b) No logit, o coeficiente é variação no logaritmo das chances. A razão de chances da restrição é e^0,7 ≈ 2,01: com os demais fatores iguais, ter restrição cadastral praticamente dobra as chances de default. O efeito marginal do comprometimento não é constante: vale 0,04 × p × (1 − p) = 0,04 × 0,426 × 0,574 ≈ 0,0098. Para esse cliente, cada ponto a mais de comprometimento eleva a probabilidade em cerca de 0,98 ponto percentual, efeito que seria menor para clientes com p perto de 0 ou de 1.\n\n(c) A sensibilidade é 80/100 = 80%, a especificidade é 780/900 ≈ 86,7% e a acurácia é 860/1.000 = 86%. A precisão é 80/(80 + 120) = 40%: entre os clientes apontados como maus, só 40% de fato inadimplem. Como as classes são desbalanceadas, a acurácia parece alta mesmo com muitos falsos positivos; um modelo que classificasse todos como bons teria 90% de acurácia. O ponto de corte deve refletir o custo relativo de negar crédito a bons clientes e de aprovar maus, e a curva ROC ajuda a escolhê-lo.\n\n(d) A perda esperada é PD × LGD × EAD = 0,426 × 0,45 × 10.000 ≈ R$ 1.915. Pela Resolução CMN 4.966/2021, a provisão passou a seguir a perda esperada, e modelos desse tipo fornecem a PD usada no cálculo, ajustada ao horizonte do estágio do ativo.",
+  "erros_comuns": [
+    "Interpretar 0,7 como aumento de 0,7 ponto na probabilidade.",
+    "Tratar o efeito marginal como constante e igual a 0,04.",
+    "Avaliar o modelo só pela acurácia.",
+    "Calcular a perda esperada sem a LGD."
+  ],
+  "verificacao": "from math import exp\nz=-2+0.7+0.04*25\np=1/(1+exp(-z))\nassert round(z,2)==-0.3 and round(p,3)==0.426\nassert round(exp(0.7),2)==2.01 and round(0.04*p*(1-p)*100,2)==0.98\nassert 80/100==0.8 and round(780/900,3)==0.867 and 860/1000==0.86 and 80/200==0.4\nassert round(p*0.45*10000)==1915",
+  "tema_atual": false,
+  "fonte": "inedita",
+  "lote": 3,
+  "conferido": true
+}

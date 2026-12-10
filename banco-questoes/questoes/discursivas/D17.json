@@ -1,0 +1,81 @@
+{
+  "id": "D17",
+  "materia": "financas",
+  "formato": "calculo",
+  "enunciado": "Uma tesouraria tem R$ 6 milhões aplicados no ativo A, com volatilidade diária de 2%, e R$ 4 milhões no ativo B, com volatilidade diária de 1,5%. A correlação entre os retornos é 0,5. Admita retornos normais com média zero e use z = 2,33 para 99%. Com base nesses dados:\n\n(a) calcule o VaR paramétrico de 1 dia a 99% da carteira e o benefício da diversificação;\n\n(b) calcule o VaR de 10 dias pela regra da raiz do tempo e indique a hipótese dessa regra;\n\n(c) explique as limitações do VaR, o expected shortfall e a troca feita por Basileia;\n\n(d) explique como funciona o backtesting do modelo.",
+  "tabela": [],
+  "linhas_max": 30,
+  "pontos": 20,
+  "espelho": [
+    {
+      "item": "a1",
+      "descricao": "σ em reais: A = 0,12 milhão e B = 0,06 milhão; σ da carteira = √(0,0144 + 0,0036 + 2 × 0,5 × 0,12 × 0,06) ≈ 0,1587 milhão",
+      "pontos": 3.0,
+      "palavras_chave": [
+        "0,12",
+        "0,06",
+        "0,1587",
+        "correlação"
+      ],
+      "parcial": "proporcional"
+    },
+    {
+      "item": "a2",
+      "descricao": "VaR 99% ≈ R$ 369,9 mil; soma dos VaR individuais R$ 419,4 mil; benefício da diversificação ≈ R$ 49,5 mil",
+      "pontos": 4.0,
+      "palavras_chave": [
+        "369,9 mil",
+        "419,4 mil",
+        "diversificação"
+      ],
+      "parcial": "proporcional"
+    },
+    {
+      "item": "b",
+      "descricao": "VaR 10 dias ≈ 369,9 × √10 ≈ R$ 1,17 milhão; supõe retornos independentes e identicamente distribuídos e carteira constante",
+      "pontos": 3.0,
+      "palavras_chave": [
+        "raiz do tempo",
+        "√10",
+        "independentes"
+      ],
+      "parcial": "proporcional"
+    },
+    {
+      "item": "c",
+      "descricao": "VaR não diz o tamanho da perda além do quantil, não é subaditivo em geral e subestima caudas pesadas; ES é a perda média além do quantil; Basileia (revisão da carteira de negociação) trocou o VaR 99% pelo ES 97,5%",
+      "pontos": 6.0,
+      "palavras_chave": [
+        "cauda",
+        "subaditividade",
+        "expected shortfall",
+        "97,5%"
+      ],
+      "parcial": "proporcional"
+    },
+    {
+      "item": "d",
+      "descricao": "Backtesting compara perdas efetivas com o VaR previsto em 250 dias; a 99% esperam-se cerca de 2,5 exceções; zonas verde (0 a 4), amarela (5 a 9, acréscimo progressivo de capital) e vermelha (10 ou mais, acréscimo máximo e modelo presumidamente inadequado)",
+      "pontos": 4.0,
+      "palavras_chave": [
+        "exceções",
+        "250 dias",
+        "zona verde",
+        "zona vermelha"
+      ],
+      "parcial": "proporcional"
+    }
+  ],
+  "resposta_modelo": "(a) Em reais, o desvio diário de A é 6 × 2% = 0,12 milhão e o de B é 4 × 1,5% = 0,06 milhão. A variância da carteira é 0,0144 + 0,0036 + 2 × 0,5 × 0,12 × 0,06 = 0,0252, e o desvio é cerca de 0,1587 milhão. O VaR de 1 dia a 99% é 2,33 × 0,1587 ≈ R$ 369,9 mil. Os VaR isolados somam 279,6 + 139,8 = R$ 419,4 mil; a diferença, cerca de R$ 49,5 mil, é o benefício da diversificação, que existe porque a correlação é menor que 1.\n\n(b) Pela regra da raiz do tempo, o VaR de 10 dias é 369,9 × √10 ≈ R$ 1,17 milhão. A regra supõe retornos independentes e identicamente distribuídos e carteira inalterada no período; com autocorrelação ou volatilidade variável, o resultado é impreciso.\n\n(c) O VaR informa a perda que só é superada em 1% dos dias, mas nada diz sobre o tamanho da perda nesses dias. Também não atende, em geral, à subaditividade, de modo que pode penalizar a diversificação, e a hipótese normal subestima caudas pesadas. O expected shortfall é a perda média condicionada a superar o quantil, por isso capta a cauda e é subaditivo. Na revisão da carteira de negociação, Basileia substituiu o VaR a 99% pelo ES a 97,5%, que, sob normalidade, gera valor parecido (cerca de R$ 371 mil aqui), mas reage melhor a caudas pesadas.\n\n(d) O backtesting compara, em 250 dias úteis, a perda efetiva de cada dia com o VaR previsto. A 99%, esperam-se cerca de 2,5 exceções. Pelo critério de semáforo, 0 a 4 exceções ficam na zona verde; 5 a 9 na zona amarela, com acréscimo progressivo ao multiplicador de capital; e 10 ou mais na zona vermelha, com acréscimo máximo e presunção de modelo inadequado.",
+  "erros_comuns": [
+    "Somar os VaR individuais, ignorando a correlação.",
+    "Multiplicar por 10 em vez de √10.",
+    "Definir o expected shortfall como perda máxima possível.",
+    "Dizer que o VaR a 99% nunca é superado."
+  ],
+  "verificacao": "from math import sqrt,exp,pi\ns=sqrt(0.12**2+0.06**2+2*0.5*0.12*0.06)\nv=2.33*s\nassert round(s,4)==0.1587 and round(v*1000,1)==369.9\nassert round(2.33*0.18*1000,1)==419.4 and round((2.33*0.18-v)*1000,1)==49.5\nassert round(v*sqrt(10),2)==1.17\nphi=exp(-1.96**2/2)/sqrt(2*pi)\nassert round(s*phi/0.025*1000)==371",
+  "tema_atual": false,
+  "fonte": "inedita",
+  "lote": 3,
+  "conferido": true
+}

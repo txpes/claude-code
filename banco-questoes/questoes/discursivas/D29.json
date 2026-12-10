@@ -1,0 +1,80 @@
+{
+  "id": "D29",
+  "materia": "cosif",
+  "formato": "caso",
+  "enunciado": "Em uma instituição financeira, um mesmo empregado cadastrava fornecedores, aprovava pagamentos e conciliava a conta bancária de despesas administrativas. A auditoria interna não incluiu essa área em seu plano anual nos últimos três anos. O auditor independente identificou pagamentos a fornecedores inexistentes, com efeito relevante, mas não generalizado, sobre as demonstrações. Com base nesse caso:\n\n(a) identifique o risco e a falha de controle e proponha controles preventivos e detectivos;\n\n(b) explique as responsabilidades da administração sobre o sistema de controles internos segundo a regulação;\n\n(c) explique o tipo de opinião do auditor independente;\n\n(d) explique como a auditoria interna deveria ter planejado seu trabalho.",
+  "tabela": [],
+  "linhas_max": 30,
+  "pontos": 20,
+  "espelho": [
+    {
+      "item": "a1",
+      "descricao": "Risco de perda de ativos por fraude; falha de segregação de funções entre cadastro, aprovação e conciliação",
+      "pontos": 3.0,
+      "palavras_chave": [
+        "fraude",
+        "segregação de funções",
+        "perda de ativos"
+      ],
+      "parcial": "proporcional"
+    },
+    {
+      "item": "a2",
+      "descricao": "Controles preventivos (segregação, dupla aprovação, validação do cadastro) e detectivos (conciliação independente, análise de pagamentos atípicos, rodízio)",
+      "pontos": 4.0,
+      "palavras_chave": [
+        "preventivos",
+        "detectivos",
+        "dupla aprovação",
+        "conciliação independente"
+      ],
+      "parcial": "por_elemento"
+    },
+    {
+      "item": "b",
+      "descricao": "Administração responde pela implementação e efetividade do sistema de controles internos, com três linhas, cultura de controle e reporte de deficiências ao conselho",
+      "pontos": 4.0,
+      "palavras_chave": [
+        "administração",
+        "três linhas",
+        "efetividade",
+        "conselho"
+      ],
+      "parcial": "proporcional"
+    },
+    {
+      "item": "c",
+      "descricao": "Distorção relevante, mas não generalizada: opinião com ressalva, com base para a ressalva descrita",
+      "pontos": 4.0,
+      "palavras_chave": [
+        "opinião com ressalva",
+        "relevante",
+        "não generalizada"
+      ],
+      "parcial": "proporcional"
+    },
+    {
+      "item": "d",
+      "descricao": "Plano anual baseado em risco, cobrindo todas as áreas em ciclo definido, aprovado pelo conselho; área com risco de fraude deveria ter sido priorizada",
+      "pontos": 5.0,
+      "palavras_chave": [
+        "plano anual",
+        "baseado em risco",
+        "conselho de administração",
+        "ciclo"
+      ],
+      "parcial": "proporcional"
+    }
+  ],
+  "resposta_modelo": "(a) O caso expõe risco de perda de ativos por fraude. A falha central é a ausência de segregação de funções: quem cadastra fornecedores também aprova pagamentos e concilia a conta, de modo que pode criar um fornecedor fictício, pagá-lo e ocultar o desvio. Como controles preventivos, a instituição deve separar essas funções, exigir dupla aprovação acima de certos valores e validar o cadastro com documentos e consulta a bases externas. Como controles detectivos, deve fazer conciliação por pessoa independente, analisar pagamentos atípicos e fornecedores sem histórico e adotar rodízio de funções.\n\n(b) A regulação atribui à administração a responsabilidade pela implementação e pela efetividade do sistema de controles internos, proporcional ao porte e à complexidade da instituição. O sistema organiza-se em três linhas: as áreas de negócio, que executam os controles; as funções de gestão de riscos e conformidade, que os supervisionam; e a auditoria interna, que avalia sua efetividade de forma independente. As deficiências devem ser reportadas ao conselho, com prazos de correção acompanhados.\n\n(c) Como a distorção é relevante, mas não generalizada, o auditor independente emite opinião com ressalva. O relatório descreve, em seção própria, a base para a ressalva e o efeito do assunto, e conclui que, exceto por ele, as demonstrações estão adequadamente apresentadas. Se a distorção fosse generalizada, a opinião seria adversa.\n\n(d) A auditoria interna deveria elaborar plano anual baseado em risco, aprovado pelo conselho de administração, cobrindo todas as áreas relevantes em ciclo definido e priorizando as de maior risco. Uma área de pagamentos sem segregação de funções, com risco de fraude, deveria ter sido avaliada; a ausência de cobertura por três anos é falha de planejamento.",
+  "erros_comuns": [
+    "Propor apenas controles detectivos, sem segregação.",
+    "Confundir opinião com ressalva com opinião adversa.",
+    "Atribuir à auditoria interna a responsabilidade pelos controles.",
+    "Ignorar o papel do conselho na aprovação do plano de auditoria."
+  ],
+  "tema_atual": false,
+  "fonte": "inedita",
+  "lote": 3,
+  "conferido": true
+}

@@ -1,0 +1,81 @@
+{
+  "id": "D19",
+  "materia": "financas",
+  "formato": "subitens",
+  "enunciado": "Os acordos de Basileia III foram incorporados à regulação brasileira com aplicação proporcional ao porte das instituições. Com base nesse tema:\n\n(a) descreva a composição do patrimônio de referência e os requerimentos mínimos de capital em relação aos ativos ponderados pelo risco (RWA);\n\n(b) explique os adicionais de capital principal e sua função;\n\n(c) explique a razão de alavancagem e por que complementa os requerimentos ponderados pelo risco;\n\n(d) explique a segmentação das instituições e a lógica da proporcionalidade.",
+  "tabela": [],
+  "linhas_max": 30,
+  "pontos": 20,
+  "espelho": [
+    {
+      "item": "a1",
+      "descricao": "PR = Nível I (capital principal e capital complementar) + Nível II; RWA soma risco de crédito, de mercado e operacional",
+      "pontos": 3.0,
+      "palavras_chave": [
+        "capital principal",
+        "capital complementar",
+        "Nível II",
+        "RWA"
+      ],
+      "parcial": "proporcional"
+    },
+    {
+      "item": "a2",
+      "descricao": "Mínimos: PR 8%, Nível I 6% e capital principal 4,5% do RWA",
+      "pontos": 3.0,
+      "palavras_chave": [
+        "8%",
+        "6%",
+        "4,5%"
+      ],
+      "parcial": "por_elemento"
+    },
+    {
+      "item": "b",
+      "descricao": "ACP Conservação 2,5%; ACP Contracíclico até 2,5%, fixado pelo BC conforme o ciclo de crédito; ACP Sistêmico só para o S1; descumprimento restringe distribuição de resultados",
+      "pontos": 5.0,
+      "palavras_chave": [
+        "conservação",
+        "contracíclico",
+        "sistêmico",
+        "distribuição de resultados"
+      ],
+      "parcial": "proporcional"
+    },
+    {
+      "item": "c",
+      "descricao": "Razão de alavancagem: Nível I sobre exposição total sem ponderação (mínimo de 3%); limita alavancagem excessiva e protege contra erro de modelo e de ponderação",
+      "pontos": 4.0,
+      "palavras_chave": [
+        "razão de alavancagem",
+        "exposição total",
+        "3%",
+        "risco de modelo"
+      ],
+      "parcial": "proporcional"
+    },
+    {
+      "item": "d",
+      "descricao": "Segmentos S1 a S5 por porte e atividade internacional; exigências plenas para S1 e regime simplificado para S5; proporcionalidade reduz custo regulatório sem perder segurança",
+      "pontos": 5.0,
+      "palavras_chave": [
+        "S1",
+        "S5",
+        "proporcionalidade",
+        "regime simplificado"
+      ],
+      "parcial": "proporcional"
+    }
+  ],
+  "resposta_modelo": "(a) O patrimônio de referência (PR) compõe-se do Nível I, formado pelo capital principal (capital social, reservas e lucros retidos, deduzidos ajustes prudenciais) e pelo capital complementar, e do Nível II, que reúne instrumentos subordinados de maior prazo. Os requerimentos incidem sobre o RWA, que agrega as parcelas de risco de crédito, de mercado e operacional. Os mínimos são de 8% para o PR, 6% para o Nível I e 4,5% para o capital principal.\n\n(b) Acima dos mínimos há o adicional de capital principal (ACP). O ACP Conservação é de 2,5% do RWA e cria colchão a ser consumido em períodos de perda. O ACP Contracíclico, de até 2,5%, é fixado pelo Banco Central conforme o ciclo de crédito: sobe na expansão excessiva e pode ser liberado na crise. O ACP Sistêmico aplica-se só às instituições do S1, cuja quebra teria efeito amplo. Quem não cumpre o ACP sofre restrições à distribuição de dividendos e bônus.\n\n(c) A razão de alavancagem divide o Nível I pela exposição total, sem ponderação de risco, com mínimo de 3%. Ela complementa o RWA porque as ponderações podem subestimar riscos, seja por erro de modelo, seja por arbitragem regulatória, e porque impede crescimento excessivo do balanço com ativos de baixo peso.\n\n(d) As instituições são enquadradas nos segmentos S1 a S5, conforme porte em relação ao PIB e atividade internacional. O S1 cumpre o conjunto completo de Basileia III; os segmentos menores têm exigências mais simples, e o S5 segue regime prudencial simplificado. A proporcionalidade ajusta o custo regulatório ao risco sistêmico de cada instituição, preservando a segurança sem inviabilizar instituições menores.",
+  "erros_comuns": [
+    "Incluir o ACP no mínimo de 8% de PR.",
+    "Dizer que o ACP Sistêmico vale para todas as instituições.",
+    "Ponderar a exposição na razão de alavancagem.",
+    "Confundir os segmentos S1 a S5 com os estágios da Resolução 4.966."
+  ],
+  "tema_atual": false,
+  "fonte": "inedita",
+  "lote": 3,
+  "conferido": true
+}

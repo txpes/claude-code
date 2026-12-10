@@ -1,0 +1,70 @@
+{
+  "id": "D27",
+  "materia": "estatistica",
+  "formato": "subitens",
+  "enunciado": "Um economista precisa projetar a inflação mensal ao consumidor para os próximos 12 meses. Com base nesse tema:\n\n(a) explique o conceito de estacionariedade e por que ele importa para a modelagem;\n\n(b) explique o teste de Dickey-Fuller aumentado, suas hipóteses e a interpretação do resultado;\n\n(c) compare um modelo ARIMA univariado com um VAR para essa projeção;\n\n(d) explique como avaliar a qualidade das previsões.",
+  "tabela": [],
+  "linhas_max": 30,
+  "pontos": 20,
+  "espelho": [
+    {
+      "item": "a",
+      "descricao": "Estacionariedade fraca: média, variância e autocovariâncias constantes no tempo; séries não estacionárias geram regressão espúria e inferência inválida; diferenciação",
+      "pontos": 5.0,
+      "palavras_chave": [
+        "média constante",
+        "autocovariância",
+        "regressão espúria",
+        "diferenciação"
+      ],
+      "parcial": "proporcional"
+    },
+    {
+      "item": "b",
+      "descricao": "ADF: H0 raiz unitária (não estacionária) contra H1 estacionária; defasagens das diferenças corrigem autocorrelação; estatística comparada a valores críticos próprios; rejeitar H0 indica estacionariedade",
+      "pontos": 5.0,
+      "palavras_chave": [
+        "raiz unitária",
+        "hipótese nula",
+        "defasagens",
+        "valores críticos"
+      ],
+      "parcial": "proporcional"
+    },
+    {
+      "item": "c",
+      "descricao": "ARIMA usa só a história da série, é parcimonioso e bom no curto prazo; VAR modela inter-relações (juros, câmbio, atividade), permite funções impulso-resposta, mas exige muitos parâmetros",
+      "pontos": 6.0,
+      "palavras_chave": [
+        "ARIMA",
+        "VAR",
+        "impulso-resposta",
+        "parcimônia"
+      ],
+      "parcial": "proporcional"
+    },
+    {
+      "item": "d",
+      "descricao": "Avaliação fora da amostra (janela móvel), erros de previsão (RMSE, MAE), comparação com modelo ingênuo e teste de Diebold-Mariano",
+      "pontos": 4.0,
+      "palavras_chave": [
+        "fora da amostra",
+        "RMSE",
+        "modelo ingênuo",
+        "Diebold-Mariano"
+      ],
+      "parcial": "por_elemento"
+    }
+  ],
+  "resposta_modelo": "(a) Uma série é estacionária, no sentido fraco, quando sua média, sua variância e suas autocovariâncias não dependem do tempo. A propriedade importa porque os modelos de séries temporais e a inferência usual pressupõem que a relação estimada no passado continua válida. Com séries não estacionárias, regressões podem apontar relações fortes que não existem, a chamada regressão espúria. Quando há raiz unitária, a solução usual é diferenciar a série.\n\n(b) O teste de Dickey-Fuller aumentado regride a variação da série sobre seu nível defasado, incluindo defasagens das diferenças para eliminar a autocorrelação dos resíduos e, conforme o caso, constante e tendência. A hipótese nula é de raiz unitária, ou seja, de série não estacionária; a alternativa é de estacionariedade. A estatística não segue a distribuição t usual, por isso é comparada a valores críticos próprios. Se a estatística for mais negativa que o valor crítico, rejeita-se a hipótese nula e trata-se a série como estacionária.\n\n(c) O ARIMA usa apenas a história da própria inflação: é parcimonioso, fácil de estimar e costuma prever bem no curto prazo, mas ignora informações de outras variáveis. O VAR modela conjuntamente inflação, juros, câmbio e atividade, captando relações dinâmicas e permitindo funções impulso-resposta, úteis para avaliar choques de política monetária. Em compensação, exige muitos parâmetros, o que eleva a incerteza da estimação em amostras curtas.\n\n(d) A qualidade deve ser avaliada fora da amostra: estima-se o modelo até certa data, projeta-se o período seguinte e repete-se o exercício com janela móvel. Comparam-se medidas como a raiz do erro quadrático médio e o erro absoluto médio com as de um modelo ingênuo, e o teste de Diebold-Mariano indica se a diferença de desempenho entre modelos é significativa.",
+  "erros_comuns": [
+    "Inverter as hipóteses do teste ADF.",
+    "Usar valores críticos da distribuição t.",
+    "Afirmar que o VAR sempre prevê melhor por ter mais variáveis.",
+    "Avaliar previsões só pelo ajuste dentro da amostra."
+  ],
+  "tema_atual": false,
+  "fonte": "inedita",
+  "lote": 3,
+  "conferido": true
+}

@@ -1,0 +1,116 @@
+{
+  "id": "D25",
+  "materia": "estatistica",
+  "formato": "grafico",
+  "enunciado": "Um analista estimou, por mínimos quadrados ordinários, com 80 observações trimestrais, um modelo para a taxa de inadimplência (em %) em função da Selic (em %), da taxa de desemprego (em %) e do crescimento da renda real (em %). A saída é apresentada na tabela. O R² é 0,62, o R² ajustado é 0,605 e o teste de Breusch-Pagan tem p-valor de 0,01.\n\nCom base nesses dados:\n\n(a) interprete os coeficientes e sua significância ao nível de 5%;\n\n(b) interprete o R² e o R² ajustado;\n\n(c) explique o que indica o teste de Breusch-Pagan, suas consequências e como corrigir;\n\n(d) aponte outro cuidado necessário ao estimar esse modelo com séries temporais.",
+  "tabela": [
+    [
+      "Variável",
+      "Coeficiente",
+      "Erro-padrão",
+      "t",
+      "p-valor"
+    ],
+    [
+      "Constante",
+      "1,20",
+      "0,40",
+      "3,00",
+      "0,004"
+    ],
+    [
+      "Selic",
+      "0,25",
+      "0,05",
+      "5,00",
+      "< 0,001"
+    ],
+    [
+      "Desemprego",
+      "0,30",
+      "0,10",
+      "3,00",
+      "0,004"
+    ],
+    [
+      "Renda real",
+      "−0,10",
+      "0,08",
+      "−1,25",
+      "0,215"
+    ]
+  ],
+  "linhas_max": 30,
+  "pontos": 20,
+  "espelho": [
+    {
+      "item": "a1",
+      "descricao": "Selic: +1 p.p. eleva a inadimplência em 0,25 p.p., ceteris paribus; desemprego: +1 p.p. eleva em 0,30 p.p.; ambos significativos a 5%",
+      "pontos": 4.0,
+      "palavras_chave": [
+        "0,25",
+        "0,30",
+        "ceteris paribus",
+        "significativo"
+      ],
+      "parcial": "proporcional"
+    },
+    {
+      "item": "a2",
+      "descricao": "Renda real: sinal negativo esperado, mas p-valor 0,215 > 0,05; não se rejeita H0 de coeficiente nulo",
+      "pontos": 3.0,
+      "palavras_chave": [
+        "p-valor",
+        "0,215",
+        "não se rejeita"
+      ],
+      "parcial": "proporcional"
+    },
+    {
+      "item": "b",
+      "descricao": "R² 0,62: 62% da variação explicada; R² ajustado penaliza regressores (1 − 0,38 × 79/76 ≈ 0,605); não mede causalidade",
+      "pontos": 4.0,
+      "palavras_chave": [
+        "62%",
+        "R² ajustado",
+        "penaliza"
+      ],
+      "parcial": "proporcional"
+    },
+    {
+      "item": "c",
+      "descricao": "Breusch-Pagan rejeita homocedasticidade; estimadores continuam não viesados, mas erros-padrão e testes t e F ficam inválidos; corrigir com erros-padrão robustos (White) ou mínimos quadrados ponderados",
+      "pontos": 6.0,
+      "palavras_chave": [
+        "heterocedasticidade",
+        "erros-padrão robustos",
+        "White",
+        "mínimos quadrados ponderados"
+      ],
+      "parcial": "proporcional"
+    },
+    {
+      "item": "d",
+      "descricao": "Autocorrelação dos resíduos (Durbin-Watson, Newey-West), não estacionariedade e regressão espúria, ou endogeneidade",
+      "pontos": 3.0,
+      "palavras_chave": [
+        "autocorrelação",
+        "Newey-West",
+        "regressão espúria"
+      ],
+      "parcial": "por_elemento"
+    }
+  ],
+  "resposta_modelo": "(a) Mantidas as demais variáveis constantes, um aumento de 1 ponto percentual na Selic eleva a inadimplência esperada em 0,25 ponto percentual, e um aumento de 1 ponto no desemprego eleva-a em 0,30 ponto. Ambos os coeficientes têm p-valor abaixo de 0,05, logo são estatisticamente significativos a 5%, e os sinais são coerentes com a teoria: juros maiores encarecem as dívidas e desemprego reduz a renda dos devedores. O coeficiente da renda real tem o sinal negativo esperado, mas p-valor de 0,215: não se rejeita a hipótese nula de que seja zero. A constante não tem interpretação econômica relevante.\n\n(b) O R² indica que o modelo explica 62% da variação da inadimplência na amostra. O R² ajustado, 0,605, penaliza a inclusão de regressores: 1 − 0,38 × 79/76. Nenhum dos dois mede causalidade nem qualidade de previsão fora da amostra.\n\n(c) O teste de Breusch-Pagan, com p-valor de 0,01, rejeita a hipótese de homocedasticidade: a variância dos erros depende dos regressores. Os estimadores de MQO continuam não viesados e consistentes, mas deixam de ser os de menor variância, e os erros-padrão usuais ficam incorretos, invalidando os testes t e F apresentados. A correção mais simples é usar erros-padrão robustos de White; se a forma da heterocedasticidade for conhecida, pode-se usar mínimos quadrados ponderados.\n\n(d) Com dados trimestrais, os resíduos tendem a ser autocorrelacionados, o que também invalida os erros-padrão; deve-se aplicar o teste de Durbin-Watson ou Breusch-Godfrey e usar erros de Newey-West. Também é preciso verificar a estacionariedade das séries, para evitar regressão espúria.",
+  "erros_comuns": [
+    "Interpretar o coeficiente sem a cláusula ceteris paribus.",
+    "Dizer que a renda real não afeta a inadimplência, em vez de que o efeito não é significativo.",
+    "Afirmar que heterocedasticidade torna os coeficientes viesados.",
+    "Tratar R² alto como prova de causalidade."
+  ],
+  "verificacao": "assert round(0.25/0.05,2)==5 and round(0.30/0.10,2)==3 and round(-0.10/0.08,2)==-1.25 and round(1.2/0.4,2)==3\nassert round(1-0.38*79/76,3)==0.605",
+  "tema_atual": false,
+  "fonte": "inedita",
+  "lote": 3,
+  "conferido": true
+}

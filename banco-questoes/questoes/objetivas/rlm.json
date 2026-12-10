@@ -1771,10 +1771,10 @@
     "gabarito": "B",
     "comentario": "(4/10) × (3/9) = 12/90 = 2/15.",
     "distratores": {
-      "A": "Usou 1/C(10,2) × 3.",
+      "A": "Dividiu indevidamente por 2 o produto ordenado: 12/90 ÷ 2 = 1/15.",
       "C": "Considerou reposição.",
       "D": "Usou 2/10.",
-      "E": "Esqueceu de retirar a bola da urna no segundo fator e dobrou."
+      "E": "Multiplicou por 2, como se a ordem gerasse dois casos: 2 × 2/15 = 4/15."
     },
     "verificacao": "from fractions import Fraction as F\nassert F(4,10)*F(3,9)==F(2,15) and F(4,10)**2==F(4,25)",
     "base_legal": [],
@@ -2111,7 +2111,7 @@
     "gabarito": "C",
     "comentario": "75 − (10 + 8 + 6) + 3 = 54.",
     "distratores": {
-      "A": "Subtraiu as triplas também.",
+      "A": "Subtraiu a interseção tripla duas vezes em vez de somá-la: 75 − 24 − 6 = 45.",
       "B": "Esqueceu de somar a interseção tripla.",
       "D": "Somou duas vezes a tripla.",
       "E": "Somou sem descontar interseções."
@@ -2361,9 +2361,9 @@
     "gabarito": "C",
     "comentario": "Os contadores economistas podem estar fora dos auditores; a terceira é a contrapositiva da primeira premissa.",
     "distratores": {
-      "A": "A segunda é possível.",
+      "A": "A primeira não é necessária e a segunda é possível.",
       "B": "A primeira não é necessária.",
-      "D": "A terceira é verdadeira.",
+      "D": "A primeira não é necessária e a terceira é verdadeira (contrapositiva).",
       "E": "A segunda é verdadeira."
     },
     "verificacao": null,

@@ -1,0 +1,69 @@
+{
+  "id": "D31",
+  "materia": "direito",
+  "formato": "subitens",
+  "enunciado": "A Lei nº 14.230/2021 alterou profundamente a Lei nº 8.429/1992. Com base nesse tema:\n\n(a) explique a exigência de dolo para a configuração do ato de improbidade;\n\n(b) explique o ato de enriquecimento ilícito e as sanções aplicáveis;\n\n(c) explique o acordo de não persecução civil e seus requisitos;\n\n(d) explique a posição do STF sobre a aplicação das mudanças a fatos anteriores.",
+  "tabela": [],
+  "linhas_max": 30,
+  "pontos": 20,
+  "espelho": [
+    {
+      "item": "a",
+      "descricao": "Todos os atos exigem dolo, entendido como vontade livre e consciente de alcançar o resultado ilícito; mero exercício da função ou divergência interpretativa não basta; extinção da modalidade culposa",
+      "pontos": 5.0,
+      "palavras_chave": [
+        "dolo",
+        "vontade livre e consciente",
+        "modalidade culposa"
+      ],
+      "parcial": "proporcional"
+    },
+    {
+      "item": "b",
+      "descricao": "Enriquecimento ilícito: auferir vantagem patrimonial indevida em razão do cargo; sanções de perda dos bens acrescidos, perda da função, suspensão dos direitos políticos até 14 anos, multa equivalente ao acréscimo patrimonial e proibição de contratar até 14 anos",
+      "pontos": 5.0,
+      "palavras_chave": [
+        "vantagem patrimonial indevida",
+        "14 anos",
+        "perda da função",
+        "multa"
+      ],
+      "parcial": "proporcional"
+    },
+    {
+      "item": "c",
+      "descricao": "ANPC (art. 17-B): celebrado pelo Ministério Público, com ressarcimento integral do dano e reversão da vantagem indevida; oitiva do ente lesado, aprovação do órgão competente e homologação judicial",
+      "pontos": 5.0,
+      "palavras_chave": [
+        "acordo de não persecução civil",
+        "ressarcimento integral",
+        "homologação judicial",
+        "Ministério Público"
+      ],
+      "parcial": "proporcional"
+    },
+    {
+      "item": "d",
+      "descricao": "STF (Tema 1199): exigência de dolo aplica-se a atos culposos sem condenação transitada em julgado; não retroage para atingir coisa julgada; novos prazos de prescrição não retroagem",
+      "pontos": 5.0,
+      "palavras_chave": [
+        "Tema 1199",
+        "coisa julgada",
+        "prescrição",
+        "irretroatividade"
+      ],
+      "parcial": "proporcional"
+    }
+  ],
+  "resposta_modelo": "(a) Após a Lei 14.230/2021, só há improbidade com dolo, definido como a vontade livre e consciente de alcançar o resultado ilícito descrito na lei. Foi extinta a modalidade culposa, antes admitida para atos que causavam prejuízo ao erário. O mero exercício da função, sem comprovação de ato doloso com fim ilícito, não configura improbidade, nem a divergência na interpretação da lei baseada em jurisprudência.\n\n(b) Constitui enriquecimento ilícito auferir, mediante ato doloso, qualquer vantagem patrimonial indevida em razão do exercício de cargo, mandato, função ou emprego. As sanções incluem perda dos bens acrescidos ilicitamente, perda da função pública, suspensão dos direitos políticos por até 14 anos, multa equivalente ao valor do acréscimo patrimonial e proibição de contratar com o poder público ou de receber benefícios por até 14 anos, além do ressarcimento do dano, quando houver.\n\n(c) O acordo de não persecução civil, previsto no art. 17-B, pode ser celebrado pelo Ministério Público desde que resulte, ao menos, no integral ressarcimento do dano e na reversão à pessoa jurídica lesada da vantagem indevida. Depende da oitiva do ente lesado, da aprovação pelo órgão do Ministério Público competente, quando anterior à ação, e de homologação judicial. Sua celebração considera a personalidade do agente, a gravidade do ato e as vantagens para o interesse público.\n\n(d) No Tema 1199, o STF decidiu que a exigência de dolo se aplica aos atos culposos praticados antes da lei, desde que ainda não haja condenação transitada em julgado, cabendo ao juízo analisar eventual dolo. A norma não retroage para desfazer a coisa julgada nem para atingir a execução das penas. Os novos prazos de prescrição, inclusive a intercorrente, não retroagem e se aplicam a partir da publicação da lei.",
+  "erros_comuns": [
+    "Dizer que ainda existe improbidade culposa por dano ao erário.",
+    "Afirmar que a nova lei retroage para desfazer condenações transitadas em julgado.",
+    "Atribuir à pessoa jurídica lesada, e não ao Ministério Público, a celebração do acordo de não persecução civil.",
+    "Aplicar retroativamente os novos prazos de prescrição."
+  ],
+  "tema_atual": false,
+  "fonte": "inedita",
+  "lote": 3,
+  "conferido": true
+}

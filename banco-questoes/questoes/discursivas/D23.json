@@ -1,0 +1,79 @@
+{
+  "id": "D23",
+  "materia": "financas",
+  "formato": "subitens",
+  "enunciado": "As mudanças climáticas passaram a integrar a agenda dos reguladores financeiros. Com base nesse tema:\n\n(a) explique os canais físico e de transição pelos quais o risco climático afeta instituições financeiras;\n\n(b) explique como esse risco deve ser incorporado à gestão de riscos e aos testes de estresse;\n\n(c) explique a importância de padrões de divulgação, como os do ISSB, e o papel dos títulos verdes e sustentáveis.",
+  "tabela": [],
+  "linhas_max": 30,
+  "pontos": 20,
+  "espelho": [
+    {
+      "item": "a1",
+      "descricao": "Risco físico: eventos agudos (enchentes, secas) e crônicos destroem garantias, reduzem renda de devedores e elevam sinistros",
+      "pontos": 4.0,
+      "palavras_chave": [
+        "risco físico",
+        "eventos extremos",
+        "garantias"
+      ],
+      "parcial": "proporcional"
+    },
+    {
+      "item": "a2",
+      "descricao": "Risco de transição: mudanças regulatórias, tecnológicas e de preferências desvalorizam ativos intensivos em carbono (ativos encalhados), afetando crédito e mercado",
+      "pontos": 4.0,
+      "palavras_chave": [
+        "risco de transição",
+        "ativos encalhados",
+        "carbono"
+      ],
+      "parcial": "proporcional"
+    },
+    {
+      "item": "b",
+      "descricao": "Integração aos riscos tradicionais (crédito, mercado, liquidez, operacional), política de risco social, ambiental e climático, cenários de longo prazo e testes de estresse climáticos",
+      "pontos": 5.0,
+      "palavras_chave": [
+        "risco social, ambiental e climático",
+        "cenários",
+        "teste de estresse",
+        "crédito"
+      ],
+      "parcial": "proporcional"
+    },
+    {
+      "item": "c1",
+      "descricao": "ISSB (IFRS S1 e S2): divulgação comparável de riscos e oportunidades de sustentabilidade e emissões; reduz assimetria de informação e greenwashing",
+      "pontos": 4.0,
+      "palavras_chave": [
+        "ISSB",
+        "IFRS S2",
+        "comparabilidade",
+        "greenwashing"
+      ],
+      "parcial": "proporcional"
+    },
+    {
+      "item": "c2",
+      "descricao": "Títulos verdes e sustentáveis financiam projetos elegíveis com relato de uso dos recursos; o Tesouro emitiu títulos soberanos sustentáveis",
+      "pontos": 3.0,
+      "palavras_chave": [
+        "títulos verdes",
+        "uso dos recursos",
+        "título sustentável soberano"
+      ],
+      "parcial": "proporcional"
+    }
+  ],
+  "resposta_modelo": "(a) O risco climático chega às instituições financeiras por dois canais. O físico decorre de eventos agudos, como enchentes e secas, e de mudanças crônicas, como a elevação de temperatura: destrói garantias, reduz a renda de devedores, eleva sinistros de seguradoras e pode interromper operações. O de transição decorre da passagem para uma economia de baixo carbono: novas regras, tecnologias e preferências desvalorizam ativos intensivos em carbono, que podem se tornar ativos encalhados, e afetam a capacidade de pagamento de setores expostos.\n\n(b) O risco climático não é uma categoria isolada, mas um fator que amplifica os riscos tradicionais de crédito, mercado, liquidez e operacional. A instituição deve ter política de responsabilidade e de gerenciamento do risco social, ambiental e climático aprovada pela alta administração, identificar setores e regiões expostos, considerar esses fatores na concessão de crédito e no apreçamento, e usar cenários de longo prazo e testes de estresse climáticos, que estimam perdas sob trajetórias de aquecimento e de políticas de transição.\n\n(c) Sem informações padronizadas, investidores e supervisores não conseguem comparar riscos. Os padrões do ISSB, IFRS S1 e S2, exigem divulgação de governança, estratégia, gestão de riscos, métricas e emissões, de forma comparável e ligada às demonstrações financeiras, o que reduz assimetria de informação e o greenwashing. No Brasil, a CVM adotou esses padrões, inicialmente de forma voluntária. Os títulos verdes e sustentáveis financiam projetos elegíveis e exigem relato do uso dos recursos e do impacto; o Tesouro Nacional emitiu títulos soberanos sustentáveis, que ajudam a formar referência de preço para emissores privados.",
+  "erros_comuns": [
+    "Tratar o risco climático como risco novo e separado dos demais.",
+    "Confundir risco físico com risco de transição.",
+    "Reduzir a divulgação a relatórios voluntários sem padrão.",
+    "Considerar título verde qualquer emissão de empresa sustentável, sem vinculação do uso dos recursos."
+  ],
+  "tema_atual": false,
+  "fonte": "inedita",
+  "lote": 3,
+  "conferido": false
+}

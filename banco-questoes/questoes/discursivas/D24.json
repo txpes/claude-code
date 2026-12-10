@@ -1,0 +1,71 @@
+{
+  "id": "D24",
+  "materia": "micro",
+  "formato": "subitens",
+  "enunciado": "Instituições financeiras usam inteligência artificial em concessão de crédito, prevenção a fraudes, atendimento e gestão de investimentos. Com base nesse tema:\n\n(a) explique as oportunidades que a inteligência artificial traz para eficiência e inclusão financeira;\n\n(b) explique os principais riscos associados a esses modelos;\n\n(c) discuta o papel do supervisor financeiro diante dessas tecnologias.",
+  "tabela": [],
+  "linhas_max": 30,
+  "pontos": 20,
+  "espelho": [
+    {
+      "item": "a",
+      "descricao": "Oportunidades, 1,5 cada, até quatro: redução de custos, avaliação de crédito com dados alternativos (inclusão), detecção de fraudes em tempo real, atendimento e personalização",
+      "pontos": 6.0,
+      "palavras_chave": [
+        "eficiência",
+        "dados alternativos",
+        "inclusão",
+        "fraudes"
+      ],
+      "parcial": "por_elemento"
+    },
+    {
+      "item": "b1",
+      "descricao": "Risco de modelo: opacidade (caixa-preta), baixa explicabilidade, erros e deriva de dados",
+      "pontos": 3.0,
+      "palavras_chave": [
+        "explicabilidade",
+        "caixa-preta",
+        "risco de modelo"
+      ],
+      "parcial": "proporcional"
+    },
+    {
+      "item": "b2",
+      "descricao": "Vieses e discriminação, privacidade e proteção de dados, dependência de poucos fornecedores e comportamento de manada (risco sistêmico)",
+      "pontos": 4.0,
+      "palavras_chave": [
+        "viés",
+        "discriminação",
+        "proteção de dados",
+        "concentração",
+        "manada"
+      ],
+      "parcial": "proporcional"
+    },
+    {
+      "item": "c",
+      "descricao": "Supervisor: princípio de neutralidade tecnológica e proporcionalidade, exigência de governança e validação de modelos, explicabilidade ao cliente, responsabilidade da instituição, uso de suptech",
+      "pontos": 7.0,
+      "palavras_chave": [
+        "governança de modelos",
+        "validação",
+        "proporcionalidade",
+        "responsabilidade",
+        "suptech"
+      ],
+      "parcial": "proporcional"
+    }
+  ],
+  "resposta_modelo": "(a) A inteligência artificial reduz custos ao automatizar análises e atendimento e permite avaliar crédito com dados alternativos, como histórico de pagamentos de contas e movimentação financeira compartilhada no Open Finance, o que amplia o acesso de quem não tem histórico bancário tradicional. Na prevenção a fraudes, modelos detectam padrões anômalos em tempo real. No atendimento e nos investimentos, permitem oferta personalizada e mais adequada ao perfil do cliente.\n\n(b) Os modelos mais complexos funcionam como caixa-preta: é difícil explicar por que um crédito foi negado, o que prejudica o cliente e a supervisão. Há risco de modelo, com erros e perda de desempenho quando os dados mudam. Dados históricos podem reproduzir vieses e gerar discriminação indireta contra grupos. O uso intensivo de dados pessoais exige respeito à proteção de dados. Por fim, a dependência de poucos fornecedores e o uso de modelos parecidos por muitas instituições podem gerar comportamento de manada e concentração de risco operacional, com efeitos sistêmicos.\n\n(c) O supervisor deve seguir a neutralidade tecnológica, isto é, regular riscos e atividades, não tecnologias, com proporcionalidade ao impacto de cada uso. Deve exigir governança sobre o ciclo de vida dos modelos, com inventário, validação independente, monitoramento contínuo e documentação; capacidade de explicar decisões relevantes ao cliente; e clareza de que a responsabilidade é sempre da instituição, mesmo quando o modelo é de terceiro. Também deve acompanhar a concentração em fornecedores e investir em suptech, usando ele próprio ferramentas de dados e de inteligência artificial para supervisionar melhor. O equilíbrio entre inovação e prudência permite colher ganhos de eficiência sem criar riscos invisíveis.",
+  "erros_comuns": [
+    "Tratar a inteligência artificial apenas como risco, sem oportunidades.",
+    "Supor que o fornecedor do modelo responde no lugar da instituição.",
+    "Ignorar vieses e discriminação indireta.",
+    "Propor proibir tecnologias em vez de regular usos e riscos."
+  ],
+  "tema_atual": false,
+  "fonte": "inedita",
+  "lote": 3,
+  "conferido": true
+}

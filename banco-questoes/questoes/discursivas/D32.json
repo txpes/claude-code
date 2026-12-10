@@ -1,0 +1,69 @@
+{
+  "id": "D32",
+  "materia": "direito",
+  "formato": "caso",
+  "enunciado": "Um órgão federal pretende contratar uma solução de tecnologia da informação para modernizar seus sistemas de supervisão. Parte da solução envolve serviços comuns de suporte, com especificações usuais de mercado; outra parte exige desenvolvimento inovador, cujas especificações o órgão não consegue definir sem dialogar com o mercado. Um fornecedor alega ser o único capaz de prestar o serviço e pede contratação direta. Com base nesse caso e na Lei nº 14.133/2021:\n\n(a) indique as modalidades e os critérios de julgamento adequados a cada parte da contratação;\n\n(b) analise o pedido de contratação direta, distinguindo dispensa e inexigibilidade;\n\n(c) explique os principais riscos do contrato e os instrumentos da lei para geri-los.",
+  "tabela": [],
+  "linhas_max": 30,
+  "pontos": 20,
+  "espelho": [
+    {
+      "item": "a1",
+      "descricao": "Serviços comuns: pregão, com menor preço ou maior desconto",
+      "pontos": 3.0,
+      "palavras_chave": [
+        "pregão",
+        "serviços comuns",
+        "menor preço"
+      ],
+      "parcial": "proporcional"
+    },
+    {
+      "item": "a2",
+      "descricao": "Parte inovadora: diálogo competitivo, para soluções que a administração não consegue definir sozinha; critério técnica e preço admissível para serviços especiais de tecnologia",
+      "pontos": 5.0,
+      "palavras_chave": [
+        "diálogo competitivo",
+        "inovação",
+        "técnica e preço"
+      ],
+      "parcial": "proporcional"
+    },
+    {
+      "item": "b",
+      "descricao": "Inexigibilidade exige inviabilidade de competição, como fornecedor exclusivo comprovado; dispensa é hipótese legal em que a competição é possível, mas a lei a dispensa (valor, emergência); alegação do fornecedor deve ser comprovada, e a pluralidade de soluções afasta a inexigibilidade",
+      "pontos": 6.0,
+      "palavras_chave": [
+        "inexigibilidade",
+        "inviabilidade de competição",
+        "dispensa",
+        "exclusividade"
+      ],
+      "parcial": "proporcional"
+    },
+    {
+      "item": "c",
+      "descricao": "Riscos: dependência do fornecedor, atraso, falhas de segurança, propriedade dos dados e do código; instrumentos: estudo técnico preliminar, matriz de riscos, fiscalização, garantias, sanções e transição contratual",
+      "pontos": 6.0,
+      "palavras_chave": [
+        "matriz de riscos",
+        "estudo técnico preliminar",
+        "fiscalização",
+        "dependência do fornecedor",
+        "garantia"
+      ],
+      "parcial": "proporcional"
+    }
+  ],
+  "resposta_modelo": "(a) A parte de serviços comuns de suporte, com especificações usuais de mercado, deve ser licitada por pregão, com critério de menor preço ou de maior desconto, pois a qualidade pode ser definida objetivamente no edital. A parte inovadora, cujas especificações o órgão não consegue definir sem o mercado, ajusta-se ao diálogo competitivo, modalidade criada pela Lei 14.133/2021 para soluções de inovação tecnológica ou técnica: a administração dialoga com licitantes selecionados para desenvolver alternativas e, depois, recebe propostas finais. Para serviços especiais de tecnologia, admite-se critério de técnica e preço, que pondera a qualidade técnica.\n\n(b) A inexigibilidade pressupõe inviabilidade de competição, como no caso de fornecedor exclusivo, comprovada por documento idôneo, ou de serviço técnico especializado de natureza predominantemente intelectual prestado por profissional de notória especialização. A mera alegação do fornecedor não basta; se houver outras soluções capazes de atender à necessidade, a competição é viável e a inexigibilidade não se aplica. A dispensa é diferente: a competição é possível, mas a lei autoriza contratar diretamente em hipóteses taxativas, como baixo valor ou emergência, nenhuma das quais está presente aqui. O pedido deve ser negado.\n\n(c) Contratos de tecnologia envolvem riscos de atraso, de entrega que não atende à necessidade, de falhas de segurança e de dependência do fornecedor, inclusive quanto à propriedade do código e dos dados. A lei oferece instrumentos como o estudo técnico preliminar, que define o problema e as soluções possíveis; a matriz de riscos, que aloca responsabilidades entre as partes; a exigência de garantias; a fiscalização por gestor e fiscal designados; e as sanções por inexecução. O contrato deve prever ainda transferência de conhecimento e transição ao fim da vigência.",
+  "erros_comuns": [
+    "Usar pregão para a parte cujas especificações não podem ser definidas.",
+    "Confundir dispensa com inexigibilidade.",
+    "Aceitar a exclusividade com base apenas na declaração do fornecedor.",
+    "Esquecer a matriz de riscos e a transição contratual."
+  ],
+  "tema_atual": false,
+  "fonte": "inedita",
+  "lote": 3,
+  "conferido": false
+}

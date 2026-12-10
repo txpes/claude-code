@@ -1,0 +1,78 @@
+{
+  "id": "D30",
+  "materia": "direito",
+  "formato": "subitens",
+  "enunciado": "A Lei nº 13.506/2017 disciplina o processo administrativo sancionador na esfera de atuação do Banco Central. Com base nesse tema:\n\n(a) indique as penalidades previstas e os limites da multa;\n\n(b) explique o termo de compromisso e seus requisitos;\n\n(c) explique o acordo administrativo em processo de supervisão e seus benefícios;\n\n(d) diferencie os dois instrumentos quanto à exigência de confissão.",
+  "tabela": [],
+  "linhas_max": 30,
+  "pontos": 20,
+  "espelho": [
+    {
+      "item": "a1",
+      "descricao": "Penalidades: admoestação pública, multa, proibição de prestar determinados serviços, proibição de realizar determinadas atividades, inabilitação para cargos de administração e cassação de autorização",
+      "pontos": 4.0,
+      "palavras_chave": [
+        "admoestação pública",
+        "multa",
+        "inabilitação",
+        "cassação"
+      ],
+      "parcial": "por_elemento"
+    },
+    {
+      "item": "a2",
+      "descricao": "Multa limitada ao maior entre 0,5% da receita de serviços e produtos financeiros e R$ 2 bilhões",
+      "pontos": 2.0,
+      "palavras_chave": [
+        "0,5%",
+        "R$ 2 bilhões"
+      ],
+      "parcial": "proporcional"
+    },
+    {
+      "item": "b",
+      "descricao": "Termo de compromisso: BC, por conveniência e oportunidade, deixa de instaurar ou suspende o processo, se o investigado se obrigar a cessar a prática, corrigir irregularidades, indenizar prejuízos e recolher contribuição pecuniária",
+      "pontos": 6.0,
+      "palavras_chave": [
+        "termo de compromisso",
+        "cessar a prática",
+        "corrigir",
+        "contribuição pecuniária"
+      ],
+      "parcial": "proporcional"
+    },
+    {
+      "item": "c",
+      "descricao": "Acordo administrativo em processo de supervisão: confissão e cooperação efetiva, com identificação de envolvidos e provas; extinção da ação punitiva ou redução de 1/3 a 2/3 da penalidade",
+      "pontos": 5.0,
+      "palavras_chave": [
+        "acordo administrativo",
+        "cooperação",
+        "1/3 a 2/3",
+        "extinção da ação punitiva"
+      ],
+      "parcial": "proporcional"
+    },
+    {
+      "item": "d",
+      "descricao": "Termo de compromisso não importa confissão; acordo administrativo exige confissão da infração",
+      "pontos": 3.0,
+      "palavras_chave": [
+        "confissão",
+        "não importa confissão"
+      ],
+      "parcial": "proporcional"
+    }
+  ],
+  "resposta_modelo": "(a) A Lei 13.506/2017 prevê, de forma isolada ou cumulativa, admoestação pública, multa, proibição de prestar determinados serviços às instituições supervisionadas, proibição de realizar determinadas atividades ou modalidades de operação, inabilitação para atuar como administrador e cassação de autorização para funcionamento. A multa não pode exceder o maior entre 0,5% da receita de serviços e de produtos financeiros apurada no ano anterior ao da infração e R$ 2 bilhões.\n\n(b) Pelo termo de compromisso, o Banco Central, em juízo de conveniência e oportunidade, devidamente fundamentado e voltado ao interesse público, pode deixar de instaurar ou suspender o processo, antes da decisão de primeira instância. Para isso, o investigado deve obrigar-se, cumulativamente, a cessar a prática ou seus efeitos lesivos, corrigir as irregularidades e indenizar os prejuízos, e cumprir as condições acordadas, com recolhimento obrigatório de contribuição pecuniária. Cumpridas as obrigações, o processo é arquivado.\n\n(c) O acordo administrativo em processo de supervisão pode ser celebrado com pessoas físicas ou jurídicas que confessem a infração e cooperem de forma efetiva, plena e permanente com a apuração, desde que a cooperação seja útil ao processo, em especial pela identificação dos demais envolvidos e pela obtenção de documentos que comprovem a infração. Como benefício, há extinção da ação punitiva ou redução de um terço a dois terços da penalidade. A proposta permanece sob sigilo até a celebração.\n\n(d) A diferença central é a confissão. O termo de compromisso não importa confissão quanto à matéria de fato nem reconhecimento da ilicitude; seu objetivo é fazer cessar e corrigir a conduta. O acordo administrativo exige a confissão da infração e funciona como instrumento de leniência, trocando redução de pena por informações que ampliem a capacidade de punir outros envolvidos.",
+  "erros_comuns": [
+    "Confundir termo de compromisso com acordo de leniência.",
+    "Dizer que o termo de compromisso exige confissão.",
+    "Fixar a multa máxima apenas em valor absoluto.",
+    "Omitir a contribuição pecuniária no termo de compromisso."
+  ],
+  "tema_atual": false,
+  "fonte": "inedita",
+  "lote": 3,
+  "conferido": true
+}

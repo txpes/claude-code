@@ -1,5 +1,42 @@
 # Registro de lotes
 
+## Lote 3 — 2026-12-10
+- 600 questões objetivas: Finanças 108, Macro 96, Estatística 78, COSIF 69, Direito 78, Micro 57, Setor Público 39, Português 45 e RLM 30.
+- Tópicos: 475 de prioridade A e 125 de prioridade B (79/21). Somando os lotes 2 e 3, são 305 de 1.200 questões B (25%). O motivo está no PROGRESSO.
+- Gabarito: A 20,5%, B 20,0%, C 20,5%, D 19,7% e E 19,3%.
+- Formatos:
+  - `correta` 35,0%
+  - `calculo` 30,5%
+  - `caso` 15,2%
+  - `vf` 5,3%
+  - `afirmativas` 5,2%
+  - `incorreta` 3,2%
+  - `lacunas` 3,2%
+  - `colunas` 2,5%
+- 201 questões com `verificacao`.
+- Dificuldade: nível 1 em 28%, nível 2 em 50% e nível 3 em 21%.
+- Conferência: 45 questões novas saem com `conferido: false`. São licitações (a Lei 14.133 só está disponível no texto original), conceitos gerais de COSIF e TVM, fatos de economia brasileira e um item de Macro.
+- Português: 9 textos autorais novos (T023 a T031), com 4 a 5 questões cada.
+- Discursivas D17 a D32:
+  - D17 VaR e expected shortfall (cálculo)
+  - D18 liquidez, LCR e NSFR (caso)
+  - D19 Basileia III
+  - D20 regimes de resolução e FGC
+  - D21 criptoativos e Drex
+  - D22 risco cibernético e de terceiros (caso)
+  - D23 risco climático
+  - D24 inteligência artificial
+  - D25 saída de regressão (gráfico)
+  - D26 logit e perda esperada (cálculo)
+  - D27 séries de inflação
+  - D28 Resolução 4.966 (caso)
+  - D29 controles internos (caso)
+  - D30 processo sancionador da Lei 13.506
+  - D31 improbidade
+  - D32 licitação de TI (caso)
+- D21, D22, D23 e D32 têm `conferido: false`.
+- `validar.py --calc --estrito` passou sem erros, e `testar_app.py` foi aprovado.
+
 ## Lote 2 — 2026-12-10
 - 600 questões objetivas: Finanças 108, Macro 96, Estatística 78, COSIF 69, Direito 78, Micro 57, Setor Público 39, Português 45 e RLM 30.
 - Tópicos: 420 de prioridade A e 180 de prioridade B (70/30).

@@ -1,7 +1,7 @@
 # Progresso do banco de questões
 
 Última sessão: 2026-12-10
-Próximo passo: Lote 3 — 600 objetivas (70% A, 30% B) e discursivas D17 a D32, na ordem da seção 3; antes, se possível, item 5 da seção 8.2 (outras provas FGV de Português e RLM).
+Próximo passo: Etapa E — aguardar a publicação do edital. Quando sair, preencher `config.json` (seção Etapa E) e gerar o Lote 4 (400 objetivas pelos pesos do edital). Enquanto isso, se houver tempo, item 5 da seção 8.2 (outras provas FGV de Português e RLM) e revisão das pendências de conferência.
 
 ## Etapas
 - [x] Etapa 0 — preparação
@@ -9,25 +9,25 @@ Próximo passo: Lote 3 — 600 objetivas (70% A, 30% B) e discursivas D17 a D32,
 - [x] Lote 1 — 400 objetivas (A) + D01 a D08
 - [x] Etapa 5 — fichas de provas reais (itens 1 a 4 da seção 8.2; 565 fichas)
 - [x] Lote 2 — 600 objetivas + D09 a D16
-- [ ] Lote 3 — 600 objetivas + D17 a D32
+- [x] Lote 3 — 600 objetivas + D17 a D32
 - [ ] Etapa E — edital
 - [ ] Lote 4 — 400 objetivas pelos pesos do edital
 
 ## Contagem atual
 | Matéria | Lote 0 (exemplos) | Lote 1 | Lote 2 | Lote 3 | Lote 4 | A conferir |
 |---|---|---|---|---|---|---|
-| financas | 1 | 72 | 108 | 0 | 0 | 1 |
-| macro | 0 | 64 | 96 | 0 | 0 | 0 |
-| estatistica | 0 | 52 | 78 | 0 | 0 | 0 |
-| cosif | 0 | 46 | 69 | 0 | 0 | 48 |
-| direito | 0 | 52 | 78 | 0 | 0 | 29 |
-| micro | 0 | 38 | 57 | 0 | 0 | 0 |
-| setor-publico | 0 | 26 | 39 | 0 | 0 | 16 |
-| portugues | 0 | 30 | 45 | 0 | 0 | 0 |
-| rlm | 0 | 20 | 30 | 0 | 0 | 0 |
-| Discursivas | D01 | D02 a D08 | D09 a D16 | — | — | 0 |
+| financas | 1 | 72 | 108 | 108 | 0 | 1 |
+| macro | 0 | 64 | 96 | 96 | 0 | 1 |
+| estatistica | 0 | 52 | 78 | 78 | 0 | 0 |
+| cosif | 0 | 46 | 69 | 69 | 0 | 61 |
+| direito | 0 | 52 | 78 | 78 | 0 | 48 |
+| micro | 0 | 38 | 57 | 57 | 0 | 0 |
+| setor-publico | 0 | 26 | 39 | 39 | 0 | 28 |
+| portugues | 0 | 30 | 45 | 45 | 0 | 0 |
+| rlm | 0 | 20 | 30 | 30 | 0 | 0 |
+| Discursivas | D01 | D02 a D08 | D09 a D16 | D17 a D32 | — | 4 |
 
-Validador (`validar.py --calc --estrito`): 0 erros, 1.001 objetivas (lotes 0 a 2) e 16 discursivas; 94 questões com `conferido: false`. Testes do aplicativo (`ferramentas/testar_app.py`) aprovados em 1280×800 e 390×844; teste extra com o banco real (baterias de Português, RLM, Setor Público e Direito, lista de discursivas) sem erro no console.
+Validador (`validar.py --calc --estrito`): 0 erros, 1.601 objetivas (lotes 0 a 3) e 32 discursivas; 139 objetivas e 4 discursivas com `conferido: false`. Testes do aplicativo (`ferramentas/testar_app.py`) aprovados em 1280×800 e 390×844; teste extra com o banco real (baterias de Português, RLM, Setor Público e Direito, lista de discursivas) sem erro no console.
 
 ## Decisões tomadas
 - 2026-12-09: o projeto fica na pasta `banco-questoes/` do repositório `txpes/claude-code`, ao lado dos arquivos do artigo, que não foram tocados. O validador usa essa pasta como raiz.
@@ -88,6 +88,20 @@ Validador (`validar.py --calc --estrito`): 0 erros, 1.001 objetivas (lotes 0 a 2
 - 2026-12-10 (Lote 2): as discursivas D09, D11 e D14 são `tema_atual` (data de corte 2026-12) e usam só os fatos da seção 7. D10 e D16 têm `verificacao`.
 - 2026-12-10: criado o `CHANGELOG.md`, com um registro por lote, porque não tinha sido criado no lote 1.
 
+- 2026-12-10 (Lote 3): os tópicos B somam 125 questões (21%), abaixo dos 30% previstos. Finanças, Português e RLM não têm tópicos B, e o COSIF do lote 2 já tinha concentrado 54 questões B. Nos lotes 2 e 3 somados, a fatia B é de 25%. Decidiu-se não refazer questões A já revisadas.
+- 2026-12-10 (Lote 3): a Resolução CMN 5.346, de 19/11/2026, prorrogou até 31/12/2027 a faculdade do art. 71-A da Resolução 4.966; antes, pela Resolução 5.146, o prazo era 31/12/2026. COS-0125 passou a descrever a situação em dezembro de 2026 (`data_corte` 2026-12) e cita as duas normas.
+- 2026-12-10 (Lote 3): Estatística ficou com 51% de cálculo no primeiro rascunho; 9 questões viraram `caso`, e a matéria fechou com 31 de 78 (40%). Na revisão, nenhum gabarito estava errado; foram ajustadas EST-0174, 0188, 0192 (Paasche refeito) e 0199.
+- 2026-12-10 (Lote 3): COSIF com 69 questões (res-4966 24, operações de crédito 24, tópicos B 21) e 23 de cálculo. Base conferida na API do BC: Resolução CMN 4.966 (arts. 9 a 71-A) e Resolução BCB 352 (arts. 76 a 81). Dez questões passaram do nível 2 ao 1. Na revisão, o único gabarito problemático foi o de COS-0125 (prazo do art. 71-A); também foram ajustadas COS-0116, 0157 e 0166.
+- 2026-12-10 (Lote 3): Direito com 78 questões (constituição econômica 24, SFN 14, administrativo 13, licitações 14, improbidade 13). As de licitações têm `conferido: false`. Na revisão, nenhum gabarito estava errado; foram ajustadas DIR-0137, 0141, 0163, 0176, 0177 (combinação modal) e 0190. Distratores genéricos ("Errado.") foram trocados por "Não corresponde ao texto legal."
+- 2026-12-10 (Lote 3): Micro com 57 questões (firma 9 e equilíbrio geral 8, ambos B) e 23 de cálculo. Na revisão, nenhum gabarito estava errado; foram ajustadas MIC-0107, 0119, 0125 e 0141.
+- 2026-12-10 (Lote 3): Setor Público com 39 questões (economia brasileira 12, B) e 7 de cálculo. Conferidos a LC 214/2025 (arts. 31, 47, 57, 343, 344, 346 e 348), a LC 200/2023 e a LRF. Na revisão, nenhum gabarito estava errado; foram ajustadas SPU-0072 (base legal), 0081 e 0096.
+- 2026-12-10 (Lote 3): Português com 45 questões sobre 9 textos novos (T023 a T031). Na revisão, nenhum gabarito estava errado; foram corrigidos os comentários de POR-0099 (ênclise com o atrator "porque") e POR-0120 (mesóclise ou próclise com sujeito expresso), além de POR-0110 (tópico) e POR-0112.
+- 2026-12-10 (Lote 3): RLM com 30 questões, 18 de cálculo (60%). Como `ordenar.py` fixa a posição da correta nas questões de cálculo, os valores dos distratores foram trocados para equilibrar as letras (6 por letra). Na revisão, nenhum gabarito estava errado; foram corrigidos distratores de RLM-0057, 0067 e 0074.
+- 2026-12-10 (Lote 3): discursivas D17 a D32.
+  - D17, D18, D25 e D26 têm `verificacao`. A revisão independente de D17, D26 e D28 não achou erro de cálculo; D28 foi ajustada (o art. 38, § 7º, não traz presunção refutável; provisão do terceiro estágio; provisão de VORA no resultado) e D17 ganhou as zonas do backtesting com seus efeitos sobre o capital.
+  - D21 (criptoativos e Drex), D22 (risco cibernético), D23 (risco climático) e D32 (Lei 14.133) saem com `conferido: false`, por tratarem de normas ou fatos não conferidos no texto oficial nesta sessão.
+  - D20 e D30 foram conferidas na Lei 6.024 (arts. 4º e 36) e na Lei 13.506 (arts. 5º, 11, 14 e 30). D31 foi conferida na Lei 8.429 (arts. 12 e 17-B). D28 foi conferida na Resolução 4.966 (art. 38, § 7º: atraso de 30 dias) e D19 na Resolução 4.958 (arts. 8º e seguintes).
+
 ## Pendências de conferência
-- DIR-0027 a DIR-0039 (Lei 14.133/2021): conferir artigos na redação vigente quando o Planalto ou outro texto compilado atualizado estiver acessível.
+- DIR-0027 a DIR-0039, as licitações do lote 2 e do lote 3 e D32 (Lei 14.133/2021): conferir artigos na redação vigente quando o Planalto ou outro texto compilado atualizado estiver acessível.
 - 2026-12-10: Estatística do lote 2 com 78 questões (46 A, 32 B), 31 de cálculo (40%), letras 15 a 16 cada. Revisão independente de 8: nenhum gabarito errado; corrigidos distratores (EST-0056, EST-0097, EST-0110) e pistas (EST-0063, EST-0068, EST-0076).
