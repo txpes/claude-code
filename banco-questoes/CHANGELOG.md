@@ -1,5 +1,14 @@
 # Registro de lotes
 
+## Fichas de provas reais, item 5 — 2026-12-10
+- 234 fichas novas, de 565 para 799.
+  - TCE-TO 2022, Auditor (Ciências Econômicas): 70.
+  - TRT-13 2022, Analista (Estatística): 70.
+  - ALEMA 2023, Economista: 60.
+  - CGM-RJ 2023, Contador: 20.
+  - CGE-SC 2022, Auditor (manhã): 14.
+- Só metadados, link do caderno oficial e gabarito definitivo.
+
 ## Lote 3 — 2026-12-10
 - 600 questões objetivas: Finanças 108, Macro 96, Estatística 78, COSIF 69, Direito 78, Micro 57, Setor Público 39, Português 45 e RLM 30.
 - Tópicos: 475 de prioridade A e 125 de prioridade B (79/21). Somando os lotes 2 e 3, são 305 de 1.200 questões B (25%). O motivo está no PROGRESSO.

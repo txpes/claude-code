@@ -1,13 +1,13 @@
 # Progresso do banco de questões
 
 Última sessão: 2026-12-10
-Próximo passo: Etapa E — aguardar a publicação do edital. Quando sair, preencher `config.json` (seção Etapa E) e gerar o Lote 4 (400 objetivas pelos pesos do edital). Enquanto isso, se houver tempo, item 5 da seção 8.2 (outras provas FGV de Português e RLM) e revisão das pendências de conferência.
+Próximo passo: Etapa E — aguardar a publicação do edital. Quando sair, preencher `config.json` (seção Etapa E) e gerar o Lote 4 (400 objetivas pelos pesos do edital). Enquanto isso, revisar as pendências de conferência e, se houver tempo, catalogar mais provas FGV com RLM (são raras entre as provas de nível superior).
 
 ## Etapas
 - [x] Etapa 0 — preparação
 - [x] Etapa 1 — aplicativo
 - [x] Lote 1 — 400 objetivas (A) + D01 a D08
-- [x] Etapa 5 — fichas de provas reais (itens 1 a 4 da seção 8.2; 565 fichas)
+- [x] Etapa 5 — fichas de provas reais (itens 1 a 5 da seção 8.2; 799 fichas)
 - [x] Lote 2 — 600 objetivas + D09 a D16
 - [x] Lote 3 — 600 objetivas + D17 a D32
 - [ ] Etapa E — edital
@@ -101,6 +101,15 @@ Validador (`validar.py --calc --estrito`): 0 erros, 1.601 objetivas (lotes 0 a 3
   - D17, D18, D25 e D26 têm `verificacao`. A revisão independente de D17, D26 e D28 não achou erro de cálculo; D28 foi ajustada (o art. 38, § 7º, não traz presunção refutável; provisão do terceiro estágio; provisão de VORA no resultado) e D17 ganhou as zonas do backtesting com seus efeitos sobre o capital.
   - D21 (criptoativos e Drex), D22 (risco cibernético), D23 (risco climático) e D32 (Lei 14.133) saem com `conferido: false`, por tratarem de normas ou fatos não conferidos no texto oficial nesta sessão.
   - D20 e D30 foram conferidas na Lei 6.024 (arts. 4º e 36) e na Lei 13.506 (arts. 5º, 11, 14 e 30). D31 foi conferida na Lei 8.429 (arts. 12 e 17-B). D28 foi conferida na Resolução 4.966 (art. 38, § 7º: atraso de 30 dias) e D19 na Resolução 4.958 (arts. 8º e seguintes).
+
+- 2026-12-10 (Etapa 5, item 5): em 10/12/2026 o edital ainda não tinha saído (a FGV foi contratada em 18/11/2026, e a publicação está prevista até 30/12/2026). Por isso, o item 5 da seção 8.2 foi feito antes da Etapa E. Entraram 234 fichas novas:
+  - TCE-TO 2022, Auditor de Controle Externo - Ciências Econômicas: prova inteira, 70 questões (31 anulada). As questões 31 a 70 são de economia, finanças públicas e auditoria.
+  - TRT-13 2022, Analista Judiciário - Estatística: prova inteira, 70 questões (20 anulada). Tem Português, RLM e 40 de Estatística.
+  - ALEMA 2023, Técnico de Gestão Administrativa - Economista: prova inteira, 60 questões. Tem Português (1 a 20) e economia, estatística e matemática financeira (31 a 60).
+  - CGM-RJ 2023, Contador: só as questões 1 a 20, Português e Matemática Financeira (18 anulada).
+  - CGE-SC 2022, Auditor do Estado - Administração (manhã): só as questões 1 a 14, de Português.
+  - Os tópicos foram atribuídos pelo início do enunciado, sem leitura completa. Tópicos fora do mapa entram como `outras/` (atualidades, informática, estatística multivariada, metodologia econômica).
+  - Entre as provas de nível superior da FGV, poucas têm RLM: das cinco catalogadas, só a do TRT-13 tem. Os links dos gabaritos estão em `config.json`, em `provas_reais`.
 
 ## Pendências de conferência
 - DIR-0027 a DIR-0039, as licitações do lote 2 e do lote 3 e D32 (Lei 14.133/2021): conferir artigos na redação vigente quando o Planalto ou outro texto compilado atualizado estiver acessível.
