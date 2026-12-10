@@ -3768,5 +3768,2256 @@
     "fonte": "inedita",
     "lote": 2,
     "conferido": false
+  },
+  {
+    "id": "COS-0116",
+    "materia": "cosif",
+    "topico": "res-4966/passivo-derivativo",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 1,
+    "enunciado": "Segundo a Resolução CMN nº 4.966/2021, um derivativo que represente passivo da instituição deve ser classificado na categoria",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "custo histórico.",
+      "B": "custo amortizado.",
+      "C": "valor justo em outros resultados abrangentes.",
+      "D": "valor justo no resultado.",
+      "E": "a categoria escolhida pela instituição."
+    },
+    "gabarito": "D",
+    "comentario": "O art. 9º manda os passivos ao custo amortizado, salvo exceções; derivativos passivos vão a valor justo no resultado (inciso I).",
+    "distratores": {
+      "A": "Categoria inexistente na norma.",
+      "B": "É a regra geral, que excetua derivativos.",
+      "C": "Não se aplica a derivativos passivos.",
+      "E": "Não há escolha."
+    },
+    "base_legal": [
+      "Resolução CMN nº 4.966/2021, art. 9º, I"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "COS-0117",
+    "materia": "cosif",
+    "topico": "res-4966/vedacao-reclassificar-passivo",
+    "prioridade": "A",
+    "formato": "vf",
+    "dificuldade": 2,
+    "enunciado": "Com base na Resolução CMN nº 4.966/2021, avalie se as afirmativas a seguir são verdadeiras (V) ou falsas (F).\n\nAs afirmativas são, respectivamente,",
+    "afirmativas": [
+      "É vedada a reclassificação de passivos financeiros.",
+      "Alterado o modelo de negócios, os ativos financeiros mantidos devem ser reclassificados de forma prospectiva.",
+      "Passivos gerados em empréstimo ou aluguel de ativos financeiros classificam-se ao custo amortizado."
+    ],
+    "alternativas": {
+      "A": "V – V – V.",
+      "B": "F – V – F.",
+      "C": "V – V – F.",
+      "D": "V – F – V.",
+      "E": "F – F – V."
+    },
+    "gabarito": "C",
+    "comentario": "Art. 10 veda a reclassificação de passivos (I); art. 8º prevê reclassificação prospectiva de ativos (II); o art. 9º, II, manda esses passivos a valor justo no resultado (III falsa).",
+    "distratores": {
+      "A": "III é falsa.",
+      "B": "I é verdadeira.",
+      "D": "II é verdadeira e III é falsa.",
+      "E": "I e II são verdadeiras."
+    },
+    "base_legal": [
+      "Resolução CMN nº 4.966/2021, arts. 8º, 9º e 10"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "COS-0118",
+    "materia": "cosif",
+    "topico": "res-4966/garantia-prestada-mensuracao",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 2,
+    "enunciado": "Uma instituição prestou garantia financeira com valor justo inicial de R$ 50 mil e já reconheceu R$ 20 mil de receita. A provisão para perdas esperadas apurada é de R$ 45 mil. Pela Resolução CMN nº 4.966/2021, o passivo da garantia deve ser mensurado em",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "R$ 25 mil.",
+      "B": "R$ 30 mil.",
+      "C": "R$ 45 mil.",
+      "D": "R$ 50 mil.",
+      "E": "R$ 65 mil."
+    },
+    "gabarito": "C",
+    "comentario": "Mede-se pelo maior entre a provisão (45) e o valor justo inicial menos a receita acumulada (50 − 20 = 30): R$ 45 mil.",
+    "distratores": {
+      "A": "Subtraiu a receita da provisão.",
+      "B": "Informou o menor dos dois valores.",
+      "D": "Usou o valor justo inicial.",
+      "E": "Somou a provisão à receita."
+    },
+    "verificacao": "assert max(45,50-20)==45 and min(45,30)==30 and 45+20==65 and 45-20==25",
+    "base_legal": [
+      "Resolução CMN nº 4.966/2021, art. 9º, V"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "COS-0119",
+    "materia": "cosif",
+    "topico": "res-4966/custos-passivo",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 2,
+    "enunciado": "Uma instituição emitiu letra financeira classificada ao custo amortizado por R$ 1.000 mil, com custos de transação atribuíveis individualmente de R$ 15 mil. O valor de reconhecimento inicial do passivo é de",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "R$ 1.030 mil.",
+      "B": "R$ 1.015 mil.",
+      "C": "R$ 1.000 mil.",
+      "D": "R$ 985 mil.",
+      "E": "R$ 970 mil."
+    },
+    "gabarito": "D",
+    "comentario": "No passivo, deduzem-se os custos de transação: 1.000 − 15 = 985.",
+    "distratores": {
+      "A": "Somou em dobro.",
+      "B": "Somou os custos, como em ativo.",
+      "C": "Ignorou os custos.",
+      "E": "Deduziu em dobro."
+    },
+    "verificacao": "assert 1000-15==985",
+    "base_legal": [
+      "Resolução CMN nº 4.966/2021, art. 13, II"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "COS-0120",
+    "materia": "cosif",
+    "topico": "res-4966/gastos-rateio",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 1,
+    "enunciado": "Gastos incorridos na originação de operação ao custo amortizado que não possam ser apurados e controlados individualmente, sem uso de rateio, durante todo o prazo do instrumento, devem ser",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "compensados com a receita de juros futura.",
+      "B": "incorporados ao valor contábil do ativo.",
+      "C": "diferidos pelo prazo da operação.",
+      "D": "registrados em outros resultados abrangentes.",
+      "E": "reconhecidos como despesa do período."
+    },
+    "gabarito": "E",
+    "comentario": "O art. 13, § 1º, manda reconhecê-los como despesa do período em que ocorrerem.",
+    "distratores": {
+      "A": "Vedado.",
+      "B": "Só custos individualmente atribuíveis.",
+      "C": "Não há diferimento.",
+      "D": "Não é ORA."
+    },
+    "base_legal": [
+      "Resolução CMN nº 4.966/2021, art. 13, § 1º"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "COS-0121",
+    "materia": "cosif",
+    "topico": "res-4966/vedacao-liquido",
+    "prioridade": "A",
+    "formato": "incorreta",
+    "dificuldade": 2,
+    "enunciado": "Sobre o reconhecimento de instrumentos financeiros pela Resolução CMN nº 4.966/2021, assinale a afirmativa incorreta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "Receitas e encargos são apropriados pro rata temporis pelo método de juros efetivos.",
+      "B": "Ativos e passivos geridos em conjunto podem ser reconhecidos pelo valor líquido.",
+      "C": "Dividendos são reconhecidos quando surge o direito de recebê-los.",
+      "D": "A variação cambial de instrumentos financeiros vai, em regra, ao resultado.",
+      "E": "Receitas e encargos devem ser reconhecidos, no mínimo, nos balancetes e balanços."
+    },
+    "gabarito": "B",
+    "comentario": "O art. 14 veda o reconhecimento pelo valor líquido, inclusive quando geridos em conjunto.",
+    "distratores": {
+      "A": "Art. 15.",
+      "C": "Art. 16.",
+      "D": "Art. 21.",
+      "E": "Art. 15."
+    },
+    "base_legal": [
+      "Resolução CMN nº 4.966/2021, arts. 14, 15, 16 e 21"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "COS-0122",
+    "materia": "cosif",
+    "topico": "res-4966/receita-ativo-problematico",
+    "prioridade": "A",
+    "formato": "caso",
+    "dificuldade": 2,
+    "enunciado": "Um empréstimo passou a ser ativo com problema de recuperação de crédito. Há R$ 8 mil de juros contratuais do mês ainda não recebidos. Pela Resolução CMN nº 4.966/2021, esses juros",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "devem ser reconhecidos pela metade.",
+      "B": "devem ser reconhecidos e integralmente provisionados.",
+      "C": "devem ser reconhecidos em outros resultados abrangentes.",
+      "D": "não podem ser reconhecidos no resultado enquanto não recebidos.",
+      "E": "devem ser reconhecidos e baixados no mês seguinte."
+    },
+    "gabarito": "D",
+    "comentario": "O art. 17 veda reconhecer receita não recebida de ativo problemático; o art. 18 prevê retomada prospectiva quando o ativo deixar essa condição.",
+    "distratores": {
+      "A": "Não há fração.",
+      "B": "O reconhecimento é vedado.",
+      "C": "Não há registro em ORA.",
+      "E": "Vedado."
+    },
+    "base_legal": [
+      "Resolução CMN nº 4.966/2021, arts. 17 e 18"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "COS-0123",
+    "materia": "cosif",
+    "topico": "res-4966/reestruturacao-calc",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 3,
+    "enunciado": "Um ativo com valor contábil bruto de R$ 1.000 mil foi reestruturado. Os novos fluxos contratuais, descontados pela taxa efetiva originalmente contratada, valem R$ 820 mil; descontados pela nova taxa, R$ 900 mil. Sem custos de transação e sem a faculdade transitória, o efeito no resultado da reestruturação é de",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "perda de R$ 180 mil.",
+      "B": "perda de R$ 100 mil.",
+      "C": "perda de R$ 80 mil.",
+      "D": "ganho de R$ 80 mil.",
+      "E": "nenhum efeito."
+    },
+    "gabarito": "A",
+    "comentario": "Reavalia-se pelo valor presente à taxa original (820); a diferença de 1.000 − 820 = 180 vai ao resultado do período.",
+    "distratores": {
+      "B": "Usou a nova taxa.",
+      "C": "Comparou os dois valores presentes.",
+      "D": "Inverteu o sinal da comparação.",
+      "E": "A diferença deve ser reconhecida."
+    },
+    "verificacao": "assert 1000-820==180 and 1000-900==100 and 900-820==80",
+    "base_legal": [
+      "Resolução CMN nº 4.966/2021, art. 22, caput e § 2º"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "COS-0124",
+    "materia": "cosif",
+    "topico": "res-4966/reestruturacao-varios",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 3,
+    "enunciado": "Dois contratos foram reestruturados em um só: um de R$ 300 mil, com taxa efetiva original de 2% ao mês, e outro de R$ 100 mil, com 4% ao mês. A taxa a usar no desconto dos fluxos reestruturados é de",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "4,0% ao mês.",
+      "B": "3,5% ao mês.",
+      "C": "3,0% ao mês.",
+      "D": "2,5% ao mês.",
+      "E": "2,0% ao mês."
+    },
+    "gabarito": "D",
+    "comentario": "Média das taxas originais ponderada pelo valor: (300 × 2 + 100 × 4) ÷ 400 = 2,5%.",
+    "distratores": {
+      "A": "Usou a maior taxa.",
+      "B": "Ponderou de forma invertida.",
+      "C": "Média simples.",
+      "E": "Usou a do maior contrato."
+    },
+    "verificacao": "assert (300*2+100*4)/400==2.5 and (300*4+100*2)/400==3.5",
+    "base_legal": [
+      "Resolução CMN nº 4.966/2021, art. 22, § 5º"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "COS-0125",
+    "materia": "cosif",
+    "topico": "res-4966/taxa-repactuada-transicao",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 3,
+    "enunciado": "Pela redação vigente da Resolução CMN nº 4.966/2021 (situação em junho de 2026), o uso da taxa de juros efetiva repactuada para o valor presente dos fluxos reestruturados é",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "vedado em qualquer hipótese.",
+      "B": "obrigatório desde 1º de janeiro de 2025.",
+      "C": "facultado até 31 de dezembro de 2027.",
+      "D": "facultado até 31 de dezembro de 2025.",
+      "E": "obrigatório para instituições do S4 e do S5."
+    },
+    "gabarito": "C",
+    "comentario": "O art. 71-A, na redação vigente, faculta o uso da taxa repactuada até 31/12/2027; a regra permanente é a taxa original (art. 22).",
+    "distratores": {
+      "A": "Há faculdade transitória.",
+      "B": "A regra é a taxa original.",
+      "D": "O prazo foi estendido.",
+      "E": "Não há tal obrigação."
+    },
+    "base_legal": [
+      "Resolução CMN nº 4.966/2021, art. 71-A"
+    ],
+    "tema_atual": true,
+    "data_corte": "2026-06",
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "COS-0126",
+    "materia": "cosif",
+    "topico": "res-4966/renegociacao-mensuracao",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 2,
+    "enunciado": "Na renegociação de instrumento financeiro não caracterizada como reestruturação, a Resolução CMN nº 4.966/2021, em sua redação vigente, determina",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "reavaliá-lo à taxa efetiva das condições renegociadas.",
+      "B": "baixar o instrumento original e reconhecer um novo.",
+      "C": "manter o valor contábil bruto sem alteração.",
+      "D": "reavaliá-lo pela taxa efetiva originalmente contratada.",
+      "E": "reclassificá-lo para valor justo no resultado."
+    },
+    "gabarito": "A",
+    "comentario": "O art. 23 (redação da Resolução 5.100) manda reavaliar pela taxa efetiva conforme as condições renegociadas; a baixa e novo reconhecimento foram revogados.",
+    "distratores": {
+      "B": "Incisos revogados.",
+      "C": "Há reavaliação.",
+      "D": "Taxa original é da reestruturação.",
+      "E": "Não há reclassificação."
+    },
+    "base_legal": [
+      "Resolução CMN nº 4.966/2021, art. 23"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "COS-0127",
+    "materia": "cosif",
+    "topico": "res-4966/transferencia-categorias",
+    "prioridade": "A",
+    "formato": "colunas",
+    "dificuldade": 2,
+    "enunciado": "Relacione cada categoria de transferência de ativos financeiros ao tratamento contábil na instituição cedente.\n\n1. Transferência substancial dos riscos e benefícios\n2. Retenção substancial dos riscos e benefícios\n3. Sem transferência nem retenção, com transferência de controle\n\nA relação correta, de cima para baixo, é",
+    "afirmativas": [
+      "( ) O ativo permanece integralmente registrado, e reconhece-se passivo pelo valor recebido.",
+      "( ) Baixa-se o ativo, e o resultado é reconhecido.",
+      "( ) Baixa-se o ativo, e direitos ou obrigações retidos são reconhecidos separadamente."
+    ],
+    "alternativas": {
+      "A": "2 – 1 – 3.",
+      "B": "1 – 2 – 3.",
+      "C": "3 – 1 – 2.",
+      "D": "2 – 3 – 1.",
+      "E": "1 – 3 – 2."
+    },
+    "gabarito": "A",
+    "comentario": "Na retenção (2) o ativo fica e surge o passivo; na transferência substancial (1) há baixa; sem transferência nem retenção com perda de controle (3) baixa-se e reconhecem-se os direitos e obrigações retidos.",
+    "distratores": {
+      "B": "Inverteu 1 e 2.",
+      "C": "Atribuiu manutenção do ativo à categoria 3.",
+      "D": "Trocou 1 e 3.",
+      "E": "Inverteu a lógica."
+    },
+    "base_legal": [
+      "Resolução CMN nº 4.966/2021, arts. 26, 28, 29 e 30"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": false
+  },
+  {
+    "id": "COS-0128",
+    "materia": "cosif",
+    "topico": "res-4966/cobranca-terceiros",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 1,
+    "enunciado": "Na venda de ativos financeiros cuja cobrança permaneça sob responsabilidade da instituição cedente, a operação deve ser registrada pela cedente como",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "receita antecipada de cobrança.",
+      "B": "ativo próprio em cobrança judicial.",
+      "C": "passivo de cessão de crédito.",
+      "D": "cobrança simples por conta de terceiros.",
+      "E": "garantia financeira prestada."
+    },
+    "gabarito": "D",
+    "comentario": "O art. 33 manda registrar como cobrança simples por conta de terceiros.",
+    "distratores": {
+      "A": "Não é receita.",
+      "B": "Não é ativo próprio.",
+      "C": "Não decorre da cobrança.",
+      "E": "Não há garantia."
+    },
+    "base_legal": [
+      "Resolução CMN nº 4.966/2021, art. 33"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "COS-0129",
+    "materia": "cosif",
+    "topico": "res-4966/realocacao-originado-problematico",
+    "prioridade": "A",
+    "formato": "caso",
+    "dificuldade": 3,
+    "enunciado": "Um banco adquiriu crédito já caracterizado como ativo problemático e o alocou no terceiro estágio. Meses depois, o crédito deixou de ser problemático. Pela Resolução CMN nº 4.966/2021, ele deve ser realocado no",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "segundo estágio.",
+      "B": "primeiro estágio.",
+      "C": "terceiro estágio, até a liquidação.",
+      "D": "segundo estágio por 12 meses e depois no primeiro.",
+      "E": "estágio definido pelo comitê de crédito."
+    },
+    "gabarito": "B",
+    "comentario": "O art. 37, § 2º, determina a realocação para o primeiro estágio do instrumento alocado no terceiro no reconhecimento inicial.",
+    "distratores": {
+      "A": "É a regra para os que migraram ao terceiro após o reconhecimento (art. 37, II, b).",
+      "C": "Deixou de ser problemático.",
+      "D": "Não há período fixo.",
+      "E": "Não há discricionariedade."
+    },
+    "base_legal": [
+      "Resolução CMN nº 4.966/2021, art. 37, § 2º"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "COS-0130",
+    "materia": "cosif",
+    "topico": "res-4966/frequencia-revisao",
+    "prioridade": "A",
+    "formato": "afirmativas",
+    "dificuldade": 2,
+    "enunciado": "Sobre a periodicidade de revisão da alocação em estágios, conforme a Resolução CMN nº 4.966/2021, analise as afirmativas a seguir.\n\nEstá correto o que se afirma em",
+    "afirmativas": [
+      "Diante de atraso no pagamento de principal ou de encargos, a revisão é mensal.",
+      "Para contraparte com exposição superior a 5% do patrimônio líquido, a revisão é a cada seis meses.",
+      "Instrumentos com baixo risco de crédito dispensam a revisão anual."
+    ],
+    "alternativas": {
+      "A": "I, apenas.",
+      "B": "I e II, apenas.",
+      "C": "I e III, apenas.",
+      "D": "II e III, apenas.",
+      "E": "I, II e III."
+    },
+    "gabarito": "E",
+    "comentario": "Art. 39, I e II; o § 1º dispensa as revisões semestral e anual para baixo risco de crédito.",
+    "distratores": {
+      "A": "II e III também.",
+      "B": "III também.",
+      "C": "II também.",
+      "D": "I também."
+    },
+    "base_legal": [
+      "Resolução CMN nº 4.966/2021, art. 39"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "COS-0131",
+    "materia": "cosif",
+    "topico": "res-4966/baixo-risco",
+    "prioridade": "A",
+    "formato": "incorreta",
+    "dificuldade": 3,
+    "enunciado": "Para dispensar revisões periódicas, a Resolução CMN nº 4.966/2021 considera baixo o risco de crédito de um instrumento quando, entre outros requisitos, se verifica o que consta nas alternativas, à exceção de uma. Assinale-a.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "Análise do instrumento de forma individual.",
+      "B": "Probabilidade insignificante de virar ativo problemático em todo o prazo esperado.",
+      "C": "Capacidade comprovada da contraparte de honrar suas obrigações.",
+      "D": "Capacidade financeira da contraparte pouco afetada por alterações adversas da economia.",
+      "E": "Ter garantia real que cubra integralmente o saldo."
+    },
+    "gabarito": "E",
+    "comentario": "O § 2º exige os três critérios ligados à contraparte e ao instrumento; garantia não é requisito.",
+    "distratores": {
+      "A": "Inciso I.",
+      "B": "Inciso I.",
+      "C": "Inciso II.",
+      "D": "Inciso III."
+    },
+    "base_legal": [
+      "Resolução CMN nº 4.966/2021, art. 39, § 2º"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "COS-0132",
+    "materia": "cosif",
+    "topico": "res-4966/provisao-escolha-vida",
+    "prioridade": "A",
+    "formato": "vf",
+    "dificuldade": 3,
+    "enunciado": "Sobre a provisão por estágio na Resolução CMN nº 4.966/2021, avalie se as afirmativas a seguir são verdadeiras (V) ou falsas (F).\n\nAs afirmativas são, respectivamente,",
+    "afirmativas": [
+      "No primeiro estágio, considera-se a probabilidade de o instrumento virar problemático nos próximos 12 meses, ou no prazo esperado, se menor.",
+      "É facultado aplicar a perda esperada da vida toda a instrumentos do primeiro estágio, de forma consistente para os semelhantes.",
+      "No segundo estágio, a provisão considera apenas os 12 meses seguintes."
+    ],
+    "alternativas": {
+      "A": "V – V – V.",
+      "B": "F – V – F.",
+      "C": "V – V – F.",
+      "D": "V – F – V.",
+      "E": "F – F – V."
+    },
+    "gabarito": "C",
+    "comentario": "Art. 47, I e §§ 1º e 2º; no segundo estágio, considera-se todo o prazo esperado (III falsa).",
+    "distratores": {
+      "A": "III é falsa.",
+      "B": "I é verdadeira.",
+      "D": "II é verdadeira e III falsa.",
+      "E": "Inverteu."
+    },
+    "base_legal": [
+      "Resolução CMN nº 4.966/2021, art. 47"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "COS-0133",
+    "materia": "cosif",
+    "topico": "res-4966/provisao-12m-calc",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 2,
+    "enunciado": "Um crédito de R$ 200 mil tem PD de 12 meses de 2% e PD de vida de 8%, com perda dado o descumprimento de 40%. A provisão será de R$ _____ se estiver no primeiro estágio e de R$ _____ se estiver no segundo.\n\nAs lacunas são, correta e respectivamente, preenchidas por",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "1,6 mil; 6,4 mil.",
+      "B": "4,0 mil; 16,0 mil.",
+      "C": "1,6 mil; 16,0 mil.",
+      "D": "6,4 mil; 1,6 mil.",
+      "E": "0,8 mil; 3,2 mil."
+    },
+    "gabarito": "A",
+    "comentario": "1º estágio: 200 × 2% × 40% = 1,6; 2º estágio: 200 × 8% × 40% = 6,4.",
+    "distratores": {
+      "B": "Ignorou a LGD.",
+      "C": "Ignorou a LGD só no segundo.",
+      "D": "Trocou os estágios.",
+      "E": "Usou LGD de 20%."
+    },
+    "verificacao": "assert round(200*0.02*0.4,1)==1.6 and round(200*0.08*0.4,1)==6.4 and round(200*0.02*0.2,1)==0.8",
+    "base_legal": [
+      "Resolução CMN nº 4.966/2021, art. 47, I e II"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "COS-0134",
+    "materia": "cosif",
+    "topico": "res-4966/compromisso-passivo",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 1,
+    "enunciado": "A provisão para perdas esperadas relativa a compromissos de crédito ainda não utilizados é registrada, pela Resolução CMN nº 4.966/2021, em contrapartida a conta",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "de compensação.",
+      "B": "redutora do ativo de crédito.",
+      "C": "de outros resultados abrangentes.",
+      "D": "do passivo.",
+      "E": "de reserva de lucros."
+    },
+    "gabarito": "D",
+    "comentario": "O art. 46, II, manda ao passivo as perdas de garantias prestadas, compromissos de crédito e créditos a liberar.",
+    "distratores": {
+      "A": "Conta de compensação não registra provisão.",
+      "B": "Usada para ativos financeiros.",
+      "C": "Não é ORA.",
+      "E": "Não é reserva."
+    },
+    "base_legal": [
+      "Resolução CMN nº 4.966/2021, art. 46"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "COS-0135",
+    "materia": "cosif",
+    "topico": "res-4966/baixa-prejuizo-controle",
+    "prioridade": "A",
+    "formato": "caso",
+    "dificuldade": 2,
+    "enunciado": "Um banco baixou um crédito por não ser provável a recuperação, mas segue com ações de cobrança. Pela Resolução CMN nº 4.966/2021, a instituição deve manter controles de identificação desse ativo",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "por dez anos, independentemente da cobrança.",
+      "B": "por um ano após a data da baixa.",
+      "C": "somente se houver garantia real vinculada.",
+      "D": "até o encerramento do exercício da baixa.",
+      "E": "até esgotar a cobrança, por no mínimo cinco anos."
+    },
+    "gabarito": "E",
+    "comentario": "Art. 49, § 1º.",
+    "distratores": {
+      "A": "Prazo inexistente.",
+      "B": "O mínimo é de cinco anos.",
+      "C": "Não há tal condição.",
+      "D": "Prazo inexistente."
+    },
+    "base_legal": [
+      "Resolução CMN nº 4.966/2021, art. 49, caput e § 1º"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "COS-0136",
+    "materia": "cosif",
+    "topico": "res-4966/recuperacao-baixado",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 3,
+    "enunciado": "Pela redação do art. 49, § 2º, da Resolução CMN nº 4.966/2021 dada pela Resolução CMN nº 5.244/2025, um crédito baixado que volte a ter recuperação provável por reestruturação deve ser",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "reconhecido diretamente como receita no resultado.",
+      "B": "reconhecido no primeiro estágio, com provisão de 12 meses.",
+      "C": "mantido fora do balanço até a sua liquidação total.",
+      "D": "reconhecido pelo art. 22, como problemático e com provisão de 100%.",
+      "E": "reconhecido no segundo estágio, com provisão de vida inteira."
+    },
+    "gabarito": "D",
+    "comentario": "O § 2º manda reconhecê-lo pelos arts. 22 ou 23 e caracterizá-lo como ativo problemático com provisão de 100%.",
+    "distratores": {
+      "A": "Não há receita imediata.",
+      "B": "Volta como problemático.",
+      "C": "Deve ser reconhecido.",
+      "E": "É terceiro estágio, com 100%."
+    },
+    "base_legal": [
+      "Resolução CMN nº 4.966/2021, art. 49, § 2º"
+    ],
+    "tema_atual": true,
+    "data_corte": "2026-06",
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "COS-0137",
+    "materia": "cosif",
+    "topico": "res-4966/hedge-efetividade",
+    "prioridade": "A",
+    "formato": "afirmativas",
+    "dificuldade": 3,
+    "enunciado": "Para que uma relação de proteção seja considerada efetiva, a Resolução CMN nº 4.966/2021 exige, cumulativamente:\n\nEstá correto o que se afirma em",
+    "afirmativas": [
+      "comprovação da relação econômica entre item e instrumento de hedge.",
+      "efeito do risco de crédito não predominante nas variações de valor.",
+      "índice de efetividade retrospectiva entre 80% e 125%."
+    ],
+    "alternativas": {
+      "A": "I, apenas.",
+      "B": "I e II, apenas.",
+      "C": "I e III, apenas.",
+      "D": "II e III, apenas.",
+      "E": "I, II e III."
+    },
+    "gabarito": "B",
+    "comentario": "O art. 54, § 1º, exige relação econômica, risco de crédito não predominante e índice de hedge coerente com a estratégia; não fixa a faixa de 80% a 125%.",
+    "distratores": {
+      "A": "II também é exigida.",
+      "C": "III não é exigida.",
+      "D": "I é exigida.",
+      "E": "III não está na norma."
+    },
+    "base_legal": [
+      "Resolução CMN nº 4.966/2021, art. 54, § 1º"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "COS-0138",
+    "materia": "cosif",
+    "topico": "res-4966/fluxo-caixa-efetiva-calc",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 3,
+    "enunciado": "Em um hedge de fluxo de caixa, o ganho acumulado no derivativo desde a designação é de R$ 110 mil e a variação acumulada no valor presente dos fluxos protegidos é de R$ 100 mil. Desconsiderando tributos, o valor registrado no patrimônio líquido e o reconhecido no resultado são, respectivamente,",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "R$ 100 mil e R$ 10 mil.",
+      "B": "R$ 110 mil e zero.",
+      "C": "R$ 10 mil e R$ 100 mil.",
+      "D": "zero e R$ 110 mil.",
+      "E": "R$ 105 mil e R$ 5 mil."
+    },
+    "gabarito": "A",
+    "comentario": "A parcela efetiva é o menor valor absoluto entre 110 e 100 (art. 57, § 2º); o excesso de 10 é inefetividade, levada ao resultado.",
+    "distratores": {
+      "B": "Ignorou a inefetividade.",
+      "C": "Inverteu as parcelas.",
+      "D": "Tratou como hedge de valor justo.",
+      "E": "Usou a média."
+    },
+    "verificacao": "assert min(110,100)==100 and 110-min(110,100)==10",
+    "base_legal": [
+      "Resolução CMN nº 4.966/2021, art. 57"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "COS-0139",
+    "materia": "cosif",
+    "topico": "res-4966/descontinuacao-hedge",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 2,
+    "enunciado": "Em um hedge de fluxo de caixa, a transação prevista protegida deixou de ser esperada. Pela Resolução CMN nº 4.966/2021, o valor acumulado no patrimônio líquido deve ser",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "reclassificado imediatamente para o resultado.",
+      "B": "mantido no patrimônio líquido até o vencimento do derivativo.",
+      "C": "transferido para reserva de lucros.",
+      "D": "amortizado linearmente pelo prazo original.",
+      "E": "mantido até a decisão do conselho de administração."
+    },
+    "gabarito": "A",
+    "comentario": "Art. 58, § 2º, II; o art. 60 veda descontinuação voluntária, mas aqui ela decorre da perda de qualificação.",
+    "distratores": {
+      "B": "Só se os fluxos ainda forem esperados.",
+      "C": "Não há transferência a reservas.",
+      "D": "Não há amortização.",
+      "E": "Não depende de decisão."
+    },
+    "base_legal": [
+      "Resolução CMN nº 4.966/2021, arts. 58, § 2º, II, e 60"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "COS-0140",
+    "materia": "cosif",
+    "topico": "operacoes-credito/carteira-c4",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 1,
+    "enunciado": "Pela Resolução BCB nº 352/2023, um empréstimo para capital de giro a pessoa jurídica, sem garantias ou colaterais, integra a carteira",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "C1.",
+      "B": "C4.",
+      "C": "C2.",
+      "D": "C3.",
+      "E": "C5."
+    },
+    "gabarito": "B",
+    "comentario": "O art. 81, IV, a, põe capital de giro sem garantias na C4.",
+    "distratores": {
+      "A": "Alienação fiduciária de imóveis e garantias soberanas.",
+      "C": "Garantias como hipoteca residencial e depósitos.",
+      "D": "Recebíveis e cessão fiduciária.",
+      "E": "Crédito pessoal e consumo sem garantia."
+    },
+    "base_legal": [
+      "Resolução BCB nº 352/2023, art. 81, IV"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "COS-0141",
+    "materia": "cosif",
+    "topico": "operacoes-credito/carteira-c2-deposito",
+    "prioridade": "A",
+    "formato": "caso",
+    "dificuldade": 1,
+    "enunciado": "Uma empresa tomou crédito garantido por aplicação em CDB mantida no próprio banco. Pela Resolução BCB nº 352/2023, a operação classifica-se na carteira",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "C4.",
+      "B": "C1.",
+      "C": "C3.",
+      "D": "C2.",
+      "E": "C5."
+    },
+    "gabarito": "D",
+    "comentario": "Créditos garantidos por depósitos à vista, a prazo ou de poupança estão na C2 (art. 81, II, c).",
+    "distratores": {
+      "A": "C4 é capital de giro sem garantia.",
+      "B": "C1 é alienação fiduciária de imóveis e garantias soberanas.",
+      "C": "C3 é cessão fiduciária e recebíveis.",
+      "E": "C5 é crédito sem garantia a pessoa natural e outros."
+    },
+    "base_legal": [
+      "Resolução BCB nº 352/2023, art. 81, II, c"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "COS-0142",
+    "materia": "cosif",
+    "topico": "operacoes-credito/carteira-multiplas",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 2,
+    "enunciado": "Pela Resolução BCB nº 352/2023, se um crédito se enquadra em mais de uma carteira por ter mais de uma garantia, deve-se considerar a carteira",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "da qual resultar o maior valor de provisão.",
+      "B": "da qual resultar o menor valor de provisão.",
+      "C": "da garantia de maior valor contábil.",
+      "D": "escolhida pela instituição de forma irrevogável.",
+      "E": "da garantia constituída primeiro."
+    },
+    "gabarito": "B",
+    "comentario": "O § 1º do art. 81 manda considerar a carteira da qual resultar o menor valor de provisão para inadimplidos há menos de um mês, sem proporcionalidade.",
+    "distratores": {
+      "A": "É o inverso.",
+      "C": "Não é o critério.",
+      "D": "Não há escolha.",
+      "E": "Não é o critério."
+    },
+    "base_legal": [
+      "Resolução BCB nº 352/2023, art. 81, § 1º"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "COS-0143",
+    "materia": "cosif",
+    "topico": "operacoes-credito/adicional-problematico-calc",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 2,
+    "enunciado": "Uma instituição do S5 tem operação de C5 de R$ 100 mil caracterizada como ativo problemático, mas não inadimplida. Pela Resolução BCB nº 352/2023, o percentual da provisão adicional sobre o valor contábil bruto é de 53,4%. A provisão adicional é de",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "R$ 3,4 mil.",
+      "B": "R$ 33,4 mil.",
+      "C": "R$ 46,6 mil.",
+      "D": "R$ 53,4 mil.",
+      "E": "R$ 100,0 mil."
+    },
+    "gabarito": "D",
+    "comentario": "100 × 53,4% = 53,4 mil, registrada de forma segregada (art. 79, II).",
+    "distratores": {
+      "A": "Usou o percentual de inadimplidas.",
+      "B": "Usou o percentual de C2.",
+      "C": "Calculou o complemento.",
+      "E": "Supôs 100%."
+    },
+    "verificacao": "assert round(100*0.534,1)==53.4 and round(100*(1-0.534),1)==46.6",
+    "base_legal": [
+      "Resolução BCB nº 352/2023, art. 78, § 1º, II"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "COS-0144",
+    "materia": "cosif",
+    "topico": "operacoes-credito/adicional-inadimplido",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 2,
+    "enunciado": "Instituição que adota a metodologia simplificada tem operação de C1 de R$ 400 mil inadimplida. Pela Resolução BCB nº 352/2023, a provisão adicional para inadimplidas de C1 é de 4,5% do valor contábil bruto. Seu valor é de",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "R$ 4,5 mil.",
+      "B": "R$ 13,6 mil.",
+      "C": "R$ 18,0 mil.",
+      "D": "R$ 22,0 mil.",
+      "E": "R$ 40,0 mil."
+    },
+    "gabarito": "C",
+    "comentario": "400 × 4,5% = 18 mil, além da provisão para perda incorrida do art. 76.",
+    "distratores": {
+      "A": "Aplicou sobre 100.",
+      "B": "Usou 3,4%.",
+      "D": "Usou 5,5%.",
+      "E": "Usou 10%, de problemáticos não inadimplidos."
+    },
+    "verificacao": "assert round(400*0.045,1)==18 and round(400*0.034,1)==13.6",
+    "base_legal": [
+      "Resolução BCB nº 352/2023, art. 78, § 1º, III"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "COS-0145",
+    "materia": "cosif",
+    "topico": "operacoes-credito/registro-segregado",
+    "prioridade": "A",
+    "formato": "afirmativas",
+    "dificuldade": 3,
+    "enunciado": "A Resolução BCB nº 352/2023 exige registro segregado de componentes da provisão. Sobre esse ponto, analise as afirmativas a seguir.\n\nEstá correto o que se afirma em",
+    "afirmativas": [
+      "A provisão para perda incorrida é registrada separadamente.",
+      "A provisão adicional da metodologia simplificada é registrada separadamente.",
+      "A parcela da perda esperada que excede a soma das anteriores é registrada separadamente."
+    ],
+    "alternativas": {
+      "A": "I, apenas.",
+      "B": "I e II, apenas.",
+      "C": "I e III, apenas.",
+      "D": "II e III, apenas.",
+      "E": "I, II e III."
+    },
+    "gabarito": "E",
+    "comentario": "Art. 79, I a III.",
+    "distratores": {
+      "A": "II e III também.",
+      "B": "III também.",
+      "C": "II também.",
+      "D": "I também."
+    },
+    "base_legal": [
+      "Resolução BCB nº 352/2023, art. 79"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "COS-0146",
+    "materia": "cosif",
+    "topico": "operacoes-credito/revisao-individual",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 1,
+    "enunciado": "Pela Resolução BCB nº 352/2023, os níveis de provisão para perdas incorridas devem ser observados",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "individualmente por ativo e revistos ao menos mensalmente.",
+      "B": "por carteira e revistos semestralmente.",
+      "C": "por contraparte e revistos anualmente.",
+      "D": "de forma agregada e revistos trimestralmente.",
+      "E": "individualmente e revistos apenas no balanço anual."
+    },
+    "gabarito": "A",
+    "comentario": "Art. 80, I e II.",
+    "distratores": {
+      "B": "Individual e mensal.",
+      "C": "Individual e mensal.",
+      "D": "Individual e mensal.",
+      "E": "Revisão mensal."
+    },
+    "base_legal": [
+      "Resolução BCB nº 352/2023, art. 80"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "COS-0147",
+    "materia": "cosif",
+    "topico": "operacoes-credito/inadimplido-def",
+    "prioridade": "A",
+    "formato": "lacunas",
+    "dificuldade": 1,
+    "enunciado": "Para a Resolução BCB nº 352/2023, considera-se _____ o ativo com atraso superior a _____ dias no pagamento de principal ou encargos, e a perda incorrida é _____ da perda esperada.\n\nAs lacunas do texto acima são, correta e respectivamente, preenchidas por",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "inadimplido, 90, um componente.",
+      "B": "problemático, 60, o complemento.",
+      "C": "inadimplido, 60, o complemento.",
+      "D": "baixado, 90, o complemento.",
+      "E": "problemático, 90, um componente."
+    },
+    "gabarito": "A",
+    "comentario": "Art. 76, § 2º, I e II.",
+    "distratores": {
+      "B": "Termo, prazo e relação errados.",
+      "C": "Prazo e relação errados.",
+      "D": "Termo e relação errados.",
+      "E": "O termo da 352 é inadimplido."
+    },
+    "base_legal": [
+      "Resolução BCB nº 352/2023, art. 76, § 2º"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "COS-0148",
+    "materia": "cosif",
+    "topico": "operacoes-credito/prazo-inferior",
+    "prioridade": "A",
+    "formato": "caso",
+    "dificuldade": 3,
+    "enunciado": "Um cliente com 45 dias de atraso teve redução significativa e documentada da capacidade de pagamento. Pela Resolução CMN nº 4.966/2021, a instituição",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "depende de autorização do Banco Central.",
+      "B": "só pode caracterizá-lo como problemático após 90 dias.",
+      "C": "deve baixá-lo a prejuízo de imediato.",
+      "D": "deve mantê-lo no primeiro estágio até 90 dias.",
+      "E": "deve caracterizá-lo como problemático antes dos 90 dias."
+    },
+    "gabarito": "E",
+    "comentario": "O art. 3º, § 1º, exige prazo inferior diante de evidência de redução significativa da capacidade financeira.",
+    "distratores": {
+      "A": "Não depende.",
+      "B": "Há prazo inferior obrigatório.",
+      "C": "Baixa exige recuperação improvável.",
+      "D": "Contraria o § 1º."
+    },
+    "base_legal": [
+      "Resolução CMN nº 4.966/2021, art. 3º, § 1º"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "COS-0149",
+    "materia": "cosif",
+    "topico": "operacoes-credito/recuperacao-judicial-nova",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 3,
+    "enunciado": "Crédito concedido a empresa após o deferimento de sua recuperação judicial, pela Resolução CMN nº 4.966/2021,",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "é sempre caracterizado como ativo problemático.",
+      "B": "pode não ser problemático, sem outro indicativo.",
+      "C": "é baixado a prejuízo já na origem.",
+      "D": "vai a valor justo no resultado, por exigência.",
+      "E": "fica dispensado de provisão por perdas."
+    },
+    "gabarito": "B",
+    "comentario": "O art. 3º, § 3º, admite não caracterizá-lo como problemático, desde que comprovada a ausência de outro indicativo.",
+    "distratores": {
+      "A": "Há exceção.",
+      "C": "Não há baixa automática.",
+      "D": "Classificação depende do modelo de negócios.",
+      "E": "Há provisão."
+    },
+    "base_legal": [
+      "Resolução CMN nº 4.966/2021, art. 3º, § 3º"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "COS-0150",
+    "materia": "cosif",
+    "topico": "operacoes-credito/contagio-contraparte",
+    "prioridade": "A",
+    "formato": "caso",
+    "dificuldade": 2,
+    "enunciado": "Uma empresa tem três contratos no banco; só o de capital de giro foi alocado no terceiro estágio. Pela Resolução CMN nº 4.966/2021, os demais contratos",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "vão ao segundo estágio por cautela.",
+      "B": "permanecem no estágio em que estão.",
+      "C": "devem ser realocados no terceiro estágio.",
+      "D": "são baixados a prejuízo.",
+      "E": "passam a ser avaliados ao valor justo."
+    },
+    "gabarito": "C",
+    "comentario": "O art. 37, § 5º, manda realocar todos os instrumentos da mesma contraparte para o terceiro estágio.",
+    "distratores": {
+      "A": "Vão ao terceiro.",
+      "B": "Há arrasto.",
+      "D": "Não há baixa.",
+      "E": "Não há reclassificação."
+    },
+    "base_legal": [
+      "Resolução CMN nº 4.966/2021, art. 37, § 5º"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "COS-0151",
+    "materia": "cosif",
+    "topico": "operacoes-credito/retorno-primeiro",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 2,
+    "enunciado": "Pela Resolução CMN nº 4.966/2021, um instrumento do segundo estágio pode voltar ao primeiro quando",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "houver nova garantia, qualquer que seja o risco.",
+      "B": "tiver passado 12 meses no segundo estágio.",
+      "C": "o cliente quitar uma parcela em atraso.",
+      "D": "fatos novos comprovados reduzirem o risco ao nível original.",
+      "E": "o Banco Central autorizar a realocação."
+    },
+    "gabarito": "D",
+    "comentario": "Art. 37, § 4º.",
+    "distratores": {
+      "A": "O critério é o risco.",
+      "B": "Não há prazo.",
+      "C": "Não basta.",
+      "E": "Não depende."
+    },
+    "base_legal": [
+      "Resolução CMN nº 4.966/2021, art. 37, § 4º"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "COS-0152",
+    "materia": "cosif",
+    "topico": "operacoes-credito/revisao-perda-esperada",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 1,
+    "enunciado": "Uma instituição tem patrimônio líquido de R$ 2 bilhões. Pela Resolução CMN nº 4.966/2021, a perda esperada das exposições a uma contraparte deve ser revista a cada seis meses, no mínimo, se o montante superar",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "R$ 20 milhões.",
+      "B": "R$ 50 milhões.",
+      "C": "R$ 100 milhões.",
+      "D": "R$ 200 milhões.",
+      "E": "R$ 400 milhões."
+    },
+    "gabarito": "C",
+    "comentario": "Limiar de 5% do PL: 2.000 × 5% = 100 milhões.",
+    "distratores": {
+      "A": "Usou 1%.",
+      "B": "Usou 2,5%.",
+      "D": "Usou 10%.",
+      "E": "Usou 20%."
+    },
+    "verificacao": "assert 2000*0.05==100",
+    "base_legal": [
+      "Resolução CMN nº 4.966/2021, art. 41"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "COS-0153",
+    "materia": "cosif",
+    "topico": "operacoes-credito/ead-ccf",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 2,
+    "enunciado": "Um cliente no primeiro estágio tem limite rotativo de R$ 50 mil, dos quais R$ 20 mil utilizados. Estima-se que 40% do saldo não utilizado será sacado em 12 meses. Com PD de 12 meses de 5% e LGD de 60%, a provisão total (saldo utilizado e compromisso) é de",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "R$ 0,36 mil.",
+      "B": "R$ 0,60 mil.",
+      "C": "R$ 0,96 mil.",
+      "D": "R$ 1,20 mil.",
+      "E": "R$ 1,50 mil."
+    },
+    "gabarito": "C",
+    "comentario": "Exposição = 20 + 40% × 30 = 32; provisão = 32 × 5% × 60% = 0,96 mil.",
+    "distratores": {
+      "A": "Considerou só o compromisso.",
+      "B": "Considerou só o saldo utilizado.",
+      "D": "Aplicou 40% sobre o limite total.",
+      "E": "Usou o limite total."
+    },
+    "verificacao": "ead=20+0.4*30\nassert round(ead*0.05*0.6,2)==0.96 and round(20*0.03,2)==0.6 and round(50*0.03,2)==1.5 and round(12*0.03,2)==0.36 and round((20+0.4*50)*0.03,2)==1.2",
+    "base_legal": [
+      "Resolução CMN nº 4.966/2021, art. 45, IV, e § 2º"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "COS-0154",
+    "materia": "cosif",
+    "topico": "operacoes-credito/pd-lgd-garantia",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 2,
+    "enunciado": "Um crédito de R$ 500 mil, no terceiro estágio, tem garantia com valor presente provável de realização de R$ 300 mil, já líquido dos custos de recuperação. Considerando PD de 100% e recuperação integral da garantia, a perda esperada é de",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "R$ 120 mil.",
+      "B": "R$ 160 mil.",
+      "C": "R$ 200 mil.",
+      "D": "R$ 300 mil.",
+      "E": "R$ 500 mil."
+    },
+    "gabarito": "C",
+    "comentario": "LGD = (500 − 300) ÷ 500 = 40%; perda = 500 × 40% = 200.",
+    "distratores": {
+      "A": "Multiplicou 40% por 300.",
+      "B": "Aplicou PD de 80%.",
+      "D": "Informou a garantia.",
+      "E": "Ignorou a garantia."
+    },
+    "verificacao": "assert 500-300==200 and round(200*0.8)==160 and round(0.4*300)==120",
+    "base_legal": [
+      "Resolução CMN nº 4.966/2021, art. 40, II"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "COS-0155",
+    "materia": "cosif",
+    "topico": "operacoes-credito/provisao-variacao",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 2,
+    "enunciado": "Uma carteira tinha provisão de R$ 30 mil. Na revisão mensal, a perda esperada passou a R$ 42 mil, com R$ 5 mil de baixas no mês contra a provisão. O efeito no resultado do mês é despesa de",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "R$ 42 mil.",
+      "B": "R$ 17 mil.",
+      "C": "R$ 12 mil.",
+      "D": "R$ 7 mil.",
+      "E": "R$ 5 mil."
+    },
+    "gabarito": "B",
+    "comentario": "Saldo após baixas: 30 − 5 = 25; complemento até 42: 17 mil de despesa.",
+    "distratores": {
+      "A": "Lançou todo o saldo.",
+      "C": "Ignorou as baixas.",
+      "D": "Subtraiu as baixas da variação.",
+      "E": "Informou as baixas."
+    },
+    "verificacao": "assert 42-(30-5)==17 and 42-30==12 and 12-5==7",
+    "base_legal": [
+      "Resolução CMN nº 4.966/2021, art. 48"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "COS-0156",
+    "materia": "cosif",
+    "topico": "operacoes-credito/simplificada-pj",
+    "prioridade": "A",
+    "formato": "incorreta",
+    "dificuldade": 2,
+    "enunciado": "Na metodologia simplificada da Resolução CMN nº 4.966/2021, para contraparte pessoa jurídica, devem ser considerados os itens abaixo, à exceção de um. Assinale-o.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "A situação econômico-financeira.",
+      "B": "O valor de mercado das ações da empresa.",
+      "C": "O grau de endividamento.",
+      "D": "O histórico de pagamentos.",
+      "E": "Os limites de crédito."
+    },
+    "gabarito": "B",
+    "comentario": "O art. 51, I, lista situação econômico-financeira, endividamento, histórico de pagamentos, limites, entre outros; não cita valor de mercado das ações.",
+    "distratores": {
+      "A": "Alínea a.",
+      "C": "Alínea b.",
+      "D": "Alínea c.",
+      "E": "Alínea d."
+    },
+    "base_legal": [
+      "Resolução CMN nº 4.966/2021, art. 51, I"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "COS-0157",
+    "materia": "cosif",
+    "topico": "operacoes-credito/s4-autorizacao",
+    "prioridade": "A",
+    "formato": "vf",
+    "dificuldade": 3,
+    "enunciado": "Sobre a metodologia simplificada na Resolução CMN nº 4.966/2021, avalie se as afirmativas a seguir são verdadeiras (V) ou falsas (F).\n\nAs afirmativas são, respectivamente,",
+    "afirmativas": [
+      "É obrigatória para instituições do S4 e do S5.",
+      "Instituições do S4 podem usar a metodologia completa mediante prévia autorização do Banco Central.",
+      "Instituições do S5 podem optar livremente pela metodologia completa."
+    ],
+    "alternativas": {
+      "A": "V – V – V.",
+      "B": "F – V – F.",
+      "C": "V – V – F.",
+      "D": "V – F – V.",
+      "E": "F – F – V."
+    },
+    "gabarito": "C",
+    "comentario": "Art. 50, caput e § 1º; a faculdade alcança só o S4, com autorização.",
+    "distratores": {
+      "A": "III é falsa.",
+      "B": "I é verdadeira.",
+      "D": "II é verdadeira.",
+      "E": "Inverteu."
+    },
+    "base_legal": [
+      "Resolução CMN nº 4.966/2021, art. 50"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "COS-0158",
+    "materia": "cosif",
+    "topico": "operacoes-credito/bc-provisao-complementar",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 2,
+    "enunciado": "Se o Banco Central identificar insuficiência na provisão para perdas esperadas de uma instituição, pode determinar, segundo a Resolução CMN nº 4.966/2021,",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "a liquidação extrajudicial imediata.",
+      "B": "a constituição de provisão complementar.",
+      "C": "a baixa de toda a carteira.",
+      "D": "o cancelamento da autorização para funcionar.",
+      "E": "a substituição do auditor independente."
+    },
+    "gabarito": "B",
+    "comentario": "Art. 69, III, c, além da realocação em estágios e da redefinição de grupos homogêneos.",
+    "distratores": {
+      "A": "Medida da Lei 6.024, sem relação direta.",
+      "C": "Desproporcional e não prevista.",
+      "D": "Não prevista no artigo.",
+      "E": "Não prevista no artigo."
+    },
+    "base_legal": [
+      "Resolução CMN nº 4.966/2021, art. 69, III"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "COS-0159",
+    "materia": "cosif",
+    "topico": "operacoes-credito/renegociacao-comparacao",
+    "prioridade": "A",
+    "formato": "caso",
+    "dificuldade": 3,
+    "enunciado": "Dois contratos, de R$ 5 mil (o mais antigo) e de R$ 495 mil, foram renegociados em um só, sem caracterizar reestruturação. Para avaliar aumento significativo do risco, compara-se o risco do instrumento renegociado com o",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "do contrato mais antigo, sempre.",
+      "B": "do contrato de maior valor.",
+      "C": "da média dos dois contratos.",
+      "D": "da data da renegociação.",
+      "E": "do contrato de maior risco."
+    },
+    "gabarito": "B",
+    "comentario": "Regra: o mais antigo, salvo se seu valor não for significativo; então, o de maior valor (art. 38, § 1º, II).",
+    "distratores": {
+      "A": "Há exceção para valor não significativo.",
+      "C": "Não há média.",
+      "D": "A comparação é com a alocação original.",
+      "E": "Não é o critério."
+    },
+    "base_legal": [
+      "Resolução CMN nº 4.966/2021, art. 38, § 1º, II"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "COS-0160",
+    "materia": "cosif",
+    "topico": "operacoes-credito/falencia-calc",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 1,
+    "enunciado": "Teve falência decretada uma empresa devedora de R$ 80 mil, com provisão constituída de R$ 50 mil. Pela Resolução BCB nº 352/2023, a despesa adicional de provisão é de",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "R$ 30 mil.",
+      "B": "R$ 50 mil.",
+      "C": "R$ 80 mil.",
+      "D": "R$ 40 mil.",
+      "E": "zero."
+    },
+    "gabarito": "A",
+    "comentario": "Provisão de 100% do valor contábil bruto a partir da falência: complemento de 30 mil.",
+    "distratores": {
+      "B": "Informou a provisão existente.",
+      "C": "Ignorou a já constituída.",
+      "D": "Supôs 50% de provisão.",
+      "E": "Há complemento."
+    },
+    "verificacao": "assert 80-50==30",
+    "base_legal": [
+      "Resolução BCB nº 352/2023, art. 77"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "COS-0161",
+    "materia": "cosif",
+    "topico": "operacoes-credito/retorno-estagio2",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 2,
+    "enunciado": "Um crédito alocado no primeiro estágio no reconhecimento inicial passou ao terceiro e depois deixou de ser problemático. Pela regra geral da Resolução CMN nº 4.966/2021, ele vai ao",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "estágio escolhido pela instituição.",
+      "B": "primeiro estágio.",
+      "C": "terceiro estágio.",
+      "D": "segundo estágio.",
+      "E": "primeiro estágio após 6 meses."
+    },
+    "gabarito": "D",
+    "comentario": "Art. 37, II, b; o § 3º admite o primeiro estágio se o risco voltar a nível semelhante ao original.",
+    "distratores": {
+      "A": "Não há escolha livre.",
+      "B": "É exceção, não regra.",
+      "C": "Deixou de ser problemático.",
+      "E": "Não há prazo."
+    },
+    "base_legal": [
+      "Resolução CMN nº 4.966/2021, art. 37, II, b"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "COS-0162",
+    "materia": "cosif",
+    "topico": "operacoes-credito/cessao-retencao-calc",
+    "prioridade": "A",
+    "formato": "calculo",
+    "dificuldade": 2,
+    "enunciado": "Um banco cedeu carteira de R$ 1.000 mil por R$ 950 mil, com coobrigação integral (retenção substancial de riscos e benefícios). No momento da cessão, o banco",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "mantém o ativo e reconhece passivo de R$ 950 mil.",
+      "B": "baixa o ativo e reconhece perda de R$ 50 mil.",
+      "C": "baixa o ativo e reconhece passivo de R$ 50 mil.",
+      "D": "mantém o ativo e reconhece receita de R$ 950 mil.",
+      "E": "mantém metade do ativo e baixa a outra metade dele."
+    },
+    "gabarito": "A",
+    "comentario": "Na retenção substancial o ativo permanece, e o valor recebido é passivo; a diferença é apropriada pelo prazo.",
+    "distratores": {
+      "B": "É o tratamento com transferência.",
+      "C": "Não há baixa.",
+      "D": "Não é receita.",
+      "E": "Não há divisão."
+    },
+    "verificacao": "assert 1000-950==50",
+    "base_legal": [
+      "Resolução CMN nº 4.966/2021, art. 29"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": false
+  },
+  {
+    "id": "COS-0163",
+    "materia": "cosif",
+    "topico": "operacoes-credito/bases-calculo",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 1,
+    "enunciado": "Na Resolução CMN nº 4.966/2021, a base de cálculo da provisão para operações de arrendamento mercantil é",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "o valor residual garantido no contrato.",
+      "B": "o valor contábil bruto da operação.",
+      "C": "o custo de aquisição do bem arrendado.",
+      "D": "o valor presente do total a receber.",
+      "E": "o valor justo do bem na data-base."
+    },
+    "gabarito": "D",
+    "comentario": "Art. 45, II.",
+    "distratores": {
+      "A": "É só um componente.",
+      "B": "Base dos demais ativos.",
+      "C": "Não é a base.",
+      "E": "Não é a base."
+    },
+    "base_legal": [
+      "Resolução CMN nº 4.966/2021, art. 45"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "COS-0164",
+    "materia": "cosif",
+    "topico": "pr-consolidacao/cooperativa-acrescimo",
+    "prioridade": "B",
+    "formato": "calculo",
+    "dificuldade": 2,
+    "enunciado": "Uma cooperativa singular não filiada a central, que não optou pelo RWA simplificado, tem RWA de R$ 200 milhões. Pela Resolução CMN nº 4.958/2021, seu requerimento mínimo de PR é de",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "R$ 8 milhões.",
+      "B": "R$ 12 milhões.",
+      "C": "R$ 16 milhões.",
+      "D": "R$ 20 milhões.",
+      "E": "R$ 24 milhões."
+    },
+    "gabarito": "E",
+    "comentario": "O fator F de 8% é acrescido de 4 pontos: 12% × 200 = 24 milhões.",
+    "distratores": {
+      "A": "Usou 4%.",
+      "B": "Usou 6%.",
+      "C": "Ignorou o acréscimo.",
+      "D": "Acrescentou 2 pontos."
+    },
+    "verificacao": "assert round(200*0.12)==24 and round(200*0.08)==16",
+    "base_legal": [
+      "Resolução CMN nº 4.958/2021, arts. 4º e 7º"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "COS-0165",
+    "materia": "cosif",
+    "topico": "pr-consolidacao/acp-sistemico-s1",
+    "prioridade": "B",
+    "formato": "correta",
+    "dificuldade": 1,
+    "enunciado": "Pela Resolução CMN nº 4.958/2021, a parcela ACP Sistêmico do adicional de capital principal é exigida",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "apenas em períodos de expansão do crédito.",
+      "B": "de todas as instituições do art. 1º.",
+      "C": "apenas das cooperativas de crédito.",
+      "D": "das instituições do S4 e do S5.",
+      "E": "apenas das instituições enquadradas no S1."
+    },
+    "gabarito": "E",
+    "comentario": "O art. 8º, § 2º, limita o ACP Sistêmico ao S1; Conservação e Contracíclico alcançam todas.",
+    "distratores": {
+      "A": "Descreve a lógica do Contracíclico.",
+      "B": "Vale para Conservação e Contracíclico.",
+      "C": "Não é o critério.",
+      "D": "Não é o critério."
+    },
+    "base_legal": [
+      "Resolução CMN nº 4.958/2021, art. 8º"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "COS-0166",
+    "materia": "cosif",
+    "topico": "pr-consolidacao/nivel1-folga",
+    "prioridade": "B",
+    "formato": "calculo",
+    "dificuldade": 2,
+    "enunciado": "Um banco tem RWA de R$ 1.000 milhões, capital principal de R$ 70 milhões e capital complementar de R$ 10 milhões. A folga em relação ao requerimento mínimo de Nível I (sem considerar o ACP) é de",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "R$ 0.",
+      "B": "R$ 10 milhões.",
+      "C": "R$ 20 milhões.",
+      "D": "R$ 25 milhões.",
+      "E": "R$ 35 milhões."
+    },
+    "gabarito": "C",
+    "comentario": "Nível I = 70 + 10 = 80; mínimo de 6% × 1.000 = 60; folga de 20.",
+    "distratores": {
+      "A": "Há folga.",
+      "B": "Comparou o CP com o mínimo de Nível I.",
+      "D": "Comparou o CP com 4,5%.",
+      "E": "Comparou o CP com 3,5%."
+    },
+    "verificacao": "assert 80-0.06*1000==20 and 70-0.045*1000==25 and 70-60==10",
+    "base_legal": [
+      "Resolução CMN nº 4.958/2021, arts. 5º e 6º"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "COS-0167",
+    "materia": "cosif",
+    "topico": "pr-consolidacao/consolidacao-finalidade",
+    "prioridade": "B",
+    "formato": "correta",
+    "dificuldade": 2,
+    "enunciado": "A Resolução CMN nº 4.950/2021 trata dos critérios contábeis aplicáveis à elaboração dos documentos contábeis consolidados do",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "grupo de empresas controladas por fundos de investimento.",
+      "B": "grupo econômico para fins tributários.",
+      "C": "conglomerado financeiro para fins societários exclusivamente.",
+      "D": "conjunto das cooperativas do sistema.",
+      "E": "conglomerado prudencial."
+    },
+    "gabarito": "E",
+    "comentario": "A ementa da resolução refere-se aos documentos contábeis consolidados do conglomerado prudencial.",
+    "distratores": {
+      "A": "Não é objeto.",
+      "B": "Não é objeto.",
+      "C": "Não é objeto.",
+      "D": "Não é objeto."
+    },
+    "base_legal": [
+      "Resolução CMN nº 4.950/2021, art. 1º"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "COS-0168",
+    "materia": "cosif",
+    "topico": "pr-consolidacao/ajuste-intangivel",
+    "prioridade": "B",
+    "formato": "calculo",
+    "dificuldade": 2,
+    "enunciado": "Um banco tem patrimônio líquido elegível a capital principal de R$ 500 milhões, com ativos intangíveis de R$ 40 milhões e ágio por rentabilidade futura de R$ 25 milhões. Considerando apenas esses ajustes prudenciais, o capital principal é de",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "R$ 565 milhões.",
+      "B": "R$ 500 milhões.",
+      "C": "R$ 475 milhões.",
+      "D": "R$ 460 milhões.",
+      "E": "R$ 435 milhões."
+    },
+    "gabarito": "E",
+    "comentario": "Ambos são ajustes prudenciais deduzidos: 500 − 40 − 25 = 435.",
+    "distratores": {
+      "A": "Somou os ajustes.",
+      "B": "Não deduziu.",
+      "C": "Deduziu só o ágio.",
+      "D": "Deduziu só os intangíveis."
+    },
+    "verificacao": "assert 500-40-25==435",
+    "base_legal": [
+      "Resolução CMN nº 4.955/2021, art. 5º"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "COS-0169",
+    "materia": "cosif",
+    "topico": "controles-auditoria/proporcionalidade",
+    "prioridade": "B",
+    "formato": "correta",
+    "dificuldade": 1,
+    "enunciado": "Pela Resolução CMN nº 4.968/2021, os sistemas de controles internos devem ser compatíveis com",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "as normas internacionais de auditoria, exclusivamente.",
+      "B": "um modelo único definido pelo Banco Central do Brasil.",
+      "C": "o padrão adotado pelo maior banco do mesmo segmento.",
+      "D": "o custo máximo definido pelo conselho fiscal da entidade.",
+      "E": "o porte, a complexidade e o perfil de risco da instituição."
+    },
+    "gabarito": "E",
+    "comentario": "Art. 2º: natureza, porte, complexidade, estrutura, perfil de risco e modelo de negócio (proporcionalidade).",
+    "distratores": {
+      "A": "Não é o critério.",
+      "B": "Não há modelo único.",
+      "C": "Não é o critério.",
+      "D": "Não é o critério."
+    },
+    "base_legal": [
+      "Resolução CMN nº 4.968/2021, art. 2º"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "COS-0170",
+    "materia": "cosif",
+    "topico": "controles-auditoria/caracteristicas-essenciais",
+    "prioridade": "B",
+    "formato": "afirmativas",
+    "dificuldade": 2,
+    "enunciado": "Segundo a Resolução CMN nº 4.968/2021, os sistemas de controles internos devem:\n\nEstá correto o que se afirma em",
+    "afirmativas": [
+      "ser contínuos e efetivos, com atividades de controle para todos os níveis de negócios e riscos.",
+      "integrar as atividades rotineiras das áreas relevantes.",
+      "ser revisados apenas quando houver determinação do Banco Central."
+    ],
+    "alternativas": {
+      "A": "I, apenas.",
+      "B": "I e II, apenas.",
+      "C": "I e III, apenas.",
+      "D": "II e III, apenas.",
+      "E": "I, II e III."
+    },
+    "gabarito": "B",
+    "comentario": "Art. 4º, I e II; o inciso III exige revisão e atualização periódicas.",
+    "distratores": {
+      "A": "II também.",
+      "C": "III é falsa.",
+      "D": "I é verdadeira.",
+      "E": "III é falsa."
+    },
+    "base_legal": [
+      "Resolução CMN nº 4.968/2021, art. 4º"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "COS-0171",
+    "materia": "cosif",
+    "topico": "controles-auditoria/alta-administracao",
+    "prioridade": "B",
+    "formato": "incorreta",
+    "dificuldade": 2,
+    "enunciado": "A Resolução CMN nº 4.968/2021 determina que a diretoria e o conselho de administração se envolvam ativamente na definição dos controles internos. Não constitui forma desse envolvimento prevista na norma:",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "garantir recursos suficientes para as atividades de controle.",
+      "B": "promover elevados padrões éticos e de integridade.",
+      "C": "estabelecer cultura com ênfase nos controles internos.",
+      "D": "manter estrutura organizacional adequada.",
+      "E": "executar pessoalmente os testes de controle."
+    },
+    "gabarito": "E",
+    "comentario": "O art. 7º lista os incisos I a IV; testes são atribuição de outras funções, como a auditoria interna.",
+    "distratores": {
+      "A": "Inciso IV.",
+      "B": "Inciso I.",
+      "C": "Inciso II.",
+      "D": "Inciso III."
+    },
+    "base_legal": [
+      "Resolução CMN nº 4.968/2021, art. 7º"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "COS-0172",
+    "materia": "cosif",
+    "topico": "controles-auditoria/auditor-cvm",
+    "prioridade": "B",
+    "formato": "correta",
+    "dificuldade": 1,
+    "enunciado": "Pela Resolução CMN nº 4.910/2021, as demonstrações financeiras das instituições autorizadas devem ser auditadas por auditores independentes registrados",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "na Comissão de Valores Mobiliários.",
+      "B": "no Banco Central do Brasil.",
+      "C": "no Tribunal de Contas da União.",
+      "D": "na Receita Federal.",
+      "E": "no Conselho Monetário Nacional."
+    },
+    "gabarito": "A",
+    "comentario": "Art. 2º.",
+    "distratores": {
+      "B": "Não é o registro exigido.",
+      "C": "Não é o órgão.",
+      "D": "Não é o órgão.",
+      "E": "Não registra auditores."
+    },
+    "base_legal": [
+      "Resolução CMN nº 4.910/2021, art. 2º"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "COS-0173",
+    "materia": "cosif",
+    "topico": "controles-auditoria/comite-composicao",
+    "prioridade": "B",
+    "formato": "lacunas",
+    "dificuldade": 1,
+    "enunciado": "O comitê de auditoria deve ter, no mínimo, _____ integrantes, que não podem ser nem ter sido, nos últimos _____ meses, diretores da instituição.\n\nAs lacunas do texto acima são, correta e respectivamente, preenchidas por",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "dois, seis.",
+      "B": "cinco, doze.",
+      "C": "três, vinte e quatro.",
+      "D": "três, doze.",
+      "E": "cinco, vinte e quatro."
+    },
+    "gabarito": "D",
+    "comentario": "Art. 9º, caput e I, a.",
+    "distratores": {
+      "A": "Número e prazo errados.",
+      "B": "Mínimo é três.",
+      "C": "Prazo é doze.",
+      "E": "Número e prazo errados."
+    },
+    "base_legal": [
+      "Resolução CMN nº 4.910/2021, art. 9º"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": true
+  },
+  {
+    "id": "COS-0174",
+    "materia": "cosif",
+    "topico": "controles-auditoria/continuidade",
+    "prioridade": "B",
+    "formato": "caso",
+    "dificuldade": 3,
+    "enunciado": "O auditor concluiu que há incerteza relevante sobre a continuidade operacional de uma instituição, adequadamente divulgada em nota explicativa. Pelas normas de auditoria, o relatório deve conter",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "apenas um parágrafo de outros assuntos.",
+      "B": "opinião adversa sobre as demonstrações.",
+      "C": "abstenção de opinião por falta de evidência.",
+      "D": "opinião com ressalva por limitação de escopo.",
+      "E": "opinião sem modificação e seção sobre a incerteza."
+    },
+    "gabarito": "E",
+    "comentario": "Com divulgação adequada, mantém-se a opinião e inclui-se seção sobre incerteza relevante relacionada à continuidade operacional.",
+    "distratores": {
+      "A": "Seção própria é exigida.",
+      "B": "Exigiria distorção generalizada.",
+      "C": "Exigiria impossibilidade de obter evidência.",
+      "D": "Não há limitação."
+    },
+    "base_legal": [
+      "NBC TA 570"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": false
+  },
+  {
+    "id": "COS-0175",
+    "materia": "cosif",
+    "topico": "controles-auditoria/enfase",
+    "prioridade": "B",
+    "formato": "correta",
+    "dificuldade": 1,
+    "enunciado": "O parágrafo de ênfase no relatório do auditor serve para",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "modificar a opinião emitida pelo auditor.",
+      "B": "destacar assunto divulgado e fundamental ao leitor.",
+      "C": "relatar distorção relevante não corrigida.",
+      "D": "comunicar limitação de escopo do trabalho.",
+      "E": "substituir os principais assuntos de auditoria."
+    },
+    "gabarito": "B",
+    "comentario": "A ênfase não modifica a opinião e se refere a assunto adequadamente apresentado ou divulgado.",
+    "distratores": {
+      "A": "Não modifica.",
+      "C": "Seria ressalva ou adversa.",
+      "D": "Seria ressalva ou abstenção.",
+      "E": "São seções distintas."
+    },
+    "base_legal": [
+      "NBC TA 706"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": false
+  },
+  {
+    "id": "COS-0176",
+    "materia": "cosif",
+    "topico": "estrutura-cosif/plano-contas-grupos",
+    "prioridade": "B",
+    "formato": "vf",
+    "dificuldade": 2,
+    "enunciado": "Sobre a estrutura do Cosif, avalie se as afirmativas a seguir são verdadeiras (V) ou falsas (F).\n\nAs afirmativas são, respectivamente,",
+    "afirmativas": [
+      "O plano de contas é de uso obrigatório pelas instituições autorizadas a funcionar pelo Banco Central.",
+      "As contas de compensação registram atos administrativos que podem vir a afetar o patrimônio.",
+      "O Cosif dispensa a observância do regime de competência."
+    ],
+    "alternativas": {
+      "A": "V – V – V.",
+      "B": "F – V – F.",
+      "C": "V – V – F.",
+      "D": "V – F – V.",
+      "E": "F – F – V."
+    },
+    "gabarito": "C",
+    "comentario": "O plano é obrigatório e as contas de compensação registram atos que podem afetar o patrimônio; a competência é obrigatória.",
+    "distratores": {
+      "A": "III é falsa.",
+      "B": "I é verdadeira.",
+      "D": "II é verdadeira.",
+      "E": "Inverteu."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": false
+  },
+  {
+    "id": "COS-0177",
+    "materia": "cosif",
+    "topico": "estrutura-cosif/margem-intermediacao",
+    "prioridade": "B",
+    "formato": "calculo",
+    "dificuldade": 1,
+    "enunciado": "Um banco teve receitas da intermediação financeira de R$ 900 milhões e despesas da intermediação de R$ 600 milhões, das quais R$ 120 milhões de provisão para perdas esperadas. O resultado bruto da intermediação financeira é de",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "R$ 180 milhões.",
+      "B": "R$ 300 milhões.",
+      "C": "R$ 420 milhões.",
+      "D": "R$ 780 milhões.",
+      "E": "R$ 1.500 milhões."
+    },
+    "gabarito": "B",
+    "comentario": "900 − 600 = 300; a provisão já integra as despesas da intermediação.",
+    "distratores": {
+      "A": "Deduziu a provisão duas vezes.",
+      "C": "Excluiu a provisão das despesas.",
+      "D": "Deduziu só a provisão.",
+      "E": "Somou."
+    },
+    "verificacao": "assert 900-600==300 and 900-480==420 and 300-120==180",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": false
+  },
+  {
+    "id": "COS-0178",
+    "materia": "cosif",
+    "topico": "estrutura-cosif/roe-calc",
+    "prioridade": "B",
+    "formato": "calculo",
+    "dificuldade": 1,
+    "enunciado": "Um banco teve lucro líquido de R$ 180 milhões e patrimônio líquido médio de R$ 1.200 milhões. O retorno sobre o patrimônio líquido médio é de",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "1,5%.",
+      "B": "6,7%.",
+      "C": "12,0%.",
+      "D": "15,0%.",
+      "E": "18,0%."
+    },
+    "gabarito": "D",
+    "comentario": "180 ÷ 1.200 = 15%.",
+    "distratores": {
+      "A": "Errou a escala.",
+      "B": "Inverteu e dividiu por 100.",
+      "C": "Usou 1.500 no denominador.",
+      "E": "Dividiu por 1.000."
+    },
+    "verificacao": "assert 180/1200==0.15 and round(180/1500,2)==0.12",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": false
+  },
+  {
+    "id": "COS-0179",
+    "materia": "cosif",
+    "topico": "estrutura-cosif/dfc-classificacao",
+    "prioridade": "B",
+    "formato": "caso",
+    "dificuldade": 1,
+    "enunciado": "Na demonstração dos fluxos de caixa de um banco, a concessão de empréstimos a clientes é classificada, em regra, como fluxo das atividades",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "de investimento.",
+      "B": "operacionais.",
+      "C": "de financiamento.",
+      "D": "não monetárias.",
+      "E": "de capital."
+    },
+    "gabarito": "B",
+    "comentario": "Em instituições financeiras, conceder crédito é a atividade principal: fluxo operacional.",
+    "distratores": {
+      "A": "Seria em empresas não financeiras.",
+      "C": "Refere-se a captações de capital próprio e dívida de financiamento.",
+      "D": "Há fluxo de caixa.",
+      "E": "Categoria inexistente."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": false
+  },
+  {
+    "id": "COS-0180",
+    "materia": "cosif",
+    "topico": "tvm-derivativos-cambio/compromissada-receita",
+    "prioridade": "B",
+    "formato": "calculo",
+    "dificuldade": 2,
+    "enunciado": "Um banco comprou títulos com compromisso de revenda por R$ 1.000 mil, com revenda em 30 dias por R$ 1.012 mil. Após 15 dias, considerando apropriação linear, a receita reconhecida é de",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "R$ 0.",
+      "B": "R$ 3 mil.",
+      "C": "R$ 6 mil.",
+      "D": "R$ 12 mil.",
+      "E": "R$ 1.006 mil."
+    },
+    "gabarito": "C",
+    "comentario": "12 × 15 ÷ 30 = 6 mil, apropriados pro rata.",
+    "distratores": {
+      "A": "Há apropriação.",
+      "B": "Usou um quarto.",
+      "D": "Reconheceu tudo.",
+      "E": "Informou o saldo do ativo."
+    },
+    "verificacao": "assert 12*15/30==6",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": false
+  },
+  {
+    "id": "COS-0181",
+    "materia": "cosif",
+    "topico": "tvm-derivativos-cambio/futuro-di-ajuste",
+    "prioridade": "B",
+    "formato": "calculo",
+    "dificuldade": 3,
+    "enunciado": "Um banco vendeu 10 contratos de DI futuro (posição vendida em PU). O PU de ajuste caiu de 95.000 para 94.900 pontos, a R$ 1 por ponto. O ajuste diário é",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "crédito de R$ 1.000.",
+      "B": "débito de R$ 1.000.",
+      "C": "crédito de R$ 100.",
+      "D": "débito de R$ 100.",
+      "E": "crédito de R$ 10.000."
+    },
+    "gabarito": "A",
+    "comentario": "Vendido em PU ganha com a queda: 10 × 100 × 1 = R$ 1.000 a receber, registrado em resultado.",
+    "distratores": {
+      "B": "Sinal invertido.",
+      "C": "Ignorou os contratos.",
+      "D": "Ignorou contratos e sinal.",
+      "E": "Multiplicou por 100."
+    },
+    "verificacao": "assert 10*(95000-94900)*1==1000",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": false
+  },
+  {
+    "id": "COS-0182",
+    "materia": "cosif",
+    "topico": "tvm-derivativos-cambio/swap-liquido",
+    "prioridade": "B",
+    "formato": "calculo",
+    "dificuldade": 2,
+    "enunciado": "Em um swap com nocional de R$ 10 milhões, o banco recebe 12% e paga 11% ao ano. No período anual, o resultado líquido é",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "ganho de R$ 100 mil.",
+      "B": "perda de R$ 100 mil.",
+      "C": "ganho de R$ 1,2 milhão.",
+      "D": "ganho de R$ 1,1 milhão.",
+      "E": "ganho de R$ 230 mil."
+    },
+    "gabarito": "A",
+    "comentario": "10 milhões × (12% − 11%) = 100 mil.",
+    "distratores": {
+      "B": "Sinal invertido.",
+      "C": "Considerou só a ponta ativa.",
+      "D": "Considerou só a passiva.",
+      "E": "Somou as pontas e subtraiu 2 milhões."
+    },
+    "verificacao": "assert round(10000*(0.12-0.11))==100",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": false
+  },
+  {
+    "id": "COS-0183",
+    "materia": "cosif",
+    "topico": "tvm-derivativos-cambio/variacao-cambial-calc",
+    "prioridade": "B",
+    "formato": "calculo",
+    "dificuldade": 1,
+    "enunciado": "Um banco tem ativo de US$ 2 milhões. O dólar passou de R$ 5,00 para R$ 5,30. A variação cambial reconhecida no resultado é",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "ganho de R$ 600 mil.",
+      "B": "perda de R$ 600 mil.",
+      "C": "ganho de R$ 300 mil.",
+      "D": "ganho de R$ 10,6 milhões.",
+      "E": "ganho de R$ 60 mil."
+    },
+    "gabarito": "A",
+    "comentario": "2 milhões × 0,30 = 600 mil de ganho, no resultado (art. 21 da Resolução CMN 4.966/2021).",
+    "distratores": {
+      "B": "Sinal invertido.",
+      "C": "Usou US$ 1 milhão.",
+      "D": "Informou o saldo.",
+      "E": "Errou a escala."
+    },
+    "verificacao": "assert round(2000*0.3)==600",
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": false
+  },
+  {
+    "id": "COS-0184",
+    "materia": "cosif",
+    "topico": "tvm-derivativos-cambio/hedge-economico-sem-contabil",
+    "prioridade": "B",
+    "formato": "correta",
+    "dificuldade": 2,
+    "enunciado": "Um banco contratou derivativo para proteger economicamente uma carteira de crédito ao custo amortizado, sem designá-lo formalmente em contabilidade de hedge. Nesse caso,",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "o derivativo fica registrado ao custo amortizado.",
+      "B": "o crédito passa a ser avaliado a valor justo no resultado.",
+      "C": "o derivativo vai a valor justo no resultado, e o crédito não muda.",
+      "D": "a variação do derivativo vai ao patrimônio líquido.",
+      "E": "ambos deixam de ser registrados no balanço patrimonial."
+    },
+    "gabarito": "C",
+    "comentario": "Sem designação e documentação, não se aplica contabilidade de hedge, o que gera descasamento contábil.",
+    "distratores": {
+      "A": "Derivativos vão a valor justo.",
+      "B": "Não há ajuste do item.",
+      "D": "Seria hedge de fluxo de caixa designado.",
+      "E": "Não decorre."
+    },
+    "base_legal": [],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 3,
+    "conferido": false
   }
 ]

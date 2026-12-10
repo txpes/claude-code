@@ -6112,24 +6112,24 @@
     "prioridade": "B",
     "formato": "calculo",
     "dificuldade": 2,
-    "enunciado": "Dois bens têm, na base, preços 10 e 20 e, no período atual, preços 12 e 20 e quantidades 10 e 5. O índice de preços de Paasche do período atual é",
+    "enunciado": "Dois bens têm, na base, preços 10 e 20 e, no período atual, preços 12 e 20 e quantidades 5 e 10. O índice de preços de Paasche do período atual é",
     "afirmativas": [],
     "alternativas": {
-      "A": "100.",
-      "B": "105.",
-      "C": "110.",
-      "D": "112.",
+      "A": "96,2.",
+      "B": "100.",
+      "C": "104.",
+      "D": "110.",
       "E": "120."
     },
     "gabarito": "C",
-    "comentario": "Paasche = Σp₁q₁ ÷ Σp₀q₁ = (120 + 100) ÷ (100 + 100) = 1,10.",
+    "comentario": "Paasche = Σp₁q₁ ÷ Σp₀q₁ = (60 + 200) ÷ (50 + 200) = 260 ÷ 250 = 1,04, ou 104.",
     "distratores": {
-      "A": "Ignorou a alta do primeiro bem.",
-      "B": "Fez média simples dos relativos.",
-      "D": "Usou o relativo do primeiro bem com peso excessivo.",
+      "A": "Inverteu a razão (250 ÷ 260).",
+      "B": "Ignorou a alta do primeiro bem.",
+      "D": "Fez média simples dos relativos.",
       "E": "Usou só o primeiro bem."
     },
-    "verificacao": "assert (12*10+20*5)/(10*10+20*5)==1.1",
+    "verificacao": "assert (12*5+20*10)/(10*5+20*10)==1.04 and (1.2+1)/2==1.1 and round(250/260*100,1)==96.2",
     "base_legal": [],
     "tema_atual": false,
     "fonte": "inedita",
@@ -6336,7 +6336,7 @@
       "B": "preferir efeitos aleatórios.",
       "C": "preferir MQO agrupado.",
       "D": "aceitar a exogeneidade dos efeitos individuais.",
-      "E": "usar primeira diferença em vez de painel."
+      "E": "abandonar o painel e usar só um corte transversal."
     },
     "gabarito": "A",
     "comentario": "Rejeita-se H₀ de que os efeitos não se correlacionam com os regressores: EA seria inconsistente.",
@@ -6344,7 +6344,7 @@
       "B": "Seria inconsistente.",
       "C": "Também inconsistente.",
       "D": "Foi rejeitada.",
-      "E": "Não decorre."
+      "E": "O corte transversal também sofre o viés dos efeitos omitidos."
     },
     "base_legal": [],
     "tema_atual": false,
