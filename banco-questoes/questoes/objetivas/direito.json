@@ -1714,5 +1714,2588 @@
     "fonte": "inedita",
     "lote": 1,
     "conferido": true
+  },
+  {
+    "id": "DIR-0053",
+    "materia": "direito",
+    "topico": "constituicao-economica/emissao-moeda",
+    "prioridade": "B",
+    "formato": "correta",
+    "dificuldade": 1,
+    "enunciado": "Sobre a emissão de moeda na Constituição Federal, assinale a afirmativa correta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "A competência da União para emitir moeda é exercida exclusivamente pelo Banco Central.",
+      "B": "A emissão de moeda é competência comum da União e dos Estados.",
+      "C": "O Tesouro Nacional pode emitir moeda em situações de calamidade.",
+      "D": "A emissão de moeda depende de autorização prévia do Senado em cada operação.",
+      "E": "O Conselho Monetário Nacional exerce diretamente a emissão de moeda."
+    },
+    "gabarito": "A",
+    "comentario": "A emissão de moeda é competência da União (art. 21, VII), exercida exclusivamente pelo Banco Central (art. 164, caput).",
+    "distratores": {
+      "B": "A competência é da União.",
+      "C": "O exercício é exclusivo do Banco Central.",
+      "D": "Não há autorização caso a caso.",
+      "E": "O exercício é do Banco Central."
+    },
+    "base_legal": [
+      "CF, art. 21, VII",
+      "CF, art. 164, caput"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0054",
+    "materia": "direito",
+    "topico": "constituicao-economica/vedacoes-bc",
+    "prioridade": "B",
+    "formato": "incorreta",
+    "dificuldade": 2,
+    "enunciado": "Sobre o art. 164 da Constituição Federal, assinale a afirmativa incorreta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "O Banco Central pode comprar e vender títulos do Tesouro para regular a oferta de moeda.",
+      "B": "As disponibilidades de caixa da União são depositadas no Banco Central.",
+      "C": "O Banco Central pode emprestar ao Tesouro Nacional, desde que por prazo inferior a um ano.",
+      "D": "É vedado ao Banco Central emprestar a entidade que não seja instituição financeira.",
+      "E": "As disponibilidades dos Estados são depositadas em instituições financeiras oficiais, ressalvados os casos previstos em lei."
+    },
+    "gabarito": "C",
+    "comentario": "O § 1º veda ao Banco Central conceder, direta ou indiretamente, empréstimos ao Tesouro Nacional, sem exceção de prazo. As demais afirmativas reproduzem o art. 164.",
+    "distratores": {
+      "A": "É verdadeira: § 2º.",
+      "B": "É verdadeira: § 3º.",
+      "D": "É verdadeira: § 1º.",
+      "E": "É verdadeira: § 3º."
+    },
+    "base_legal": [
+      "CF, art. 164, §§ 1º a 3º"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0055",
+    "materia": "direito",
+    "topico": "constituicao-economica/disponibilidades-caixa",
+    "prioridade": "B",
+    "formato": "caso",
+    "dificuldade": 2,
+    "enunciado": "O governador do Estado Alfa pretende depositar as disponibilidades de caixa do Tesouro estadual em banco privado que oferece maior remuneração. À luz da Constituição Federal, essas disponibilidades devem ser depositadas",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "em instituições financeiras oficiais, ressalvados os casos previstos em lei.",
+      "B": "obrigatoriamente no Banco Central.",
+      "C": "em qualquer instituição financeira, a critério do governador.",
+      "D": "no Tesouro Nacional, que as repassa ao Estado.",
+      "E": "em instituição escolhida por licitação, sempre a de maior remuneração."
+    },
+    "gabarito": "A",
+    "comentario": "O art. 164, § 3º, reserva o Banco Central às disponibilidades da União; as dos Estados vão para instituições financeiras oficiais, ressalvados os casos previstos em lei.",
+    "distratores": {
+      "B": "O depósito no Banco Central é para a União.",
+      "C": "A regra é a instituição oficial.",
+      "D": "Não há esse repasse.",
+      "E": "A Constituição não fixa esse critério."
+    },
+    "base_legal": [
+      "CF, art. 164, § 3º"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0056",
+    "materia": "direito",
+    "topico": "constituicao-economica/titulos-tesouro",
+    "prioridade": "B",
+    "formato": "lacunas",
+    "dificuldade": 1,
+    "enunciado": "Segundo a Constituição, o Banco Central poderá comprar e vender títulos de emissão do _____, com o objetivo de regular a oferta de _____ ou a taxa de _____.\n\nAs lacunas do texto acima são, correta e respectivamente, preenchidas por",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "Tesouro Nacional, crédito, juros.",
+      "B": "Tesouro Nacional, crédito, câmbio.",
+      "C": "próprio Banco Central, moeda, câmbio.",
+      "D": "próprio Banco Central, crédito, juros.",
+      "E": "Tesouro Nacional, moeda, juros."
+    },
+    "gabarito": "E",
+    "comentario": "O art. 164, § 2º, autoriza a compra e venda de títulos do Tesouro para regular a oferta de moeda ou a taxa de juros.",
+    "distratores": {
+      "A": "O objetivo é regular a oferta de moeda.",
+      "B": "O texto fala em moeda e juros.",
+      "C": "Os títulos são do Tesouro Nacional.",
+      "D": "Os títulos são do Tesouro, e o objetivo é a oferta de moeda."
+    },
+    "base_legal": [
+      "CF, art. 164, § 2º"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0057",
+    "materia": "direito",
+    "topico": "constituicao-economica/sistema-financeiro",
+    "prioridade": "B",
+    "formato": "vf",
+    "dificuldade": 2,
+    "enunciado": "Avalie se as afirmativas a seguir, sobre o art. 192 da Constituição Federal em sua redação vigente, são verdadeiras (V) ou falsas (F).\n\nAs afirmativas são, respectivamente,",
+    "afirmativas": [
+      "O sistema financeiro nacional será regulado por leis complementares.",
+      "A Constituição limita a taxa de juros reais a 12% ao ano.",
+      "O sistema financeiro abrange as cooperativas de crédito."
+    ],
+    "alternativas": {
+      "A": "V – V – V.",
+      "B": "F – V – F.",
+      "C": "V – V – F.",
+      "D": "V – F – V.",
+      "E": "F – F – V."
+    },
+    "gabarito": "D",
+    "comentario": "O art. 192 prevê regulação por leis complementares e menciona as cooperativas de crédito. O limite de juros de 12% constava do § 3º, revogado.",
+    "distratores": {
+      "A": "Aceitou o limite de juros, revogado.",
+      "B": "Negou a regulação por leis complementares e as cooperativas.",
+      "C": "Aceitou o limite e negou as cooperativas.",
+      "E": "Negou a regulação por leis complementares."
+    },
+    "base_legal": [
+      "CF, art. 192"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0058",
+    "materia": "direito",
+    "topico": "constituicao-economica/competencias-legislativas",
+    "prioridade": "B",
+    "formato": "afirmativas",
+    "dificuldade": 2,
+    "enunciado": "Analise as afirmativas a seguir, sobre competências constitucionais em matéria monetária e financeira.\n\nEstá correto o que se afirma em",
+    "afirmativas": [
+      "Compete à União administrar as reservas cambiais e fiscalizar as operações de crédito, câmbio e capitalização.",
+      "Compete privativamente à União legislar sobre sistema monetário e política de crédito e câmbio.",
+      "Os Estados têm competência concorrente para legislar sobre política de crédito."
+    ],
+    "alternativas": {
+      "A": "I, apenas.",
+      "B": "I e II, apenas.",
+      "C": "I e III, apenas.",
+      "D": "II e III, apenas.",
+      "E": "I, II e III."
+    },
+    "gabarito": "B",
+    "comentario": "I reproduz o art. 21, VIII; II, o art. 22, VI e VII. A política de crédito é de competência legislativa privativa da União, e não concorrente.",
+    "distratores": {
+      "A": "Rejeitou a competência privativa.",
+      "C": "Aceitou a competência concorrente.",
+      "D": "Aceitou III e rejeitou I.",
+      "E": "Aceitou III, que é falsa."
+    },
+    "base_legal": [
+      "CF, art. 21, VIII",
+      "CF, art. 22, VI e VII"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0059",
+    "materia": "direito",
+    "topico": "constituicao-economica/orgaos-competencias",
+    "prioridade": "B",
+    "formato": "colunas",
+    "dificuldade": 2,
+    "enunciado": "Relacione cada órgão à atribuição constitucional correspondente.\n\n1. Senado Federal\n2. Congresso Nacional, com sanção\n3. Presidente da República\n4. Banco Central\n\nA relação correta, de cima para baixo, é",
+    "afirmativas": [
+      "( ) Dispor sobre moeda, seus limites de emissão e o montante da dívida mobiliária federal.",
+      "( ) Aprovar previamente a escolha do presidente e dos diretores do Banco Central.",
+      "( ) Emitir moeda, como competência da União.",
+      "( ) Nomear o presidente e os diretores do Banco Central, após aprovação."
+    ],
+    "alternativas": {
+      "A": "2 – 1 – 4 – 3.",
+      "B": "1 – 2 – 4 – 3.",
+      "C": "2 – 3 – 4 – 1.",
+      "D": "2 – 1 – 3 – 4.",
+      "E": "4 – 1 – 2 – 3."
+    },
+    "gabarito": "A",
+    "comentario": "Moeda e dívida mobiliária: Congresso (art. 48, XIV); aprovação: Senado (art. 52, III, d); emissão: Banco Central (art. 164); nomeação: Presidente (art. 84, XIV).",
+    "distratores": {
+      "B": "Trocou Senado e Congresso.",
+      "C": "Trocou Senado e Presidente.",
+      "D": "Trocou Banco Central e Presidente.",
+      "E": "Trocou Congresso e Banco Central."
+    },
+    "base_legal": [
+      "CF, arts. 48, XIV; 52, III, d; 84, XIV; 164"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0060",
+    "materia": "direito",
+    "topico": "constituicao-economica/aprovacao-senado",
+    "prioridade": "B",
+    "formato": "lacunas",
+    "dificuldade": 2,
+    "enunciado": "Compete privativamente ao Senado Federal aprovar previamente, por voto _____, após arguição _____, a escolha do presidente e dos diretores do Banco Central, que são nomeados pelo _____.\n\nAs lacunas do texto acima são, correta e respectivamente, preenchidas por",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "aberto, reservada, Presidente da República.",
+      "B": "aberto, pública, Presidente da República.",
+      "C": "secreto, reservada, Ministro da Fazenda.",
+      "D": "secreto, pública, Presidente da República.",
+      "E": "aberto, pública, Ministro da Fazenda."
+    },
+    "gabarito": "D",
+    "comentario": "O art. 52, III, d, prevê voto secreto após arguição pública; a nomeação cabe ao Presidente da República (art. 84, XIV).",
+    "distratores": {
+      "A": "O voto é secreto, e a arguição é pública.",
+      "B": "O voto é secreto.",
+      "C": "A arguição é pública, e quem nomeia é o Presidente.",
+      "E": "O voto é secreto, e quem nomeia é o Presidente."
+    },
+    "base_legal": [
+      "CF, art. 52, III, d",
+      "CF, art. 84, XIV"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0061",
+    "materia": "direito",
+    "topico": "constituicao-economica/principios-ordem-economica",
+    "prioridade": "B",
+    "formato": "incorreta",
+    "dificuldade": 1,
+    "enunciado": "O art. 170 da Constituição Federal enumera os princípios da ordem econômica. Assinale a opção que não figura entre eles.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "Livre concorrência entre os agentes econômicos.",
+      "B": "Defesa do consumidor.",
+      "C": "Busca do pleno emprego.",
+      "D": "Proteção do produto nacional ante o estrangeiro.",
+      "E": "Redução das desigualdades regionais e sociais."
+    },
+    "gabarito": "D",
+    "comentario": "O art. 170 lista, entre outros, soberania nacional, livre concorrência, defesa do consumidor, redução das desigualdades e busca do pleno emprego. Não há princípio de proteção contra a concorrência estrangeira.",
+    "distratores": {
+      "A": "Consta do inciso IV.",
+      "B": "Consta do inciso V.",
+      "C": "Consta do inciso VIII.",
+      "E": "Consta do inciso VII."
+    },
+    "base_legal": [
+      "CF, art. 170"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0062",
+    "materia": "direito",
+    "topico": "constituicao-economica/livre-iniciativa",
+    "prioridade": "B",
+    "formato": "caso",
+    "dificuldade": 2,
+    "enunciado": "Um empresário sustenta que, pelo princípio da livre iniciativa, pode abrir instituição financeira sem autorização de órgão público. À luz do art. 170, parágrafo único, da Constituição, o argumento",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "procede, pois só a prestação de serviços públicos exige autorização ou concessão do poder público.",
+      "B": "procede, pois nenhuma atividade econômica pode depender de autorização de órgão público, por força da livre iniciativa.",
+      "C": "não procede, pois o livre exercício admite exigência de autorização nos casos previstos em lei.",
+      "D": "não procede, pois toda atividade econômica depende de autorização prévia de órgão público competente.",
+      "E": "procede, desde que o capital da instituição seja integralmente nacional e integralizado em espécie."
+    },
+    "gabarito": "C",
+    "comentario": "É assegurado o livre exercício de atividade econômica independentemente de autorização, salvo nos casos previstos em lei, como o das instituições financeiras.",
+    "distratores": {
+      "A": "Atividades econômicas também podem exigir autorização.",
+      "B": "A ressalva legal admite autorização.",
+      "D": "A regra é a liberdade.",
+      "E": "A origem do capital não afasta a exigência legal."
+    },
+    "base_legal": [
+      "CF, art. 170, parágrafo único"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0063",
+    "materia": "direito",
+    "topico": "constituicao-economica/exploracao-direta",
+    "prioridade": "B",
+    "formato": "lacunas",
+    "dificuldade": 2,
+    "enunciado": "Ressalvados os casos previstos na Constituição, a exploração direta de atividade econômica pelo Estado só será permitida quando necessária aos imperativos da _____ ou a relevante interesse _____, conforme definidos em _____.\n\nAs lacunas do texto acima são, correta e respectivamente, preenchidas por",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "soberania nacional, econômico, lei.",
+      "B": "soberania nacional, coletivo, decreto.",
+      "C": "segurança nacional, público, decreto.",
+      "D": "segurança nacional, coletivo, lei.",
+      "E": "segurança nacional, econômico, decreto."
+    },
+    "gabarito": "D",
+    "comentario": "O art. 173, caput, exige imperativo de segurança nacional ou relevante interesse coletivo, definidos em lei.",
+    "distratores": {
+      "A": "O texto fala em segurança nacional e interesse coletivo.",
+      "B": "O texto fala em segurança nacional e exige lei.",
+      "C": "O interesse é coletivo, definido em lei.",
+      "E": "O interesse é coletivo, definido em lei."
+    },
+    "base_legal": [
+      "CF, art. 173, caput"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0064",
+    "materia": "direito",
+    "topico": "constituicao-economica/estatais-privilegios",
+    "prioridade": "B",
+    "formato": "vf",
+    "dificuldade": 2,
+    "enunciado": "Avalie se as afirmativas a seguir, sobre empresas públicas e sociedades de economia mista que exploram atividade econômica, são verdadeiras (V) ou falsas (F).\n\nAs afirmativas são, respectivamente,",
+    "afirmativas": [
+      "Sujeitam-se ao regime jurídico próprio das empresas privadas quanto às obrigações tributárias.",
+      "Podem gozar de privilégios fiscais não extensivos às do setor privado.",
+      "Seu estatuto jurídico deve dispor sobre licitação e contratação, observados os princípios da administração pública."
+    ],
+    "alternativas": {
+      "A": "V – V – V.",
+      "B": "F – V – F.",
+      "C": "V – V – F.",
+      "D": "V – F – V.",
+      "E": "F – F – V."
+    },
+    "gabarito": "D",
+    "comentario": "O art. 173, § 1º, II e III, sujeita essas estatais ao regime privado e prevê regras de licitação no estatuto; o § 2º veda privilégios fiscais não extensivos ao setor privado.",
+    "distratores": {
+      "A": "Aceitou os privilégios fiscais.",
+      "B": "Negou o regime privado e o estatuto.",
+      "C": "Aceitou os privilégios e negou o estatuto.",
+      "E": "Negou o regime privado."
+    },
+    "base_legal": [
+      "CF, art. 173, §§ 1º e 2º"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0065",
+    "materia": "direito",
+    "topico": "constituicao-economica/estado-regulador",
+    "prioridade": "B",
+    "formato": "correta",
+    "dificuldade": 1,
+    "enunciado": "Sobre o Estado como agente normativo e regulador da atividade econômica, nos termos do art. 174 da Constituição, assinale a afirmativa correta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "As funções de fiscalização e incentivo dispensam previsão em lei.",
+      "B": "O planejamento é determinante para os setores público e privado.",
+      "C": "O planejamento é indicativo para o setor público e determinante para o privado.",
+      "D": "O Estado exerce apenas a função de fiscalização, vedado o incentivo.",
+      "E": "O planejamento é determinante para o setor público e indicativo para o setor privado."
+    },
+    "gabarito": "E",
+    "comentario": "O Estado exerce, na forma da lei, fiscalização, incentivo e planejamento, sendo este determinante para o setor público e indicativo para o privado.",
+    "distratores": {
+      "A": "As funções são exercidas na forma da lei.",
+      "B": "Para o setor privado, o planejamento é indicativo.",
+      "C": "Inverteu os papéis.",
+      "D": "O incentivo é função expressa."
+    },
+    "base_legal": [
+      "CF, art. 174, caput"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0066",
+    "materia": "direito",
+    "topico": "constituicao-economica/capital-estrangeiro",
+    "prioridade": "B",
+    "formato": "correta",
+    "dificuldade": 2,
+    "enunciado": "Sobre o capital estrangeiro na Constituição Federal, assinale a afirmativa correta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "A participação do capital estrangeiro no sistema financeiro é matéria de lei ordinária.",
+      "B": "É vedada a participação de capital estrangeiro em instituições que integram o sistema financeiro nacional.",
+      "C": "A remessa de lucros ao exterior é proibida, devendo os lucros ser reinvestidos integralmente no País.",
+      "D": "O ingresso de capital estrangeiro depende de autorização do Senado Federal em cada investimento realizado.",
+      "E": "A lei disciplinará os investimentos de capital estrangeiro, incentivará os reinvestimentos e regulará a remessa de lucros."
+    },
+    "gabarito": "E",
+    "comentario": "O art. 172 remete à lei a disciplina do capital estrangeiro; no sistema financeiro, o art. 192 exige leis complementares para tratar da participação do capital estrangeiro.",
+    "distratores": {
+      "A": "O art. 192 exige leis complementares.",
+      "B": "O art. 192 admite essa participação, regulada por lei complementar.",
+      "C": "A remessa é regulada, e não proibida.",
+      "D": "Não há essa autorização caso a caso."
+    },
+    "base_legal": [
+      "CF, arts. 172 e 192"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0067",
+    "materia": "direito",
+    "topico": "constituicao-economica/abuso-poder-economico",
+    "prioridade": "B",
+    "formato": "caso",
+    "dificuldade": 2,
+    "enunciado": "Três grandes bancos combinam tarifas para eliminar concorrentes menores e elevar seus lucros arbitrariamente. Segundo a Constituição, essa conduta",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "só pode ser punida se envolver instituição pública.",
+      "B": "é lícita, pois a livre iniciativa protege a fixação de preços.",
+      "C": "configura abuso do poder econômico, a ser reprimido pela lei.",
+      "D": "é matéria exclusiva de defesa do consumidor, sem relevância concorrencial.",
+      "E": "configura crime de responsabilidade dos dirigentes."
+    },
+    "gabarito": "C",
+    "comentario": "O art. 173, § 4º, determina que a lei reprima o abuso do poder econômico que vise à dominação dos mercados, à eliminação da concorrência e ao aumento arbitrário dos lucros.",
+    "distratores": {
+      "A": "A repressão alcança agentes privados.",
+      "B": "A livre iniciativa convive com a livre concorrência.",
+      "D": "A conduta é concorrencial.",
+      "E": "Crime de responsabilidade é de agentes políticos."
+    },
+    "base_legal": [
+      "CF, art. 173, § 4º"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0068",
+    "materia": "direito",
+    "topico": "constituicao-economica/responsabilidade-pj",
+    "prioridade": "B",
+    "formato": "incorreta",
+    "dificuldade": 2,
+    "enunciado": "Sobre a responsabilização por atos contra a ordem econômica e financeira, nos termos do art. 173 da Constituição, assinale a afirmativa incorreta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "A lei estabelecerá a responsabilidade da pessoa jurídica.",
+      "B": "A responsabilidade da pessoa jurídica não prejudica a responsabilidade individual dos dirigentes.",
+      "C": "As punições devem ser compatíveis com a natureza da pessoa jurídica.",
+      "D": "A responsabilidade da pessoa jurídica afasta a responsabilidade individual dos dirigentes.",
+      "E": "A regra alcança atos contra a economia popular."
+    },
+    "gabarito": "D",
+    "comentario": "O § 5º prevê a responsabilidade da pessoa jurídica sem prejuízo da responsabilidade individual dos dirigentes.",
+    "distratores": {
+      "A": "É verdadeira.",
+      "B": "É verdadeira.",
+      "C": "É verdadeira.",
+      "E": "É verdadeira."
+    },
+    "base_legal": [
+      "CF, art. 173, § 5º"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0069",
+    "materia": "direito",
+    "topico": "constituicao-economica/lei-complementar-financas",
+    "prioridade": "B",
+    "formato": "afirmativas",
+    "dificuldade": 2,
+    "enunciado": "O art. 163 da Constituição reserva certas matérias à lei complementar. Analise as afirmativas a seguir.\n\nEstá correto o que se afirma em",
+    "afirmativas": [
+      "Emissão e resgate de títulos da dívida pública.",
+      "Operações de câmbio realizadas por órgãos e entidades dos entes federativos.",
+      "Sustentabilidade da dívida, com indicadores de apuração."
+    ],
+    "alternativas": {
+      "A": "I, apenas.",
+      "B": "I e II, apenas.",
+      "C": "I e III, apenas.",
+      "D": "II e III, apenas.",
+      "E": "I, II e III."
+    },
+    "gabarito": "E",
+    "comentario": "Os três temas constam do art. 163 (incisos IV, VI e VIII).",
+    "distratores": {
+      "A": "Rejeitou os incisos VI e VIII.",
+      "B": "Rejeitou o inciso VIII.",
+      "C": "Rejeitou o inciso VI.",
+      "D": "Rejeitou o inciso IV."
+    },
+    "base_legal": [
+      "CF, art. 163, IV, VI e VIII"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0070",
+    "materia": "direito",
+    "topico": "constituicao-economica/sustentabilidade-divida",
+    "prioridade": "B",
+    "formato": "correta",
+    "dificuldade": 2,
+    "enunciado": "Sobre o art. 164-A da Constituição Federal, assinale a afirmativa correta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "Os planos e orçamentos não precisam refletir a compatibilidade dos indicadores fiscais com a dívida.",
+      "B": "Só a União deve conduzir sua política fiscal de modo a manter a dívida pública em níveis sustentáveis.",
+      "C": "O dispositivo fixa em 60% do PIB o limite da dívida bruta de cada ente da Federação.",
+      "D": "A sustentabilidade da dívida é disciplinada por lei ordinária de cada ente da Federação.",
+      "E": "Os entes devem conduzir as políticas fiscais para manter a dívida pública em níveis sustentáveis."
+    },
+    "gabarito": "E",
+    "comentario": "O art. 164-A obriga União, Estados, Distrito Federal e Municípios a manter a dívida em níveis sustentáveis, na forma da lei complementar do art. 163, VIII, e os orçamentos devem refletir essa compatibilidade.",
+    "distratores": {
+      "A": "O parágrafo único exige essa compatibilidade.",
+      "B": "Alcança todos os entes.",
+      "C": "A Constituição não fixa esse limite.",
+      "D": "A matéria é de lei complementar."
+    },
+    "base_legal": [
+      "CF, art. 164-A"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0071",
+    "materia": "direito",
+    "topico": "constituicao-economica/servicos-publicos",
+    "prioridade": "B",
+    "formato": "caso",
+    "dificuldade": 1,
+    "enunciado": "Um Município pretende conceder a uma empresa privada o serviço de transporte coletivo, escolhendo-a diretamente por sua experiência. Segundo o art. 175 da Constituição, a concessão",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "deve ser feita sempre por meio de licitação.",
+      "B": "pode ser feita diretamente, por se tratar de serviço local.",
+      "C": "depende apenas de autorização do Legislativo municipal.",
+      "D": "é vedada, pois serviços públicos só podem ser prestados diretamente.",
+      "E": "pode dispensar licitação se a empresa tiver notória especialização."
+    },
+    "gabarito": "A",
+    "comentario": "Incumbe ao poder público prestar serviços públicos diretamente ou sob concessão ou permissão, sempre por licitação.",
+    "distratores": {
+      "B": "A exigência de licitação vale para todos os entes.",
+      "C": "A autorização não supre a licitação.",
+      "D": "Admite-se concessão ou permissão.",
+      "E": "O art. 175 diz \"sempre através de licitação\"."
+    },
+    "base_legal": [
+      "CF, art. 175"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0072",
+    "materia": "direito",
+    "topico": "constituicao-economica/emprestimos-bc-entidades",
+    "prioridade": "B",
+    "formato": "caso",
+    "dificuldade": 3,
+    "enunciado": "Uma empresa estatal não financeira, em dificuldade, solicita empréstimo direto ao Banco Central. Paralelamente, um banco comercial privado solicita operação de redesconto. À luz do art. 164 da Constituição, assinale a afirmativa correta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "Ambas as operações são vedadas.",
+      "B": "O empréstimo à estatal é vedado; a operação com o banco comercial não encontra essa vedação.",
+      "C": "Ambas são permitidas, se aprovadas pelo Conselho Monetário Nacional.",
+      "D": "O empréstimo à estatal é permitido, pois ela integra a administração indireta.",
+      "E": "A operação com o banco comercial é vedada, pois o banco é privado."
+    },
+    "gabarito": "B",
+    "comentario": "O § 1º veda empréstimos do Banco Central ao Tesouro e a órgão ou entidade que não seja instituição financeira. Operações com instituições financeiras, como o redesconto, não são alcançadas.",
+    "distratores": {
+      "A": "A vedação não alcança instituições financeiras.",
+      "C": "A vedação constitucional não pode ser afastada pelo CMN.",
+      "D": "A estatal não financeira está alcançada pela vedação.",
+      "E": "A natureza privada não atrai a vedação."
+    },
+    "base_legal": [
+      "CF, art. 164, § 1º"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0073",
+    "materia": "direito",
+    "topico": "constituicao-economica/monopolio-uniao",
+    "prioridade": "B",
+    "formato": "incorreta",
+    "dificuldade": 2,
+    "enunciado": "Sobre a ordem econômica na Constituição Federal, assinale a afirmativa incorreta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "A pesquisa e a lavra de petróleo constituem monopólio da União.",
+      "B": "A lei apoiará e estimulará o cooperativismo.",
+      "C": "A exploração direta de atividade econômica pelo Estado é a regra geral.",
+      "D": "A lei reprimirá o abuso do poder econômico.",
+      "E": "É assegurado tratamento favorecido às empresas de pequeno porte constituídas sob as leis brasileiras."
+    },
+    "gabarito": "C",
+    "comentario": "A exploração direta pelo Estado é exceção, admitida por segurança nacional ou relevante interesse coletivo (art. 173). As demais reproduzem os arts. 170, 173, 174 e 177.",
+    "distratores": {
+      "A": "É verdadeira: art. 177, I.",
+      "B": "É verdadeira: art. 174, § 2º.",
+      "D": "É verdadeira: art. 173, § 4º.",
+      "E": "É verdadeira: art. 170, IX."
+    },
+    "base_legal": [
+      "CF, arts. 170, 173, 174 e 177"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0074",
+    "materia": "direito",
+    "topico": "constituicao-economica/pec-65",
+    "prioridade": "B",
+    "formato": "correta",
+    "dificuldade": 2,
+    "enunciado": "A PEC 65/2023 foi aprovada na Comissão de Constituição e Justiça do Senado em junho de 2026 e aguardava votação em plenário. Sobre o conteúdo e a situação da proposta naquela data, assinale a afirmativa correta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "Já foi promulgada e transformou o Banco Central em sociedade de economia mista, com capital aberto.",
+      "B": "Propõe inserir na Constituição a autonomia orçamentária e financeira do Banco Central e não fora votada em plenário.",
+      "C": "Revoga a autonomia técnica e operacional prevista na LC 179/2021 e restabelece mandatos coincidentes.",
+      "D": "Transfere ao Tesouro Nacional a competência de emitir moeda, hoje exercida pelo Banco Central.",
+      "E": "Dispensa a aprovação do Senado Federal para a escolha do presidente e dos diretores do Banco Central."
+    },
+    "gabarito": "B",
+    "comentario": "A proposta insere na Constituição a autonomia técnica, operacional, administrativa, orçamentária e financeira do Banco Central, como instituição de natureza especial. Em junho de 2026, aguardava o plenário do Senado.",
+    "distratores": {
+      "A": "A proposta não havia sido promulgada.",
+      "C": "A proposta amplia a autonomia, sem revogá-la.",
+      "D": "A emissão continua com o Banco Central.",
+      "E": "Não é esse o conteúdo da proposta."
+    },
+    "base_legal": [
+      "PEC 65/2023",
+      "LC 179/2021"
+    ],
+    "tema_atual": true,
+    "data_corte": "2026-06",
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": false
+  },
+  {
+    "id": "DIR-0075",
+    "materia": "direito",
+    "topico": "constituicao-economica/autonomia-bc",
+    "prioridade": "B",
+    "formato": "lacunas",
+    "dificuldade": 2,
+    "enunciado": "Pela legislação vigente, a LC 179/2021 assegura ao Banco Central autonomia _____, enquanto a relação financeira entre o Banco Central e o Tesouro é disciplinada pela Lei 13.820/2019. A PEC 65/2023 pretende inserir na Constituição também a autonomia _____ e _____.\n\nAs lacunas do texto acima são, correta e respectivamente, preenchidas por",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "técnica e operacional, orçamentária, financeira.",
+      "B": "orçamentária e financeira, técnica, operacional.",
+      "C": "técnica e operacional, legislativa, tributária.",
+      "D": "orçamentária e financeira, legislativa, tributária.",
+      "E": "legislativa, orçamentária, financeira."
+    },
+    "gabarito": "A",
+    "comentario": "A LC 179/2021 trouxe a autonomia técnica e operacional; a PEC 65/2023 pretende elevar à Constituição a autonomia administrativa, orçamentária e financeira.",
+    "distratores": {
+      "B": "Inverteu as autonomias da lei e da proposta.",
+      "C": "Não se cogita autonomia legislativa ou tributária.",
+      "D": "Inverteu e errou as autonomias.",
+      "E": "A LC 179/2021 não trata de autonomia legislativa."
+    },
+    "base_legal": [
+      "LC 179/2021",
+      "Lei 13.820/2019",
+      "PEC 65/2023"
+    ],
+    "tema_atual": true,
+    "data_corte": "2026-06",
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": false
+  },
+  {
+    "id": "DIR-0076",
+    "materia": "direito",
+    "topico": "constituicao-economica/atribuicoes-congresso",
+    "prioridade": "B",
+    "formato": "afirmativas",
+    "dificuldade": 2,
+    "enunciado": "Cabe ao Congresso Nacional, com a sanção do Presidente da República, dispor sobre as matérias de competência da União. Analise as afirmativas a seguir.\n\nEstá correto o que se afirma em",
+    "afirmativas": [
+      "Matéria financeira, cambial e monetária, instituições financeiras e suas operações.",
+      "Moeda, seus limites de emissão e montante da dívida mobiliária federal.",
+      "Aprovação da escolha dos diretores do Banco Central."
+    ],
+    "alternativas": {
+      "A": "I, apenas.",
+      "B": "I e II, apenas.",
+      "C": "I e III, apenas.",
+      "D": "II e III, apenas.",
+      "E": "I, II e III."
+    },
+    "gabarito": "B",
+    "comentario": "I e II reproduzem o art. 48, XIII e XIV. A aprovação dos diretores é competência privativa do Senado, sem sanção (art. 52, III, d).",
+    "distratores": {
+      "A": "Rejeitou o inciso XIV.",
+      "C": "Aceitou III e rejeitou o inciso XIV.",
+      "D": "Aceitou III e rejeitou o inciso XIII.",
+      "E": "Aceitou III, competência do Senado."
+    },
+    "base_legal": [
+      "CF, art. 48, XIII e XIV",
+      "CF, art. 52, III, d"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0077",
+    "materia": "direito",
+    "topico": "normas-sfn/composicao-sfn",
+    "prioridade": "A",
+    "formato": "incorreta",
+    "dificuldade": 1,
+    "enunciado": "Sobre a composição do Sistema Financeiro Nacional segundo o art. 1º da Lei nº 4.595/1964, assinale a afirmativa incorreta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "O Conselho Monetário Nacional integra o sistema.",
+      "B": "O Banco Central do Brasil integra o sistema.",
+      "C": "O Banco do Brasil e o BNDES são mencionados expressamente.",
+      "D": "A Caixa Econômica Federal é mencionada expressamente, em inciso próprio.",
+      "E": "As demais instituições financeiras públicas e privadas integram o sistema."
+    },
+    "gabarito": "D",
+    "comentario": "O art. 1º lista CMN, Banco Central, Banco do Brasil, BNDES e as demais instituições financeiras públicas e privadas. A Caixa integra o sistema como instituição pública, mas não tem inciso próprio.",
+    "distratores": {
+      "A": "É verdadeira: inciso I.",
+      "B": "É verdadeira: inciso II.",
+      "C": "É verdadeira: incisos III e IV.",
+      "E": "É verdadeira: inciso V."
+    },
+    "base_legal": [
+      "Lei nº 4.595/1964, art. 1º"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0078",
+    "materia": "direito",
+    "topico": "normas-sfn/conceito-instituicao",
+    "prioridade": "A",
+    "formato": "caso",
+    "dificuldade": 2,
+    "enunciado": "Uma pessoa física capta recursos de vizinhos com promessa de remuneração e os empresta a comerciantes da região, de forma eventual. Segundo a Lei nº 4.595/1964, essa pessoa",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "equipara-se a instituição financeira, ainda que atue de forma eventual.",
+      "B": "não se sujeita à lei, por ser pessoa física.",
+      "C": "só se equipara a instituição financeira se atuar de forma permanente.",
+      "D": "só se equipara a instituição financeira se tiver registro na CVM.",
+      "E": "equipara-se a instituição financeira apenas para fins tributários."
+    },
+    "gabarito": "A",
+    "comentario": "O art. 17, parágrafo único, equipara às instituições financeiras as pessoas físicas que exerçam coleta, intermediação ou aplicação de recursos de terceiros, de forma permanente ou eventual.",
+    "distratores": {
+      "B": "A lei equipara pessoas físicas.",
+      "C": "A atuação eventual basta.",
+      "D": "Não há essa exigência.",
+      "E": "A equiparação vale para a legislação em vigor."
+    },
+    "base_legal": [
+      "Lei nº 4.595/1964, art. 17"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0079",
+    "materia": "direito",
+    "topico": "normas-sfn/autorizacao-funcionamento",
+    "prioridade": "A",
+    "formato": "lacunas",
+    "dificuldade": 1,
+    "enunciado": "Segundo a Lei nº 4.595/1964, as instituições financeiras somente poderão funcionar no País mediante prévia autorização do _____ ou, quando forem estrangeiras, de _____ do Poder Executivo.\n\nAs lacunas do texto acima são, correta e respectivamente, preenchidas por",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "Conselho Monetário Nacional, decreto.",
+      "B": "Banco Central do Brasil, decreto.",
+      "C": "Banco Central do Brasil, lei.",
+      "D": "Ministério da Fazenda, portaria.",
+      "E": "Conselho Monetário Nacional, portaria."
+    },
+    "gabarito": "B",
+    "comentario": "O art. 18 exige autorização do Banco Central; para instituições estrangeiras, decreto do Poder Executivo.",
+    "distratores": {
+      "A": "A autorização é do Banco Central.",
+      "C": "Para estrangeiras, exige-se decreto.",
+      "D": "Errou o órgão e o ato.",
+      "E": "Errou o órgão e o ato."
+    },
+    "base_legal": [
+      "Lei nº 4.595/1964, art. 18"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0080",
+    "materia": "direito",
+    "topico": "normas-sfn/competencias-privativas",
+    "prioridade": "A",
+    "formato": "afirmativas",
+    "dificuldade": 2,
+    "enunciado": "Analise as afirmativas a seguir, sobre competências privativas do Banco Central previstas no art. 10 da Lei nº 4.595/1964.\n\nEstá correto o que se afirma em",
+    "afirmativas": [
+      "Determinar o recolhimento compulsório de até cem por cento dos depósitos à vista.",
+      "Realizar operações de redesconto e empréstimo com instituições financeiras.",
+      "Efetuar o controle dos capitais estrangeiros, nos termos da lei."
+    ],
+    "alternativas": {
+      "A": "I, apenas.",
+      "B": "I e II, apenas.",
+      "C": "I e III, apenas.",
+      "D": "II e III, apenas.",
+      "E": "I, II e III."
+    },
+    "gabarito": "E",
+    "comentario": "As três competências constam do art. 10 (incisos III, V e VII).",
+    "distratores": {
+      "A": "Rejeitou o redesconto e o controle de capitais.",
+      "B": "Rejeitou o controle de capitais.",
+      "C": "Rejeitou o redesconto.",
+      "D": "Rejeitou o recolhimento compulsório."
+    },
+    "base_legal": [
+      "Lei nº 4.595/1964, art. 10, III, V e VII"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0081",
+    "materia": "direito",
+    "topico": "normas-sfn/partes-relacionadas",
+    "prioridade": "A",
+    "formato": "caso",
+    "dificuldade": 3,
+    "enunciado": "O Banco Ípsilon pretende conceder empréstimo ao cunhado de um de seus diretores, em condições idênticas às oferecidas aos demais clientes de mesmo perfil, inclusive quanto a taxa, prazo e garantias. À luz do art. 34 da Lei nº 4.595/1964, a operação",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "é vedada, sem exceção, pois o cunhado é parte relacionada.",
+      "B": "é admitida, pois operações em condições de mercado são exceção à vedação.",
+      "C": "é admitida, pois parentes por afinidade não são partes relacionadas.",
+      "D": "depende de autorização prévia do Conselho Monetário Nacional em cada caso.",
+      "E": "é vedada, pois só se admitem operações com controladores."
+    },
+    "gabarito": "B",
+    "comentario": "O cunhado é parente por afinidade de segundo grau e, portanto, parte relacionada. A vedação, porém, excetua operações em condições compatíveis com as de mercado, sem benefícios diferenciados.",
+    "distratores": {
+      "A": "Há exceção para condições de mercado.",
+      "C": "Afins até o segundo grau são partes relacionadas.",
+      "D": "A exceção de mercado não exige autorização caso a caso.",
+      "E": "Não existe essa regra."
+    },
+    "base_legal": [
+      "Lei nº 4.595/1964, art. 34, §§ 3º e 4º"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0082",
+    "materia": "direito",
+    "topico": "normas-sfn/processo-sancionador",
+    "prioridade": "A",
+    "formato": "afirmativas",
+    "dificuldade": 2,
+    "enunciado": "Analise as afirmativas a seguir, sobre a Lei nº 13.506/2017.\n\nEstá correto o que se afirma em",
+    "afirmativas": [
+      "O Banco Central pode deixar de instaurar processo sancionador se considerada baixa a lesão ao bem jurídico tutelado.",
+      "O descumprimento de medidas coercitivas sujeita o infrator a multa cominatória por dia de atraso.",
+      "A instauração do processo sancionador ocorre por meio de publicação de edital, dispensada a citação."
+    ],
+    "alternativas": {
+      "A": "I, apenas.",
+      "B": "I e II, apenas.",
+      "C": "I e III, apenas.",
+      "D": "II e III, apenas.",
+      "E": "I, II e III."
+    },
+    "gabarito": "B",
+    "comentario": "I reproduz o art. 19, § 1º; II, o art. 18. A instauração ocorre por meio de citação (art. 19, § 2º).",
+    "distratores": {
+      "A": "Rejeitou a multa cominatória.",
+      "C": "Aceitou III e rejeitou II.",
+      "D": "Aceitou III e rejeitou I.",
+      "E": "Aceitou III, que é falsa."
+    },
+    "base_legal": [
+      "Lei nº 13.506/2017, arts. 18 e 19"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0083",
+    "materia": "direito",
+    "topico": "normas-sfn/sigilo-excecoes",
+    "prioridade": "A",
+    "formato": "vf",
+    "dificuldade": 2,
+    "enunciado": "Avalie se as afirmativas a seguir, sobre o sigilo bancário na Lei Complementar nº 105/2001, são verdadeiras (V) ou falsas (F).\n\nAs afirmativas são, respectivamente,",
+    "afirmativas": [
+      "A troca de informações entre instituições financeiras, para fins cadastrais, não viola o sigilo.",
+      "A revelação de informações com consentimento expresso dos interessados não viola o sigilo.",
+      "A comunicação de ilícitos penais às autoridades competentes viola o sigilo."
+    ],
+    "alternativas": {
+      "A": "V – V – V.",
+      "B": "F – V – F.",
+      "C": "V – V – F.",
+      "D": "V – F – V.",
+      "E": "F – F – V."
+    },
+    "gabarito": "C",
+    "comentario": "O art. 1º, § 3º, exclui da violação a troca cadastral, a revelação consentida e a comunicação de ilícitos penais ou administrativos.",
+    "distratores": {
+      "A": "Aceitou que comunicar ilícito viola o sigilo.",
+      "B": "Negou a exceção cadastral.",
+      "D": "Negou a revelação consentida e aceitou III.",
+      "E": "Inverteu as três afirmativas."
+    },
+    "base_legal": [
+      "LC nº 105/2001, art. 1º, § 3º"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0084",
+    "materia": "direito",
+    "topico": "normas-sfn/sigilo-fisco",
+    "prioridade": "A",
+    "formato": "caso",
+    "dificuldade": 2,
+    "enunciado": "Um auditor fiscal de um Município pretende examinar extratos bancários de um contribuinte, sem ordem judicial. Segundo o art. 6º da Lei Complementar nº 105/2001, o exame",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "depende sempre de autorização judicial prévia, por se tratar de dado protegido.",
+      "B": "é vedado, pois só autoridades fiscais federais podem examinar dados bancários de contribuintes.",
+      "C": "é possível, com processo ou procedimento fiscal em curso, se indispensável.",
+      "D": "é livre, a qualquer tempo, por se tratar de interesse público na arrecadação.",
+      "E": "depende de autorização do Banco Central."
+    },
+    "gabarito": "C",
+    "comentario": "O art. 6º autoriza autoridades fiscais da União, dos Estados, do DF e dos Municípios a examinar esses dados quando houver processo ou procedimento fiscal em curso e o exame for indispensável, mantido o sigilo.",
+    "distratores": {
+      "A": "O art. 6º dispensa ordem judicial nessas condições.",
+      "B": "O dispositivo alcança os quatro entes.",
+      "D": "Exige processo ou procedimento em curso.",
+      "E": "Não há essa exigência."
+    },
+    "base_legal": [
+      "LC nº 105/2001, art. 6º"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0085",
+    "materia": "direito",
+    "topico": "normas-sfn/comunicacao-mp",
+    "prioridade": "A",
+    "formato": "lacunas",
+    "dificuldade": 2,
+    "enunciado": "Verificando indícios de crime de ação pública, o Banco Central e a CVM informarão ao _____. A comunicação será feita pelos respectivos presidentes, admitida delegação, no prazo máximo de _____ dias do recebimento do processo, com manifestação dos serviços _____.\n\nAs lacunas do texto acima são, correta e respectivamente, preenchidas por",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "Ministério Público, trinta, de auditoria.",
+      "B": "Ministério Público, quinze, jurídicos.",
+      "C": "Poder Judiciário, quinze, de auditoria.",
+      "D": "Poder Judiciário, trinta, jurídicos.",
+      "E": "Ministério Público, trinta, jurídicos."
+    },
+    "gabarito": "B",
+    "comentario": "O art. 9º da LC 105/2001 prevê comunicação ao Ministério Público, em até quinze dias, com manifestação dos serviços jurídicos.",
+    "distratores": {
+      "A": "O prazo é de quinze dias, com manifestação jurídica.",
+      "C": "O destinatário é o Ministério Público.",
+      "D": "Errou o destinatário e o prazo.",
+      "E": "O prazo é de quinze dias."
+    },
+    "base_legal": [
+      "LC nº 105/2001, art. 9º"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0086",
+    "materia": "direito",
+    "topico": "normas-sfn/quebra-sigilo-crime",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 2,
+    "enunciado": "Sobre a quebra de sigilo bancário fora das hipóteses autorizadas pela Lei Complementar nº 105/2001, assinale a afirmativa correta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "Constitui crime, punido com detenção de três meses a um ano.",
+      "B": "É apenas infração administrativa, punida com advertência.",
+      "C": "Constitui crime, punido com reclusão de um a quatro anos e multa.",
+      "D": "Só é punida se houver prejuízo patrimonial comprovado.",
+      "E": "Não alcança quem presta falsamente as informações requeridas."
+    },
+    "gabarito": "C",
+    "comentario": "O art. 10 tipifica a quebra como crime, com reclusão de um a quatro anos e multa; incorre nas mesmas penas quem omite, retarda ou presta falsamente as informações.",
+    "distratores": {
+      "A": "A pena é de reclusão de um a quatro anos.",
+      "B": "A lei tipifica crime.",
+      "D": "O tipo não exige prejuízo.",
+      "E": "O parágrafo único alcança essa conduta."
+    },
+    "base_legal": [
+      "LC nº 105/2001, art. 10"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0087",
+    "materia": "direito",
+    "topico": "normas-sfn/intervencao-efeitos",
+    "prioridade": "A",
+    "formato": "vf",
+    "dificuldade": 2,
+    "enunciado": "Avalie se as afirmativas a seguir, sobre a intervenção em instituição financeira (Lei nº 6.024/1974), são verdadeiras (V) ou falsas (F).\n\nAs afirmativas são, respectivamente,",
+    "afirmativas": [
+      "Produz a suspensão da exigibilidade das obrigações vencidas.",
+      "Pode durar até seis meses, prorrogáveis por decisão do Banco Central uma única vez, por até outros seis.",
+      "Torna exigíveis de imediato os depósitos existentes na data da decretação."
+    ],
+    "alternativas": {
+      "A": "V – V – V.",
+      "B": "F – V – F.",
+      "C": "V – V – F.",
+      "D": "V – F – V.",
+      "E": "F – F – V."
+    },
+    "gabarito": "C",
+    "comentario": "A intervenção suspende a exigibilidade das obrigações vencidas e torna inexigíveis os depósitos existentes; dura até seis meses, prorrogáveis uma vez por até seis.",
+    "distratores": {
+      "A": "Os depósitos tornam-se inexigíveis.",
+      "B": "Negou a suspensão das obrigações vencidas.",
+      "D": "Negou o prazo e aceitou III.",
+      "E": "Inverteu as três afirmativas."
+    },
+    "base_legal": [
+      "Lei nº 6.024/1974, arts. 4º e 6º"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0088",
+    "materia": "direito",
+    "topico": "normas-sfn/liquidacao-efeitos",
+    "prioridade": "A",
+    "formato": "incorreta",
+    "dificuldade": 2,
+    "enunciado": "Sobre os efeitos da decretação da liquidação extrajudicial (Lei nº 6.024/1974), assinale a afirmativa incorreta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "Suspensão das ações e execuções relativas ao acervo da liquidanda.",
+      "B": "Vencimento antecipado das obrigações da liquidanda.",
+      "C": "Interrupção da prescrição das obrigações de responsabilidade da instituição.",
+      "D": "Fluência normal dos juros estipulados contra a massa.",
+      "E": "Não atendimento das cláusulas penais de contratos unilaterais vencidos pela decretação."
+    },
+    "gabarito": "D",
+    "comentario": "O art. 18, d, prevê a não fluência de juros contra a massa enquanto não integralmente pago o passivo. As demais são efeitos previstos no artigo.",
+    "distratores": {
+      "A": "É verdadeira: alínea a.",
+      "B": "É verdadeira: alínea b.",
+      "C": "É verdadeira: alínea e.",
+      "E": "É verdadeira: alínea c."
+    },
+    "base_legal": [
+      "Lei nº 6.024/1974, art. 18"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0089",
+    "materia": "direito",
+    "topico": "normas-sfn/indisponibilidade-bens",
+    "prioridade": "A",
+    "formato": "caso",
+    "dificuldade": 2,
+    "enunciado": "Um diretor deixou o Banco Ômega dez meses antes da decretação da liquidação extrajudicial. Segundo a Lei nº 6.024/1974, seus bens",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "ficam indisponíveis, pois a medida atinge quem exerceu funções nos doze meses anteriores.",
+      "B": "não são atingidos, pois ele não era administrador na data do ato.",
+      "C": "só ficam indisponíveis por decisão judicial específica.",
+      "D": "ficam indisponíveis apenas se ele tiver sido condenado criminalmente.",
+      "E": "só são atingidos se a liquidação for convertida em falência."
+    },
+    "gabarito": "A",
+    "comentario": "A indisponibilidade decorre do ato de decretação e atinge todos os que estiveram no exercício das funções nos doze meses anteriores.",
+    "distratores": {
+      "B": "O alcance retroage a doze meses.",
+      "C": "Decorre do próprio ato de decretação.",
+      "D": "Não depende de condenação.",
+      "E": "Vale também na liquidação extrajudicial."
+    },
+    "base_legal": [
+      "Lei nº 6.024/1974, art. 36, § 1º"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0090",
+    "materia": "direito",
+    "topico": "normas-sfn/medidas-cautelares",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 3,
+    "enunciado": "Sobre as medidas cautelares que o Banco Central pode adotar com base na Lei nº 13.506/2017, assinale a afirmativa correta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "Só podem ser adotadas após decisão condenatória definitiva no processo sancionador.",
+      "B": "Exigem verossimilhança e perigo de mora e podem anteceder o processo.",
+      "C": "Dependem de autorização judicial prévia, requerida pela Procuradoria do Banco Central.",
+      "D": "Limitam-se à imposição de multa, vedado o afastamento de administradores.",
+      "E": "Não permitem determinar a substituição do auditor independente."
+    },
+    "gabarito": "B",
+    "comentario": "O art. 17 admite medidas cautelares antes ou durante o processo, presentes verossimilhança e perigo de mora, como afastamento de administradores, restrição de operações e substituição do auditor.",
+    "distratores": {
+      "A": "Podem anteceder o processo.",
+      "C": "São adotadas pelo próprio Banco Central.",
+      "D": "O afastamento é previsto expressamente.",
+      "E": "A substituição do auditor é prevista."
+    },
+    "base_legal": [
+      "Lei nº 13.506/2017, art. 17"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0091",
+    "materia": "direito",
+    "topico": "administrativo-geral/anulacao-revogacao",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 1,
+    "enunciado": "Segundo a Lei nº 9.784/1999, sobre o controle dos próprios atos pela Administração, assinale a afirmativa correta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "A Administração deve anular os atos ilegais e pode revogá-los por conveniência ou oportunidade.",
+      "B": "A Administração pode revogar atos ilegais, respeitados os direitos adquiridos.",
+      "C": "A anulação de atos ilegais depende sempre de decisão judicial.",
+      "D": "A revogação de atos por conveniência pode atingir direitos adquiridos.",
+      "E": "A Administração deve revogar os atos que contenham vício de legalidade."
+    },
+    "gabarito": "A",
+    "comentario": "O art. 53 impõe o dever de anular atos com vício de legalidade e faculta a revogação por conveniência ou oportunidade, respeitados os direitos adquiridos.",
+    "distratores": {
+      "B": "Ato ilegal é anulado, e não revogado.",
+      "C": "A própria Administração anula.",
+      "D": "A revogação respeita direitos adquiridos.",
+      "E": "Vício de legalidade leva à anulação."
+    },
+    "base_legal": [
+      "Lei nº 9.784/1999, art. 53"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0092",
+    "materia": "direito",
+    "topico": "administrativo-geral/convalidacao",
+    "prioridade": "A",
+    "formato": "caso",
+    "dificuldade": 2,
+    "enunciado": "Um ato administrativo foi praticado com defeito sanável de forma. A autoridade verifica que a correção não lesa o interesse público nem prejudica terceiros. Segundo a Lei nº 9.784/1999, o ato",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "pode ser convalidado pela própria Administração.",
+      "B": "deve ser obrigatoriamente anulado.",
+      "C": "só pode ser convalidado pelo Poder Judiciário.",
+      "D": "deve ser revogado por conveniência.",
+      "E": "convalida-se automaticamente após trinta dias."
+    },
+    "gabarito": "A",
+    "comentario": "O art. 55 permite à Administração convalidar atos com defeitos sanáveis quando não houver lesão ao interesse público nem prejuízo a terceiros.",
+    "distratores": {
+      "B": "A lei admite a convalidação.",
+      "C": "A convalidação é feita pela Administração.",
+      "D": "Revogação não corrige vício.",
+      "E": "Não há convalidação automática."
+    },
+    "base_legal": [
+      "Lei nº 9.784/1999, art. 55"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0093",
+    "materia": "direito",
+    "topico": "administrativo-geral/competencia-avocacao",
+    "prioridade": "A",
+    "formato": "vf",
+    "dificuldade": 2,
+    "enunciado": "Avalie se as afirmativas a seguir, sobre competência na Lei nº 9.784/1999, são verdadeiras (V) ou falsas (F).\n\nAs afirmativas são, respectivamente,",
+    "afirmativas": [
+      "A competência é irrenunciável, salvo os casos de delegação e avocação legalmente admitidos.",
+      "A avocação é permitida em caráter excepcional, temporário e por motivos relevantes justificados.",
+      "A avocação pode recair sobre competência de órgão hierarquicamente superior."
+    ],
+    "alternativas": {
+      "A": "V – V – V.",
+      "B": "F – V – F.",
+      "C": "V – V – F.",
+      "D": "V – F – V.",
+      "E": "F – F – V."
+    },
+    "gabarito": "C",
+    "comentario": "O art. 11 trata da irrenunciabilidade; o art. 15 admite a avocação excepcional e temporária de competência de órgão hierarquicamente inferior.",
+    "distratores": {
+      "A": "A avocação recai sobre órgão inferior.",
+      "B": "Negou a irrenunciabilidade.",
+      "D": "Negou os requisitos da avocação e aceitou III.",
+      "E": "Inverteu as três afirmativas."
+    },
+    "base_legal": [
+      "Lei nº 9.784/1999, arts. 11 e 15"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0094",
+    "materia": "direito",
+    "topico": "administrativo-geral/prazos-instrucao",
+    "prioridade": "A",
+    "formato": "lacunas",
+    "dificuldade": 2,
+    "enunciado": "Na Lei nº 9.784/1999, os interessados são intimados de prova ou diligência com antecedência mínima de _____ dias úteis. Concluída a instrução, a Administração tem até _____ dias para decidir, prorrogáveis por igual período mediante _____ expressa.\n\nAs lacunas do texto acima são, correta e respectivamente, preenchidas por",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "três, quinze, autorização.",
+      "B": "cinco, trinta, motivação.",
+      "C": "três, trinta, motivação.",
+      "D": "cinco, quinze, autorização.",
+      "E": "três, sessenta, autorização."
+    },
+    "gabarito": "C",
+    "comentario": "O art. 41 fixa antecedência de três dias úteis; o art. 49, prazo de trinta dias para decidir, prorrogável por igual período expressamente motivado.",
+    "distratores": {
+      "A": "O prazo para decidir é de trinta dias.",
+      "B": "A antecedência é de três dias úteis.",
+      "D": "Errou a antecedência e o prazo.",
+      "E": "O prazo é de trinta dias, e a prorrogação exige motivação."
+    },
+    "base_legal": [
+      "Lei nº 9.784/1999, arts. 41 e 49"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0095",
+    "materia": "direito",
+    "topico": "administrativo-geral/desistencia",
+    "prioridade": "A",
+    "formato": "caso",
+    "dificuldade": 2,
+    "enunciado": "Em processo administrativo com três interessados, um deles desiste do pedido por escrito. A Administração entende que o interesse público exige a continuidade da apuração. Segundo a Lei nº 9.784/1999,",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "a desistência deve ser homologada judicialmente.",
+      "B": "a desistência de um interessado extingue o processo para todos.",
+      "C": "a desistência só é válida se aceita expressamente pelos demais interessados.",
+      "D": "a Administração não pode prosseguir com o processo após qualquer desistência.",
+      "E": "a desistência atinge só quem a formulou, e o processo pode prosseguir."
+    },
+    "gabarito": "E",
+    "comentario": "O art. 51 limita os efeitos da desistência a quem a formulou e permite o prosseguimento se a Administração considerar que o interesse público o exige.",
+    "distratores": {
+      "A": "Não há homologação judicial.",
+      "B": "Atinge só quem desistiu.",
+      "C": "Não depende de aceitação dos demais.",
+      "D": "O interesse público permite prosseguir."
+    },
+    "base_legal": [
+      "Lei nº 9.784/1999, art. 51"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0096",
+    "materia": "direito",
+    "topico": "administrativo-geral/prioridade-tramitacao",
+    "prioridade": "A",
+    "formato": "incorreta",
+    "dificuldade": 1,
+    "enunciado": "A Lei nº 9.784/1999 prevê prioridade na tramitação de processos administrativos. Assinale a opção que não corresponde a hipótese de prioridade.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "Pessoa com idade igual ou superior a sessenta anos.",
+      "B": "Pessoa com deficiência física ou mental.",
+      "C": "Pessoa portadora de neoplasia maligna.",
+      "D": "Pessoa jurídica de pequeno porte.",
+      "E": "Pessoa portadora de cardiopatia grave."
+    },
+    "gabarito": "D",
+    "comentario": "O art. 69-A prevê prioridade para idosos, pessoas com deficiência e portadores de doenças graves listadas. Não há prioridade para pessoa jurídica de pequeno porte.",
+    "distratores": {
+      "A": "Consta do inciso I.",
+      "B": "Consta do inciso II.",
+      "C": "Consta do inciso IV.",
+      "E": "Consta do inciso IV."
+    },
+    "base_legal": [
+      "Lei nº 9.784/1999, art. 69-A"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0097",
+    "materia": "direito",
+    "topico": "administrativo-geral/provimento",
+    "prioridade": "A",
+    "formato": "incorreta",
+    "dificuldade": 1,
+    "enunciado": "Assinale a opção que não constitui forma de provimento de cargo público na Lei nº 8.112/1990.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "Nomeação.",
+      "B": "Readaptação.",
+      "C": "Reintegração.",
+      "D": "Redistribuição.",
+      "E": "Recondução."
+    },
+    "gabarito": "D",
+    "comentario": "O art. 8º lista nomeação, promoção, readaptação, reversão, aproveitamento, reintegração e recondução. A redistribuição é deslocamento de cargo, e não forma de provimento.",
+    "distratores": {
+      "A": "Consta do art. 8º, I.",
+      "B": "Consta do art. 8º, V.",
+      "C": "Consta do art. 8º, VIII.",
+      "E": "Consta do art. 8º, IX."
+    },
+    "base_legal": [
+      "Lei nº 8.112/1990, art. 8º"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0098",
+    "materia": "direito",
+    "topico": "administrativo-geral/posse-exercicio",
+    "prioridade": "A",
+    "formato": "lacunas",
+    "dificuldade": 1,
+    "enunciado": "Na Lei nº 8.112/1990, a posse ocorre no prazo de _____ dias da publicação do ato de provimento, e o servidor empossado tem _____ dias para entrar em exercício, sob pena de _____.\n\nAs lacunas do texto acima são, correta e respectivamente, preenchidas por",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "trinta, quinze, demissão.",
+      "B": "quinze, trinta, demissão.",
+      "C": "trinta, quinze, exoneração.",
+      "D": "quinze, quinze, exoneração.",
+      "E": "trinta, trinta, demissão."
+    },
+    "gabarito": "C",
+    "comentario": "Posse em trinta dias (art. 13, § 1º); exercício em quinze dias da posse (art. 15, § 1º); quem não entra em exercício é exonerado (art. 15, § 2º).",
+    "distratores": {
+      "A": "A consequência é exoneração, e não pena.",
+      "B": "Inverteu os prazos e a consequência.",
+      "D": "A posse ocorre em trinta dias.",
+      "E": "O exercício é em quinze dias, e cabe exoneração."
+    },
+    "base_legal": [
+      "Lei nº 8.112/1990, arts. 13 e 15"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0099",
+    "materia": "direito",
+    "topico": "administrativo-geral/vacancia",
+    "prioridade": "A",
+    "formato": "afirmativas",
+    "dificuldade": 2,
+    "enunciado": "Analise as afirmativas a seguir, sobre vacância na Lei nº 8.112/1990.\n\nEstá correto o que se afirma em",
+    "afirmativas": [
+      "A posse em outro cargo inacumulável gera vacância.",
+      "A exoneração de ofício ocorre quando não satisfeitas as condições do estágio probatório.",
+      "A promoção não gera vacância, por manter o servidor na mesma carreira."
+    ],
+    "alternativas": {
+      "A": "I, apenas.",
+      "B": "I e II, apenas.",
+      "C": "I e III, apenas.",
+      "D": "II e III, apenas.",
+      "E": "I, II e III."
+    },
+    "gabarito": "B",
+    "comentario": "I reproduz o art. 33, VIII; II, o art. 34, parágrafo único, I. A promoção é hipótese de vacância (art. 33, III).",
+    "distratores": {
+      "A": "Rejeitou a exoneração de ofício.",
+      "C": "Aceitou III e rejeitou II.",
+      "D": "Aceitou III e rejeitou I.",
+      "E": "Aceitou III, que é falsa."
+    },
+    "base_legal": [
+      "Lei nº 8.112/1990, arts. 33 e 34"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0100",
+    "materia": "direito",
+    "topico": "administrativo-geral/licenca-interesses",
+    "prioridade": "A",
+    "formato": "caso",
+    "dificuldade": 2,
+    "enunciado": "Um servidor efetivo, ainda em estágio probatório, pede licença de dois anos para tratar de assuntos particulares. Segundo a Lei nº 8.112/1990, o pedido",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "não pode ser deferido, por estar o servidor em estágio probatório.",
+      "B": "deve ser deferido, por ser direito subjetivo do servidor.",
+      "C": "pode ser deferido, com remuneração integral durante todo o período.",
+      "D": "pode ser deferido pelo prazo máximo de cinco anos.",
+      "E": "depende apenas da concordância da chefia imediata."
+    },
+    "gabarito": "A",
+    "comentario": "O art. 91 permite, a critério da Administração, licença de até três anos consecutivos, sem remuneração, a servidor efetivo que não esteja em estágio probatório.",
+    "distratores": {
+      "B": "A concessão é discricionária.",
+      "C": "A licença é sem remuneração.",
+      "D": "O prazo é de até três anos.",
+      "E": "O estágio probatório impede a licença."
+    },
+    "base_legal": [
+      "Lei nº 8.112/1990, art. 91"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0101",
+    "materia": "direito",
+    "topico": "administrativo-geral/acumulacao",
+    "prioridade": "A",
+    "formato": "vf",
+    "dificuldade": 2,
+    "enunciado": "Avalie se as afirmativas a seguir, sobre acumulação de cargos na Lei nº 8.112/1990, são verdadeiras (V) ou falsas (F).\n\nAs afirmativas são, respectivamente,",
+    "afirmativas": [
+      "A proibição de acumular estende-se a empregos em empresas públicas e sociedades de economia mista.",
+      "A acumulação lícita dispensa a compatibilidade de horários.",
+      "Ressalvados os casos constitucionais, é vedada a acumulação remunerada de cargos públicos."
+    ],
+    "alternativas": {
+      "A": "V – V – V.",
+      "B": "F – V – F.",
+      "C": "V – V – F.",
+      "D": "V – F – V.",
+      "E": "F – F – V."
+    },
+    "gabarito": "D",
+    "comentario": "O art. 118 veda a acumulação, salvo exceções constitucionais, estende a proibição às estatais e condiciona a acumulação lícita à compatibilidade de horários.",
+    "distratores": {
+      "A": "A compatibilidade de horários é exigida.",
+      "B": "Negou a extensão às estatais e a vedação geral.",
+      "C": "Aceitou a dispensa e negou a vedação geral.",
+      "E": "Negou a extensão às estatais."
+    },
+    "base_legal": [
+      "Lei nº 8.112/1990, art. 118"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0102",
+    "materia": "direito",
+    "topico": "administrativo-geral/responsabilidades",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 2,
+    "enunciado": "Sobre a responsabilidade do servidor na Lei nº 8.112/1990, assinale a afirmativa correta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "A responsabilidade administrativa depende de condenação criminal prévia.",
+      "B": "A absolvição criminal por falta de provas sempre afasta a responsabilidade administrativa.",
+      "C": "As sanções civis, penais e administrativas não podem ser cumuladas.",
+      "D": "O servidor que comunica crime à autoridade competente responde por quebra de sigilo.",
+      "E": "A absolvição criminal que negue a existência do fato ou sua autoria afasta a responsabilidade administrativa."
+    },
+    "gabarito": "E",
+    "comentario": "As instâncias são independentes e cumuláveis (art. 125); só a absolvição que nega o fato ou a autoria afasta a responsabilidade administrativa (art. 126). O art. 126-A protege quem comunica ilícitos.",
+    "distratores": {
+      "A": "As instâncias são independentes.",
+      "B": "A falta de provas não basta.",
+      "C": "As sanções podem cumular-se.",
+      "D": "O art. 126-A protege o servidor."
+    },
+    "base_legal": [
+      "Lei nº 8.112/1990, arts. 125, 126 e 126-A"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0103",
+    "materia": "direito",
+    "topico": "administrativo-geral/afastamento-preventivo",
+    "prioridade": "A",
+    "formato": "caso",
+    "dificuldade": 2,
+    "enunciado": "Durante processo disciplinar, a autoridade instauradora teme que o servidor investigado influa na apuração. Segundo a Lei nº 8.112/1990, ela pode determinar o afastamento do servidor",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "por até trinta dias, sem prorrogação.",
+      "B": "por até noventa dias, com suspensão da remuneração no período.",
+      "C": "por prazo indeterminado, até a conclusão do processo disciplinar.",
+      "D": "por até sessenta dias, com remuneração, prorrogáveis uma vez.",
+      "E": "somente após a conclusão do relatório da comissão."
+    },
+    "gabarito": "D",
+    "comentario": "O art. 147 prevê afastamento cautelar de até sessenta dias, sem prejuízo da remuneração, prorrogável por igual prazo, após o qual cessam seus efeitos.",
+    "distratores": {
+      "A": "O prazo é de sessenta dias, prorrogável.",
+      "B": "O prazo é de sessenta dias, com remuneração.",
+      "C": "O afastamento tem prazo máximo.",
+      "E": "É medida cautelar durante a apuração."
+    },
+    "base_legal": [
+      "Lei nº 8.112/1990, art. 147"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0104",
+    "materia": "direito",
+    "topico": "improbidade-responsabilidade/agente-publico",
+    "prioridade": "A",
+    "formato": "caso",
+    "dificuldade": 1,
+    "enunciado": "Um cidadão foi designado, sem remuneração e por seis meses, para integrar conselho de uma autarquia federal. Durante o período, recebeu vantagem de empresa interessada em decisão do conselho. Para os fins da Lei nº 8.429/1992, ele",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "não é agente público, por não receber remuneração pela função.",
+      "B": "é agente público, ainda que transitório e sem remuneração.",
+      "C": "não é agente público, por não ter vínculo efetivo com a autarquia.",
+      "D": "só seria agente público se tivesse tomado posse em cargo.",
+      "E": "responde apenas como terceiro, e não como agente."
+    },
+    "gabarito": "B",
+    "comentario": "O art. 2º considera agente público todo aquele que exerce, ainda que transitoriamente ou sem remuneração, por qualquer forma de investidura, função nas entidades protegidas.",
+    "distratores": {
+      "A": "A remuneração é irrelevante.",
+      "C": "Não se exige vínculo efetivo.",
+      "D": "Qualquer forma de investidura basta.",
+      "E": "Ele exerceu função pública."
+    },
+    "base_legal": [
+      "Lei nº 8.429/1992, art. 2º"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0105",
+    "materia": "direito",
+    "topico": "improbidade-responsabilidade/particular-convenio",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 2,
+    "enunciado": "Sobre a sujeição de particulares à Lei nº 8.429/1992, assinale a afirmativa correta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "O terceiro responde ainda que tenha concorrido para o ato de improbidade sem dolo.",
+      "B": "Particulares nunca se sujeitam à lei, que só alcança agentes públicos e políticos.",
+      "C": "O particular que celebra convênio com a administração sujeita-se à lei quanto a recursos públicos.",
+      "D": "Os sócios de pessoa jurídica respondem sempre pelo ato de improbidade imputado à empresa.",
+      "E": "A pessoa jurídica responde pela lei mesmo quando o ato já for sancionado pela Lei Anticorrupção."
+    },
+    "gabarito": "C",
+    "comentario": "O art. 2º, parágrafo único, alcança o particular que celebra convênio e ajustes semelhantes. O terceiro só responde se induzir ou concorrer dolosamente (art. 3º); sócios só respondem com participação e benefício direto; e a Lei Anticorrupção afasta a dupla sanção da pessoa jurídica.",
+    "distratores": {
+      "A": "Exige-se dolo do terceiro.",
+      "B": "O art. 3º e o art. 2º, parágrafo único, alcançam particulares.",
+      "D": "Só com participação e benefícios diretos.",
+      "E": "O art. 3º, § 2º, afasta essa dupla sanção."
+    },
+    "base_legal": [
+      "Lei nº 8.429/1992, arts. 2º e 3º"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0106",
+    "materia": "direito",
+    "topico": "improbidade-responsabilidade/terceiros",
+    "prioridade": "A",
+    "formato": "lacunas",
+    "dificuldade": 2,
+    "enunciado": "As disposições da Lei nº 8.429/1992 aplicam-se, no que couber, a quem, mesmo não sendo agente público, _____ ou concorra _____ para o ato de improbidade. Os sócios da pessoa jurídica só respondem se houver participação e benefícios _____.\n\nAs lacunas do texto acima são, correta e respectivamente, preenchidas por",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "se beneficie, dolosamente, indiretos.",
+      "B": "induza, culposamente, indiretos.",
+      "C": "se beneficie, culposamente, diretos.",
+      "D": "induza, culposamente, diretos.",
+      "E": "induza, dolosamente, diretos."
+    },
+    "gabarito": "E",
+    "comentario": "O art. 3º exige indução ou concurso doloso; o § 1º exige participação e benefícios diretos para responsabilizar sócios.",
+    "distratores": {
+      "A": "Os benefícios devem ser diretos.",
+      "B": "A conduta deve ser dolosa, e os benefícios, diretos.",
+      "C": "O texto fala em induzir, com dolo.",
+      "D": "A conduta deve ser dolosa."
+    },
+    "base_legal": [
+      "Lei nº 8.429/1992, art. 3º"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0107",
+    "materia": "direito",
+    "topico": "improbidade-responsabilidade/sucessores",
+    "prioridade": "A",
+    "formato": "caso",
+    "dificuldade": 2,
+    "enunciado": "Um ex-prefeito condenado por dano ao erário faleceu, deixando herança de R$ 300 mil. O dano apurado é de R$ 500 mil. Segundo a Lei nº 8.429/1992, os herdeiros",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "respondem pela reparação até o limite da herança.",
+      "B": "respondem pelo dano integral, com seu patrimônio próprio.",
+      "C": "sujeitam-se também à multa civil e à suspensão dos direitos políticos.",
+      "D": "não respondem por nada, pois a responsabilidade é pessoal.",
+      "E": "respondem pela reparação e pela proibição de contratar."
+    },
+    "gabarito": "A",
+    "comentario": "O art. 8º sujeita sucessores e herdeiros apenas à obrigação de reparar o dano até o limite da herança ou do patrimônio transferido.",
+    "distratores": {
+      "B": "O limite é a herança.",
+      "C": "As sanções pessoais não se transmitem.",
+      "D": "A reparação alcança a herança.",
+      "E": "Só a reparação se transmite."
+    },
+    "base_legal": [
+      "Lei nº 8.429/1992, art. 8º"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0108",
+    "materia": "direito",
+    "topico": "improbidade-responsabilidade/enriquecimento-ilicito",
+    "prioridade": "A",
+    "formato": "caso",
+    "dificuldade": 2,
+    "enunciado": "Um servidor responsável por fiscalizar empresas recebeu, dolosamente, viagem paga por empresa sob sua fiscalização, com interesse em suas decisões. A conduta enquadra-se, na Lei nº 8.429/1992, como ato de improbidade que",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "atenta contra os princípios, sem possibilidade de perda da função.",
+      "B": "causa lesão ao erário, mesmo sem perda patrimonial.",
+      "C": "importa enriquecimento ilícito.",
+      "D": "não configura improbidade, por não haver dinheiro envolvido.",
+      "E": "configura apenas infração disciplinar."
+    },
+    "gabarito": "C",
+    "comentario": "O art. 9º, I, inclui receber qualquer vantagem econômica, direta ou indireta, de quem tenha interesse que possa ser atingido pelas atribuições do agente.",
+    "distratores": {
+      "A": "A vantagem patrimonial indevida caracteriza enriquecimento.",
+      "B": "A lesão ao erário exige perda patrimonial efetiva.",
+      "D": "Qualquer vantagem econômica basta.",
+      "E": "Há também improbidade."
+    },
+    "base_legal": [
+      "Lei nº 8.429/1992, art. 9º, I"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0109",
+    "materia": "direito",
+    "topico": "improbidade-responsabilidade/nepotismo",
+    "prioridade": "A",
+    "formato": "caso",
+    "dificuldade": 2,
+    "enunciado": "O presidente de uma autarquia nomeou o próprio sobrinho para cargo em comissão. Considerando o art. 11, XI, da Lei nº 8.429/1992, a nomeação, se dolosa,",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "é lícita, pois o sobrinho é parente de quarto grau.",
+      "B": "atenta contra os princípios, pois o sobrinho é colateral de terceiro grau.",
+      "C": "só seria ilícita se o sobrinho não tivesse qualificação técnica para o cargo.",
+      "D": "é lícita, pois a vedação legal alcança apenas cônjuges e companheiros.",
+      "E": "configura ato de enriquecimento ilícito."
+    },
+    "gabarito": "B",
+    "comentario": "O inciso XI veda nomear cônjuge, companheiro ou parente em linha reta, colateral ou por afinidade até o terceiro grau. O sobrinho é colateral de terceiro grau.",
+    "distratores": {
+      "A": "O sobrinho é colateral de terceiro grau.",
+      "C": "A qualificação não afasta a vedação.",
+      "D": "A vedação alcança parentes até o terceiro grau.",
+      "E": "O enquadramento é no art. 11."
+    },
+    "base_legal": [
+      "Lei nº 8.429/1992, art. 11, XI"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0110",
+    "materia": "direito",
+    "topico": "improbidade-responsabilidade/perda-funcao-vinculo",
+    "prioridade": "A",
+    "formato": "vf",
+    "dificuldade": 3,
+    "enunciado": "Avalie se as afirmativas a seguir, sobre a perda da função pública na Lei nº 8.429/1992, são verdadeiras (V) ou falsas (F).\n\nAs afirmativas são, respectivamente,",
+    "afirmativas": [
+      "Só se efetiva com o trânsito em julgado da sentença condenatória.",
+      "Atinge, em regra, apenas o vínculo de mesma qualidade e natureza que o agente detinha na época da infração.",
+      "É aplicável aos atos que atentam contra os princípios da administração pública."
+    ],
+    "alternativas": {
+      "A": "V – V – V.",
+      "B": "F – V – F.",
+      "C": "V – V – F.",
+      "D": "V – F – V.",
+      "E": "F – F – V."
+    },
+    "gabarito": "C",
+    "comentario": "A perda da função exige trânsito em julgado (art. 20) e atinge, em regra, o vínculo da época (art. 12, § 1º). Para o art. 11, a lei prevê só multa e proibição de contratar.",
+    "distratores": {
+      "A": "O art. 12, III, não prevê perda da função.",
+      "B": "Negou a exigência do trânsito em julgado.",
+      "D": "Negou a regra do vínculo e aceitou III.",
+      "E": "Inverteu as três afirmativas."
+    },
+    "base_legal": [
+      "Lei nº 8.429/1992, arts. 12 e 20"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0111",
+    "materia": "direito",
+    "topico": "improbidade-responsabilidade/sancoes-principios",
+    "prioridade": "A",
+    "formato": "incorreta",
+    "dificuldade": 2,
+    "enunciado": "Sobre as sanções aplicáveis ao ato de improbidade que atenta contra os princípios da administração pública (art. 11), assinale a afirmativa incorreta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "Admitem multa civil de até 24 vezes a remuneração do agente.",
+      "B": "Admitem proibição de contratar com o poder público por até quatro anos.",
+      "C": "Podem ser aplicadas isolada ou cumulativamente, conforme a gravidade.",
+      "D": "Incluem suspensão dos direitos políticos por até oito anos.",
+      "E": "Não dependem da efetiva ocorrência de dano ao patrimônio público."
+    },
+    "gabarito": "D",
+    "comentario": "Para o art. 11, o art. 12, III, prevê multa de até 24 vezes a remuneração e proibição de contratar por até quatro anos, sem suspensão de direitos políticos.",
+    "distratores": {
+      "A": "É verdadeira: art. 12, III.",
+      "B": "É verdadeira: art. 12, III.",
+      "C": "É verdadeira: art. 12, caput.",
+      "E": "É verdadeira: art. 21, I."
+    },
+    "base_legal": [
+      "Lei nº 8.429/1992, arts. 12 e 21"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0112",
+    "materia": "direito",
+    "topico": "improbidade-responsabilidade/afastamento-cautelar",
+    "prioridade": "A",
+    "formato": "lacunas",
+    "dificuldade": 2,
+    "enunciado": "Na ação de improbidade, a autoridade judicial pode afastar o agente público do exercício do cargo, _____ prejuízo da remuneração, por até _____ dias, prorrogáveis _____ por igual prazo, mediante decisão motivada.\n\nAs lacunas do texto acima são, correta e respectivamente, preenchidas por",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "sem, sessenta, uma única vez.",
+      "B": "com, noventa, uma única vez.",
+      "C": "sem, sessenta, indefinidamente.",
+      "D": "com, sessenta, uma única vez.",
+      "E": "sem, noventa, uma única vez."
+    },
+    "gabarito": "E",
+    "comentario": "O art. 20, §§ 1º e 2º, prevê afastamento sem prejuízo da remuneração, por até noventa dias, prorrogáveis uma única vez.",
+    "distratores": {
+      "A": "O prazo é de noventa dias.",
+      "B": "O afastamento é sem prejuízo da remuneração.",
+      "C": "O prazo é de noventa dias, com uma prorrogação.",
+      "D": "Errou a remuneração e o prazo."
+    },
+    "base_legal": [
+      "Lei nº 8.429/1992, art. 20"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0113",
+    "materia": "direito",
+    "topico": "improbidade-responsabilidade/independencia-dano-contas",
+    "prioridade": "A",
+    "formato": "afirmativas",
+    "dificuldade": 2,
+    "enunciado": "Analise as afirmativas a seguir, sobre a aplicação das sanções da Lei nº 8.429/1992.\n\nEstá correto o que se afirma em",
+    "afirmativas": [
+      "Independe da efetiva ocorrência de dano, salvo quanto ao ressarcimento e às condutas do art. 10.",
+      "Independe da aprovação ou rejeição das contas pelo Tribunal de Contas.",
+      "Os atos do controle interno ou externo são desconsiderados pelo juiz."
+    ],
+    "alternativas": {
+      "A": "I, apenas.",
+      "B": "I e II, apenas.",
+      "C": "I e III, apenas.",
+      "D": "II e III, apenas.",
+      "E": "I, II e III."
+    },
+    "gabarito": "B",
+    "comentario": "I e II reproduzem o art. 21, I e II. Os atos de controle são considerados pelo juiz quando tiverem servido de fundamento à conduta (art. 21, § 1º).",
+    "distratores": {
+      "A": "Rejeitou a independência das contas.",
+      "C": "Aceitou III e rejeitou II.",
+      "D": "Aceitou III e rejeitou I.",
+      "E": "Aceitou III, que é falsa."
+    },
+    "base_legal": [
+      "Lei nº 8.429/1992, art. 21"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0114",
+    "materia": "direito",
+    "topico": "improbidade-responsabilidade/representacao-foro",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 2,
+    "enunciado": "Sobre a representação e a ação de improbidade na Lei nº 8.429/1992, assinale a afirmativa correta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "A perda da função pode ser executada antes do trânsito em julgado.",
+      "B": "A autoridade que conhece indícios de improbidade deve representar ao Tribunal de Contas.",
+      "C": "A ação segue rito especial próprio, sem aplicação do Código de Processo Civil.",
+      "D": "A propositura da ação não previne a competência do juízo.",
+      "E": "A ação deve ser proposta no foro do local do dano ou da pessoa jurídica prejudicada."
+    },
+    "gabarito": "E",
+    "comentario": "O art. 17, § 4º-A, fixa o foro do local do dano ou da pessoa jurídica prejudicada; a representação é ao Ministério Público (art. 7º); o rito é o comum do CPC; a propositura previne o juízo; a perda da função exige trânsito em julgado.",
+    "distratores": {
+      "A": "Exige trânsito em julgado.",
+      "B": "A representação é ao Ministério Público.",
+      "C": "Segue o procedimento comum do CPC.",
+      "D": "A propositura previne a competência."
+    },
+    "base_legal": [
+      "Lei nº 8.429/1992, arts. 7º, 17 e 20"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0115",
+    "materia": "direito",
+    "topico": "improbidade-responsabilidade/pessoa-juridica-anticorrupcao",
+    "prioridade": "A",
+    "formato": "caso",
+    "dificuldade": 3,
+    "enunciado": "A empresa Delta pagou propina a servidor para vencer licitação. O ato foi sancionado como ato lesivo à administração pública pela Lei nº 12.846/2013. Quanto à aplicação das sanções da Lei nº 8.429/1992 à empresa, assinale a afirmativa correta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "Não se aplicam à empresa, já sancionada pela Lei Anticorrupção.",
+      "B": "Aplicam-se cumulativamente com as da Lei Anticorrupção, sem limitação.",
+      "C": "Aplicam-se apenas aos sócios minoritários que não participaram do ato.",
+      "D": "Aplicam-se à empresa, e a Lei Anticorrupção fica afastada.",
+      "E": "Dependem de prévia condenação criminal do servidor."
+    },
+    "gabarito": "A",
+    "comentario": "O art. 3º, § 2º, afasta as sanções da Lei de Improbidade da pessoa jurídica quando o ato também for sancionado como lesivo pela Lei nº 12.846/2013.",
+    "distratores": {
+      "B": "A lei veda a dupla sanção da pessoa jurídica.",
+      "C": "Sócios respondem só com participação e benefício direto.",
+      "D": "A regra é a inversa.",
+      "E": "As instâncias são independentes."
+    },
+    "base_legal": [
+      "Lei nº 8.429/1992, art. 3º, § 2º"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0116",
+    "materia": "direito",
+    "topico": "improbidade-responsabilidade/responsabilidade-regresso",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 2,
+    "enunciado": "Sobre a responsabilidade civil do Estado no art. 37, § 6º, da Constituição Federal, assinale a afirmativa correta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "O Estado responde pelos danos de seus agentes, com regresso em caso de dolo ou culpa.",
+      "B": "O Estado só responde se a vítima comprovar a culpa do agente que causou o dano.",
+      "C": "O direito de regresso contra o agente independe de dolo ou culpa de sua parte.",
+      "D": "As prestadoras privadas de serviço público respondem subjetivamente pelos danos.",
+      "E": "O agente responde objetivamente perante a vítima."
+    },
+    "gabarito": "A",
+    "comentario": "O § 6º prevê responsabilidade objetiva das pessoas jurídicas de direito público e das privadas prestadoras de serviço público, com regresso contra o agente em caso de dolo ou culpa.",
+    "distratores": {
+      "B": "A responsabilidade do Estado é objetiva.",
+      "C": "O regresso exige dolo ou culpa.",
+      "D": "As prestadoras também respondem objetivamente.",
+      "E": "O agente responde em regresso, por dolo ou culpa."
+    },
+    "base_legal": [
+      "CF, art. 37, § 6º"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": true
+  },
+  {
+    "id": "DIR-0117",
+    "materia": "direito",
+    "topico": "licitacoes/objetivos",
+    "prioridade": "A",
+    "formato": "incorreta",
+    "dificuldade": 1,
+    "enunciado": "O art. 11 da Lei nº 14.133/2021 lista os objetivos do processo licitatório. Assinale a opção que não figura entre eles.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "Selecionar a proposta mais vantajosa, inclusive quanto ao ciclo de vida do objeto.",
+      "B": "Assegurar tratamento isonômico e justa competição.",
+      "C": "Evitar sobrepreço, preços inexequíveis e superfaturamento.",
+      "D": "Assegurar a contratação do licitante sediado no ente contratante.",
+      "E": "Incentivar a inovação e o desenvolvimento nacional sustentável."
+    },
+    "gabarito": "D",
+    "comentario": "Os objetivos são a proposta mais vantajosa, a isonomia e justa competição, evitar sobrepreço e superfaturamento e incentivar inovação e desenvolvimento sustentável. Preferência local não é objetivo.",
+    "distratores": {
+      "A": "Consta do inciso I.",
+      "B": "Consta do inciso II.",
+      "C": "Consta do inciso III.",
+      "E": "Consta do inciso IV."
+    },
+    "base_legal": [
+      "Lei nº 14.133/2021, art. 11"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": false
+  },
+  {
+    "id": "DIR-0118",
+    "materia": "direito",
+    "topico": "licitacoes/impedimentos",
+    "prioridade": "A",
+    "formato": "caso",
+    "dificuldade": 2,
+    "enunciado": "A empresa Ômega elaborou o projeto básico de uma obra e agora quer disputar a licitação para executá-la. Segundo a Lei nº 14.133/2021, a empresa",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "pode disputar, desde que em consórcio com outra empresa.",
+      "B": "pode disputar, desde que ofereça o menor preço.",
+      "C": "pode disputar, se o projeto tiver sido gratuito.",
+      "D": "só fica impedida se também tiver elaborado o projeto executivo.",
+      "E": "não pode disputar a licitação, por ser responsável pelo projeto básico."
+    },
+    "gabarito": "E",
+    "comentario": "O art. 14, II, impede a empresa responsável pelo projeto básico ou executivo, isoladamente ou em consórcio, de disputar licitação da obra correspondente.",
+    "distratores": {
+      "A": "O impedimento alcança também o consórcio.",
+      "B": "O preço não afasta o impedimento.",
+      "C": "A gratuidade é irrelevante.",
+      "D": "O projeto básico já gera impedimento."
+    },
+    "base_legal": [
+      "Lei nº 14.133/2021, art. 14"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": false
+  },
+  {
+    "id": "DIR-0119",
+    "materia": "direito",
+    "topico": "licitacoes/consorcio",
+    "prioridade": "A",
+    "formato": "afirmativas",
+    "dificuldade": 2,
+    "enunciado": "Analise as afirmativas a seguir, sobre a participação de consórcios em licitações na Lei nº 14.133/2021.\n\nEstá correto o que se afirma em",
+    "afirmativas": [
+      "Deve ser indicada empresa líder, responsável pela representação perante a Administração.",
+      "Admite-se, para habilitação técnica, o somatório dos quantitativos de cada consorciado.",
+      "A empresa consorciada pode participar, na mesma licitação, de mais de um consórcio."
+    ],
+    "alternativas": {
+      "A": "I, apenas.",
+      "B": "I e II, apenas.",
+      "C": "I e III, apenas.",
+      "D": "II e III, apenas.",
+      "E": "I, II e III."
+    },
+    "gabarito": "B",
+    "comentario": "O art. 15 exige empresa líder (II) e admite o somatório para habilitação (III), mas impede a participação em mais de um consórcio ou isoladamente (IV).",
+    "distratores": {
+      "A": "Rejeitou o somatório de quantitativos.",
+      "C": "Aceitou III e rejeitou II.",
+      "D": "Aceitou III e rejeitou I.",
+      "E": "Aceitou III, que é falsa."
+    },
+    "base_legal": [
+      "Lei nº 14.133/2021, art. 15"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": false
+  },
+  {
+    "id": "DIR-0120",
+    "materia": "direito",
+    "topico": "licitacoes/modos-disputa",
+    "prioridade": "A",
+    "formato": "vf",
+    "dificuldade": 2,
+    "enunciado": "Avalie se as afirmativas a seguir, sobre os modos de disputa da Lei nº 14.133/2021, são verdadeiras (V) ou falsas (F).\n\nAs afirmativas são, respectivamente,",
+    "afirmativas": [
+      "É vedado o modo fechado isolado quando o critério for menor preço ou maior desconto.",
+      "No modo aberto, os licitantes apresentam lances públicos e sucessivos.",
+      "O modo aberto é obrigatório quando o critério for técnica e preço."
+    ],
+    "alternativas": {
+      "A": "V – V – V.",
+      "B": "F – V – F.",
+      "C": "V – V – F.",
+      "D": "V – F – V.",
+      "E": "F – F – V."
+    },
+    "gabarito": "C",
+    "comentario": "O art. 56 veda o fechado isolado em menor preço ou maior desconto e veda o modo aberto em técnica e preço.",
+    "distratores": {
+      "A": "Em técnica e preço, o aberto é vedado.",
+      "B": "Negou a vedação do fechado isolado.",
+      "D": "Negou a definição do modo aberto e aceitou III.",
+      "E": "Inverteu as três afirmativas."
+    },
+    "base_legal": [
+      "Lei nº 14.133/2021, art. 56"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": false
+  },
+  {
+    "id": "DIR-0121",
+    "materia": "direito",
+    "topico": "licitacoes/credenciamento",
+    "prioridade": "A",
+    "formato": "colunas",
+    "dificuldade": 3,
+    "enunciado": "Relacione cada hipótese de credenciamento da Lei nº 14.133/2021 à situação correspondente.\n\n1. Contratação paralela e não excludente\n2. Seleção a critério de terceiros\n3. Mercados fluidos\n\nA relação correta, de cima para baixo, é",
+    "afirmativas": [
+      "( ) Rede de clínicas credenciadas, escolhida pelo servidor beneficiário.",
+      "( ) Compra de passagens aéreas, cujo preço varia constantemente.",
+      "( ) Contratação simultânea de vários leiloeiros em condições padronizadas.",
+      "( ) Laboratórios credenciados, escolhidos pelo próprio paciente."
+    ],
+    "alternativas": {
+      "A": "2 – 3 – 1 – 2.",
+      "B": "1 – 3 – 2 – 2.",
+      "C": "2 – 1 – 3 – 2.",
+      "D": "3 – 2 – 1 – 2.",
+      "E": "2 – 3 – 2 – 1."
+    },
+    "gabarito": "A",
+    "comentario": "Escolha pelo beneficiário é seleção por terceiros (2); preço volátil caracteriza mercado fluido (3); contratações simultâneas padronizadas são paralelas (1).",
+    "distratores": {
+      "B": "Trocou paralela e seleção por terceiros.",
+      "C": "Trocou mercado fluido e paralela.",
+      "D": "Trocou seleção por terceiros e mercado fluido.",
+      "E": "Trocou as duas últimas situações."
+    },
+    "base_legal": [
+      "Lei nº 14.133/2021, art. 79"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": false
+  },
+  {
+    "id": "DIR-0122",
+    "materia": "direito",
+    "topico": "licitacoes/garantia-percentuais",
+    "prioridade": "A",
+    "formato": "lacunas",
+    "dificuldade": 2,
+    "enunciado": "Nas contratações de obras, serviços e fornecimentos, a garantia pode ser de até _____ do valor inicial do contrato, majorável para até _____, desde que justificada pela análise da complexidade _____ e dos riscos envolvidos.\n\nAs lacunas do texto acima são, correta e respectivamente, preenchidas por",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "5%, 30%, financeira.",
+      "B": "5%, 10%, técnica.",
+      "C": "10%, 30%, técnica.",
+      "D": "10%, 20%, financeira.",
+      "E": "5%, 20%, técnica."
+    },
+    "gabarito": "B",
+    "comentario": "O art. 98 fixa até 5%, majorável para até 10% por complexidade técnica e riscos. Os 30% são do seguro-garantia em obras de grande vulto (art. 99).",
+    "distratores": {
+      "A": "Os 30% são para obras de grande vulto, e a complexidade é técnica.",
+      "C": "A regra geral é de 5%.",
+      "D": "Errou os percentuais e a complexidade.",
+      "E": "A majoração vai até 10%."
+    },
+    "base_legal": [
+      "Lei nº 14.133/2021, art. 98"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": false
+  },
+  {
+    "id": "DIR-0123",
+    "materia": "direito",
+    "topico": "licitacoes/seguro-garantia",
+    "prioridade": "A",
+    "formato": "caso",
+    "dificuldade": 3,
+    "enunciado": "Um órgão federal vai contratar obra de engenharia de grande vulto e quer assegurar a conclusão em caso de inadimplemento da contratada. Segundo a Lei nº 14.133/2021, pode exigir",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "caução em dinheiro de 50% do valor do contrato.",
+      "B": "seguro-garantia com cláusula de retomada, de até 30% do valor inicial do contrato.",
+      "C": "fiança bancária obrigatória de 100% do valor.",
+      "D": "seguro-garantia de até 5%, sem possibilidade de majoração.",
+      "E": "garantia escolhida pela Administração, vedada a escolha pelo contratado."
+    },
+    "gabarito": "B",
+    "comentario": "O art. 99 permite exigir, em obras e serviços de engenharia de grande vulto, seguro-garantia com cláusula de retomada de até 30% do valor inicial.",
+    "distratores": {
+      "A": "Não há caução de 50%.",
+      "C": "Não há fiança obrigatória integral.",
+      "D": "Para grande vulto, admite-se até 30%.",
+      "E": "Na regra geral, o contratado escolhe a modalidade."
+    },
+    "base_legal": [
+      "Lei nº 14.133/2021, arts. 96 e 99"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": false
+  },
+  {
+    "id": "DIR-0124",
+    "materia": "direito",
+    "topico": "licitacoes/garantia-modalidade",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 2,
+    "enunciado": "Sobre a garantia contratual na Lei nº 14.133/2021, assinale a afirmativa correta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "A garantia é retida pela Administração mesmo após a fiel execução do contrato.",
+      "B": "A garantia é obrigatória em todos os contratos de obras, serviços e fornecimentos.",
+      "C": "Cabe à Administração escolher a modalidade de garantia a ser prestada.",
+      "D": "A caução só pode ser prestada em dinheiro, vedados títulos da dívida pública.",
+      "E": "Prevista no edital, cabe ao contratado optar pela modalidade de garantia."
+    },
+    "gabarito": "E",
+    "comentario": "A garantia pode ser exigida a critério da autoridade, com previsão no edital, e o contratado escolhe entre caução, seguro-garantia e fiança bancária; ela é liberada após a fiel execução.",
+    "distratores": {
+      "A": "É liberada após a fiel execução.",
+      "B": "A exigência é facultativa.",
+      "C": "A escolha é do contratado.",
+      "D": "Admite-se caução em títulos da dívida pública."
+    },
+    "base_legal": [
+      "Lei nº 14.133/2021, arts. 96 e 100"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": false
+  },
+  {
+    "id": "DIR-0125",
+    "materia": "direito",
+    "topico": "licitacoes/ordem-cronologica",
+    "prioridade": "A",
+    "formato": "caso",
+    "dificuldade": 2,
+    "enunciado": "O gestor de um contrato de obras quer pagar uma fatura recente antes de outras mais antigas da mesma fonte de recursos, por urgência na continuidade da obra. Segundo a Lei nº 14.133/2021, a alteração da ordem cronológica",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "depende de autorização judicial prévia, requerida pela procuradoria do órgão.",
+      "B": "é vedada em qualquer hipótese, por ofender a isonomia entre credores.",
+      "C": "exige justificativa prévia e posterior comunicação aos órgãos de controle.",
+      "D": "é livre, a critério do gestor do contrato.",
+      "E": "exige apenas a concordância dos credores preteridos."
+    },
+    "gabarito": "C",
+    "comentario": "O art. 141, § 1º, admite alterar a ordem mediante prévia justificativa da autoridade competente e posterior comunicação ao controle interno e ao tribunal de contas.",
+    "distratores": {
+      "A": "Não há exigência judicial.",
+      "B": "A lei admite a alteração justificada.",
+      "D": "Exige justificativa e comunicação.",
+      "E": "Não há essa exigência."
+    },
+    "base_legal": [
+      "Lei nº 14.133/2021, art. 141"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": false
+  },
+  {
+    "id": "DIR-0126",
+    "materia": "direito",
+    "topico": "licitacoes/prazos-recurso",
+    "prioridade": "A",
+    "formato": "lacunas",
+    "dificuldade": 1,
+    "enunciado": "Na Lei nº 14.133/2021, cabe recurso no prazo de _____ dias úteis contra o julgamento das propostas, e pedido de reconsideração no prazo de _____ dias úteis contra ato do qual não caiba recurso _____.\n\nAs lacunas do texto acima são, correta e respectivamente, preenchidas por",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "três, três, hierárquico.",
+      "B": "cinco, cinco, hierárquico.",
+      "C": "três, cinco, judicial.",
+      "D": "cinco, três, judicial.",
+      "E": "cinco, três, hierárquico."
+    },
+    "gabarito": "A",
+    "comentario": "O art. 165 prevê três dias úteis para o recurso e três dias úteis para o pedido de reconsideração contra ato sem recurso hierárquico.",
+    "distratores": {
+      "B": "Os prazos são de três dias úteis.",
+      "C": "A reconsideração tem três dias e trata de recurso hierárquico.",
+      "D": "Errou os prazos e a natureza do recurso.",
+      "E": "O recurso tem três dias úteis."
+    },
+    "base_legal": [
+      "Lei nº 14.133/2021, art. 165"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": false
+  },
+  {
+    "id": "DIR-0127",
+    "materia": "direito",
+    "topico": "licitacoes/pncp",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 1,
+    "enunciado": "Sobre o Portal Nacional de Contratações Públicas (PNCP), assinale a afirmativa correta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "É destinado à divulgação centralizada e obrigatória dos atos exigidos pela lei.",
+      "B": "Seu uso é restrito ao Poder Executivo federal.",
+      "C": "Substitui obrigatoriamente todos os sistemas de compras dos entes.",
+      "D": "Destina-se apenas ao registro de sanções.",
+      "E": "Sua utilização para divulgação é facultativa."
+    },
+    "gabarito": "A",
+    "comentario": "O art. 174 cria o PNCP para divulgação centralizada e obrigatória dos atos e realização facultativa das contratações pelos órgãos dos três Poderes de todos os entes.",
+    "distratores": {
+      "B": "Alcança os três Poderes de todos os entes.",
+      "C": "A realização de contratações no portal é facultativa.",
+      "D": "Sua finalidade é mais ampla.",
+      "E": "A divulgação é obrigatória."
+    },
+    "base_legal": [
+      "Lei nº 14.133/2021, art. 174"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": false
+  },
+  {
+    "id": "DIR-0128",
+    "materia": "direito",
+    "topico": "licitacoes/categorias-pagamento",
+    "prioridade": "A",
+    "formato": "incorreta",
+    "dificuldade": 2,
+    "enunciado": "A ordem cronológica de pagamentos da Lei nº 14.133/2021 é observada para cada fonte de recursos, subdividida em categorias de contratos. Assinale a opção que não corresponde a uma dessas categorias.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "Fornecimento de bens.",
+      "B": "Locações.",
+      "C": "Prestação de serviços.",
+      "D": "Operações de crédito.",
+      "E": "Realização de obras."
+    },
+    "gabarito": "D",
+    "comentario": "As categorias do art. 141 são fornecimento de bens, locações, prestação de serviços e realização de obras.",
+    "distratores": {
+      "A": "Consta do inciso I.",
+      "B": "Consta do inciso II.",
+      "C": "Consta do inciso III.",
+      "E": "Consta do inciso IV."
+    },
+    "base_legal": [
+      "Lei nº 14.133/2021, art. 141"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": false
+  },
+  {
+    "id": "DIR-0129",
+    "materia": "direito",
+    "topico": "licitacoes/hipoteses-recurso",
+    "prioridade": "A",
+    "formato": "afirmativas",
+    "dificuldade": 2,
+    "enunciado": "Analise as afirmativas a seguir, sobre atos que admitem recurso na Lei nº 14.133/2021.\n\nEstá correto o que se afirma em",
+    "afirmativas": [
+      "Ato de habilitação ou inabilitação de licitante.",
+      "Anulação ou revogação da licitação.",
+      "Extinção do contrato determinada por ato unilateral e escrito da Administração."
+    ],
+    "alternativas": {
+      "A": "I, apenas.",
+      "B": "I e II, apenas.",
+      "C": "I e III, apenas.",
+      "D": "II e III, apenas.",
+      "E": "I, II e III."
+    },
+    "gabarito": "E",
+    "comentario": "As três hipóteses constam do art. 165, I (alíneas c, d e e).",
+    "distratores": {
+      "A": "Rejeitou as alíneas d e e.",
+      "B": "Rejeitou a alínea e.",
+      "C": "Rejeitou a alínea d.",
+      "D": "Rejeitou a alínea c."
+    },
+    "base_legal": [
+      "Lei nº 14.133/2021, art. 165"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": false
+  },
+  {
+    "id": "DIR-0130",
+    "materia": "direito",
+    "topico": "licitacoes/governanca",
+    "prioridade": "A",
+    "formato": "correta",
+    "dificuldade": 2,
+    "enunciado": "Sobre a governança das contratações na Lei nº 14.133/2021, assinale a afirmativa correta.",
+    "afirmativas": [],
+    "alternativas": {
+      "A": "A lei não trata de governança, deixando o tema a regulamento de cada ente.",
+      "B": "A governança cabe só ao agente de contratação designado em cada certame.",
+      "C": "A gestão de riscos é facultativa e restrita às contratações de obras.",
+      "D": "A governança cabe apenas aos tribunais de contas, no controle externo.",
+      "E": "A governança cabe à alta administração, com gestão de riscos e controles."
+    },
+    "gabarito": "E",
+    "comentario": "O art. 11, parágrafo único, atribui à alta administração a governança das contratações, com processos e estruturas que incluem gestão de riscos e controles internos.",
+    "distratores": {
+      "A": "O art. 11, parágrafo único, trata do tema.",
+      "B": "A responsabilidade é da alta administração.",
+      "C": "A lei não restringe a obras.",
+      "D": "Os tribunais controlam externamente."
+    },
+    "base_legal": [
+      "Lei nº 14.133/2021, art. 11, parágrafo único"
+    ],
+    "tema_atual": false,
+    "fonte": "inedita",
+    "lote": 2,
+    "conferido": false
   }
 ]

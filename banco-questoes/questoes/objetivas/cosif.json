@@ -1867,7 +1867,7 @@
     "enunciado": "O Banco Alfa não detém participação societária relevante na Financeira Beta, mas ambas atuam no mercado sob a mesma marca e têm administração comum. Sobre a inclusão de Beta no conglomerado prudencial de Alfa, assinale a afirmativa correta.",
     "afirmativas": [],
     "alternativas": {
-      "A": "Beta pode integrar o conglomerado, pois controle por gestão comum ou mesma marca caracteriza controle.",
+      "A": "Beta integra o conglomerado, pois a gestão comum ou a atuação sob a mesma marca caracteriza controle.",
       "B": "Beta não integra o conglomerado, pois controle exige maioria do capital votante.",
       "C": "Beta integra o conglomerado só se Alfa detiver mais de 20% do seu capital.",
       "D": "A inclusão de Beta depende de aprovação da assembleia de acionistas de Alfa.",
@@ -1882,7 +1882,7 @@
       "E": "Instituições financeiras também integram."
     },
     "base_legal": [
-      "Resolução CMN nº 4.950/2021, art. 2º, § 1º"
+      "Resolução CMN nº 4.950/2021, art. 2º, § 1º, II, c, e § 3º"
     ],
     "tema_atual": false,
     "fonte": "inedita",
@@ -3296,7 +3296,7 @@
     "distratores": {
       "A": "Não abateu o pagamento.",
       "B": "Ignorou juros e pagamento.",
-      "C": "Apropriou os juros só sobre a parcela.",
+      "C": "Subtraiu os juros do período do saldo, em vez de somá-los.",
       "E": "Abateu a parcela sem apropriar os juros."
     },
     "verificacao": "assert round(100000*1.1-30000)==80000",
