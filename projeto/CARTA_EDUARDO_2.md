@@ -8,7 +8,7 @@
 
 Professor Eduardo, boa tarde!
 
-Peço desculpas pela demora. Tinha dito que enviaria ontem, mas precisei de mais um dia para fechar a revisão.
+Peço desculpas pela demora. Tinha dito que enviaria ontem, mas tive um imprevisto no trabalho e só consegui hoje.
 
 Obrigado pelos comentários. Envio em anexo o artigo revisado (versão 7) e um documento com a resposta a cada ponto, na ordem do seu e-mail.
 
