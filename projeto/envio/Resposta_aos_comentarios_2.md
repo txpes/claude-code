@@ -1,93 +1,64 @@
-# Resposta aos comentários do orientador, segunda rodada
+# Resposta aos comentários de 28 de novembro
 
-Thomas G. M. Lopes · novembro de 2026 · artigo: versão 7
+Thomás Lopes
 
-Este documento segue a ordem do e-mail de 28 de novembro. Para cada ponto, indica o que foi feito, o resultado e onde está no texto. As seções, tabelas e figuras citadas são as da versão 7. Com as três tabelas novas, a numeração das tabelas do corpo a partir da antiga Tabela 10 mudou; as do apêndice mantêm a numeração.
+Dezembro de 2026
 
-Todas as análises novas usam as mesmas predições fora da amostra do artigo, na atribuição de referência. Os intervalos vêm do bootstrap agrupado por firma, que mantém essas predições fixas: cada réplica reamostra firmas e recalcula as áreas sob a curva, sem reestimar os modelos. Isso agora está dito na §4.4.
+Sigo a ordem do e-mail. As referências a seções e tabelas são da versão 7 do artigo, que vai junto. Como entraram três tabelas novas no corpo, as tabelas a partir da antiga Tabela 10 foram renumeradas; as do apêndice mantêm a numeração.
 
-## 1. Horizonte e calendário da previsão
+Antes dos itens, um esclarecimento que vale para todas as análises novas. Elas usam as mesmas predições fora da amostra do artigo, na atribuição de referência, e os intervalos vêm do bootstrap agrupado por firma com essas predições fixas: cada réplica sorteia firmas e recalcula as AUCs, sem reestimar os modelos. Deixei isso explícito também na §4.4, como sugerido.
 
-- **Horizonte de dois anos como entrada no segundo ano.** O texto passou a descrever essa análise como a estimativa da entrada no segundo ano entre as firmas que passaram pelo primeiro sem se tornar vulneráveis. *Onde: §4.3 e §6.3.*
-- **Entrada em até dois anos entre todas as firmas saudáveis em t.** A análise foi feita:
-  - o evento é a entrada em t + 1 ou, para quem não entra em t + 1, em t + 2;
-  - os exercícios vão até 2023, para que todo desfecho seja observável;
-  - as 148 observações de firmas que não entram em t + 1 e saem do painel antes de t + 2 têm desfecho desconhecido e são excluídas;
-  - tratá-las como não evento não altera nenhuma comparação.
+## 1. Horizonte e calendário
 
-  Com 4.436 observações, 271 entradas e 632 firmas, o escore alcança 0,704, contra 0,798 da cobertura de juros, 0,808 do ROA e 0,817 das árvores. Todas essas diferenças resistem a Bonferroni. Brito e Assaf Neto, com 0,716, não se distingue do escore. Sem o condicionamento ao primeiro ano, a rejeição de H2 vale também em dois anos.
+Concordo com a leitura da análise de dois anos. O texto agora a apresenta como a estimativa da entrada no segundo ano entre as firmas que passaram pelo primeiro sem se tornar vulneráveis (§4.3 e §6.3).
 
-  Uma ressalva está no texto: 141 das 271 entradas ocorrem já em t + 1, de modo que essa análise herda parte da sobreposição mecânica do horizonte de um ano. Por tipo, o padrão se repete:
-  - 115 entradas só por EBITDA: a cobertura supera o escore por 0,236 [+0,171; +0,303];
-  - 95 só por patrimônio negativo e 21 só por recuperação judicial: −0,013 e −0,006, com intervalos que contêm o zero.
+Fiz também a análise de entrada em até dois anos entre todas as firmas saudáveis em t. O evento é a entrada em t + 1 ou, para quem não entra em t + 1, a entrada em t + 2, e limitei os exercícios a 2023 para que o desfecho seja sempre observável. Quanto às saídas do painel, 148 observações são de firmas que não entram em t + 1 e saem antes de t + 2, e o desfecho delas é desconhecido. Essas ficaram de fora; tratá-las como não evento não muda nenhuma comparação. Ficam 4.436 observações, 271 entradas e 632 firmas. O PCA alcança 0,704, contra 0,798 da cobertura de juros, 0,808 do ROA e 0,817 das árvores, e todas essas diferenças resistem a Bonferroni. O modelo de Brito e Assaf Neto, com 0,716, não se distingue do PCA. Sem condicionar ao primeiro ano, portanto, a rejeição de H2 também vale em dois anos (§6.3 e Tabela 10).
 
-  *Onde: §6.3 e Tabela 10.*
-- **Calendário das 20 entradas que envolvem recuperação judicial.** Recuperei as datas das 20:
-  - 11 entram só por recuperação e 9 também por critério contábil;
-  - comparei a data do primeiro documento da recuperação com a data de entrega da primeira versão da DFP de t à CVM;
-  - em 4 delas, 2 só por recuperação, o documento é anterior à divulgação das demonstrações.
+Há uma ressalva, que coloquei no texto. Das 271 entradas, 141 acontecem já em t + 1, e essa análise carrega parte da sobreposição mecânica do horizonte de um ano. Separando por tipo, o padrão é o mesmo: nas 115 entradas só por EBITDA, a cobertura supera o PCA por 0,236 [+0,171; +0,303], enquanto nas 95 só por patrimônio negativo e nas 21 só por recuperação judicial as diferenças são de −0,013 e −0,006, com intervalos que contêm o zero.
 
-  Em 3 das 20, o primeiro documento disponível trata do andamento do processo, e a data registrada é posterior ao ajuizamento; para essas, a comparação é apenas um limite.
-
-  Sem as 20 entradas, o escore fica em 0,744 e a cobertura em 0,898. Sem só as 4, fica em 0,758 e 0,893. A desvantagem do escore não diminui em nenhum caso. *Onde: §4.6, §6.8 e Tabela A.5, segunda linha.*
+Sobre o calendário, consegui recuperar as datas das 20 entradas que envolvem recuperação judicial, 11 só por recuperação e 9 que também atendem a um critério contábil. Comparei a data do primeiro documento da recuperação com a data em que a primeira versão da DFP de t foi entregue à CVM. Em 4 casos, 2 deles só por recuperação, o documento é anterior à divulgação das demonstrações. Em 3 das 20, o primeiro documento disponível já trata do andamento do processo, e a data registrada é posterior ao ajuizamento, de modo que ali a comparação é só um limite. Por isso rodei as duas sensibilidades. Excluindo as 20 entradas, o PCA fica em 0,744 e a cobertura em 0,898; excluindo só as 4, em 0,758 e 0,893. Em nenhum dos casos a desvantagem do PCA diminui (§4.6, §6.8 e segunda linha da Tabela A.5).
 
 ## 2. Contribuição de cada tipo de entrada para a diferença de AUC
 
-Esta é a análise priorizada no e-mail, e ela confirma a conta feita lá. A diferença agregada entre a cobertura de juros e o escore foi decomposta em sete grupos mutuamente exclusivos: os três critérios isolados e as quatro combinações de sobreposição. Os modelos e o grupo de não eventos ficam fixos.
+A decomposição confirma a conta do e-mail. Separei as entradas em sete grupos mutuamente exclusivos (os três critérios isolados e as quatro combinações entre eles), com os modelos e o grupo de não eventos fixos. A contribuição de cada grupo é a sua participação nas entradas multiplicada pela diferença de AUC entre a cobertura e o PCA no grupo, e as contribuições somam exatamente a diferença agregada. Os números principais são estes:
 
 | Horizonte | Grupo | Contribuição | IC 95% |
 |---|---|---|---|
 | Um ano | 66 entradas só por EBITDA | +0,145 | [+0,101; +0,188] |
-| Um ano | Os outros seis grupos, somados | −0,014 | [−0,037; +0,009] |
+| Um ano | Demais seis grupos | −0,014 | [−0,037; +0,009] |
 | Um ano | Diferença agregada (149 entradas) | +0,131 | [+0,079; +0,177] |
 | Dois anos | 52 entradas só por EBITDA | +0,060 | [+0,023; +0,098] |
-| Dois anos | Os outros seis grupos, somados | −0,005 | — |
+| Dois anos | Demais seis grupos | −0,005 | — |
 | Dois anos | Diferença agregada (126 entradas) | +0,055 | [+0,010; +0,104] |
 
-Nenhum dos outros grupos tem contribuição positiva distinguível de zero. A tabela traz os sete grupos em cada horizonte, com o número de entradas, a participação e a AUC de cada modelo no grupo. O texto apresenta a decomposição como complemento da Tabela A.4, que reestima os modelos. *Onde: §6.5 e Tabela 14; também na introdução e na conclusão.*
+Nenhum dos outros grupos tem contribuição positiva distinguível de zero. No artigo, a Tabela 14 traz os sete grupos nos dois horizontes, com o número de entradas, a participação e a AUC de cada modelo no grupo. Segui a sugestão de levar a decomposição para o centro do argumento: ela está na §6.5, e a introdução e a conclusão passaram a se apoiar nela. No texto, ela aparece como complemento da Tabela A.4, em que a mudança no desfecho leva à reestimação dos modelos.
 
 ## 3. Persistência do EBITDA negativo
 
-Entre as 307 observações, de 179 firmas, com EBITDA negativo em t, o evento é um segundo exercício de EBITDA negativo, isto é, a entrada pelo critério de EBITDA em t + 1. São 82 entradas, de 72 firmas.
+Restringi a amostra às 307 observações, de 179 firmas, com EBITDA negativo em t. O evento é um segundo exercício de EBITDA negativo, isto é, a entrada pelo critério de EBITDA em t + 1, e são 82 entradas, de 72 firmas. Nesse grupo, o PCA tem AUC de 0,473, a cobertura de juros 0,554 e o ROA 0,490. A diferença da cobertura para o PCA é de +0,082, com intervalo de −0,002 a +0,172, e a do ROA é de +0,017 [−0,038; +0,072]. Incluí também o PLS (0,527) e as árvores (0,580), que são os únicos a superar o PCA com intervalo que exclui o zero. Quando o evento se limita às 66 entradas só por EBITDA, a cobertura chega a 0,592, o valor citado no e-mail, e o PCA a 0,401.
 
-| Escore ou métrica | AUC | Diferença para o escore | IC 95% |
-|---|---|---|---|
-| Componentes principais | 0,473 | — | — |
-| Cobertura de juros | 0,554 | +0,082 | [−0,002; +0,172] |
-| Retorno sobre ativos | 0,490 | +0,017 | [−0,038; +0,072] |
-| Mínimos quadrados parciais | 0,527 | +0,054 | [+0,005; +0,105] |
-| Árvores impulsionadas | 0,580 | +0,107 | [+0,023; +0,193] |
-
-Restrito às 66 entradas só por EBITDA, a cobertura alcança 0,592 e o escore 0,401. Uma vez observado o primeiro exercício de EBITDA negativo, nenhum indicador antecipa bem o segundo. A vantagem da cobertura em um ano vem sobretudo de identificar quem já tem EBITDA negativo. *Onde: §6.5 e Tabela 15.*
+A leitura que coloquei no texto é que, uma vez observado o primeiro exercício de EBITDA negativo, nenhum indicador antecipa bem o segundo. A vantagem da cobertura no horizonte de um ano vem principalmente de identificar as firmas que já estão com EBITDA negativo (§6.5 e Tabela 15).
 
 ## 4. Métricas operacionais
 
-- **Decisão líquida: a conta do e-mail está certa.** A coluna usava outro limiar, e isso não estava explícito:
-  - fórmula: VP/N − (FP/N) × pt/(1 − pt), com pt = 1/11;
-  - sinaliza os firma-anos com probabilidade prevista de pelo menos 1/11, e não usa o limiar de 80% de sensibilidade das demais colunas;
-  - é calculada sobre as predições fora da amostra de todas as partições reunidas.
+A conta do e-mail está certa, e o problema era de exposição. A coluna de decisão líquida não usava o limiar de 80% de sensibilidade das outras colunas, e sim o limiar de probabilidade de 1/11, que corresponde à razão de custo de dez para um. A fórmula é VP/N − (FP/N) × pt/(1 − pt), com pt = 1/11. São sinalizados os firma-anos com probabilidade prevista de pelo menos 1/11, e o cálculo é feito sobre as predições fora da amostra de todas as partições reunidas. Nesse limiar, o PCA tem +0,003. No limiar de 80% de sensibilidade, o valor seria −0,018, como no e-mail, e o da cobertura de juros, +0,007. Isso não estava escrito em lugar nenhum. Agora a fórmula, o limiar e a agregação estão na nota da tabela e na §6.7, com os dois valores.
 
-  Nesse limiar, o valor é de +0,003 para o escore. No limiar de 80% de sensibilidade, seria de −0,018 para o escore, como no cálculo do e-mail, e de +0,007 para a cobertura de juros. A fórmula, o limiar e a agregação agora estão na nota da tabela e no texto, com os dois valores. *Onde: §6.7 e Tabela 18.*
-- **Colunas novas.** A tabela ganhou a sensibilidade observada no teste (de 0,785 a 0,819) e o intercepto de calibração. *Onde: Tabela 18.*
+A tabela, que passou a ser a Tabela 18, ganhou as duas colunas pedidas: a sensibilidade observada no teste, que fica entre 0,785 e 0,819, e o intercepto de calibração.
 
-## Ajustes pontuais
+## 5. Ajustes pontuais
 
-- **44 contra 40 saídas.** As 44 saídas associadas a dificuldade financeira somam as 28 recuperações judiciais, as 12 falências ou liquidações e 4 cancelamentos de ofício, classificados entre os outros motivos. O texto agora diz isso. *Onde: §6.8.*
-- **Amplitude do intervalo.** A observação procede: o intervalo de −0,089 a +0,110 tem amplitude de 0,199. O valor de 0,116 tinha sido calculado sobre todas as 20 entradas com recuperação judicial, e não sobre as 11 exclusivas. O código e o texto foram corrigidos. *Onde: §6.5.*
-- **Brito e Assaf Neto.** A frase foi reescrita: o escore supera a liquidez corrente e a alavancagem, com diferenças significativas, e fica à frente do modelo de Brito e Assaf Neto sem significância. *Onde: §6.3.*
-- **Bootstrap com predições fixas.** Explicitado no início deste documento e na §4.4.
+As 44 saídas por dificuldade financeira são as 28 recuperações judiciais, as 12 falências ou liquidações e mais 4 cancelamentos de ofício que estavam contados entre os outros motivos. A §6.8 agora explica a diferença para as 40.
 
-## Título, resumo e conclusão
+Na amplitude, o erro foi meu. O intervalo de −0,089 a +0,110 tem amplitude de 0,199; o valor de 0,116 tinha saído de um cálculo sobre as 20 entradas com recuperação judicial, e não sobre as 11 exclusivas. Corrigi o código e o texto (§6.5).
 
-- **Título:** "Três rotas para a vulnerabilidade: alcance e limites de um indicador sintético de fragilidade financeira em companhias abertas brasileiras (2010-2025)".
-- **Critério de EBITDA:** o resumo e a conclusão usam "EBITDA negativo por dois exercícios consecutivos".
-- **Sem "empate" nos grupos menores:** o texto não fala mais em empate nem em desempenho equivalente nos grupos de patrimônio negativo e recuperação judicial. Diz que nenhuma diferença é distinguível, mas que, com 51 e 11 entradas exclusivas, os intervalos ainda admitem diferenças relevantes nas duas direções. *Onde: resumo, introdução, §6.5 e conclusão.*
+A frase sobre Brito e Assaf Neto foi reescrita. O PCA supera a liquidez corrente e a alavancagem, com diferenças significativas, e fica à frente de Brito e Assaf Neto sem significância (§6.3).
 
-## Texto principal e apêndice
+O bootstrap com predições fixas está explicado no início deste documento e na §4.4.
 
-As três tabelas novas estão no corpo:
-- a decomposição (Tabela 14), por ser o centro do argumento;
-- a persistência do EBITDA negativo (Tabela 15);
-- a entrada em até dois anos (Tabela 10).
+## 6. Título, resumo e conclusão
 
-O que vai para o apêndice fica para decidir com o prof. Carlos, como sugerido no e-mail. Uma possibilidade é levar ao apêndice a Tabela 12, que traz os tipos não exclusivos, já que a decomposição e os subconjuntos puros cobrem o mesmo ponto com mais precisão.
+O título passou a ser “Três rotas para a vulnerabilidade: alcance e limites de um indicador sintético de fragilidade financeira em companhias abertas brasileiras (2010-2025)”. O resumo e a conclusão identificam o critério como “EBITDA negativo por dois exercícios consecutivos”. Também tirei as menções a empate ou a desempenho equivalente nos grupos de patrimônio negativo e de recuperação judicial. O texto diz que nenhuma diferença é distinguível, mas que, com 51 e 11 entradas exclusivas, os intervalos ainda admitem diferenças relevantes nas duas direções.
+
+## 7. Texto principal e apêndice
+
+Deixei as três tabelas novas no corpo: a decomposição (Tabela 14), por ser agora o centro do argumento, a persistência do EBITDA negativo (Tabela 15) e a entrada em até dois anos (Tabela 10). Se for preciso enxugar, minha sugestão é levar para o apêndice a Tabela 12, com os tipos de entrada não exclusivos, já que a decomposição e os subconjuntos puros da Tabela 13 cobrem o mesmo ponto com mais precisão. Posso ajustar essa divisão conforme a opinião do prof. Carlos.
