@@ -309,6 +309,36 @@ def op_larguras(tabela, larguras):
     log.append(f'OK     larguras de {tabela[:30]!r}: {larguras}')
 
 
+def op_manter_junto(legenda):
+    """impede que a tabela da legenda seja partida entre paginas: legenda e linhas (exceto a ultima) ficam com 'manter com
+    o proximo', e nenhuma linha se divide"""
+    cap = unico_topo(legenda); t = cap.getnext()
+    if t is None or t.tag != W + 'tbl':
+        raise Falha(f'manter junto {legenda[:40]!r}: elemento seguinte nao e tabela')
+
+    def keep(p):
+        ppr = p.find(W + 'pPr')
+        if ppr is None:
+            ppr = etree.SubElement(p, W + 'pPr'); p.remove(ppr); p.insert(0, ppr)
+        if ppr.find(W + 'keepNext') is None:
+            k = etree.Element(W + 'keepNext'); ps = ppr.find(W + 'pStyle')
+            (ps.addnext(k) if ps is not None else ppr.insert(0, k))
+    keep(cap)
+    trs = t.findall(W + 'tr')
+    for i, tr in enumerate(trs):
+        trpr = tr.find(W + 'trPr')
+        if trpr is None:
+            trpr = etree.Element(W + 'trPr'); tcs = tr.find(W + 'tblPrEx')
+            (tcs.addnext(trpr) if tcs is not None else tr.insert(0, trpr))
+        if trpr.find(W + 'cantSplit') is None:   # ordem do esquema: cantSplit vem antes de trHeight, tblHeader etc.
+            depois = next((c for c in trpr if c.tag in {W + x for x in ('trHeight', 'tblHeader', 'tblCellSpacing', 'jc', 'hidden', 'ins', 'del', 'trPrChange')}), None)
+            (depois.addprevious(etree.Element(W + 'cantSplit')) if depois is not None else trpr.append(etree.Element(W + 'cantSplit')))
+        if i < len(trs) - 1:
+            for p in tr.iter(W + 'p'):
+                keep(p)
+    log.append(f'OK     tabela mantida junta: {legenda[:40]!r}')
+
+
 def renumerar_tabelas_figuras():
     """mapa pela ordem das legendas no corpo; apendice segue A.n; marcadores {TAB:id}/{FIG:id} resolvidos aqui"""
     tops = topo()
@@ -334,7 +364,7 @@ def renumerar_tabelas_figuras():
 
 OPS = {'renumerar_secoes': op_renumerar_secoes, 'substituir': op_substituir, 'paragrafo': op_paragrafo, 'inserir_apos': op_inserir_apos,
        'remover': op_remover, 'mover_apos': op_mover_apos, 'figura_apos': op_figura_apos, 'tabela_apos': op_tabela_apos, 'equacao': op_equacao, 'celula': op_celula, 'trocar_imagem': op_trocar_imagem,
-       'inserir_coluna': op_inserir_coluna, 'larguras': op_larguras}
+       'inserir_coluna': op_inserir_coluna, 'larguras': op_larguras, 'manter_junto': op_manter_junto}
 try:
     for k, a in enumerate(x for arq in alt.split(',') for x in json.load(open(arq, encoding='utf-8'))):
         a = dict(a); op = a.pop('op'); a.pop('motivo', None)

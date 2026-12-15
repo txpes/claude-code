@@ -130,6 +130,7 @@ add(op='substituir', antigo='Tabela 12 – Desempenho fora da amostra por tipo d
     novo='Tabela A.7 – Desempenho fora da amostra por tipo de entrada')
 add(op='mover_apos', inicio='Tabela A.7 – Desempenho fora da amostra por tipo de entrada',
     ancora='Fonte: elaboração própria. Amostra de 5.037 observações e 149 entradas. Todas as especificações', n=3)
+add(op='manter_junto', legenda='Tabela A.7 – Desempenho fora da amostra por tipo de entrada')
 for rot in ('Prejuízo operacional', 'Patrimônio negativo', 'Recuperação judicial'):
     add(op='celula', tabela='PLS menos F', linha=f'{rot}, dois anos', coluna=0, antigo=f'{rot}, dois anos', novo=f'{rot}, segundo ano')
 add(op='substituir', antigo='No horizonte de dois anos, as 52 entradas somente pelo critério de EBITDA respondem por 0,060 ponto',

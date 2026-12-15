@@ -202,6 +202,10 @@
   "n": 3
  },
  {
+  "op": "manter_junto",
+  "legenda": "Tabela A.7 – Desempenho fora da amostra por tipo de entrada"
+ },
+ {
   "op": "celula",
   "tabela": "PLS menos F",
   "linha": "Prejuízo operacional, dois anos",
