@@ -57,7 +57,7 @@ for h in (1, 2):
         print(f'{n:5s} {c:8.3f} [{lo:.3f}; {hi:.3f}] {c - captura(prob["F"], y):+7.3f} [{dlo:+.3f}; {dhi:+.3f}] {ob[-1]:13.3f} {pm[-1]:10.3f}')
 pickle.dump(res, open('calibracao_captura.pkl', 'wb'))
 
-# Figura: calibracao por decis, dois horizontes lado a lado, mesmas escalas
+# Figura: calibracao por decis, um ano e entrada no segundo ano lado a lado, mesmas escalas
 COR = {'F': '#2a78d6', 'COB': '#eb6834', 'GB': '#1baf7a'}
 ROT = {'F': 'Componentes principais', 'COB': 'Cobertura de juros', 'GB': 'Árvores impulsionadas'}
 MARC = {'F': 'o', 'COB': 's', 'GB': '^'}
@@ -70,7 +70,7 @@ for ax, h in zip(axs, (1, 2)):
         pm, ob = res[h][n]['prev_decil'], res[h][n]['obs_decil']
         ax.plot(pm, ob, color=COR[n], lw=2, marker=MARC[n], ms=6, mec='white', mew=1.2, label=ROT[n], zorder=3)
     ax.set_xlim(0, lim); ax.set_ylim(0, lim)
-    ax.set_title(f'Horizonte de {"um ano" if h == 1 else "dois anos"}', fontsize=11)
+    ax.set_title('Horizonte de um ano' if h == 1 else 'Entrada no segundo ano', fontsize=11)
     ax.set_xlabel('Probabilidade média prevista no decil')
     ax.grid(color='#ececec', lw=.8); ax.set_axisbelow(True)
     for s in ('top', 'right'): ax.spines[s].set_visible(False)

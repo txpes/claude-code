@@ -30,8 +30,13 @@ for d in list(root.iter(W + 'del')):
     elif par.tag == W + 'trPr': tr = par.getparent(); tr.getparent().remove(tr)
     else: par.remove(d)
 tabelas = []
+# a v8 chama o segundo horizonte de "entrada no segundo ano"; os rotulos voltam ao nome antigo para a conferencia
+ROTULOS_V8 = {'Entrada no segundo ano': 'Horizonte de dois anos', 'AUC, segundo ano': 'AUC, dois anos', 'Transição, segundo ano': 'Transição, dois anos'}
+def rotulo(c):
+    c = ROTULOS_V8.get(c, c)
+    return c[:-len(', segundo ano')] + ', dois anos' if c.endswith(', segundo ano') else c
 for tbl in root.iter(W + 'tbl'):
-    grade = [[''.join(t.text or '' for t in tc.iter(W + 't')).strip() for tc in tr.iter(W + 'tc')] for tr in tbl.iter(W + 'tr')]
+    grade = [[rotulo(''.join(t.text or '' for t in tc.iter(W + 't')).strip()) for tc in tr.iter(W + 'tc')] for tr in tbl.iter(W + 'tr')]
     tabelas.append(grade)
 
 

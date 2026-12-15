@@ -73,7 +73,7 @@ for ax, h in zip(axs, (1, 2)):
         vals = [OUT[(h, r)]['F'] if m == 'F' else OUT[(h, r)][m][0] if 'F' in OUT[(h, r)] else np.nan for r, _ in rotas]
         ax.bar(xs + (i - 1.5) * w, vals, w, color=cor, label=lab)
     ax.axhline(.5, color='#888', ls='--', lw=.8); ax.set_xticks(xs); ax.set_xticklabels([r[1].replace(' ', '\n', 1) for r in rotas], fontsize=7.5)
-    ax.set_title('Horizonte de um ano' if h == 1 else 'Horizonte de dois anos', fontsize=9); ax.set_ylim(.3, 1)
+    ax.set_title('Horizonte de um ano' if h == 1 else 'Entrada no segundo ano', fontsize=9); ax.set_ylim(.3, 1)
 axs[0].set_ylabel('Área sob a curva ROC')
 h_, l_ = axs[0].get_legend_handles_labels()
 fig.legend(h_, l_, fontsize=7.5, frameon=False, loc='lower center', ncol=4, bbox_to_anchor=(.5, -.02))
