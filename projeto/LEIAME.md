@@ -59,9 +59,9 @@ distinguível das alternativas; recuperação judicial 0,828, também sem difere
 
 A mensagem de encaminhamento ao orientador está em `CARTA_EDUARDO.md`.
 
-## Versão 8 (15/12/2026)
+## Versão 8 (15/12/2026): base atual
 
-A versão em uso é `envio/Artigo_Fragilidade_Financeira_v8.docx`, com o PDF em `artigo/`. Ela atende à terceira rodada do orientador (e-mail de 15/12, que aprovou a v7), sem números novos. O e-mail de envio está em `CARTA_EDUARDO_3.md`. O que mudou:
+A versão em uso, e base do trabalho, é `envio/Artigo_Fragilidade_Financeira_v8.docx`, com o PDF em `artigo/`. Ela atende à terceira rodada do orientador (e-mail de 15/12, que aprovou a v7), sem números novos. O e-mail de envio está em `CARTA_EDUARDO_3.md`. O que mudou:
 
 - A antiga Tabela 12, com os tipos de entrada não exclusivos, foi para o apêndice como Tabela A.7, e as tabelas seguintes do corpo foram renumeradas: a decomposição passou a ser a Tabela 13, a persistência do EBITDA negativo a 14 e as métricas operacionais a 17. A §6.5 apoia-se nos subconjuntos puros (Tabela 12) e na decomposição.
 - O resumo, o abstract, a introdução e a conclusão dizem que a decomposição se refere à vantagem da cobertura de juros sobre o escore. O resumo continua com 249 palavras.
@@ -164,7 +164,7 @@ A correspondência completa está na aba `Numeracao_final` da planilha.
 3. **Título de Predebom et al. (2025):** conferir no navegador; a página recusa acesso automatizado.
 4. **Banca e data da defesa**, a combinar com o orientador.
 
-Os índices alternativos do script 20 (média simples dos oito indicadores e Z'' de Altman) ficam só para a defesa, por decisão do autor: estão em `defesa/Perguntas_da_banca.pdf`, e não no artigo.
+A v8 é a base do trabalho. O material da defesa fica separado em `defesa/` (ver `defesa/LEIAME.md`), fora do pipeline do artigo: as perguntas prováveis da banca e os índices alternativos (média simples dos oito indicadores e Z'' de Altman), que por decisão do autor não entram no artigo.
 
 ## Expansão para a dissertação
 

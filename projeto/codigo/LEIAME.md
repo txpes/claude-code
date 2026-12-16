@@ -34,7 +34,6 @@ Dependências: pandas, numpy, scipy, scikit-learn, statsmodels, matplotlib, open
 | 17_panorama.py | Panorama descritivo por ano e subperíodo (cobertura de juros < 1, EBITDA e PL negativos, prejuízo, alavancagem, recuperações) e a figura da seção 2 | 2 |
 | 18_calibracao_captura.py | Calibração por decis de probabilidade prevista e taxa de captura no decil de maior risco, com bootstrap agrupado por firma | 6.7 e figura de calibração |
 | 19_revisao_orientador.py | Segunda rodada do orientador: decomposição aditiva da diferença de AUC por grupo exclusivo de entradas; persistência do EBITDA negativo; entrada em até dois anos entre todas as firmas fora do estado em t; calendário das entradas com recuperação judicial (requer `dados/datas_divulgacao_dfp.csv`); decisão líquida no limiar operacional | 10, 14, 15, 18 e A.5 |
-| 20_indices_alternativos.py | Índices alternativos ao PCA, para a defesa: média simples dos oito indicadores e Z'' de Altman com os pesos publicados, no mesmo protocolo e com os subconjuntos puros | fora do artigo (`defesa/Perguntas_da_banca.pdf`) |
 
 ## Princípio do desenho
 

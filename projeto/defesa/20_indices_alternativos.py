@@ -12,6 +12,10 @@ Dois indices alternativos ao escore por componentes principais, para as pergunta
 Mesmo protocolo do script 16: particao por firma em cinco grupos, atribuicao de referencia (semente 1) e dez atribuicoes,
 mesma amostra comum da Tabela 9, bootstrap agrupado por firma com 2.000 reamostragens e predicoes fixas, subconjuntos puros.
 Grava indices_alternativos.pkl.
+
+Material só da defesa: não faz parte do pipeline do artigo (codigo/executar.sh) nem da v8. Roda dentro da pasta de saída do
+executar.sh, porque lê o blocoA.pkl da execução base:
+    cd <pasta do executar.sh> && DADOS=<pasta dos paineis> python <repositorio>/projeto/defesa/20_indices_alternativos.py
 """
 import os, pickle, warnings
 import numpy as np, pandas as pd

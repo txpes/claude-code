@@ -16,7 +16,7 @@ Em um ano, em boa parte é, e o texto diz isso. As 66 entradas só por EBITDA j�
 
 **“Por que componentes principais, e não algo mais simples, como a média dos indicadores ou o Z de Altman?”**
 
-Testei os dois depois da última versão, com o mesmo protocolo (script 20, ainda fora do artigo). A média simples dos oito indicadores chega a 0,782, um pouco acima do PCA (+0,019 [+0,003; +0,035]), mas fica 0,112 ponto atrás da cobertura [+0,065; +0,160] e 0,092 atrás do ROA. O Z'' de Altman, com os pesos publicados, chega a 0,744, sem diferença do PCA, e fica 0,150 atrás da cobertura [+0,095; +0,202]. As duas agregações repetem o padrão por rota: vão mal nas entradas por EBITDA (0,707 e 0,595, contra 0,973 da cobertura) e bem nas por patrimônio negativo, onde o Z'' chega a superar a cobertura (0,852 contra 0,787). A conclusão não depende da escolha do PCA.
+Testei os dois com o mesmo protocolo; não estão no texto, mas tenho os resultados. A média simples dos oito indicadores chega a 0,782, um pouco acima do PCA (+0,019 [+0,003; +0,035]), mas fica 0,112 ponto atrás da cobertura [+0,065; +0,160] e 0,092 atrás do ROA. O Z'' de Altman, com os pesos publicados, chega a 0,744, sem diferença do PCA, e fica 0,150 atrás da cobertura [+0,095; +0,202]. As duas agregações repetem o padrão por rota: vão mal nas entradas por EBITDA (0,707 e 0,595, contra 0,973 da cobertura) e bem nas por patrimônio negativo, onde o Z'' chega a superar a cobertura (0,852 contra 0,787). A conclusão não depende da escolha do PCA.
 
 **“O título e a contribuição se apoiam numa análise feita depois dos resultados.”**
 
