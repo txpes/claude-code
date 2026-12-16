@@ -159,10 +159,12 @@ A correspondência completa está na aba `Numeracao_final` da planilha.
 
 ## O que permanece em aberto
 
-1. **Retorno do orientador sobre a v7.**
-2. **Texto principal e apêndice:** o orientador pediu a opinião do coorientador sobre o que fica no corpo.
+1. **Retorno do orientador sobre a v8.** Na resposta, o autor informa o prazo de março de 2027 e aceita a oferta do orientador de preparar a versão prévia do artigo.
+2. **Formato de dissertação:** modelo de formatação do programa e expansão da fundamentação teórica e institucional (item 10 do e-mail do orientador de 19/09).
 3. **Título de Predebom et al. (2025):** conferir no navegador; a página recusa acesso automatizado.
-4. **Modelo de formatação do programa**, para a dissertação.
+4. **Banca e data da defesa**, a combinar com o orientador.
+
+Os índices alternativos do script 20 (média simples dos oito indicadores e Z'' de Altman) ficam só para a defesa, por decisão do autor: estão em `defesa/Perguntas_da_banca.pdf`, e não no artigo.
 
 ## Expansão para a dissertação
 
